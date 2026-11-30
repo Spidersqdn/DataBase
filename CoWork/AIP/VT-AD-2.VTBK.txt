@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBK
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBK-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBK
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBK-en-GB.html
+Aedrome/Heliport VTBK
 VTBK
 — Nakhon Pathom/ Kamphaeng Saen
 VTBK
@@ -17,7 +18,7 @@ Direction and distance from (city)
 7 NM NW of Kamphaeng Saen District
 3
 Elevation/Reference temperature
-32 Fft/28.2°C
+32 ft/28.2°C
 4 | Geoid Undulation at AD ELEV PSN
 NIL
 5
@@ -34,9 +35,9 @@ Tel:
 Fax:
 +662 534 5603
 AFS:
-V
+VTBKYXYX
 AFS:
-V
+VTBKZTZX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -91,7 +92,7 @@ Fuel/oil types
 JP8, Octane 100/130
 3
 Fuelling facilities/capacity
-Truck 30,000 LTFUEL;Annotation:1534.eng;543
+Truck 30,000 L
 4
 De-icing facilities
 NIL
@@ -108,19 +109,19 @@ VTBK
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the city (Nakhonpathom city)TPASSENGER_FACILITY;Annotation:1535.eng;756
+In the city (Nakhonpathom city)
 2
 Restaurants
-In the city (Kamphaeng Saen city)TPASSENGER_FACILITY;Annotation:1537.eng;757
+In the city (Kamphaeng Saen city)
 3
 Transportation
-BusesTPASSENGER_FACILITY;Annotation:1536.eng;758
+Buses
 4
 Medical facilities
-Hospital at ADTPASSENGER_FACILITY;Annotation:1538.eng;759
+Hospital at AD
 5
 Bank and Post Office
-Bank in the cityTPASSENGER_FACILITY;Annotation:1539.eng;760, Post Office at ADTPASSENGER_FACILITY;Annotation:1540.eng;761
+Bank in the city, Post Office at AD
 6
 Tourist Office
 NIL
@@ -134,7 +135,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1542.eng;571
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -156,19 +157,10 @@ VTBK
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCRN 48/R/DC/X/
+Strength: PCR 430/R/C/X/T
 2 | Taxiway width, surface and strength
-Width: 22.5 M m
+Width: 22.5 m
 Surface: Concrete
-Strength: PCN
-45
-/
-R
-/
-C
-/
-X
-/
 Strength:
 TWY A, E, F and G PCR = 390/R/C/X/T
 TWY C and D PCR = 365/R/C/X/T
@@ -176,7 +168,7 @@ TWY B PCR = 380/R/D/X/T
 3
 Altimeter checkpoint location and elevation
 Location: Close to the apron
-Elevation: 9 Mm(30 FTft)
+Elevation: 9 m(30 ft)
 4
 VOR checkpoints
 NIL
@@ -194,8 +186,8 @@ Taxiing Guidance Signs at all intersection with TWY and RWY and holding position
 Guidelines at aprons NOSE-IN guidance at aircraft stand.
 2
 RWY and TWY markings and LGT
-RWY: RWY edge light, /END light,distance marker TRWY_MARKING;Annotation:401.eng;281
-TWY: edge light, TWY guidance sign
+RWY: RWY edge light, THR/END light,distance marker
+TWY: TWY edge light, TWY guidance sign
 3
 Stop bars
 NIL
@@ -220,19 +212,18 @@ Coordinates
 a | b | c | a | b
 21/APP
 03/TKOF
-Radio mast HGT 18 Mm painted red/white LGTD on top
+Radio mast HGT 18 m painted red/white LGTD on top
 140629N
 0995533E
-Microwave tower HGT 85 Mm LGTD on top.
+Microwave tower HGT 85 m LGTD on top.
 140936N
 0995852E
 NIL
-Chimney HGT 37 Mm
+Chimney HGT 37 m
 140828N
 0995713E
 OBST WATER TANK
-HGT 134 ft AGL
-140539N 0995540E
+HGT 134 ft AGL | 140539N 0995540E
 VTBK
 AD 2.11 METEOROLOGICAL INFORMATION PROVIDED
 1
@@ -250,8 +241,8 @@ Kamphaeng Saen
 4
 Type of landing forecast
 Interval of issuance
-TrendTSERVICE;Annotation:1543.eng;836
-1 HRTSERVICE;Annotation:1544.eng;836
+Trend
+1 HR
 5
 Briefing/consultation provided
 Personal Consultation
@@ -259,7 +250,7 @@ Personal Consultation
 Flight documentation
 Language(s) used
 Chart
-ThaiTSERVICE;Annotation:1545.eng;836, EnglishTSERVICE;Annotation:1546.eng;836
+Thai, English
 7
 Charts and other information available for
 briefing or consultation
@@ -267,11 +258,11 @@ NIL
 8
 Supplementary equipment available for
 providing information
-TelefaxTSERVICE;Annotation:1547.eng;836
-Self - Briefing TerminalTSERVICE;Annotation:1548.eng;836
+Telefax
+Self - Briefing Terminal
 9
 ATS units provided with information
-Kamphaeng Saen
+Kamphaeng Saen TWR
 Kamphaeng Saen APP
 10
 Additional information (limitation of service, etc.)
@@ -290,24 +281,18 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 1 | 2 | 3 | 4 | 5 | 6
 03
 NIL
-2743x45
-410/R/C/X/T
-PCN 45/R/C/X/
-Concrete
+2743x45 | 410/R/C/X/T
 140528.37N
 0995439.56E
-THR 32 Fft
-TDZ 32 Fft
+THR 32 ft
+TDZ 32 ft
 21
 NIL
-2743x45
-410/R/C/X/T
-PCN 45/R/C/X/
-Concrete
+2743x45 | 410/R/C/X/T
 140646.1N
 0995524.72E
-THR 32 Fft
-TDZ 32 Fft
+THR 32 ft
+TDZ 32 ft
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | OFZ | Remarks
@@ -386,8 +371,8 @@ PAPI
 Left 3°
 NIL
 NIL
-2700 Mm
-60 Mm
+2700 m
+60 m
 White, LIH
 Red
 NIL
@@ -399,8 +384,8 @@ PAPI
 Both 3°
 NIL
 NIL
-2700 Mm
-60 Mm
+2700 m
+60 m
 White,LIH
 Red
 NIL
@@ -409,22 +394,20 @@ VTBK
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Parachute TowerTAERO_GND_LGT;Annotation:1549.eng;552 AVBL ON REQTAERO_GND_LGT;Annotation:1981.eng;552
+ABN: At Parachute Tower AVBL ON REQ
 2
 LDI location and LGT
 Anemometer location and LGT
 NIL
-Anemometer : 1 850 m from THR 21, no LGTTAD_HP;Annotation:1554.eng;389
-Anemometer : 1 850 M from THR 21, no LGTTAD_HP;Annotation:1554.eng;389
-Windsock : 240 m from THR 21, 267 m from THR 03, LGTTAD_HP;Annotation:1555.eng;389
-Windsock : 240 M from THR 21, 267 M from THR 03, LGT
+Anemometer : 1 850 m from THR 21, no LGT
+Windsock : 240 m from THR 21, 267 m from THR 03, LGT
 3
 TWY edge and centre line lighting
 Edge: All TWY
 Centre Line: NIL
 4
 Secondary power supply/switch-over time
-All LGT at AD/ 3 SECTAD_HP;Annotation:1553.eng;389
+All LGT at AD/ 3 SEC
 5
 Remarks
 NIL
@@ -456,11 +439,11 @@ VTBK
 AD 2.17 ATS AIRSPACE
 1
 Designation and lateral limits
-A circle of 5 NM radius centred on KPS
+A circle of 5 NM radius centred on KPS TACAN
 (140600.82N 0995443.77E)
 2
 Vertical limits
-2000 Fft/ AGL
+2000 ft/ AGL
 3
 Airspace classification
 C
@@ -471,7 +454,7 @@ Kamphaeng Saen Tower
 English, Thai
 5
 Transition altitude
-11000 Fft
+11000 ft
 6
 Remarks
 NIL
@@ -494,6 +477,7 @@ Arrival
 Secondary Operation.
 Departure
 237.0 MHZ
+TWR
 Kamphaeng Saen Tower
 237.5 MHZ
 123.3 MHZ
@@ -568,6 +552,7 @@ OM 21
 141013.43N
 0995724.50E
 NIL
+TACAN
 KPS
 CH98X
 23:00-11:00
@@ -585,7 +570,6 @@ NIL
 VTBK
 AD 2.23 ADDITIONAL INFORMATION
 Bird concentration in the vicinity of aerodrome.
-NIL
 VTBK
 AD 2.24 CHARTS RELATED TO AN AERODROME
 NIL

@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSE
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSE-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSE
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSE-en-GB.html
+Aedrome/Heliport VTSE
 VTSE
 — Chumphon/ Chumphon
 VTSE
@@ -12,13 +13,13 @@ AD 2.2 AERODROME GEOGRAPHICAL AND ADMINISTRATIVE DATA
 ARP coordinates and site at AD
 104240N
 0992142E
-Centre RWY 1050 M from 06/24
+Centre RWY 1050 M from THR 06/24
 2
 Direction and distance from (city)
 35 KM N
 3
 Elevation/Reference temperature
-22 F/35°C
+22 FT/35°C
 4 | Geoid Undulation at AD ELEV PSN | -95 FT
 5
 MAG VAR/Annual change
@@ -35,7 +36,7 @@ Tel:
 Fax:
 +667 759 1272
 AFS:
-V
+VTSEYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -111,22 +112,22 @@ VTSE
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near ADTPASSENGER_FACILITY;Annotation:1417.eng;719 and in the cityTPASSENGER_FACILITY;Annotation:1418.eng;719
+Near AD and in the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1419.eng;720
+In the city
 3
 Transportation
-AvailableTPASSENGER_FACILITY;Annotation:1420.eng;721
+Available
 4
 Medical facilities
-First aid at ADTPASSENGER_FACILITY;Annotation:1421.eng;722, hospital in town and in the cityTPASSENGER_FACILITY;Annotation:1422.eng;722
+First aid at AD, hospital in town and in the city
 5
 Bank and Post Office
-In town and in the cityTPASSENGER_FACILITY;Annotation:1424.eng;724
+In town and in the city
 6
 Tourist Office
-In the cityTPASSENGER_FACILITY;Annotation:1425.eng;725
+In the city
 7
 Remarks
 NIL
@@ -137,7 +138,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1426.eng;564
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -159,11 +160,11 @@ VTSE
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/ positions DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/C/X/
+Strength: PCN 45/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 23 M
 Surface: Asphaltic concrete
-Strength: PCN 42/F/C/X/
+Strength: PCN 42/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
@@ -308,11 +309,12 @@ Supply TAF from Southern East-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2461.eng;829
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2462.eng;829
-Tel: +667 759 1311 ext. 6408TSERVICE;Annotation:2463.eng;829
+Personal Consultation
+Tel: +667 759 1311 ext. 6408
 6
 Flight documentation
 Language(s) used
@@ -320,7 +322,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2464.eng;829, U85TSERVICE;Annotation:2465.eng;829, Daily Weather ForecastTSERVICE;Annotation:2466.eng;829, satellite and radar imagesTSERVICE;Annotation:2467.eng;829
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -346,21 +348,21 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 06
 060.06°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Asphaltic concrete
 104223.22N
 0992112.19E
 -95 FT
-22 F
+THR 22 FT
 24
 240.06°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Asphaltic concrete
 104257.38N
 0992212.16E
 -94 FT
-22 F
+THR 22 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M)
@@ -483,7 +485,7 @@ VTSE
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1427.eng;549 FLG W G EV 3 SECTAERO_GND_LGT;Annotation:1428.eng;549
+ABN: At tower building FLG W G EV 3 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -499,7 +501,7 @@ TWY edge: All TWY
 TWY centre line: NIL
 4
 Secondary power supply/switch-over time
-Secondary power supply at tower and air field lighting (AFL)TAD_HP;Annotation:1430.eng;373 building. Switch-over time: 15 SEC.
+Secondary power supply at tower and air field lighting (AFL) building. Switch-over time: 15 SEC.
 5
 Remarks
 NIL
@@ -561,15 +563,16 @@ Remarks
 APP
 Chumphon Approach
 122.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Chumphon Tower
 122.15 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
-A
+ATIS
 Chumphon Airport
 128.45 MHz
 As AD OPR HR

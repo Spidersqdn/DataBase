@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPM
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPM-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPM
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPM-en-GB.html
+Aedrome/Heliport VTPM
 VTPM
 — Tak/ Mae Sot
 VTPM
@@ -11,8 +12,7 @@ AD 2.2 AERODROME GEOGRAPHICAL AND ADMINISTRATIVE DATA
 1
 ARP coordinates and site at AD
 164200N
-164159.73N
-0983300E.44E
+0983300E
 2
 Direction and distance from (city)
 5 km W, from city
@@ -48,7 +48,7 @@ VTPM
 AD 2.3 OPERATIONAL HOURS
 1
 Aerodrome Operator
-0130-1100
+0130-1000
 2
 Customs and immigration
 On request
@@ -60,13 +60,13 @@ AIS Briefing Office
 NIL
 5
 ATS Reporting Office (ARO)
-0130-1100
+0130-1000
 6
 MET Briefing Office
 NIL
 7
 ATS
-0130-1100
+0130-1000
 8
 Fuelling
 NIL
@@ -113,13 +113,13 @@ VTPM
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-in the cityTPASSENGER_FACILITY;Annotation:987.eng;611
+in the city
 2
 Restaurants
-in the cityTPASSENGER_FACILITY;Annotation:988.eng;612
+in the city
 3
 Transportation
-Car rentalTPASSENGER_FACILITY;Annotation:2911.eng;1263
+Car rental
 4
 Medical facilities
 NIL
@@ -139,7 +139,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1840.eng;537
+Yes
 3
 Capability for removal of disabled aircraft
 Available up to A320/B737-800
@@ -166,19 +166,19 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Apron 1
 Surface: Asphaltic concrete
-Strength: PCN 34/F/C/X/
+Strength: PCN 34/F/C/X/T
 Apron 2
 Surface: Concrete
-Strength: PCN 42/R/C/X/
+Strength: PCN 42/R/C/X/T
 2 | Taxiway width, surface and strength
 Taxiway A
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 34/F/C/X/
+Strength: PCN 34/F/C/X/T
 Taxiway B and Taxiway C
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 42/F/C/X/
+Strength: PCN 42/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At Apron
@@ -202,9 +202,9 @@ Nose-wheel guide lines at apron
 VDGS of aircraft stands: Aircraft stand No.2 at Apron 2
 2
 RWY and TWY markings and LGT
-RWY marking: RWY Designation, , , CL, Aiming Point and Side StripeTRWY_MARKING;Annotation:2912.eng;1013
-RWY LGT: , RWY Edge and RWY End
-TWY marking: CL, Edge and RWY Holding PositionTTWY_MARKING;Annotation:2913.eng;1515
+RWY marking: RWY Designation, THR, TDZ, CL, Aiming Point and Side Stripe
+RWY LGT: THR, RWY Edge and RWY End
+TWY marking: CL, Edge and RWY Holding Position
 TWY LGT: TWY Edge
 3
 Stop bars
@@ -400,11 +400,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2283.eng;811
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2284.eng;811
-Tel: +665 556 3286TSERVICE;Annotation:2285.eng;811
+Personal Consultation
+Tel: +665 556 3286
 6
 Flight documentation
 Language(s) used
@@ -412,7 +413,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2286.eng;811, U85TSERVICE;Annotation:2287.eng;811, Daily Weather ForecastTSERVICE;Annotation:2288.eng;811, satellite and radar imagesTSERVICE;Annotation:2289.eng;811
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -438,21 +439,21 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 09
 089.13°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Asphaltic concrete
 164159.42N
 0983238.85E
 -128 ft
-691 ft
+THR 691 ft
 27
 269.13°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Asphaltic concrete
 164200.25N
 0983335.89E
 -127 ft
-681 ft
+THR 681 ft
 Slope of RWY-SWY
 SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | RESA dimensions (m) | Location and description of arresting system | OFZ | Remarks
@@ -570,14 +571,14 @@ VTPM
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1841.eng;588, FLG W G EV 2.5 SECTAERO_GND_LGT;Annotation:1842.eng;588.
+ABN: At Tower Building, FLG W G EV 2.5 SEC.
 IBN: NIL
 2
 LDI location and LGT
 Anemometer location and LGT
 LDI: NIL
-WDI: 1. Wind cone at 322 M from THR 27 off set left side 80 M from RCL, illuminatedTAD_HP;Annotation:2916.eng;471
-2. Wind cone at 1834 M from THR 27 off set right side 80 M from RCL, illuminatedTAD_HP;Annotation:3262.eng;471
+WDI: 1. Wind cone at 322 M from THR 27 off set left side 80 M from RCL, illuminated
+2. Wind cone at 1834 M from THR 27 off set right side 80 M from RCL, illuminated
 Anemometer: NIL
 3
 TWY edge and centre line lighting
@@ -586,7 +587,7 @@ Centre Line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the Airfield Lighting (AFL) building
-Switch- over time: 11 SECTAD_HP;Annotation:1845.eng;471.
+Switch- over time: 11 SEC.
 5
 Remarks
 NIL
@@ -618,7 +619,7 @@ VTPM
 AD 2.17 ATS AIRSPACE
 1
 Designation and lateral limits
-Starting from a point 164442N 0982900E and then clockwise along 5NM arc radius centred on MS DVOR/DME
+Starting from a point 164442N 0982900E and then clockwise along 5NM arc radius centred on MST DVOR/DME
 (164152N 0983230E) to a point 163700N 0983500E and then along Bangkok FIR to the starting point.
 2
 Vertical limits
@@ -648,15 +649,16 @@ Remarks
 APP
 Mae Sot Approach
 120.65 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Mae Sot Tower
-121.5 MHz)
+121.5 MHz1)
 118.35 MHz
 236.6 MHz
 As AD OPR HR
-A
+ATIS
 Mae Sot Airport
 126.65 MHZ
 As AD OPR HR
@@ -685,7 +687,7 @@ Data refer from commissioning as follows:
 50 NM orbit flown from bearing 340°-170° clockwise orbit at altitude 7 500 ft result found satisfactory
 Bearing 171°-339° clockwise orbit unable to perform due to border limited
 DVOR/DME
-MS
+MST
 116.7
 MHz
 CH114X

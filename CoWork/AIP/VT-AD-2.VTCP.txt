@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTCP
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCP-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCP
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCP-en-GB.html
+Aedrome/Heliport VTCP
 VTCP
 — Phrae
 VTCP
@@ -40,7 +41,7 @@ Tel:
 Fax:
 +665 452 2705
 AFS:
-V
+VTCPYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -116,10 +117,10 @@ VTCP
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1689.eng;806
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1690.eng;807
+In the city
 3
 Transportation
 NIL
@@ -142,7 +143,7 @@ AD category for fire fighting
 Category 5
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1691.eng;582
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -164,15 +165,15 @@ VTCP
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSTIONS DATA
 1 | Apron surface and strength
 Surface: Asphaltic concrete
-Strength: PCN 20/F/C/X/
+Strength: PCN 20/F/C/X/T
 2 | Taxiway width, surface and strength
 Width: 15 m
 Surface: Asphaltic concrete
-Strength: PCN 20/F/C/X/
+Strength: PCN 20/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location : At Apron
-Elevation : 534 ft (163 m)TALTIMETER_SOURCE;Annotation:3961.eng;1823
+Elevation : 534 ft (163 m)
 4
 VOR checkpoints
 NIL
@@ -321,11 +322,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2258.eng;847
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2259.eng;847
-Tel: +665 453 1307 ext. 4508TSERVICE;Annotation:2260.eng;847
+Personal Consultation
+Tel: +665 453 1307 ext. 4508
 6
 Flight documentation
 Language(s) used
@@ -333,7 +335,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2261.eng;847, U85TSERVICE;Annotation:2262.eng;847, Daily Weather ForecastTSERVICE;Annotation:2263.eng;847, satellite and radar imagesTSERVICE;Annotation:2264.eng;847
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -359,19 +361,19 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 01
 005.39°
 1500x30
-PCN 20/F/C/X/
+PCN 20/F/C/X/T
 Asphaltic concrete
 180731.51N
 1000950.38E
-THR 540 F
+THR 540 FT
 19
 185.39°
 1500x30
-PCN 20/F/C/X/
+PCN 20/F/C/X/T
 Asphaltic concrete
 180820.08N
 1000955.31E
-THR 537 F
+THR 537 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | RESA
@@ -453,7 +455,7 @@ Green
 NIL
 PAPI
 Left 3°
-(44.98 F)
+(44.98 FT)
 NIL
 NIL
 1500 M
@@ -474,7 +476,7 @@ Green
 NIL
 PAPI
 Left 3.2°
-(45.77 F)
+(45.77 FT)
 NIL
 NIL
 1500 M
@@ -493,7 +495,7 @@ VTCP
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1692.eng;522, FLG W G EV 2 SECTAERO_GND_LGT;Annotation:848.eng;522
+ABN: At Tower Building, FLG W G EV 2 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -513,7 +515,7 @@ TWY centre line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the Airfield Lighting (AFL) building.
-Switch-over time: 15 SEC.TAD_HP;Annotation:1694.eng;445
+Switch-over time: 15 SEC.
 5
 Remarks
 NIL
@@ -575,15 +577,16 @@ Remarks
 APP
 Phrae Approach
 120.1 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Phrae Tower
-121.5 MHz)
+121.5 MHz1)
 118.6 MHz
 236.6 MHz
 As AD OPR HR
-A
+ATIS
 Phrae Airport
 126.45 MHZ
 As AD OPR HR

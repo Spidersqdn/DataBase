@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPI
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPI-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPI
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPI-en-GB.html
+Aedrome/Heliport VTPI
 VTPI
 — Nakhon Sawan/ Takhli
 VTPI
@@ -17,7 +18,7 @@ Direction and distance from (city)
 3NM WNW of Takhli
 3
 Elevation/Reference temperature
-103 Fft/28.2°C
+103 ft/28.2°C
 4 | Geoid Undulation at AD ELEV PSN
 NIL
 5
@@ -37,7 +38,7 @@ Tel:
 Tel:
 +665 626 1071-2 Ext.53548-9 (BaseOps)
 AFS:
-V
+VTPIYXYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -89,10 +90,10 @@ Cargo-handling facilities
 NIL
 2
 Fuel/oil types
-JP8, Octane100/130, OilTOIL;Annotation:1737.eng;482
+JP8, Octane100/130, Oil
 3
 Fuelling facilities/capacity
-5JP8 trucks 20 000 LTFUEL;Annotation:1591.eng;546 and 2 Octain trucks 6 000 LTFUEL;Annotation:1592.eng;547
+5JP8 trucks 20 000 L and 2 Octain trucks 6 000 L
 4
 De-icing facilities
 NIL
@@ -109,22 +110,22 @@ VTPI
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the city (Takhli, Chainat)TPASSENGER_FACILITY;Annotation:1599.eng;775
+In the city (Takhli, Chainat)
 2
 Restaurants
-Near Base and in downtownTPASSENGER_FACILITY;Annotation:1600.eng;776
+Near Base and in downtown
 3
 Transportation
-BusTPASSENGER_FACILITY;Annotation:1601.eng;777 and trainTPASSENGER_FACILITY;Annotation:1602.eng;777
+Bus and train
 4
 Medical facilities
-Base dispensaryTPASSENGER_FACILITY;Annotation:1603.eng;778 and three ambulancesTPASSENGER_FACILITY;Annotation:1604.eng;778
+Base dispensary and three ambulances
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1605.eng;779
+In the city
 6
 Tourist Office
-In the cityTPASSENGER_FACILITY;Annotation:1607.eng;781
+In the city
 7
 Remarks
 NIL
@@ -135,10 +136,10 @@ AD category for fire fighting
 Category 7
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1608.eng;575
+Yes
 3
 Capability for removal of disabled aircraft
-Crane 24 TTAD_HP_GND_SER;Annotation:1740.eng;575
+Crane 24 T
 4
 Remarks
 NIL
@@ -157,11 +158,11 @@ VTPI
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 80/R/D/X/
+Strength: PCN 80/R/D/X/T
 2 | Taxiway width, surface and strength
-Width: 23 Mm
+Width: 23 m
 Surface: Concrete
-Strength: PCN 80/R/D/X/
+Strength: PCN 80/R/D/X/T
 3
 Altimeter checkpoint location and elevation
 Location: North or South holding area
@@ -209,10 +210,10 @@ NIL
 NIL
 NIL
 Radio Mast
-on Top of ATC Tower HGT 189 FTft
+on Top of ATC Tower HGT 189 ft
 Painted red/white LGTD on top
-151644.41N
-1001731.63E
+151644.4N
+1001731.6E
 NIL
 Cell tower
 HGT 148 ft
@@ -453,8 +454,8 @@ Periods of validity
 4
 Type of landing forecast
 Interval of issuance
-TrendTSERVICE;Annotation:1617.eng;840
-2 HRTSERVICE;Annotation:1618.eng;840
+Trend
+2 HR
 5
 Briefing/consultation provided
 Personal Consultation
@@ -469,11 +470,11 @@ Personal Consultation
 8
 Supplementary equipment available for
 providing information
-TelefaxTSERVICE;Annotation:1615.eng;840
-Self - Briefing TerminalTSERVICE;Annotation:1616.eng;840
+Telefax
+Self - Briefing Terminal
 9
 ATS units provided with information
-Takhli
+Takhli TWR
 Takhli APP
 10
 Additional information (limitation of service, etc.)
@@ -483,7 +484,7 @@ AD 2.12 RUNWAY PHYSICAL CHARACTERISTICS
 Designations
 RWY NR
 TRUE BRG
-Dimensions of RWY (mM)
+Dimensions of RWY (m)
 Strength (PCN) and surface of RWY and SWY
 THR coordinates
 RWY end coordinates
@@ -493,19 +494,19 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 181.28°
 3000x45
-PCN 80/R/D/X/
+PCN 80/R/D/X/T
 Concrete
 151727.00N
 1001746.22E
-103 ftFT
+103 ft
 36
 001.28°
 3000x45
-PCN 80/R/D/X/
+PCN 80/R/D/X/T
 Concrete
 151549.66N
 1001743.98E
-65 ftFT
+65 ft
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | OFZ | Remarks
@@ -607,7 +608,7 @@ VTPI
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-Alternating white and green lightsTAERO_GND_LGT;Annotation:1620.eng;556 installed on top of ATC TowerTAERO_GND_LGT;Annotation:1619.eng;556.
+Alternating white and green lights installed on top of ATC Tower.
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -617,7 +618,7 @@ TWY edge and centre line lighting
 TWY edge light
 4
 Secondary power supply/switch-over time
-RWY, TWY, APP AND PAPI lightTAD_HP;Annotation:1614.eng;429
+RWY, TWY, APP AND PAPI light
 5
 Remarks
 NIL
@@ -652,7 +653,7 @@ Designation and lateral limits
 A circle of 5 NM radius centred on 151638.35N 1001745.10E
 2
 Vertical limits
-2000 Fft/AGL
+2000 ft/AGL
 3
 Airspace classification
 C
@@ -663,7 +664,7 @@ Takhli Tower
 English, Thai
 5
 Transition altitude
-11000 Fft
+11000 ft
 6
 Remarks
 NIL
@@ -726,18 +727,21 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 NDB
+TL
 350 KHZ
 H24
 151633.45N
 1001751.11E
 NIL
 Military used and/or civil aircrafts used in military services only
+TACAN
+TKL
 CH 95X
 23:00-11:00
 151629.13N
 1001756.62E
 ILS CAT I LOC
-I
+ITKL
 108.7 MHZ
 MON-FRI
 01:00-09:00
@@ -790,9 +794,6 @@ Lyle’s flying fox | 0.40 - 1.00 | All year (during night time)
 Chinese franco | 0.28 - 0.40 | All year
 Brahminy kite | 0.3 - 0.5 | All year
 2.1.2 Takhli Aerodrome has many measures and activities to reduce wildlife hazard by managing the environment to make the area unattractive for wildlife hazard and safe for the aircraft operations. Also, Environmental management such as grass mowing, chemicals Using (reduce bird’s food resources), waste managing (refuse collection and garbage dumps), Tree trimming or cutting down, weeds dredging (in drainage ditch, water pond and lowland), Sail grading and reducing bird’s potential breeding and roosting area in airside.
-- Runway/36 RAG installed and in operations details as follows:
-BAK14 : 396 M from threshold cable height 3 inches.
-NET BARRIER : height 3.7 M position 25 M from end of runway
 VTPI
 AD 2.24 CHARTS RELATED TO AN AERODROME
 Chart name

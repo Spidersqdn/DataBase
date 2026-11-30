@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSH
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSH-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSH
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSH-en-GB.html
+Aedrome/Heliport VTSH
 VTSH
 — Songkhla
 VTSH
@@ -33,7 +34,7 @@ Thailand
 Tel:
 +667 431 1085
 AFS:
-V
+VTSHYDYX
 7
 Types of traffic permitted (IFR/VFR)
 VFR
@@ -85,10 +86,10 @@ Cargo-handling facilities
 NIL
 2
 Fuel/oil types
-*JP8, AVGAS 100/130TFUEL;Annotation:1831.eng;582
+*JP8, AVGAS 100/130
 3
 Fuelling facilities/capacity
-*1 truck, 6 000 LTFUEL;Annotation:1765.eng;508, 50 L/secTFUEL;Annotation:1766.eng;509
+*1 truck, 6 000 L, 50 L/sec
 4
 De-icing facilities
 Not available
@@ -105,22 +106,22 @@ VTSH
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1044.eng;629
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1045.eng;630
+In the city
 3
 Transportation
-BusTPASSENGER_FACILITY;Annotation:1046.eng;631, Taxi in the cityTPASSENGER_FACILITY;Annotation:1049.eng;631
+Bus, Taxi in the city
 4
 Medical facilities
-First aid at AirportTPASSENGER_FACILITY;Annotation:1047.eng;632, hospital in the cityTPASSENGER_FACILITY;Annotation:1048.eng;632
+First aid at Airport, hospital in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1050.eng;633
+In the city
 6
 Tourist Office
-In the cityTPASSENGER_FACILITY;Annotation:1051.eng;634
+In the city
 7
 Remarks
 NIL
@@ -128,7 +129,7 @@ VTSH
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
 AD category for fire fighting
-Within Airport HRTAD_HP_GND_SER;Annotation:1058.eng;543; Category 6
+Within Airport HR; Category 6
 2
 Rescue equipment
 Not available
@@ -175,7 +176,7 @@ Use of aircraft stand ID signs, TWY guide lines and visual docking/parking guida
 Guide lines at apron.
 2
 RWY and TWY markings and LGT
-RWY: Desognation, , , CL - Centre line marking, edge LGT, distance marker/LGT.
+RWY: Desognation, THR, TDZ, CL - Centre line marking, edge LGT, distance marker/LGT.
 TWY: Edge LGT, taxi guide lines, holding position.
 3
 Stop bars
@@ -377,7 +378,7 @@ Red
 NIL
 NIL
 31
-Simple App LG
+Simple App LGT
 300 M
 LIM
 White
@@ -395,7 +396,7 @@ VTSH
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: On top of towerTAERO_GND_LGT;Annotation:1768.eng;566, at FLG W G EV 3 secTAERO_GND_LGT;Annotation:1769.eng;566 HO and IMC
+ABN: On top of tower, at FLG W G EV 3 sec HO and IMC
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -406,7 +407,7 @@ NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to Control TWR building and AFLD lighting,
-switch-over time : 3 sec TAD_HP;Annotation:1771.eng;459
+switch-over time : 3 sec
 5
 Remarks
 NIL
@@ -441,7 +442,7 @@ Designation and lateral limits
 Beginning at 0710.4N 10026.6E then clockwise along 10 NM arc from Songkhla VOR/DME (0711.4N 10036.9E) to 0701.2N 10037.7E then follow westward along Hat Yai Control Zone to the starting point.
 2
 Vertical limits
-Up to but not including 3000 F AGL
+Up to but not including 3000 FT AGL
 3
 Airspace classification
 D
@@ -452,7 +453,7 @@ Songkhla Tower
 English, Thai
 5
 Transition altitude
-11000 F
+11000 FT
 6
 Remarks
 NIL
@@ -464,6 +465,7 @@ Frequency
 Hours of operation
 Remarks
 1 | 2 | 3 | 4 | 5
+TWR
 Songkhla Tower
 121.5* MHZ
 126.2 MHZ

@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPP
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPP-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPP
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPP-en-GB.html
+Aedrome/Heliport VTPP
 VTPP
 — Phitsanulok
 VTPP
@@ -35,7 +36,7 @@ Tel:
 Fax:
 +665 530 1009
 AFS:
-V
+VTPPYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -97,8 +98,8 @@ Fuel/oil types
 JET A-1, AVGAS
 3
 Fuelling facilities/capacity
-2 JET A-1 Refueller @ 12,000 LTFUEL;Annotation:1676.eng;552
-1 AVGAS Refueller @ 3,000 LTFUEL;Annotation:1677.eng;553
+2 JET A-1 Refueller @ 12,000 L
+1 AVGAS Refueller @ 3,000 L
 4
 De-icing facilities
 NIL
@@ -115,20 +116,20 @@ VTPP
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1678.eng;802
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1679.eng;803
+In the city
 3
 Transportation
-LimousineTPASSENGER_FACILITY;Annotation:1680.eng;804 and car hire from the airportTPASSENGER_FACILITY;Annotation:1681.eng;804
+Limousine and car hire from the airport
 4
 Medical facilities
 NIL
 5
 Bank and Post Office
 Bank: NIL
-Post Office: In the cityTPASSENGER_FACILITY;Annotation:1682.eng;805
+Post Office: In the city
 6
 Tourist Office
 NIL
@@ -142,7 +143,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1683.eng;581
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -164,21 +165,21 @@ VTPP
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 57/R/C/X/
+Strength: PCN 57/R/C/X/T
 2 | Taxiway width, surface and strength
 TWY A, B, C, D and E
 Width: 19 m
 Surface: Asphaltic concrete
-Strength: PCN 45/F/C/X/
+Strength: PCN 45/F/C/X/T
 TWY F and I
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 61/F/C/X/
+Strength: PCN 61/F/C/X/T
 TWY G and H Military use only
 3
 Altimeter checkpoint location and elevation
 Location: At apron
-Elevation 150 ft (46 m)TAD_HP;Annotation:4222.eng;443
+Elevation 150 ft (46 m)
 4
 VOR checkpoints
 NIL
@@ -335,11 +336,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2265.eng;846
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2266.eng;846
-Tel: +665 530 1422 ext. 7078TSERVICE;Annotation:2267.eng;846
+Personal Consultation
+Tel: +665 530 1422 ext. 7078
 6
 Flight documentation
 Language(s) used
@@ -347,11 +349,11 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2268.eng;846, U85TSERVICE;Annotation:2269.eng;846, Daily Weather ForecastTSERVICE;Annotation:2270.eng;846, satellite and radar imagesTSERVICE;Annotation:2271.eng;846
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
-Automated Weather Observing System (AWOS), Weather RadarTSERVICE;Annotation:2272.eng;846
+Automated Weather Observing System (AWOS), Weather Radar
 9
 ATS units provided with information
 Phitsanulok TWR
@@ -373,7 +375,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 14
 143.89°
 3000x45
-PCN 61/F/C/X/
+PCN 61/F/C/X/T
 Asphaltic concrete
 164738.03N
 1001615.01E
@@ -382,7 +384,7 @@ THR 148 ft
 32
 323.89°
 3000x45
-PCN 61/F/C/X/
+PCN 61/F/C/X/T
 Asphaltic concrete
 164619.13N
 1001714.75E
@@ -501,7 +503,7 @@ VTPP
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1684.eng;560, FLG W G EV 2.5 SEC.TAERO_GND_LGT;Annotation:1685.eng;560
+ABN: At Tower Building, FLG W G EV 2.5 SEC.
 IBN: NIL
 2
 LDI location and LGT
@@ -515,10 +517,10 @@ TWY centre line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the Air Field Lighting (AFL) building.
-Switch-over time: 15 SECTAD_HP;Annotation:1688.eng;443
+Switch-over time: 15 SEC
 5
 Remarks
-Flares 2 HR PNTAERO_GND_LGT;Annotation:1686.eng;560
+Flares 2 HR PN
 VTPP
 AD 2.16 HELICOPTER LANDING AREA
 1
@@ -578,21 +580,22 @@ APP
 Phitsanulok Approach
 120.7 MHz
 284.0 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Phitsanulok Tower
 118.9 MHz
 236.6 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 As AD OPR HR
 GND
 Phitsanulok Ground
 121.9 MHz
 As AD OPR HR
-A
+ATIS
 Phitsanulok Airport
 127.4 MHz
 As AD OPR HR
@@ -731,7 +734,26 @@ ATC clearance issued (or as directed by ATC).
 VTPP
 AD 2.23 ADDITIONAL INFORMATION
 1. BIRD CONCENTRATIONS
-- Bird concentrations in the vicinity of an aerodrome.
+Phitsanulok Airport has implemented wildlife management programs to reduce bird attractants in the movement area and conduct active dispersal operations. However, due to external environmental factors beyond the airport's control, the following bird species are still frequently observed:
+1.1 Bird density and activity in the vicinity of the aerodrome
+1.1.1 The following bird species are commonly observed at Phitsanulok Airport throughout the year, with notable high density during specific as follows:
+Common Name | Weight (kg) | Period
+Red-wattled Lapwing | 0.11 - 0.23 | All year
+Oriental Pratincole | 0.05 - 0.10 | All year
+Intermediate Egret | 0.40 - 0.50 | All year
+Barn Swallow | 0.01 - 0.02 | During the winter season
+(December - February)
+Red Collared Dove | 0.08 - 0.10 | All year
+(Predominantly during rainy periods)
+1.1.2 Bird activity may increase during peak migration periods from September to April and November to June, when migratory birds use the aerodrome as a foraging ground.
+1.1.3 Active bird deterrent methods including ball firecracker, car siren, car horn, and intense light signal are deployed as necessary to disperse birds and minimize wildlife hazards within the movement areas of Phitsanulok Airport.
+1.1.4 Habitat management and ecological controls are continuously implemented to reduce bird populations and make the aerodrome less attractive to wildlife, including regular grass and vegetation management and the clearing of aquatic weeds from drainage systems.
+1.2 Grass management program
+1.2.1 Vegetation control and mowing are conducted in designated areas, including:
+Grass areas adjacent to runway strips and critical areas. Grass areas adjacent to taxiway strips.
+Safety Notice: To ensure operational safety and prevent runway incursions, all mowing must immediately cease when an aircraft is approaching or departing the runway.
+1.2.2 All airside personnel and equipment are subject to strict Air Traffic Control (ATC) monitoring and operational control.
+1.2.3 Pilots should exercise extreme caution, as grass cutting naturally attracts foraging flocks of birds to these areas.
 VTPP
 AD 2.24 CHARTS RELATED TO AN AERODROME
 Chart name
@@ -742,6 +764,8 @@ Aircraft Parking/Docking Chart - ICAO
 AD 2-VTPP-2-3
 Aerodrome Ground Movement chart - ICAO
 AD 2-VTPP-2-5
+Aerodrome Obstacle Chart - ICAO Type A - RWY 14/32
+AD 2-VTPP-3-1
 Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 14 - GOKON1A GOSTA1A IGPOP1A NIROP1A PEBLI1A PIBIK1A POLOB1A REMER1A
 AD 2-VTPP-6-1
 Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 14 - GOKON1A GOSTA1A IGPOP1A NIROP1A PEBLI1A PIBIK1A POLOB1A REMER1A (Tabular description1)

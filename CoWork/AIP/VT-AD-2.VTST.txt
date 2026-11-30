@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTST
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTST-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTST
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTST-en-GB.html
+Aedrome/Heliport VTST
 VTST
 — Trang
 VTST
@@ -17,7 +18,7 @@ Direction and distance from (city)
 7 KM S, from city
 3
 Elevation/Reference temperature
-67 F / 31°C
+67 FT / 31°C
 4 | Geoid Undulation at AD ELEV PSN
 NIL
 5
@@ -40,7 +41,7 @@ Tel:
 Fax:
 +667 557 2154
 AFS:
-V
+VTSTYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -115,13 +116,13 @@ VTST
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:989.eng;613
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:990.eng;614
+In the city
 3
 Transportation
-LimousinesTPASSENGER_FACILITY;Annotation:991.eng;615, BusTPASSENGER_FACILITY;Annotation:2901.eng;615 and TaxiTPASSENGER_FACILITY;Annotation:2902.eng;615
+Limousines, Bus and Taxi
 4
 Medical facilities
 NIL
@@ -141,7 +142,7 @@ AD category for fire fighting
 Category 7
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:995.eng;538
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -164,29 +165,29 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 APRON A
 Surface: Asphaltic concrete
-Strength: PCR 500/F/C/X/
+Strength: PCR 500/F/C/X/T
 APRON B
 Surface: Concrete
-Strength: PCR 550/R/C/X/
+Strength: PCR 550/R/C/X/T
 APRON C
 Surface: Concrete
-Strength: PCR 910/R/C/X/
+Strength: PCR 910/R/C/X/T
 2 | Taxiway width, surface and strength
 TWY A
 Width: 15 m
 Surface: Asphaltic concrete
-Strength: PCR 500/F/C/X/
+Strength: PCR 500/F/C/X/T
 TWY B and C
 Width= 23 m
 Surface: Asphaltic concrete
-Strength: PCR 500/F/C/X/TWY D, E and F
+Strength: PCR 500/F/C/X/TTWY D, E and F
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCR 840/F/C/X/
+Strength: PCR 840/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
-Elevation: 56 ft (17 m)TALTIMETER_SOURCE;Annotation:3963.eng;1825
+Elevation: 56 ft (17 m)
 4
 VOR checkpoints
 NIL
@@ -253,12 +254,13 @@ Supply TAF from Southern West-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2477.eng;812
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2478.eng;812
-Tel: +667 557 2146TSERVICE;Annotation:2479.eng;812
-Fax: +667 557 2146TSERVICE;Annotation:2480.eng;812
+Personal Consultation
+Tel: +667 557 2146
+Fax: +667 557 2146
 6
 Flight documentation
 Language(s) used
@@ -266,7 +268,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2481.eng;812, U85TSERVICE;Annotation:2482.eng;812, Daily Weather ForecastTSERVICE;Annotation:2483.eng;812, satellite and radar imagesTSERVICE;Annotation:2484.eng;812
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -292,20 +294,20 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 08
 080.83°
 2320x45
-PCR 840/F/C/X/
+PCR 840/F/C/X/T
 Asphaltic concrete
 073026.07N
 0993625.80E
-67 ft
+THR 67 ft
 TDZ 67 ft
 26
 260.83°
 2320x45
-PCR 840/F/C/X/
+PCR 840/F/C/X/T
 Asphaltic concrete
 073036.89N
 0993733.57E
-52 ft
+THR 52 ft
 TDZ 56 ft
 Slope of RWY-SWY
 SWY dimensions (m)
@@ -413,7 +415,7 @@ VTST
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1848.eng;526, FLG W EV 7 SECTAERO_GND_LGT;Annotation:856.eng;526.
+ABN: At Tower Building, FLG W EV 7 SEC.
 IBN: Nil
 2
 LDI location and LGT
@@ -425,10 +427,10 @@ EDGE: All TWY
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the air field lighting (AFL) and tower
-Switch-over time 15 SECTAD_HP;Annotation:1851.eng;473
+Switch-over time 15 SEC
 5
 Remarks
-Flares 2 HR PNTAERO_GND_LGT;Annotation:1849.eng;526
+Flares 2 HR PN
 VTST
 AD 2.16 HELICOPTER LANDING AREA
 1
@@ -457,7 +459,7 @@ VTST
 AD 2.17 ATS AIRSPACE
 1
 Designation and lateral limits
-A circle of 5 NM radius centred on DVOR/DME
+A circle of 5 NM radius centred on TRN DVOR/DME
 (073032N 0993734E)
 2
 Vertical limits
@@ -487,15 +489,16 @@ Remarks
 APP
 Trang Approach
 125.3 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Trang Tower
 118.4 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
-A
+ATIS
 Trang Airport
 134.5 MHz
 As AD OPR HR
@@ -513,10 +516,9 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 DVOR/DME
-115.9
-116.6 MHz
+TRN
+115.9 MHz
 CH 106X
-CH 113X
 H24
 073032.1N
 0993733.6E
@@ -531,7 +533,7 @@ Radial 351°-030° altitude should not below 6 000 ft.
 Radial 031°-080° altitude should not below 7 000 ft.
 ILS CAT I
 LOC 08
-I
+ITRN
 110.3 MHz
 CH 40X
 H24

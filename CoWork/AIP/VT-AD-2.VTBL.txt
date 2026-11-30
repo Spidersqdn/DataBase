@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBL
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBL-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBL
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBL-en-GB.html
+Aedrome/Heliport VTBL
 VTBL
 — Lop Buri/ Khok Kathiam
 VTBL
@@ -17,7 +18,7 @@ Direction and distance from (city)
 10 KM NE of City
 3
 Elevation/Reference temperature
-133 F/34° C
+133 FT/34° C
 4 | Geoid Undulation at AD ELEV PSN
 NIL
 5
@@ -33,7 +34,7 @@ Tel:
 +663 677 6736
 Fax: NIL
 AFS:
-V
+VTBLYXYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -85,10 +86,10 @@ Cargo-handling facilities
 NIL
 2
 Fuel/oil types
-JP8, Octane 100/130TFUEL;Annotation:1504.eng;541
+JP8, Octane 100/130
 3
 Fuelling facilities/capacity
-2 truck 8,000 LTFUEL;Annotation:1504.eng;541, 2 truck 12,000 LTFUEL;Annotation:1594.eng;541, 100 L/MinTFUEL;Annotation:1595.eng;541
+2 truck 8,000 L, 2 truck 12,000 L, 100 L/Min
 4
 De-icing facilities
 NIL
@@ -105,19 +106,19 @@ VTBL
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1505.eng;745
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1506.eng;746
+In the city
 3
 Transportation
-BusesTPASSENGER_FACILITY;Annotation:1507.eng;747
+Buses
 4
 Medical facilities
-First aid at airportTPASSENGER_FACILITY;Annotation:1508.eng;748, Hospital in the cityTPASSENGER_FACILITY;Annotation:1509.eng;748
+First aid at airport, Hospital in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1511.eng;750
+In the city
 6
 Tourist Office
 NIL
@@ -131,13 +132,13 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1512.eng;569
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
 4
 Remarks
-Fire fighting service H 24TAD_HP_GND_SER;Annotation:1531.eng;569
+Fire fighting service H 24
 VTBL
 AD 2.7 SEASONAL AVAILABILITY - CLEARING
 1
@@ -154,7 +155,7 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Apron (201) (Flight line1)
 Surface: Asphalt
-Strength: PCR 420/F/A/X/
+Strength: PCR 420/F/A/X/T
 Apron Boundary: 145220.52N 1003913.12E 145216.94N 1003912.94E
 145216.05N 1003919.43E145219.58N 1003919.93E
 145220.52N 1003913.12E
@@ -170,19 +171,19 @@ Apron Boundary: 145229.70N 1003927.92E 145227.56N 1003930.19E
 145229.70N 1003927.92E
 Apron (202)
 Surface: Concrete
-Strength: PCR 460/R/C/W/
+Strength: PCR 460/R/C/W/T
 Apron Boundary: 145246.82N 1003928.92E 145240.27N 1003931.29E
 145240.82N 1003932.82E 145247.33N 1003930.45E
 145246.82N 1003928.92E
 Apron (203)
 Surface: Concrete
-Strength: PCR 460/R/C/W/
+Strength: PCR 460/R/C/W/T
 Apron Boundary: 145259.85N 1003921.31E 145253.54N 1003923.71E
 145254.63N 1003926.92E 145301.12N 1003924.61E
 145259.85N 1003921.31E
 Base Operation Apron
 Surface: Asphalt
-Strength: PCR 420/F/A/X/
+Strength: PCR 420/F/A/X/T
 Apron Boundary: 145220.61N 1003911.45E 145220.38N 1003912.88E
 145218.81N 1003912.69E 145218.98N 1003911.25E
 145220.61N 1003911.45E
@@ -190,32 +191,32 @@ Apron Boundary: 145220.61N 1003911.45E 145220.38N 1003912.88E
 TWY A
 Width: 30 m
 Surface: Concrete and asphalt
-Strength: PCR 460/F/B/X/
+Strength: PCR 460/F/B/X/T
 TWY B , F, G
 Width: 25 m
 Surface: Concrete
-Strength: PCR 460/R/C/W/
+Strength: PCR 460/R/C/W/T
 TWY C
 Width: 24 m
 Surface: Concrete
-Strength: PCR 500/R/B/W/
+Strength: PCR 500/R/B/W/T
 TWY D
 Width: 24 m
 Surface: Concrete
-Strength: PCR 500/R/B/W/
+Strength: PCR 500/R/B/W/T
 TWY E
 Width: 30 m
 Surface: Concrete
-Strength: PCR 460/R/C/W/
+Strength: PCR 460/R/C/W/T
 TWY H
 Width: 15 m
 Surface: Asphalt
 Strength: NIL
 3
 Altimeter checkpoint location and elevation
-Location : Apron 201 (Flight line1) Elevation : 27.45 m / 90.05 ftTALTIMETER_SOURCE;Annotation:4201.eng;2001
-Location : Apron 203 Elevation : 29.73 m / 97.53 ftTALTIMETER_SOURCE;Annotation:4202.eng;2001
-Location : Base operation apron Elevation : 27.10 m / 88.92 ftTALTIMETER_SOURCE;Annotation:4203.eng;2001
+Location : Apron 201 (Flight line1) Elevation : 27.45 m / 90.05 ft
+Location : Apron 203 Elevation : 29.73 m / 97.53 ft
+Location : Base operation apron Elevation : 27.10 m / 88.92 ft
 4
 VOR checkpoints
 NIL
@@ -344,7 +345,7 @@ providing information
 NIL
 9
 ATS units provided with information
-Khok Kathiam
+Khok Kathiam TWR
 10
 Additional information (limitation of service, etc.)
 NIL
@@ -363,7 +364,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 16
 160°
 2200x45
-PCR 460/F/A/X/
+PCR 460/F/A/X/T
 Asphalt
 145301.99N
 1003936.08E
@@ -371,7 +372,7 @@ Asphalt
 34
 340°
 2200x45
-PCR 460/F/A/X/
+PCR 460/F/A/X/T
 Asphalt
 145154.47N
 1004000.75E
@@ -379,7 +380,7 @@ Asphalt
 05
 047°
 1340x45
-PCR 500/R/A/W/
+PCR 500/R/A/W/T
 Concrete and asphalt
 145209.96N
 1003927.82E
@@ -387,7 +388,7 @@ Concrete and asphalt
 23
 227°
 1340x45
-PCR 500/R/A/W/
+PCR 500/R/A/W/T
 Concrete and asphalt
 145239.88N
 1004000.49E
@@ -543,7 +544,7 @@ VTBL
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: at Tower buildingTAERO_GND_LGT;Annotation:1513.eng;551
+ABN: at Tower building
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -554,7 +555,7 @@ EDGE: TWY A, B , C, D, E
 Centre Line: NIL
 4
 Secondary power supply/switch-over time
-By GeneratorTAD_HP;Annotation:1515.eng;383
+By Generator
 5
 Remarks
 NIL
@@ -589,7 +590,7 @@ Designation and lateral limits
 A circle of 12 NM radius centred on 145228.7N 1003948.2E
 2
 Vertical limits
-5500 F/AGL
+5500 FT/AGL
 3
 Airspace classification
 D
@@ -612,6 +613,7 @@ Frequency
 Hours of operation
 Remarks
 1 | 2 | 3 | 4 | 5
+TWR
 Khok Kathiam Tower
 122.6 MHz
 238.6 MHz
@@ -644,6 +646,7 @@ LB
 1003926.45E
 NIL
 NIL
+TACAN
 LOB
 CH115X
 01:00-09:00
@@ -651,7 +654,7 @@ CH115X
 1003935.49E
 NIL
 *EXC SAT-SUN and Public holiday or on request
-ILS CAT I LOC RWY
+ILS CAT I LOC RWY05
 ILOB
 108.3 MHz | 2300-1100
 145246.56N 1004007.78E
@@ -667,9 +670,9 @@ NIL
 Instrument Landing System
 - Reference datum Height(RDH) is 15.24 M (50 FT)
 A. Localizer
-- LOC 300 M (984 FT) from THR RWY, along RWY centre line. Course width 6º
+- LOC 300 M (984 FT) from THR RWY23, along RWY centre line. Course width 6º
 B. Glide Path 3º
-- GP 300 M (984 FT) from THR RWY, 120 M (394FT) from RWY centre line.
+- GP 300 M (984 FT) from THR RWY05, 120 M (394FT) from RWY centre line.
 C. DME
 - Co-located with GP.
 VTBL
@@ -693,9 +696,9 @@ Distance from cloud - 1 500 m horizontally and 300 m (1 000 ft) vertically
 2.1 after take-off, aircraft shall continue climbing straight ahead until passing the departure end of runway unless safety or when specifically authorized by the control tower.
 - RMK/ Fix wings shall start turn when passing 500 ft.
 - Helicopter shall start turn when passing 200 ft.
-2.2 Take-off from RWY shall right turn for leaved traffic.
-2.3 Take-off from RWY, RWY shall left turn for leaved traffic.
-2.4 Take-off from RWY shall left or right turn as pilot requested.
+2.2 Take-off from RWY16 shall right turn for leaved traffic.
+2.3 Take-off from RWY34, RWY05 shall left turn for leaved traffic.
+2.4 Take-off from RWY23 shall left or right turn as pilot requested.
 2.5
 VFR departure to others aerodrome
 2.5.1 Aircraft shall be reported of their the following information to the control tower prior to taxi for departure.

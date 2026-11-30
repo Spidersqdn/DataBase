@@ -1,10 +1,11 @@
-# AIP Thailand AIRAC 2026-11-26 VT-ENR-3.3
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-ENR-3.3-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-ENR-3.3
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-3.3-en-GB.html
+AREA NAVIGATION (RNAV) ROUTES
 ENR 3.3 AREA NAVIGATION (RNAV) ROUTES
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -12,7 +13,7 @@ FL series | Controlling unit {Airspace class} Remarks
 ↑
 ↓ | ↑
 Route Remarks:
-Route segment between DWI and BKK available for overfly BKK (Bi-directional) and departing from V or V (Westbound) .
+Route segment between DWI and BKK available for overfly BKK (Bi-directional) and departing from VTBD or VTBS (Westbound) .
 L301
 (
 RNAV 2)
@@ -36,7 +37,7 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
-PAS
+PASTO
 140005N
 0993007E
 276°
@@ -50,12 +51,13 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
+TANEK
 140306N
 0985819E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -121,7 +123,7 @@ LUDVI
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -177,16 +179,16 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -217,7 +219,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-IBE
+IBETO
 141036N
 0992946E
 285°
@@ -251,7 +253,7 @@ NURDA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -265,9 +267,9 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
@@ -302,7 +304,7 @@ SAPAM
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -316,9 +318,9 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
@@ -333,7 +335,7 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
-SA
+SATVA
 082902N
 0975756E
 318°
@@ -361,12 +363,13 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
+TAVUN
 100000N
 0963312E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -406,7 +409,7 @@ AVLOP
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -414,7 +417,7 @@ FL series | Controlling unit {Airspace class} Remarks
 ↑
 ↓ | ↑
 Route Remarks:
-Available for aircraft destination V or V only
+Available for aircraft destination VTBD or VTBS only
 L877
 (
 RNAV 2
@@ -442,7 +445,7 @@ PUMOR
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -521,7 +524,7 @@ OMURO
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -537,7 +540,7 @@ CDR1
 CDR2
 Not applicable
 Point/Segment Remarks:
-(2) Route segment between AKA and BKK available for overfly BKK (Bi-directional) and departing from V or V (Westbound)
+(2) Route segment between AKATO and BKK available for overfly BKK (Bi-directional) and departing from VTBD or VTBS (Westbound)
 M502
 (
 RNAV 2)
@@ -575,13 +578,13 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
-AKA
+AKATO
 133716N
 0991019E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -659,7 +662,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-SOR
+SORTO
 095353N
 1002342E
 154°
@@ -735,7 +738,7 @@ KADAX
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -749,6 +752,7 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
+TANEK
 140306N
 0985819E
 100°
@@ -790,7 +794,7 @@ ft
 Even(1)
 [Class A]
 ▲
-OL
+OLTUM
 134439N
 1014956E
 092°
@@ -818,12 +822,13 @@ FL
 Even(1)
 [Class A]
 ▲
+TUPGO
 134349N
 1023918E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -873,6 +878,7 @@ FL
 Odd(1) | Even(1)
 [Class A]
 ∆
+TONIK
 091736N
 1015907E
 175°
@@ -900,13 +906,13 @@ FL
 Odd(1) | Even(1)
 [Class A]
 ▲
-AB
+ABTOK
 061818N
 1021744E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -969,7 +975,7 @@ BOPNU
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1020,7 +1026,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-GU
+GUTSO
 124820N
 1003454E
 181°
@@ -1090,6 +1096,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
+TIKAL
 080220N
 1014448E
 163°
@@ -1110,7 +1117,7 @@ GOLUD
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1261,7 +1268,7 @@ KARMI
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1350,7 +1357,7 @@ FL
 Even(1)
 [Class A]
 ▲
-SOR
+SORTO
 095353N
 1002342E
 182°
@@ -1420,13 +1427,13 @@ FL
 Even(1)
 [Class A]
 ▲
-RIG
+RIGTO
 064228N
 1001504E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1478,9 +1485,9 @@ ft
 Odd(1)
 [Class A]
 ▲
-U-
+U-TAPAO
 DVOR/DME (
-BU
+BUT
 )
 124000N
 1010002E
@@ -1523,7 +1530,7 @@ FL
 Odd(1)
 [Class A]
 ∆
-SIRA
+SIRAT
 103450N
 1013640E
 164°
@@ -1537,6 +1544,7 @@ FL
 Odd(1)
 [Class A]
 ∆
+TONIK
 091736N
 1015907E
 161°
@@ -1550,12 +1558,13 @@ FL
 Odd(1) | Even(1)
 [Class A]
 ▲
+TIDAR
 065230N
 1025000E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1650,7 +1659,7 @@ BOKAK
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1732,7 +1741,7 @@ BENSA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1746,9 +1755,9 @@ RNAV 2)
 Route availability:
 (1) H24
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
@@ -1777,13 +1786,13 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
-RUSE
+RUSET
 074616N
 0974257E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1878,7 +1887,7 @@ VAPVU
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1908,6 +1917,7 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
+TARED
 142620N
 0993129E
 298°
@@ -1921,13 +1931,13 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
-BE
+BETNO
 150554N
 0981231E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -1971,6 +1981,7 @@ ft
 Even(1)
 [Class A]
 ▲
+TERCO
 165550N
 1023308E
 206°
@@ -2004,7 +2015,7 @@ PIPOB
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2050,7 +2061,7 @@ ft
 Even(1)
 [Class A]
 ▲
-NEM
+NEMTE
 160345N
 1022913E
 216°
@@ -2085,7 +2096,7 @@ PIPOB
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2138,6 +2149,7 @@ ft
 Even(1)
 [Class A]
 ▲
+TEDOS
 084834N
 0990507E
 229°
@@ -2165,16 +2177,16 @@ ft
 Even(1)
 [Class A]
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2257,7 +2269,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-BI
+BITEN
 082659N
 0992029E
 227°
@@ -2294,7 +2306,7 @@ KBI
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2324,9 +2336,9 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
@@ -2454,7 +2466,7 @@ SURMA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2486,7 +2498,7 @@ FL
 Odd(1)
 [Class A]
 ▲
-PAN
+PANTA
 181351N
 0991917E
 163°
@@ -2561,7 +2573,7 @@ BKK
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2599,7 +2611,7 @@ ft
 Even(1)
 [Class A]
 ▲
-MO
+MOTNA
 131110N
 1002306E
 226°
@@ -2687,9 +2699,9 @@ ft
 Even(1)
 [Class A]
 ▲
-SURAT
+SURAT THANI
 DVOR/DME (
-S
+STN
 )
 090746N
 0990805E
@@ -2732,16 +2744,16 @@ ft
 Even(1) | Odd(1)
 [Class A]
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2774,14 +2786,14 @@ Even(1)
 ▲
 HAT YAI
 DVOR/DME (
-H
+HTY
 )
 065603N
 1002317E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2813,14 +2825,14 @@ Odd(1)
 ▲
 HAT YAI
 DVOR/DME (
-H
+HTY
 )
 065603N
 1002317E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -2830,7 +2842,7 @@ FL series | Controlling unit {Airspace class} Remarks
 Route Remarks:
 When VTD71 is activated, Y11 is not available for flight planning.
 Point/Segment Remarks:
-(2) Between KIGOB and BU, aircraft shall fly on the centerline of the route as much as possible to avoid entering VTP7.
+(2) Between KIGOB and BUT, aircraft shall fly on the centerline of the route as much as possible to avoid entering VTP7.
 (3) Uni-directional
 southbound route
 Y11
@@ -2855,9 +2867,9 @@ FL
 Odd(1)
 [Class A]
 ▲
-U-
+U-TAPAO
 DVOR/DME (
-BU
+BUT
 )
 124000N
 1010002E
@@ -2928,6 +2940,7 @@ FL
 Odd(1)
 [Class A]
 ▲
+TIKAL
 080220N
 1014448E
 170°
@@ -2947,7 +2960,7 @@ PASVA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3000,7 +3013,7 @@ ALUMO
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3008,7 +3021,7 @@ FL series | Controlling unit {Airspace class} Remarks
 ↑
 ↓ | ↑
 Route Remarks:
-Available for aircraft with V as destination only.
+Available for aircraft with VTBS as destination only.
 Point/Segment Remarks:
 (2) Uni-directional westbound route
 Y13
@@ -3084,7 +3097,7 @@ GRASO
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3114,16 +3127,16 @@ FL
 Odd(1)
 [Class A]
 ▲
-KHORA
+KHORAT
 DVOR/DME (
-KR
+KRT
 )
 145502N
 1020823E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3139,7 +3152,7 @@ RNAV 2
 Route availability:
 (1) H24
 ∆
-SANO
+SANOT
 145134N
 1032548E
 050°
@@ -3173,7 +3186,7 @@ GUROK
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3262,13 +3275,13 @@ FL
 Odd(1)
 [Class A]
 ▲
-BU
+BUTRA
 152506N
 1053546E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3335,7 +3348,7 @@ DONSI
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3359,7 +3372,7 @@ Route availability:
 ▲
 HAT YAI
 DVOR/DME (
-H
+HTY
 )
 065603N
 1002317E
@@ -3372,7 +3385,7 @@ FL
 6 500
 ft
 Odd(1) | Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 KENNE
 064340N
@@ -3386,8 +3399,9 @@ FL
 6 500
 ft
 Odd(1) | Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
+TONUV
 062319N
 1011127E
 124°
@@ -3399,9 +3413,9 @@ FL
 6 500
 ft
 Odd(1) | Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
-PE
+PETAC
 061740N
 1011945E
 200°
@@ -3413,19 +3427,19 @@ FL
 6 500
 ft
 Odd(1) | Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
-BE
+BETONG
 DVOR/DME
 (
-BE
+BET
 )
 054708N
 1010839E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3473,7 +3487,7 @@ FL
 Odd(1) | Even(1)
 [Class A]
 ▲
-PE
+PETAC
 061740N
 1011945E
 200°
@@ -3486,17 +3500,17 @@ FL
 Odd(1) | Even(1)
 [Class A]
 ▲
-BE
+BETONG
 DVOR/DME
 (
-BE
+BET
 )
 054708N
 1010839E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3552,14 +3566,14 @@ UBLOD
 NM
 FL
 460
-12 500 ft / FL
+12 500 ft / FL 125
 Odd(1) | Even(1)
 [Class
 13 000 ft/ FL130A]
 ▲
-KHORA
+KHORAT
 DVOR/DME (
-KR
+KRT
 )
 145502N
 1020823E
@@ -3569,7 +3583,7 @@ KR
 NM
 FL
 460
-12 500 ft / FL
+12 500 ft / FL 125
 Odd(1) | Even(1)
 [Class
 13 000 ft/ FL130A]
@@ -3643,7 +3657,7 @@ UBL
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3688,7 +3702,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-DO
+DOTUS
 163103N
 1032732E
 144°
@@ -3702,9 +3716,9 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-ROI-E
+ROI-ET
 DVOR/DME (
-RO
+ROT
 )
 160701N
 1034620E
@@ -3719,7 +3733,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-EN
+ENTEK
 154755N
 1041024E
 131°
@@ -3756,7 +3770,7 @@ UBL
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3801,7 +3815,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-ALGI
+ALGIT
 165300N
 1024655E
 180°
@@ -3846,9 +3860,9 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-ROI-E
+ROI-ET
 DVOR/DME (
-RO
+ROT
 )
 160701N
 1034620E
@@ -3863,7 +3877,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-EN
+ENTEK
 154755N
 1041024E
 131°
@@ -3900,7 +3914,7 @@ UBL
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -3914,9 +3928,9 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
-KHORA
+KHORAT
 DVOR/DME (
-KR
+KRT
 )
 145502N
 1020823E
@@ -3931,7 +3945,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-EMRU
+EMRUT
 160020N
 1023533E
 023°
@@ -3962,7 +3976,7 @@ ft
 Odd(1) | Even(1)
 [Class A]
 ▲
-AKRE
+AKRET
 164016N
 1030856E
 061°
@@ -4002,7 +4016,7 @@ NKP
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4038,7 +4052,7 @@ PASVA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4055,6 +4069,7 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
+TONIK
 091736N
 1015907E
 179°
@@ -4074,7 +4089,7 @@ PASVA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4103,10 +4118,10 @@ BKK
 NM
 FL
 460
-12 500 ft/FL
+12 500 ft/FL 125
 Even(1)
 [Class
-13 000 ft/ AFL]
+13 000 ft/ AFL130]
 ▲
 OLVUK
 143928N
@@ -4117,12 +4132,12 @@ OLVUK
 NM
 FL
 460
-12 500 ft/FL
+12 500 ft/FL 125
 Even(1)
 [Class
-13 000 ft/ AFL]
+13 000 ft/ AFL130]
 ▲
-UPMU
+UPMUT
 150043N
 1000536E
 343°
@@ -4134,7 +4149,7 @@ FL
 FL
 245
 Even(1)
-[Class AFL]
+[Class AFL250]
 ▲
 ELDAL
 162106N
@@ -4148,7 +4163,7 @@ FL
 FL
 245
 Even(1)
-[Class AFL]
+[Class AFL250]
 ▲
 NUVLU
 164146N
@@ -4162,7 +4177,7 @@ FL
 FL
 245
 Even(1)
-[Class AFL]
+[Class AFL250]
 ▲
 BEBUV
 172713N
@@ -4205,7 +4220,7 @@ CMA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4233,10 +4248,10 @@ BKK
 NM
 FL
 460
-12 500 ft/FL
+12 500 ft/FL 125
 Even(1)
 [Class
-13 000 ft/ AFL]
+13 000 ft/ AFL130]
 ▲
 RIVDU
 144236N
@@ -4247,10 +4262,10 @@ RIVDU
 NM
 FL
 460
-12 500 ft/FL
+12 500 ft/FL 125
 Even(1)
 [Class
-13 000 ft/ AFL]
+13 000 ft/ AFL130]
 ▲
 UGUVO
 150835N
@@ -4261,10 +4276,10 @@ UGUVO
 NM
 FL
 460
-12 500 ft/FL
+12 500 ft/FL 125
 Even(1)
 [Class
-13 000 ft/ AFL]
+13 000 ft/ AFL130]
 ▲
 OVLEN
 155804N
@@ -4275,10 +4290,10 @@ OVLEN
 NM
 FL
 460
-12 500 ft/FL
+12 500 ft/FL 125
 Even(1)
 [Class
-13 000 ft/ AFL]
+13 000 ft/ AFL130]
 ▲
 PAKMO
 162013N
@@ -4292,7 +4307,7 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 PIBAN
 162314N
@@ -4306,7 +4321,7 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 POLOB
 171309N
@@ -4320,7 +4335,7 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 IBUBU
 175128N
@@ -4334,7 +4349,7 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ∆
 IKISU
 184739N
@@ -4348,7 +4363,7 @@ FL
 6 500
 ft
 Odd(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 DUBEN
 193249N
@@ -4362,7 +4377,7 @@ FL
 6 500
 ft
 Odd(1) | Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 PONUK
 201858N
@@ -4370,7 +4385,7 @@ PONUK
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4401,7 +4416,7 @@ ft
 Even(1)
 [Class A]
 ∆
-CRIS
+CRIST
 184752N
 1001334E
 179°
@@ -4415,7 +4430,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-PHI
+PHITSANULOK
 DVOR/DME (
 PSL
 )
@@ -4466,7 +4481,7 @@ BKK
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4495,9 +4510,9 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
-PHI
+PHITSANULOK
 DVOR/DME (
 PSL
 )
@@ -4506,7 +4521,7 @@ PSL
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4535,7 +4550,7 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 URGUM
 164154N
@@ -4549,18 +4564,18 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
-MAE SO
+MAE SOT
 DVOR/DME (
-MS
+MST
 )
 164152N
 0983230E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4653,7 +4668,7 @@ PEBLI
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4682,15 +4697,15 @@ FL
 6 500
 ft
 Odd(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
-KIME
+KIMET
 164928N
 0994429E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4719,7 +4734,7 @@ FL
 6 500
 ft
 Odd(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 IBIRI
 175223N
@@ -4727,7 +4742,7 @@ IBIRI
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4755,7 +4770,7 @@ FL
 6 500
 ft
 Odd(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 IDKOR
 173810N
@@ -4763,7 +4778,7 @@ IDKOR
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4813,7 +4828,7 @@ YAKUA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4856,7 +4871,7 @@ FL
 6 500
 ft
 Odd(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
 IGUDA
 185047N
@@ -4870,14 +4885,15 @@ FL
 10 500
 ft
 Odd(1)
-[Class A 000ft]
+[Class A11 000ft]
 ▲
+TOMIP
 191105N
 1011548E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4917,8 +4933,9 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
+TORAN
 163541N
 0985219E
 289°
@@ -4930,18 +4947,83 @@ FL
 6 500
 ft
 Even(1)
-[Class A 000ft]
+[Class A7 000ft]
 ▲
-MAE SO
+MAE SOT
 DVOR/DME (
-MS
+MST
 )
 164152N
 0983230E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
+Upper limit
+Lower limit
+FL series | Controlling unit {Airspace class} Remarks
+↓
+↑
+↓ | ↑
+Y38
+(
+RNAV 2
+)
+Route availability:
+(1) H24
+▲
+HAT YAI
+DVOR/DME (
+HTY
+)
+065603N
+1002317E
+101°
+281°
+25.0
+NM
+FL
+460
+6 500
+ft
+Odd(1) | Even(1)
+[Class A]
+▲
+NOBIT
+065118N
+1004807E
+101°
+281°
+21.0
+NM
+FL
+460
+6 500
+ft
+Odd(1) | Even(1)
+[Class A]
+▲
+POXUN
+064718N
+1010853E
+114°
+294°
+14.0
+NM
+FL
+460
+6 500
+ft
+Odd(1) | Even(1)
+[Class A]
+▲
+BIKSA
+064143N
+1012142E
+Route Designator
+{RNP Type} | [Route Usage Notes]
+Significant Point Name | Significant Point Coordinates | | Remarks
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -4971,7 +5053,7 @@ ft
 Odd(1)
 [Class A]
 ∆
-O
+OTGOL
 091306N
 0993248E
 049°
@@ -5008,7 +5090,7 @@ SMU
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -5022,7 +5104,7 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
-NAKHON SI
+NAKHON SI THAMMARAT
 DVOR/DME (
 NKS
 )
@@ -5059,7 +5141,7 @@ LOSDA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -5180,7 +5262,7 @@ IKOGA
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -5238,13 +5320,13 @@ ft
 Even(1)
 [Class A]
 ▲
-EM
+EMTIX
 114931N
 1000814E
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -5325,7 +5407,7 @@ BKK
 Route Designator
 {RNP Type} | [Route Usage Notes]
 Significant Point Name | Significant Point Coordinates | | Remarks
-{RNP Type} | Initial Track MAG | Great Circle Dist (NM)
+{RNP Type} | Initial Track MAG | Dist (NM)
 Upper limit
 Lower limit
 FL series | Controlling unit {Airspace class} Remarks
@@ -5341,9 +5423,9 @@ RNAV 2
 Route availability:
 (1) H24
 ▲
-PHUKE
+PHUKET
 DVOR/DME (
-PU
+PUT
 )
 080650N
 0981825E
@@ -5358,7 +5440,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-EMRI
+EMRIT
 080621N
 0984840E
 090°
@@ -5403,7 +5485,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-BI
+BITEN
 082659N
 0992029E
 003°
@@ -5459,7 +5541,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-NIXE
+NIXET
 092517N
 0992613E
 018°
@@ -5501,7 +5583,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-EM
+EMTIX
 114931N
 1000814E
 010°
@@ -5515,7 +5597,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-HO
+HOTEL
 130006N
 1001948E
 017°
@@ -5529,7 +5611,7 @@ ft
 Odd(1)
 [Class A]
 ▲
-MO
+MOTNA
 131110N
 1002306E
 017°

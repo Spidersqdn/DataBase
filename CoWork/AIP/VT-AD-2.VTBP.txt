@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBP
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBP-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBP
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBP-en-GB.html
+Aedrome/Heliport VTBP
 VTBP
 — Prachuap Khiri Khan
 VTBP
@@ -34,7 +35,7 @@ Tel:
 Fax:
 +662 534 6000 Ext.60550
 AFS:
-V
+VTBPYXYX
 7
 Types of traffic permitted (IFR/VFR)
 VFR
@@ -106,22 +107,22 @@ VTBP
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near the ADTPASSENGER_FACILITY;Annotation:1700.eng;808 and in the cityTPASSENGER_FACILITY;Annotation:1701.eng;808
+Near the AD and in the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1702.eng;809
+In the city
 3
 Transportation
-Car hire from and to the cityTPASSENGER_FACILITY;Annotation:1703.eng;810
+Car hire from and to the city
 4
 Medical facilities
-First aid at AerodromeTPASSENGER_FACILITY;Annotation:1704.eng;811. Hospital in the cityTPASSENGER_FACILITY;Annotation:1705.eng;811
+First aid at Aerodrome. Hospital in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1706.eng;812
+In the city
 6
 Tourist Office
-Office in the cityTPASSENGER_FACILITY;Annotation:1708.eng;814
+Office in the city
 7
 Remarks
 NIL
@@ -129,12 +130,12 @@ VTBP
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
 AD category for fire fighting
-Within ATS HR; 1 fire fighting trucks with 10,000 L Of water 1,500 L of formTAD_HP_GND_SER;Annotation:1709.eng;583,
-Within ATS HR; 1 fire fighting trucks with 4,000 L Of water 500 L of formTAD_HP_GND_SER;Annotation:1709.eng;583,
+Within ATS HR; 1 fire fighting trucks with 10,000 L Of water 1,500 L of form,
+Within ATS HR; 1 fire fighting trucks with 4,000 L Of water 500 L of form,
 Command post vehicle 1
 2
 Rescue equipment
-Yes, 1 boat of 15 personsTAD_HP_GND_SER;Annotation:1710.eng;583
+Yes, 1 boat of 15 persons
 3
 Capability for removal of disabled aircraft
 NIL
@@ -156,11 +157,11 @@ VTBP
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Asphalt
-Strength: PCN 45/F/B/X/
+Strength: PCN 45/F/B/X/T
 2 | Taxiway width, surface and strength
 Width: TWY A 50 ft, TWY B 30 ft
 Surface: Asphalt
-Strength: PCN 43/F/A/X/ (TWY A), PCN 45/F/B/X/ (TWY B)
+Strength: PCN 43/F/A/X/T (TWY A), PCN 45/F/B/X/T (TWY B)
 3
 Altimeter checkpoint location and elevation
 Location: At apron
@@ -182,8 +183,8 @@ Taxiing guidance signs at all intersections with TWY and RWY and at all holding 
 Parking follow the signalman.
 2
 RWY and TWY markings and LGT
-RWY: Designation, , centre line and distance Markers lighted. Runway edge light provided For RWY 08/26 only.
-TWY: Taxiway edge light, Centre line and holding positions at all /RWY intersections marked.
+RWY: Designation, THR, centre line and distance Markers lighted. Runway edge light provided For RWY 08/26 only.
+TWY: Taxiway edge light, Centre line and holding positions at all TWY/RWY intersections marked.
 3
 Stop bars
 NIL
@@ -302,6 +303,7 @@ H24
 4
 Type of landing forecast
 Interval of issuance
+TEMPO
 5
 Briefing/consultation provided
 Personal Consultation
@@ -313,15 +315,15 @@ Thai
 7
 Charts and other information available for
 briefing or consultation
-Synoptic chartTSERVICE;Annotation:1711.eng;848, wind aloft chartTSERVICE;Annotation:1712.eng;848, FATHAI AD forecastTSERVICE;Annotation:1713.eng;848
-,RADAR NETWORKTSERVICE;Annotation:1714.eng;848
+Synoptic chart, wind aloft chart, FATHAI AD forecast
+,RADAR NETWORK
 8
 Supplementary equipment available for
 providing information
-Tel: 60530TSERVICE;Annotation:1715.eng;848 or self-briefing at base operationTSERVICE;Annotation:1716.eng;848
+Tel: 60530 or self-briefing at base operation
 9
 ATS units provided with information
-Prachuap Khiri Khan
+Prachuap Khiri Khan TWR
 10
 Additional information (limitation of service, etc.)
 NIL
@@ -341,7 +343,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 076 GEO
 080 MAG
 2000x30
-PCN 43/F/A/X/
+PCN 43/F/A/X/T
 Asphalt
 NIL
 THR 3 m/10 ft
@@ -349,7 +351,7 @@ THR 3 m/10 ft
 256 GEO
 260 MAG
 2000x30
-PCN 43/F/A/X/
+PCN 43/F/A/X/T
 Asphalt
 NIL
 THR 3 m/10 ft
@@ -357,7 +359,7 @@ THR 3 m/10 ft
 180 GEO
 180 MAG
 1050x30
-PCN 43/F/A/X/
+PCN 43/F/A/X/T
 Asphalt
 50x40
 NIL
@@ -366,7 +368,7 @@ THR 3 m/10 ft
 360 GEO
 360 MAG
 1050x30
-PCN 43/F/A/X/
+PCN 43/F/A/X/T
 Asphalt
 NIL
 THR 3 m/10 ft
@@ -477,7 +479,7 @@ VTBP
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1717.eng;561
+ABN: At tower building
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -488,7 +490,7 @@ EDGE: All TWY A, B Centre line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply :Limited to RDO/COM only
-Switching-over time : Automatic with in 15 secTAD_HP;Annotation:1719.eng;447
+Switching-over time : Automatic with in 15 sec
 5
 Remarks
 NIL
@@ -523,7 +525,7 @@ Designation and lateral limits
 A circle of 20 NM radius centred on 114718.3045N 0994816.6455E
 2
 Vertical limits
-6000 F/AGL
+6000 FT/AGL
 3
 Airspace classification
 D
@@ -534,7 +536,7 @@ Prachuap Tower
 English, Thai
 5
 Transition altitude
-11000 F
+11000 FT
 6
 Remarks
 NIL
@@ -546,7 +548,8 @@ Frequency
 Hours of operation
 Remarks
 1 | 2 | 3 | 4 | 5
-Prachuap
+TWR
+Prachuap TWR
 351.1 MHZ
 135.9 MHZ
 236.6 MHZ
@@ -574,6 +577,7 @@ Position of transmitting antenna coordinates
 Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
+TACAN
 PCK
 CH 84X
 TX1171 MHz

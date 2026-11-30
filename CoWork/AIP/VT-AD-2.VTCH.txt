@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTCH
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCH-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCH
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCH-en-GB.html
+Aedrome/Heliport VTCH
 VTCH
 — Mae Hong Son
 VTCH
@@ -39,7 +40,7 @@ Tel:
 Fax:
 +665 361 1499
 AFS:
-V
+VTCHYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -97,7 +98,7 @@ Fuel/oil types
 NIL
 3
 Fuelling facilities/capacity
-NILTFUEL;Annotation:1517.eng;542
+NIL
 4
 De-icing facilities
 NIL
@@ -114,13 +115,13 @@ VTCH
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1518.eng;751
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1519.eng;752
+In the city
 3
 Transportation
-TaxisTPASSENGER_FACILITY;Annotation:1520.eng;753
+Taxis
 4
 Medical facilities
 NIL
@@ -140,7 +141,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1521.eng;570
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -162,22 +163,22 @@ VTCH
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Asphalt
-Strength: PCN 41/F/C/X/ (Apron 1)
+Strength: PCN 41/F/C/X/T (Apron 1)
 Surface: Concrete
-Strength: PCN 45/R/C/X/ (Apron 2)
+Strength: PCN 45/R/C/X/T (Apron 2)
 2 | Taxiway width, surface and strength
 Taxiway A
 Width: 17.5 M
 Surface: Asphalt
-Strength: PCN 41/F/C/X/
+Strength: PCN 41/F/C/X/T
 Taxiway B
 Width: 20 M
 Surface: Asphalt
-Strength: PCN 41 F/C/X/
+Strength: PCN 41 F/C/X/T
 Taxiway C
 Width: 20 M
 Surface: Asphalt
-Strength: PCN 41 F/C/X/
+Strength: PCN 41 F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At Apron
@@ -443,11 +444,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2235.eng;835
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2236.eng;835
-Tel: +665 361 2903 ext. 4210TSERVICE;Annotation:2237.eng;835
+Personal Consultation
+Tel: +665 361 2903 ext. 4210
 6
 Flight documentation
 Language(s) used
@@ -455,7 +457,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2238.eng;835, U85TSERVICE;Annotation:2239.eng;835, Daily Weather ForecastTSERVICE;Annotation:2240.eng;835, satellite and radar imagesTSERVICE;Annotation:2241.eng;835
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -481,21 +483,21 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 11
 108.75°
 2000x30
-PCN 41/F/C/X/
+PCN 41/F/C/X/T
 Asphalt
 191815.29N
 0975800.56E
-THR 865 F
-TDZ 872 F
+THR 865 FT
+TDZ 872 FT
 29
 288.75°
 2000x30
-PCN 41/F/C/X/
+PCN 41/F/C/X/T
 Asphalt
 191755.28N
 0975905.72E
-THR 929 F
-TDZ 929 F
+THR 929 FT
+TDZ 929 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | OFZ | Remarks
@@ -573,7 +575,7 @@ Green
 NIL
 PAPI
 Both 3°
-(44.63 F)
+(44.63 FT)
 NIL
 NIL
 2000 M
@@ -605,7 +607,7 @@ VTCH
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1524.eng;518 FLG W G EV 3 SECTAERO_GND_LGT;Annotation:840.eng;518
+ABN: At Tower Building FLG W G EV 3 SEC
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -624,7 +626,7 @@ TWY centre line: NIL
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the airfield lighting (AFL)
 building.
-Switch-over time: 15 SECTAD_HP;Annotation:1528.eng;385
+Switch-over time: 15 SEC
 5
 Remarks
 NIL
@@ -687,15 +689,16 @@ Remarks
 APP
 Mae Hong Son Approach
 126.2 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Mae Hong Son Tower
 122.3 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
-A
+ATIS
 Mae Hong Son Airport
 127.45 MHz
 As AD OPR HR

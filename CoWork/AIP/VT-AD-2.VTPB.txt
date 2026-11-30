@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPB
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPB-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPB
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPB-en-GB.html
+Aedrome/Heliport VTPB
 VTPB
 — Phetchabun
 VTPB
@@ -37,7 +38,7 @@ Tel:
 Fax:
 +665 671 3570
 AFS:
-V
+VTPBYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -113,10 +114,10 @@ VTPB
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1669.eng;800
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1670.eng;801
+In the city
 3
 Transportation
 NIL
@@ -139,7 +140,7 @@ AD category for fire fighting
 Category 5
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1671.eng;580
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -161,10 +162,10 @@ VTPB
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/C/X/
+Strength: PCN 45/R/C/X/T
 2 | Taxiway width, surface and strength
 Surface: Concrete and asphalt
-Strength: PCN 42/F/C/X/
+Strength: PCN 42/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -233,11 +234,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2300.eng;845
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2301.eng;845
-Tel: +665 482 4330 ext. 7308TSERVICE;Annotation:2302.eng;845
+Personal Consultation
+Tel: +665 482 4330 ext. 7308
 6
 Flight documentation
 Language(s) used
@@ -245,7 +247,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2303.eng;845, U85TSERVICE;Annotation:2304.eng;845, Daily Weather ForecastTSERVICE;Annotation:2305.eng;845, satellite and radar imagesTSERVICE;Annotation:2306.eng;845
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -271,21 +273,21 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 180.33°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Concrete and asphalt
 164107.89N
 1011142.42E
-THR 450 F
-TDZ 450 F
+THR 450 FT
+TDZ 450 FT
 36
 000.33°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Concrete and asphalt
 163959.52N
 1011142.36E
-THR 449 F
-TDZ 449 F
+THR 449 FT
+TDZ 449 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | OFZ | Remarks
@@ -392,7 +394,7 @@ VTPB
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: ABN: on top of control towerTAERO_GND_LGT;Annotation:1672.eng;559, FLG W G EV 2.5 SECTAERO_GND_LGT;Annotation:1673.eng;559.,HO, HS
+ABN: ABN: on top of control tower, FLG W G EV 2.5 SEC.,HO, HS
 IBN: NIL
 2
 LDI location and LGT
@@ -404,7 +406,7 @@ LIM TWY EDGE Lighting
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the airport.
-Switch - over time 10 SEC.TAD_HP;Annotation:1675.eng;441
+Switch - over time 10 SEC.
 5
 Remarks
 NIL
@@ -468,6 +470,7 @@ Phetchabun Approach
 126.7 MHz
 As AD OPR HR
 NIL
+TWR
 Phetchabun Tower
 122.3 MHz
 236.6 MHz

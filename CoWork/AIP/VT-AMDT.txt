@@ -1,91 +1,15 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AMDT
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AMDT-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AMDT
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AMDT-en-GB.html
+List of Changes - Thailand
 AIPAMDTSUPsAICs
-Effective 26 NOV 2026
+Effective 24 DEC 2026
 An eAIP in HTML format has no "amendment pages", as opposed to a paper AIP. Instead, the list provided below points to all changes that occurred in this Amendment.
 - Miscellaneous
-+GEN 2 TABLES AND CODES
-GEN 2.3 CHART SYMBOLS►►►►►►►►
-►►►►►►►►
-1. Aerodromes ►
-►
-2. Aerodrome Insta…►
-►
-3. Miscellaneous►
-►
++GEN 1 NATIONAL REGULATIONS AND REQUIREMENTS
 +GEN 3 SERVICES
-+GEN 3.2 AERONAUTICAL CHARTS
-5. List of Aeronau…►►►►►►
-►►►►►►
-+ENR 1 GENERAL RULES AND PROCEDURES
-+ENR 1.10 FLIGHT PLANNING
-4. Flight planning…►►►►►►►►►
-►►►►►►►►►
++GEN 4 CHARGES FOR AERODROMES/HELIPORTS AND AIR NAVIGATION SERVICES
++ENR 2 AIR TRAFFIC SERVICES AIRSPACE
++ENR 3 ATS ROUTES
 +ENR 4 RADIO NAVIGATION AIDS/SYSTEMS
-ENR 4.1 RADIO NAVIGATIO…►►►►
-►►►►
 ENR 6 EN-ROUTE CHARTS►
-►
 +AD 2 AERODROMES
-+ VTCC Chiang Mai/ Chiang Mai International Airport
-AD 2.4 VTCC HANDLING S…►►►►►►
-►►►►►►
-AD 2.24 VTCC CHARTS REL…►
-►
-+ VTCT Chiang Rai/ Mae Fah Luang-Chiang Rai International Airport
-AD 2.24 VTCT CHARTS REL…►
-►
-+ VTBK Nakhon Pathom/ Kamphaeng Saen
-AD 2.2 VTBK AERODROME …►►
-►►
-AD 2.8 VTBK APRONS, TA…►►►►►►►►►►►►►►►►►►►►►►►►►
-►►►►►►►►►►►►►►►►►►►►►►►►►
-AD 2.10 VTBK AERODROME …►►►►►►►►
-►►►►►►►►
-AD 2.12 VTBK RUNWAY PHY…►►►►►►►►►►►►►►
-►►►►►►►►►►►►►►
-AD 2.14 VTBK APPROACH A…►►►►►►►►
-►►►►►►►►
-AD 2.15 VTBK OTHER LIGH…►►►►
-►►►►
-AD 2.17 VTBK ATS AIRSPACE►►►►
-►►►►
-AD 2.19 VTBK RADIO NAVI…►
-►
-AD 2.23 VTBK ADDITIONAL…►►
-►►
-+ VTPI Nakhon Sawan/ Takhli
-AD 2.2 VTPI AERODROME …►►
-►►
-AD 2.8 VTPI APRONS, TA…►►
-►►
-AD 2.10 VTPI AERODROME …►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►
-►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►►
-AD 2.12 VTPI RUNWAY PHY…►►►►►►►
-►►►►►►►
-AD 2.17 VTPI ATS AIRSPACE►►►►
-►►►►
-AD 2.23 VTPI ADDITIONAL…►►►►►
-►►►►►
-+ VTSC Narathiwat
-AD 2.5 VTSC PASSENGER …►►
-►►
-AD 2.8 VTSC APRONS, TA…►►►►
-►►►►
-AD 2.10 VTSC AERODROME …►►►►►►►►►►►►►►►►►►►►►►►►►►►
-►►►►►►►►►►►►►►►►►►►►►►►►►►►
-AD 2.14 VTSC APPROACH A…►►►►►►►►►►►►►►►►►►►►
-►►►►►►►►►►►►►►►►►►►►
-AD 2.15 VTSC OTHER LIGH…►►►►►►►►
-►►►►►►►►
-AD 2.17 VTSC ATS AIRSPACE►►
-►►
-+ VTSR Ranong
-AD 2.19 VTSR RADIO NAVI…►►
-►►
-+ VTPM Tak/ Mae Sot
-AD 2.2 VTPM AERODROME …►►►►
-►►►►
-+ VTST Trang
-AD 2.19 VTST RADIO NAVI…►►►►
-►►►►

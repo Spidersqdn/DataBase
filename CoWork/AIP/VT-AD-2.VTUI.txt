@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTUI
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTUI-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTUI
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTUI-en-GB.html
+Aedrome/Heliport VTUI
 VTUI
 — Sakon Nakhon/ Sakon Nakhon
 VTUI
@@ -113,16 +114,16 @@ VTUI
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:994.eng;616
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1830.eng;842
+In the city
 3
 Transportation
-LimousineTPASSENGER_FACILITY;Annotation:2903.eng;1261 and Car rentalTPASSENGER_FACILITY;Annotation:2904.eng;1261
+Limousine and Car rental
 4
 Medical facilities
-Hospital in the cityTPASSENGER_FACILITY;Annotation:2905.eng;1262
+Hospital in the city
 5
 Bank and Post Office
 NIL
@@ -139,7 +140,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1760.eng;539
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -162,19 +163,19 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/positions DATA
 1 | Apron surface and strength
 Apron A (EAST)
 Surface: Concrete
-Strength: PCN 47/R/D/X/
+Strength: PCN 47/R/D/X/T
 Apron A (WEST)
 Surface: Concrete
-Strength: PCN 47/R/C/X/
+Strength: PCN 47/R/C/X/T
 2 | Taxiway width, surface and strength
 TWY A, B and C
 Width: 23 m
 Surface: Asphalt Concrete
-Strength: PCN 43/F/D/X/
+Strength: PCN 43/F/D/X/T
 TWY D
 Width: 23 m
 Surface: Asphalt Concrete
-Strength: PCN 46/F/C/X/
+Strength: PCN 46/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
@@ -198,9 +199,9 @@ VDGS of aircraft stand: NIL,
 Aircraft parking shall follow marshaller instructions.
 2
 RWY and TWY markings and LGT
-RWY marking: RWY Designation, , , CL, Aiming Point and Side StripeTRWY_MARKING;Annotation:2906.eng;1007
-RWY LGT: , RWY Edge and RWY End
-TWY marking: CL, Edge and RWY Holding PositionTTWY_MARKING;Annotation:2907.eng;1503
+RWY marking: RWY Designation, THR, TDZ, CL, Aiming Point and Side Stripe
+RWY LGT: THR, RWY Edge and RWY End
+TWY marking: CL, Edge and RWY Holding Position
 TWY LGT: TWY Edge
 3
 Stop bars
@@ -561,11 +562,12 @@ Supply TAF from Upper Northeastern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2354.eng;813
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2355.eng;813
-Tel: +664 271 6574 ext. 7613TSERVICE;Annotation:2356.eng;813
+Personal Consultation
+Tel: +664 271 6574 ext. 7613
 6
 Flight documentation
 Language(s) used
@@ -573,7 +575,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2357.eng;813, U85TSERVICE;Annotation:2358.eng;813, Daily Weather ForecastTSERVICE;Annotation:2359.eng;813, satellite and radar imagesTSERVICE;Annotation:2360.eng;813
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -599,26 +601,26 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 05
 045.50°
 2600x45
-PCN 43/F/D/X/
+PCN 43/F/D/X/T
 Asphaltic Concrete
 171112.56N
 1040635.89E
-529 F
-TDZ 529 F
+THR 529 FT
+TDZ 529 FT
 23
 225.50°
 2600x45
-PCN 43/F/D/X/
+PCN 43/F/D/X/T
 Asphaltic Concrete
 171212.45N
 1040738.22E
-526 F
-TDZ 526 F
+THR 526 FT
+TDZ 526 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | RESA dimensions (M) | Location and description of arresting system | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
-0.0385%TRWY_DIRECTION;Annotation:2147.eng;402
+0.0385%
 NIL
 NIL
 2720x150
@@ -626,7 +628,7 @@ NIL
 NIL
 NIL
 NIL
-0.0385%TRWY_DIRECTION;Annotation:2148.eng;403
+0.0385%
 NIL
 NIL
 2720x150
@@ -690,12 +692,12 @@ colour
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
 05
-NILTRWY_DIRECTION_ALS;Annotation:463.eng;335
+NIL
 Green
 NIL
 PAPI
-LEF 3°
-(55.77 F)
+LEFT 3°
+(55.77 FT)
 NIL
 NIL
 2600 M
@@ -715,7 +717,7 @@ LIH
 Green
 NIL
 PAPI
-LEF 3°
+LEFT 3°
 (47.48 FT)
 NIL
 NIL
@@ -733,7 +735,7 @@ VTUI
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: On top of ATC towerTAERO_GND_LGT;Annotation:1761.eng;565, FLG W G EV 3 SEC.TAERO_GND_LGT;Annotation:1762.eng;565
+ABN: On top of ATC tower, FLG W G EV 3 SEC.
 IBN: NIL
 2
 LDI location and LGT
@@ -749,7 +751,7 @@ TWY centre line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply at Airfield Lighting (AFL) building
-Switch-over time: 15 SEC.TAD_HP;Annotation:1764.eng;455
+Switch-over time: 15 SEC.
 5
 Remarks
 NIL
@@ -786,7 +788,7 @@ A circle of 5 NM radius centred on SKN DVOR/DME
 1040812.4E)
 2
 Vertical limits
-2000 F/AGL
+2000 FT/AGL
 3
 Airspace classification
 C
@@ -814,15 +816,16 @@ Sakon Nakhon
 Approach
 123.35 MHz
 284.0 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1) Emergency frequency
+TWR
 Sakon Nakhon Tower
 119.65 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
-A
+ATIS
 Sakon Nakhon Airport
 128.25 MHz
 As AD OPR HR

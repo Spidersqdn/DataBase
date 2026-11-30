@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBW
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBW-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBW
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBW-en-GB.html
+Aedrome/Heliport VTBW
 VTBW
 — Sa Kaeo/ Watthana Nakhon
 VTBW
@@ -17,7 +18,7 @@ Direction and distance from (city)
 3 KM NW of Watthana Nakhon District
 3
 Elevation/Reference temperature
-225 F/35°C
+225 FT/35°C
 4 | Geoid Undulation at AD ELEV PSN
 NIL
 5
@@ -36,7 +37,7 @@ Tel:
 Tel:
 +662 534 6000 Ext. 42957
 AFS:
-V
+VTBWYXYX
 7
 Types of traffic permitted (IFR/VFR)
 VFR
@@ -91,7 +92,7 @@ Fuel/oil types
 JP8
 3
 Fuelling facilities/capacity
-1 Truck 12 000 LTFUEL;Annotation:1754.eng;504
+1 Truck 12 000 L
 4
 De-icing facilities
 NIL
@@ -108,22 +109,22 @@ VTBW
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near the ADTPASSENGER_FACILITY;Annotation:963.eng;602 and in the cityTPASSENGER_FACILITY;Annotation:1755.eng;602
+Near the AD and in the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:964.eng;603
+In the city
 3
 Transportation
-Car hire from and to the cityTPASSENGER_FACILITY;Annotation:965.eng;604
+Car hire from and to the city
 4
 Medical facilities
-Base Dispensary.TPASSENGER_FACILITY;Annotation:952.eng;592 Hospital in the cityTPASSENGER_FACILITY;Annotation:1756.eng;592
+Base Dispensary. Hospital in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:962.eng;601
+In the city
 6
 Tourist Office
-Office in the cityTPASSENGER_FACILITY;Annotation:966.eng;605
+Office in the city
 7
 Remarks
 NIL
@@ -134,13 +135,13 @@ AD category for fire fighting
 Category 2
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1758.eng;533
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
 4
 Remarks
-Fire fighting Service H24TAD_HP_GND_SER;Annotation:968.eng;533
+Fire fighting Service H24
 VTBW
 AD 2.7 SEASONAL AVAILABILITY - CLEARING
 1
@@ -157,15 +158,15 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Apron (Tower)
 Surface: Asphalt
-Strength:PCN 33/F/C/X/
+Strength:PCN 33/F/C/X/T
 Apron (301 Sqn.)
 Surface: Concrete
 Strength: PCN 17/R/C/W/T
-2 | Taxiway width, surface and strength | - Taxiway A Width: 50 m, Surface: Asphalt, PCN40/F/C/X/
-- Taxiway B Width: 20 m, Surface: Asphalt, PCN 40/F/C/X/
-- Taxiway C Width: 30 m, Surface: Asphalt, PCN 40/F/C/X/
-- Taxiway D Width: 60 m, Surface: Asphalt, PCN 40/F/C/X/
-- Taxiway and Taxilane E Width: 20 m, Asphalt, PCN 40/F/C/X/
+2 | Taxiway width, surface and strength | - Taxiway A Width: 50 m, Surface: Asphalt, PCN40/F/C/X/T
+- Taxiway B Width: 20 m, Surface: Asphalt, PCN 40/F/C/X/T
+- Taxiway C Width: 30 m, Surface: Asphalt, PCN 40/F/C/X/T
+- Taxiway D Width: 60 m, Surface: Asphalt, PCN 40/F/C/X/T
+- Taxiway and Taxilane E Width: 20 m, Asphalt, PCN 40/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -288,19 +289,20 @@ NIL
 4
 Type of landing forecast
 Interval of issuance
+TEMPO
 5
 Briefing/consultation provided
 Personal Consultation
 6
 Flight documentation
 Language(s) used
-ChartsTSERVICE;Annotation:946.eng;809, plain language textTSERVICE;Annotation:947.eng;809.
+Charts, plain language text.
 Thai
 7
 Charts and other information available for
 briefing or consultation
-Synoptic chartTSERVICE;Annotation:942.eng;809, wind aloft chartTSERVICE;Annotation:943.eng;809
-FATHAI AD forecastTSERVICE;Annotation:944.eng;809, RADAR NETWORKTSERVICE;Annotation:945.eng;809
+Synoptic chart, wind aloft chart
+FATHAI AD forecast, RADAR NETWORK
 8
 Supplementary equipment available for
 providing information
@@ -308,7 +310,7 @@ Tel:
 +662 534 6000 ext.42909
 9
 ATS units provided with information
-WATTHANA NAKON
+WATTHANA NAKON TWR
 10
 Additional information (limitation of service, etc.)
 NIL
@@ -330,14 +332,14 @@ NIL
 Asphalt
 134551.81N
 1021836.88E
-68 M / 225 F
+68 M / 225 FT
 23
 NIL
 1500x35 | PCN 40/F/C/X/T
 Asphalt
 134623.24N
 1021915.07E
-66 M / 217 F
+66 M / 217 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | OFZ | Remarks
@@ -413,7 +415,7 @@ Remarks
 NIL
 Green
 APAPI
-LEF 3°
+LEFT 3°
 NIL
 NIL
 1500 M
@@ -425,7 +427,7 @@ NIL
 NIL
 Green
 APAPI
-LEF 3°
+LEFT 3°
 NIL
 NIL
 1500 M
@@ -437,7 +439,7 @@ VTBW
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1759.eng;564, FLG W G EV 2.5 SEC
+ABN: At tower building, FLG W G EV 2.5 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -483,7 +485,7 @@ Designation and lateral limits
 A circle of 10NM radius centred on 134607.52N 1021588.97E
 2
 Vertical limits
-5500 F/AGL
+5500 FT/AGL
 3
 Airspace classification
 D
@@ -494,7 +496,7 @@ Watthana Nakhon Tower
 English, Thai
 5
 Transition altitude
-11000 F
+11000 FT
 6
 Remarks
 NIL
@@ -506,7 +508,8 @@ Frequency
 Hours of operation
 Remarks
 1 | 2 | 3 | 4 | 5
-Watthana Nakon
+TWR
+Watthana Nakon TWR
 UHF 236.6 MHZ
 VHF 120.75 MHZ
 *121.5 MHZ

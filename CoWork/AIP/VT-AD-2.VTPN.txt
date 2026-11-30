@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPN
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPN-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPN
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPN-en-GB.html
+Aedrome/Heliport VTPN
 VTPN
 — Nakhon Sawan
 VTPN
@@ -36,7 +37,7 @@ Tel:
 Fax:
 +665 625 6570
 AFS:
-V
+VTPNZTZX
 7
 Types of traffic permitted (IFR/VFR)
 VFR
@@ -261,7 +262,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 05
 NIL
 1370x30
-PCN 22/F/D/Y/
+PCN 22/F/D/Y/T
 Asphalt
 154009.69991N
 1000854.36355E
@@ -269,7 +270,7 @@ Asphalt
 23
 NIL
 1370x30
-PCN 22/F/D/Y/
+PCN 22/F/D/Y/T
 Asphalt
 154036.29390N
 1000830.88758E
@@ -420,7 +421,7 @@ Designation and lateral limits
 A circle of 5 NM radius centred on Nakhon Sawan aerodrome (1540.2N 10008.3E)
 2
 Vertical limits
-2000 F/AGL
+2000 FT/AGL
 3
 Airspace classification
 D

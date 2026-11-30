@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSS
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSS-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSS
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSS-en-GB.html
+Aedrome/Heliport VTSS
 VTSS
 — Songkhla / Hat Yai International Airport
 VTSS
@@ -35,7 +36,7 @@ Tel:
 Fax:
 +667 425 1334
 AFS:
-V
+VTSSYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -96,10 +97,10 @@ Fuelling facilities/capacity
 Fuelling provide by PTT Public Company Limited.
 Tel: +667 422 7248
 Fax: +667 422 7247
-3 JET A-1 Refueller @ 12,000+22,000+18,000 LTFUEL;Annotation:1368.eng;532
-AVGAS 100LL Drum tank 50 L @ 1,000 LTFUEL;Annotation:1370.eng;533
--JET A-1: 4 tank.TTK 960,000 LTFUEL;Annotation:1369.eng;532
--AVGAS 100 LL: Drum tank 50 L @ 1,000 LTFUEL;Annotation:1371.eng;533
+3 JET A-1 Refueller @ 12,000+22,000+18,000 L
+AVGAS 100LL Drum tank 50 L @ 1,000 L
+-JET A-1: 4 tank.TTK 960,000 L
+-AVGAS 100 LL: Drum tank 50 L @ 1,000 L
 4
 De-icing facilities
 NIL
@@ -119,26 +120,26 @@ Fax: +667 425 1335
 BAGS Ground Services Co.,Ltd
 Email: [email protected]
 Email: [email protected]
-Tel: +667 422 7264 (23.30-14.30 UTC)TTEL_CONTACT;Annotation:1034.eng;881
-Tel: +666 1172 2177(24 HR)TTEL_CONTACT;Annotation:1036.eng;882
+Tel: +667 422 7264 (23.30-14.30 UTC)
+Tel: +666 1172 2177(24 HR)
 Fax: +667 425 1558
 VTSS
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1372.eng;708
+In the city
 2
 Restaurants
-At ADTPASSENGER_FACILITY;Annotation:1373.eng;709 and in the cityTPASSENGER_FACILITY;Annotation:1374.eng;709
+At AD and in the city
 3
 Transportation
-LimousinesTPASSENGER_FACILITY;Annotation:1375.eng;710 and TaxisTPASSENGER_FACILITY;Annotation:1376.eng;710
+Limousines and Taxis
 4
 Medical facilities
-First aid at ADTPASSENGER_FACILITY;Annotation:1377.eng;711. Hospitals in the cityTPASSENGER_FACILITY;Annotation:1378.eng;711
+First aid at AD. Hospitals in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1379.eng;712/ At ADTPASSENGER_FACILITY;Annotation:1380.eng;712 open within AD HR.
+In the city/ At AD open within AD HR.
 6
 Tourist Office
 Office in the city
@@ -156,10 +157,10 @@ AD category for fire fighting
 Category 9
 2
 Rescue equipment
-Adequately provided as recommended by ICAOTAD_HP_GND_SER;Annotation:1383.eng;562
+Adequately provided as recommended by ICAO
 3
 Capability for removal of disabled aircraft
-Available – Up to B747TAD_HP_GND_SER;Annotation:1384.eng;562
+Available – Up to B747
 For removal of disabled aircraft please contact aerodrome coordinator:
 - Airside Operation Division
 Tel: +667 422 7765
@@ -185,24 +186,24 @@ VTSS
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/positions DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCR 950/R/B/W/
+Strength: PCR 950/R/B/W/T
 2 | Taxiway width, surface and strength
-Taxiway A: 23 m, Concrete PCR 950/R/A/W/ Asphalt, PCR 950/F/A/X/
-Taxiway B: 26 m, Concrete PCR 950/R/A/W/ Asphalt, PCR 950/F/A/X/
-Taxiway C: 26 m, Concrete PCR 950/R/A/W/ Asphalt, PCR 950/F/A/X/
-Taxiway D: 26 m, Concrete, PCR 950/R/A/W/
-Taxiway E: 30 m, Concrete, PCR 780/R/A/W/
-Taxiway F: 27 m, Concrete, PCR 950/R/A/W/
-Taxiway G: 24 m, Asphalt, PCR 950/F/D/X/
-Taxiway H: 24 m, Asphalt, PCR /F/C/X/
+Taxiway A: 23 m, Concrete PCR 950/R/A/W/T Asphalt, PCR 950/F/A/X/T
+Taxiway B: 26 m, Concrete PCR 950/R/A/W/T Asphalt, PCR 950/F/A/X/T
+Taxiway C: 26 m, Concrete PCR 950/R/A/W/T Asphalt, PCR 950/F/A/X/T
+Taxiway D: 26 m, Concrete, PCR 950/R/A/W/T
+Taxiway E: 30 m, Concrete, PCR 780/R/A/W/T
+Taxiway F: 27 m, Concrete, PCR 950/R/A/W/T
+Taxiway G: 24 m, Asphalt, PCR 950/F/D/X/T
+Taxiway H: 24 m, Asphalt, PCR 950/F/C/X/T
 Taxiway J: 26 m, Concrete, Asphalt
 Taxiway K: 26 m, Asphalt
 Taxiway L: 23 m, Asphalt
 Taxiway M: 23 m, Asphalt
 Taxiway P: 36 m, Concrete
-Taxilane N: Concrete, PCR 950/R/B/W/
-Taxiway Q: 30 m, Concrete, PCR 950/R/B/W/
-Taxiway R: 27 m, Concrete, PCR 950/R/B/W/
+Taxilane N: Concrete, PCR 950/R/B/W/T
+Taxiway Q: 30 m, Concrete, PCR 950/R/B/W/T
+Taxiway R: 27 m, Concrete, PCR 950/R/B/W/T
 3
 Altimeter checkpoint location and elevation
 Location: At Apron
@@ -285,21 +286,22 @@ Southern East-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-30 MinTSERVICE;Annotation:1491.eng;827
+TREND
+30 Min
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:1941.eng;827
-Tel: +667 425 1884TSERVICE;Annotation:1943.eng;827
-Fax: +667 425 1083TSERVICE;Annotation:1944.eng;827
+Personal Consultation
+Tel: +667 425 1884
+Fax: +667 425 1083
 6
 Flight documentation
 Language(s) used
-ChartsTSERVICE;Annotation:2188.eng;827, Tabular formsTSERVICE;Annotation:2189.eng;827 and Abbreviated Plain Language TextsTSERVICE;Annotation:2190.eng;827
+Charts, Tabular forms and Abbreviated Plain Language Texts
 English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2192.eng;827, U85TSERVICE;Annotation:2191.eng;827, U70TSERVICE;Annotation:1386.eng;827, U50TSERVICE;Annotation:1387.eng;827, U40TSERVICE;Annotation:2193.eng;827, U30TSERVICE;Annotation:2194.eng;827, U25TSERVICE;Annotation:2195.eng;827, U20TSERVICE;Annotation:2196.eng;827, SWHTSERVICE;Annotation:1393.eng;827, SWMTSERVICE;Annotation:2197.eng;827, SWLTSERVICE;Annotation:2198.eng;827, P85TSERVICE;Annotation:1388.eng;827, P70TSERVICE;Annotation:1389.eng;827, P50TSERVICE;Annotation:1390.eng;827, P40TSERVICE;Annotation:2199.eng;827, P30TSERVICE;Annotation:1391.eng;827, P25TSERVICE;Annotation:2200.eng;827, P20TSERVICE;Annotation:1392.eng;827, P15TSERVICE;Annotation:2201.eng;827, satellite and radar imagesTSERVICE;Annotation:2202.eng;827
+S, U85, U70, U50, U40, U30, U25, U20, SWH, SWM, SWL, P85, P70, P50, P40, P30, P25, P20, P15, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -307,7 +309,7 @@ Automated Weather Observing System (AWOS),
 Low Level Windshear Alert System (LLWAS) and Weather Radar
 9
 ATS units provided with information
-Hat Yai
+Hat Yai TWR
 Hat Yai APP
 10
 Additional information (limitation of service, etc.)
@@ -325,32 +327,32 @@ THR geoid undulation
 THR elevation and highest elevation of TDZ of precision APP RWY
 1 | 2 | 3 | 4 | 5 | 6
 08
-082°
+082.00°
 3050x45
-PCR 950/R/B/W/T TRWY;Annotation:3163.eng;313
-Concrete (600 m)TRWY;Annotation:3163.eng;313 and
-PCR 950/F/B/X/
-asphalt (2450 m)TRWY;Annotation:3164.eng;313
+PCR 950/R/B/W/T
+Concrete (600 m) and
+PCR 950/F/B/X/T
+asphalt (2450 m)
 065551.50N
 1002249.91E
-20 m / 65 ft
+THR 20 m / 65 ft
 26
-262°
+262.00°
 3050x45
-PCR 950/R/B/W/T TRWY;Annotation:3163.eng;313
-Concrete (600 m)TRWY;Annotation:3163.eng;313 and
-PCR 950/F/B/X/
-asphalt (2450 m)TRWY;Annotation:3164.eng;313
+PCR 950/R/B/W/T
+Concrete (600 m) and
+PCR 950/F/B/X/T
+asphalt (2450 m)
 065603.89N
 1002428.52E
-17.8 m/ 58 ft
-TDZ 23.2 m/ 76 ft
+THR 17.8 m/ 58.4 ft
+TDZ 23.2 m/ 76.1 ft
 Slope of RWY-SWY
 SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | RESA dimensions (m) | Location and description of arresting system | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
 0.60% +0.30% -0.13% -0.80%
-(1110 m 1460 m 1910 m 3050 m)TRWY_DIRECTION;Annotation:315.eng;237
+(1110 m 1460 m 1910 m 3050 m)
 60x45
 NIL
 3290x300
@@ -359,7 +361,7 @@ NIL
 NIL
 NIL
 +0.80% +0.13% -0.30% -0.60%
-(1140 m 1590 m 1940 m 3050 m)TRWY_DIRECTION;Annotation:316.eng;238
+(1140 m 1590 m 1940 m 3050 m)
 60x45
 NIL
 3290x300
@@ -466,14 +468,14 @@ VTSS
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: On top of control towerTAERO_GND_LGT;Annotation:1397.eng;511, FLG WG EV 3 SecTAERO_GND_LGT;Annotation:1398.eng;511 / IBN: NIL
+ABN: On top of control tower, FLG WG EV 3 Sec / IBN: NIL
 H24
 2
 LDI location and LGT
 Anemometer location and LGT
-WDI: 2 Wind ConesTAD_HP;Annotation:1486.eng;351, illuminated at
-450 m from THR RWY 26 : offset to the left side from RCL 105 m.TAD_HP;Annotation:1405.eng;351, and
-450 m from THR RWY 08 : offset to the left side from RCL 65 m.TAD_HP;Annotation:1406.eng;351
+WDI: 2 Wind Cones, illuminated at
+450 m from THR RWY 26 : offset to the left side from RCL 105 m., and
+450 m from THR RWY 08 : offset to the left side from RCL 65 m.
 Anemometer: see AD Chart.
 3
 TWY edge and centre line lighting
@@ -481,7 +483,7 @@ EDGE: All TWY
 Centre line: NIL
 4
 Secondary power supply/switch-over time
-Secondary power supply to all airfield lighting at AD switch-over time : Lights associated to runway 0 sec.(UPS) other lighting 15 sec.TAD_HP;Annotation:1403.eng;351
+Secondary power supply to all airfield lighting at AD switch-over time : Lights associated to runway 0 sec.(UPS) other lighting 15 sec.
 5
 Remarks
 NIL
@@ -546,27 +548,28 @@ APP
 Hat Yai Approach
 126.7 MHz
 301.5 MHz
-121.5 MHz)
-243.0 MHz)
-133.2 MHz)
+121.5 MHz1)
+243.0 MHz1)
+133.2 MHz2)
 H24
 1)Emergency frequency
 2)Backup frequency
+TWR
 Hat Yai Tower
 118.1 MHz
 275.8 MHz
-121.5 MHz)
-243.0 MHz)
-133.2 MHz)
+121.5 MHz1)
+243.0 MHz1)
+133.2 MHz2)
 H24
 GND
 Hat Yai Ground
 121.9 MHz
 257.8 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 H24
-A
+ATIS
 Hat Yai Intl. Airport
 128.8 MHz | H24
 VTSS
@@ -583,7 +586,7 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 DVOR/DME
-H
+HTY
 115.3 MHz
 CH100X
 H24
@@ -602,7 +605,7 @@ RDL 331-030 DEG at 40 NM ALT should not below 3,000 ft.
 ILS CAT I
 LOC
 26
-IH
+IHTY
 109.9 MHz
 H24
 065549.0N
@@ -618,7 +621,8 @@ DME 26 | | 36X
 1002419.3E
 30 m
 (100 ft)
-H
+TACAN
+HTY
 115.70 MHz
 CH104X
 2300-1100 Daily
@@ -630,13 +634,13 @@ AD 2.20 LOCAL AERODROME REGULATIONS
 1. VFR REPORTING POINTS AND LOCAL PROCEDURES
 1.1 Reporting points for VFR flight
 In order to expedite and maintain an orderly flow of air traffic into airport, the procedure of the inbound traffic of VFR flights, conventional and prop-jet aircraft, be set up as follow:
-Aircraft entering to land from North of Hat Yai International Airport, shall report over Pak Phayun District, designated as PAPA PAPA (0722.0N 10022.0E) which is approximately 26 NM on R-356 of H VOR/DME. When reaching PP the aircraft will be instructed to join aerodrome traffic circuit accordingly.
-Aircraft entering to land from East of Hat Yai International Airport, shall report over Chana District, designated as CHARLIE NOVEMBER (0655.0E 10044.5E) which is approximately 20 NM on R-094 of H VOR/DME. When reaching CN the aircraft will be instructed to join aerodrome traffic circuit accordingly.
-Aircraft entering to land from South of Hat Yai International Airport, shall report over Sadao District, designated as SIERRA DELTA (0639.0N 10027.0E) which is approximately 18 NM on R-175 of H VOR/DME. When reaching SD the aircraft will be instructed to join aerodrome traffic circuit accordingly.
-Aircraft entering to land from North-west of Hat Yai International Airport, shall report over Khao Hua Chang, designated as KILO CHARLIE (0718.0N 10002.0E) and Rattaphum District, designated as ROMEO PAPA (0708.0N 10016.0E) which are approximately 31 NM on R-315 and 14 NM on R-322 of H VOR/DME respectively, when reaching RP the aircraft will be instructed to join aerodrome traffic circuit accordingly.
-Aircraft entering from Senanarong camp, Songkhlanagarind hospital, Bangkok Hospital Hat Yai or Northeast of Hat Yai International Airport intended to land at Hat Yai International Airport, shall report over A point, designated as ALPHA POINT(070046.70N 1002457.72E) which is approximately 5 NM on R-020 of H VOR/DME. When reaching A point the aircraft will be instructed to join aerodrome traffic circuit or hold accordingly.
-Aircraft entering from Southeast of Hat Yai International Airport intended to land at Senanarong camp, Songkhlanagarind hospital or Bangkok Hospital Hat Yai, shall report over B point, designated as BRAVO POINT (070117.62N 1003724.88E) which is approximately 15 NM on R-070 of H VOR/DME. When reaching B point the aircraft will be directed to destination accordingly.
-Aircraft entering to land from or depart to Southeast of Hat Yai International Airport, shall report over C point, designated as CHARLIE POINT (064938.32N 1003101.16E) which is approximately 10 NM on R-130 of H VOR/DME. When reaching C point, the arrival aircraft will be instructed to join aerodrome traffic circuit or hold and departure aircraft will be instructed to establish intended course accordingly.
+Aircraft entering to land from North of Hat Yai International Airport, shall report over Pak Phayun District, designated as PAPA PAPA (0722.0N 10022.0E) which is approximately 26 NM on R-356 of HTY VOR/DME. When reaching PP the aircraft will be instructed to join aerodrome traffic circuit accordingly.
+Aircraft entering to land from East of Hat Yai International Airport, shall report over Chana District, designated as CHARLIE NOVEMBER (0655.0N 10044.5E) which is approximately 20 NM on R-094 of HTY VOR/DME. When reaching CN the aircraft will be instructed to join aerodrome traffic circuit accordingly.
+Aircraft entering to land from South of Hat Yai International Airport, shall report over Sadao District, designated as SIERRA DELTA (0639.0N 10027.0E) which is approximately 18 NM on R-175 of HTY VOR/DME. When reaching SD the aircraft will be instructed to join aerodrome traffic circuit accordingly.
+Aircraft entering to land from North-west of Hat Yai International Airport, shall report over Khao Hua Chang, designated as KILO CHARLIE (0718.0N 10002.0E) and Rattaphum District, designated as ROMEO PAPA (0708.0N 10016.0E) which are approximately 31 NM on R-315 and 14 NM on R-322 of HTY VOR/DME respectively, when reaching RP the aircraft will be instructed to join aerodrome traffic circuit accordingly.
+Aircraft entering from Senanarong camp, Songkhlanagarind hospital, Bangkok Hospital Hat Yai or Northeast of Hat Yai International Airport intended to land at Hat Yai International Airport, shall report over A point, designated as ALPHA POINT(070046.70N 1002457.72E) which is approximately 5 NM on R-020 of HTY VOR/DME. When reaching A point the aircraft will be instructed to join aerodrome traffic circuit or hold accordingly.
+Aircraft entering from Southeast of Hat Yai International Airport intended to land at Senanarong camp, Songkhlanagarind hospital or Bangkok Hospital Hat Yai, shall report over B point, designated as BRAVO POINT (070117.62N 1003724.88E) which is approximately 15 NM on R-070 of HTY VOR/DME. When reaching B point the aircraft will be directed to destination accordingly.
+Aircraft entering to land from or depart to Southeast of Hat Yai International Airport, shall report over C point, designated as CHARLIE POINT (064938.32N 1003101.16E) which is approximately 10 NM on R-130 of HTY VOR/DME. When reaching C point, the arrival aircraft will be instructed to join aerodrome traffic circuit or hold and departure aircraft will be instructed to establish intended course accordingly.
 1.2 Aerodrome traffic circuit
 Using both sides of traffic circuit.
 1.3 Overhead approach pattern
@@ -664,7 +668,7 @@ Stand 8,9
 The aircraft (on idle power) shall be pushed back on yellow guideline to face west until its nosewheel on safe positioned at the taxilane N, the tug will be disconnected on this position. Breakaway thrust will be applied when cleared to taxi.
 Remarks
 Stand 1 and 9 capacity up to code C MAX wingspan 29 m.Stand 2,3,4,7,8 capacity up to code C.Stand 5 capacity up to code E.Stand 6 up to code E MAX wingspan 64 m.Taxi lane N not available for aircraft code E taxi or tow behind stand no. 5,6 When aircraft code E parked at stand 5,6.
-4. SAFEGATE DOCKING SYSTEM – IN SYSTEM AT HAT YAI INTERNATIONAL AIRPOR
+4. SAFEGATE DOCKING SYSTEM – IN SYSTEM AT HAT YAI INTERNATIONAL AIRPORT
 4.1 INTRODUCTION
 4.1.1 The SAFEGATE Docking System – in system is install at bay No. 4, 5 and 6
 4.1.2 The system enables the pilots seated on the left of the cockpit to position his aircraft on the correct stand centre line and stop position
@@ -852,33 +856,33 @@ Aerodrome Ground Movement Chart - ICAO
 AD 2-VTSS-2-5
 Aerodrome Obstacle Chart - ICAO Type A - RWY 08/26
 AD 2-VTSS-3-1
-Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 08 - DANDO1D ELREM1D ENVON1D KARMI1D KENNE1D PADPA1D PIMER1D TAXEB1D
+Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 08 - DANDO1D ELREM1D ENVON1D KARMI1D KENNE1D NOBIT1D PADPA1D PIMER1D TAXEB1D
 AD 2-VTSS-6-1
-Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 08 - DANDO1D ELREM1D ENVON1D KARMI1D KENNE1D PADPA1D PIMER1D TAXEB1D (Tabular description 1)
+Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 08 - DANDO1D ELREM1D ENVON1D KARMI1D KENNE1D NOBIT1D PADPA1D PIMER1D TAXEB1D (Tabular description 1)
 AD 2-VTSS-6-2
-Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 08 - DANDO1D ELREM1D ENVON1D KARMI1D KENNE1D PADPA1D PIMER1D TAXEB1D (Tabular description 2)
+Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 08 - DANDO1D ELREM1D ENVON1D KARMI1D KENNE1D NOBIT1D PADPA1D PIMER1D TAXEB1D (Tabular description 2)
 AD 2-VTSS-6-3
-Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C PADPA1C PIMER1C TAXEB1C
+Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C NOBIT1C PADPA1C PIMER1C TAXEB1C
 AD 2-VTSS-6-5
-Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C PADPA1C PIMER1C TAXEB1C (Tabular description 1)
+Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C NOBIT1C PADPA1C PIMER1C TAXEB1C (Tabular description 1)
 AD 2-VTSS-6-6
-Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C PADPA1C PIMER1C TAXEB1C (Tabular description 2)
+Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C NOBIT1C PADPA1C PIMER1C TAXEB1C (Tabular description 2)
 AD 2-VTSS-6-7
-Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C PADPA1C PIMER1C TAXEB1C (Waypoint list table)
+Standard Departure Chart - Instrument (SID) -ICAO - RNAV RWY 26 - DANDO1C ELREM1C ENVON1C KARMI1C KENNE1C NOBIT1C PADPA1C PIMER1C TAXEB1C (Waypoint list table)
 AD 2-VTSS-6-8
-Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 08 - ELREM1B ENVON1B KENNE1B OBLEX1B PADPA1B PIMER1B TAMOS1B TAXEB1B
+Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 08 - ELREM1B ENVON1B KENNE1B NOBIT1B OBLEX1B PADPA1B PIMER1B TAMOS1B TAXEB1B
 AD 2-VTSS-7-1
-Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 08 - ELREM1B ENVON1B KENNE1B OBLEX1B PADPA1B PIMER1B TAMOS1B TAXEB1B (Tabular description 1)
+Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 08 - ELREM1B ENVON1B KENNE1B NOBIT1B OBLEX1B PADPA1B PIMER1B TAMOS1B TAXEB1B (Tabular description 1)
 AD 2-VTSS-7-2
-Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 08 - ELREM1B ENVON1B KENNE1B OBLEX1B PADPA1B PIMER1B TAMOS1B TAXEB1B (Tabular description 2)
+Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 08 - ELREM1B ENVON1B KENNE1B NOBIT1B OBLEX1B PADPA1B PIMER1B TAMOS1B TAXEB1B (Tabular description 2)
 AD 2-VTSS-7-3
-Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 26 - ELREM1A ENVON1A KENNE1A OBLEX1A PADPA1A PIMER1A TAMOS1A TAXEB1A
+Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 26 - ELREM1A ENVON1A KENNE1A NOBIT1A OBLEX1A PADPA1A PIMER1A TAMOS1A TAXEB1A
 AD 2-VTSS-7-5
-Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 26 - ELREM1A ENVON1A KENNE1A OBLEX1A PADPA1A PIMER1A TAMOS1A TAXEB1A (Tabular description 1)
+Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 26 - ELREM1A ENVON1A KENNE1A NOBIT1A OBLEX1A PADPA1A PIMER1A TAMOS1A TAXEB1A (Tabular description 1)
 AD 2-VTSS-7-6
-Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 26 - ELREM1A ENVON1A KENNE1A OBLEX1A PADPA1A PIMER1A TAMOS1A TAXEB1A (Tabular description 2)
+Standard Arrival Chart - Instrument (STAR) - ICAO - RNAV RWY 26 - ELREM1A ENVON1A KENNE1A NOBIT1A OBLEX1A PADPA1A PIMER1A TAMOS1A TAXEB1A (Tabular description 2)
 AD 2-VTSS-7-7
-Instrument Approach Chart - ICAO - VOR A
+Instrument Approach Chart - ICAO - VOR a
 AD 2-VTSS-8-1
 Instrument Approach Chart - ICAO - VOR a (Fix and point list table)
 AD 2-VTSS-8-2

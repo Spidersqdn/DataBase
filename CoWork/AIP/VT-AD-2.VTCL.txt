@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTCL
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCL-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCL
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCL-en-GB.html
+Aedrome/Heliport VTCL
 VTCL
 — Lampang
 VTCL
@@ -37,7 +38,7 @@ Tel:
 Fax:
 +665 482 1509
 AFS:
-V
+VTCLYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -102,7 +103,7 @@ Fuel/oil types
 JET A-1
 3
 Fuelling facilities/capacity
-2 JET A-1 Refueller @ 12,000 LTAD_HP_SPLY_SER;Annotation:4067.eng;1921
+2 JET A-1 Refueller @ 12,000 L
 4
 De-icing facilities
 NIL
@@ -119,24 +120,23 @@ VTCL
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near the AD and in the cityTPASSENGER_FACILITY;Annotation:1487.eng;739
+Near the AD and in the city
 2
 Restaurants
-Near the AD and in the cityTPASSENGER_FACILITY;Annotation:1488.eng;740
+Near the AD and in the city
 3
 Transportation
-Car rental at ADTPASSENGER_FACILITY;Annotation:4061.eng;2241
+Car rental at AD
 4
 Medical facilities
-Hospital in the cityTPASSENGER_FACILITY;Annotation:4062.eng;2242
+Hospital in the city
 5
 Bank and Post Office
 Bank: In the city
-TPASSENGER_FACILITY;Annotation:4063.eng;2243
-Post Office: In the cityTPASSENGER_FACILITY;Annotation:4065.eng;2244
+Post Office: In the city
 6
 Tourist Office
-In the cityTPASSENGER_FACILITY;Annotation:4066.eng;2245
+In the city
 7
 Remarks
 NIL
@@ -147,7 +147,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1489.eng;567
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -169,11 +169,11 @@ VTCL
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/positions DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 48/R/C/X/
+Strength: PCN 48/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 23 m
 Surface: Asphaltic concrete
-Strength PCN 45/F/C/X/
+Strength PCN 45/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
@@ -453,12 +453,13 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2242.eng;832
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2243.eng;832
-Tel: +665 482 1517TSERVICE;Annotation:2244.eng;832
-Fax: +665 431 5788TSERVICE;Annotation:2245.eng;832
+Personal Consultation
+Tel: +665 482 1517
+Fax: +665 431 5788
 6
 Flight documentation
 Language(s) used
@@ -466,7 +467,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2246.eng;832, U85TSERVICE;Annotation:2247.eng;832, Daily Weather ForecastTSERVICE;Annotation:2248.eng;832, satellite and radar imagesTSERVICE;Annotation:2249.eng;832
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -492,7 +493,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 175.44°
 1975x45
-PCN 45/F/C/X/
+PCN 45/F/C/X/T
 Asphaltic concrete
 181641.85N
 0993012.82E-126 ft
@@ -500,7 +501,7 @@ THR 792 ft
 36
 355.44°
 1975x45
-PCN 45/F/C/X/
+PCN 45/F/C/X/T
 Asphaltic concrete
 181547.65N
 0993017.35E-126 ft
@@ -630,7 +631,7 @@ VTCL
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower buildingTAERO_GND_LGT;Annotation:1494.eng;516, FLG W G EV 3 SEC.TAERO_GND_LGT;Annotation:836.eng;516
+ABN: At Tower building, FLG W G EV 3 SEC.
 IBN: NIL
 2
 LDI location and LGT
@@ -646,7 +647,7 @@ TWY Centre Line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the Air Field Lighting (AFL) building.
-Switch-over time: 15 SECTAD_HP;Annotation:1496.eng;379
+Switch-over time: 15 SEC
 5
 Remarks
 NIL
@@ -711,12 +712,13 @@ Lampang Approach
 121.5 MHz 1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Lampang Tower
 122.3 MHz
 236.6 MHz
 121.5 MHz 1)
 As AD OPR HR
-A
+ATIS
 Lampang Airport
 128.65 MHz | As AD OPR HR
 VTCL

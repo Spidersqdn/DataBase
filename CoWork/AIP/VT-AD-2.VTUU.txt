@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTUU
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTUU-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTUU
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTUU-en-GB.html
+Aedrome/Heliport VTUU
 VTUU
 — Ubon Ratchathani
 VTUU
@@ -36,7 +37,7 @@ Tel:
 Fax:
 +664 524 4406
 AFS:
-V
+VTUUYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -111,23 +112,23 @@ VTUU
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1022.eng;623
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1023.eng;624
+In the city
 3
 Transportation
-Taxi meter / Shuttle Bus and Car RentalTPASSENGER_FACILITY;Annotation:1024.eng;625
+Taxi meter / Shuttle Bus and Car Rental
 4
 Medical facilities
-Hospital in the city 2 kmTPASSENGER_FACILITY;Annotation:4342.eng;2381
+Hospital in the city 2 km
 5
 Bank and Post Office
-Money exchange service available 0200 - 1100 UTCTPASSENGER_FACILITY;Annotation:1871.eng;845
-and post office in the cityTPASSENGER_FACILITY;Annotation:1872.eng;846.
+Money exchange service available 0200 - 1100 UTC
+and post office in the city.
 6
 Tourist Office
-Office in the cityTPASSENGER_FACILITY;Annotation:1873.eng;847
+Office in the city
 7
 Remarks
 NIL
@@ -138,7 +139,7 @@ AD category for fire fighting
 Category 8
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1025.eng;541
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -160,16 +161,16 @@ VTUU
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 61/R/C/X/
+Strength: PCN 61/R/C/X/T
 2 | Taxiway width, surface and strength | Taxiway A and B
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 61/F/C/X/
+Strength: PCN 61/F/C/X/T
 Taxiway C, D, E, F, G, H, I and J (Military)
 3
 Altimeter checkpoint location and elevation
 Location: At apron
-Elevation: 403 ft (122.82 m)TALTIMETER_SOURCE;Annotation:4021.eng;1881
+Elevation: 403 ft (122.82 m)
 4
 VOR checkpoints
 NIL
@@ -540,21 +541,22 @@ Lower Northeastern Meteorological Center,
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2370.eng;815
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2371.eng;815
-Tel: +664 524 4108TSERVICE;Annotation:2372.eng;815
-Fax: +664 524 4200TSERVICE;Annotation:2373.eng;815
+Personal Consultation
+Tel: +664 524 4108
+Fax: +664 524 4200
 6
 Flight documentation
 Language(s) used
-ChartsTSERVICE;Annotation:2395.eng;815, Tabular formsTSERVICE;Annotation:2396.eng;815 and Abbreviated Plain Language TextsTSERVICE;Annotation:2397.eng;815
+Charts, Tabular forms and Abbreviated Plain Language Texts
 English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2374.eng;815, U85TSERVICE;Annotation:2375.eng;815, U70TSERVICE;Annotation:2376.eng;815, U50TSERVICE;Annotation:2377.eng;815, U40TSERVICE;Annotation:2378.eng;815, U30TSERVICE;Annotation:2379.eng;815, U25TSERVICE;Annotation:2380.eng;815, U20TSERVICE;Annotation:2381.eng;815, SWHTSERVICE;Annotation:2382.eng;815, SWMTSERVICE;Annotation:2383.eng;815, SWLTSERVICE;Annotation:2384.eng;815, P85TSERVICE;Annotation:2385.eng;815, P70TSERVICE;Annotation:2386.eng;815, P50TSERVICE;Annotation:2387.eng;815, P40TSERVICE;Annotation:2388.eng;815, P30TSERVICE;Annotation:2389.eng;815, P25TSERVICE;Annotation:2390.eng;815, P20TSERVICE;Annotation:2391.eng;815, P15TSERVICE;Annotation:2392.eng;815, satellite and radar imagesTSERVICE;Annotation:2393.eng;815
+S, U85, U70, U50, U40, U30, U25, U20, SWH, SWM, SWL, P85, P70, P50, P40, P30, P25, P20, P15, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -582,19 +584,19 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 05
 051.48°
 3000x45
-PCN 61/F/C/X/
+PCN 61/F/C/X/T
 Asphaltic concrete
 151434.17N
 1045133.53E-74 ft
-411 ft
+THR 411 ft
 23
 231.48°
 3000x45
-PCN 61/F/C/X/
+PCN 61/F/C/X/T
 Asphaltic concrete
 151534.99N
 1045252.24E-74 ft
-397 ft
+THR 397 ft
 Slope of
 RWY-SWY
 SWY dimensions (M)
@@ -682,8 +684,8 @@ LIH
 Green
 NIL
 PAPI
-LEF 3°
-(54.36 F)
+LEFT 3°
+(54.36 FT)
 NIL
 NIL
 3 000 M
@@ -704,8 +706,8 @@ LIH
 Green
 WBAR
 PAPI
-LEF 3°
-(49.93 F)
+LEFT 3°
+(49.93 FT)
 NIL
 NIL
 3 000 M
@@ -722,7 +724,7 @@ VTUU
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1876.eng;527, FLG W G EV 3 SECTAERO_GND_LGT;Annotation:858.eng;527.
+ABN: At Tower Building, FLG W G EV 3 SEC.
 IBN: NIL
 2
 LDI location and LGT
@@ -740,7 +742,7 @@ TWY Centre Line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the Air Field Lighting (AFL) building
-Switch – over time : 15 SEC.TAD_HP;Annotation:1878.eng;477.
+Switch – over time : 15 SEC..
 5
 Remarks
 NIL
@@ -777,7 +779,7 @@ A circle of 5NM radius centred on UBL DVOR/DME
 1045157.2E)
 2
 Vertical limits
-3000 F/AGL
+3000 FT/AGL
 3
 Airspace classification
 C
@@ -788,7 +790,7 @@ Ubon Tower
 English, Thai
 5
 Transition altitude
-11000 F
+11000 FT
 6
 Remarks
 NIL
@@ -804,21 +806,22 @@ APP
 Ubon Approach
 123.5 MHz
 257.8 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Ubon Tower
 119.9 MHz
 274.5 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 As AD OPR HR
 GND
 Ubon Ground
 121.9 MHz
 275.8 MHz
 As AD OPR HR
-A
+ATIS
 Ubon Airport
 128.2 MHz
 As AD OPR HR
@@ -899,6 +902,7 @@ DME 23 | IUBL
 1045247.2E
 120 m
 (400 ft)
+TACAN
 UBL
 114.6 MHz
 CH93
@@ -926,10 +930,10 @@ Aircraft entering to land from south of Ubon Ratchathani Airport, shall report o
 1.2 Aerodrome traffic circuit
 Using both sides of traffic circuit.
 1.3 Overhead approach pattern
-Using RWY by left turn pattern.
-Using RWY by right turn pattern
+Using RWY05 by left turn pattern.
+Using RWY23 by right turn pattern
 1.4 Landing and Take - off
-In order to avoid the high percentage of noise pollution at Ubon Ratchathani Airport, If traffic and weather condition permit, Pilots are requested to land by using RWY and take off RWY.
+In order to avoid the high percentage of noise pollution at Ubon Ratchathani Airport, If traffic and weather condition permit, Pilots are requested to land by using RWY23 and take off RWY05.
 2. SPEED CONTROL PROCEDURE IN UBON TMA
 All arriving turbo-propeller and turbo-jet aircraft when flying below 10000 FT AMSL are subject to fly not faster than indicated air speed 250 knots unless authorized by ATC.
 Speed will be reduced to 220 knots during 20-25 track miles from touchdown.

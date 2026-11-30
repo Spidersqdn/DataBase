@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTUQ
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTUQ-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTUQ
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTUQ-en-GB.html
+Aedrome/Heliport VTUQ
 VTUQ
 — Nakhon Ratchasima
 VTUQ
@@ -40,7 +41,7 @@ Tel:
 Fax:
 +664 425 9689
 AFS:
-V
+VTUQYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -117,13 +118,13 @@ VTUQ
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1565.eng;765
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1566.eng;766
+In the city
 3
 Transportation
-LimousineTPASSENGER_FACILITY;Annotation:1567.eng;767
+Limousine
 4
 Medical facilities
 NIL
@@ -143,7 +144,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1568.eng;573
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -165,11 +166,11 @@ VTUQ
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/positions DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/C/X/
+Strength: PCN 45/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 23 M
 Surface: Concrete and asphalt
-Strength PCN 42/F/C/X/
+Strength PCN 42/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -238,11 +239,12 @@ Supply TAF from Lower Northeastern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2405.eng;838
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2406.eng;838
-Tel: +664 425 8855 ext. 7230TSERVICE;Annotation:2407.eng;838
+Personal Consultation
+Tel: +664 425 8855 ext. 7230
 6
 Flight documentation
 Language(s) used
@@ -250,7 +252,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2408.eng;838, U85TSERVICE;Annotation:2409.eng;838, Daily Weather ForecastTSERVICE;Annotation:2410.eng;838, satellite and radar imagesTSERVICE;Annotation:2411.eng;838
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -275,7 +277,7 @@ THR geoid undulation | THR elevation and highest elevation of TDZ of precision A
 06
 062.42°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Concrete and asphalt
 145641.79N
 1021815.01E
@@ -284,7 +286,7 @@ TDZ 765.0 ft
 24
 242.42°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Concrete and asphalt
 145714.58N
 1021916.70E
@@ -368,7 +370,7 @@ LIH
 Green
 Green
 PAPI
-LEF 3°
+LEFT 3°
 (52.87 ft)
 NIL
 NIL
@@ -387,7 +389,7 @@ NIL
 Green
 NIL
 PAPI
-LEF 3°
+LEFT 3°
 (48.82 ft)
 NIL
 NIL
@@ -404,7 +406,7 @@ VTUQ
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1569.eng;554, FLG WG EV 7 SECTAERO_GND_LGT;Annotation:1570.eng;554.
+ABN: At Tower Building, FLG WG EV 7 SEC.
 IBN: NIL
 2
 LDI location and LGT
@@ -423,7 +425,7 @@ TWY Edge: All TWY
 TWY Centre line: NIL
 4
 Secondary power supply/switch-over time
-Secondary power supply to all lighting at the Airfield Lighting (AFL) building.TAD_HP;Annotation:1572.eng;393
+Secondary power supply to all lighting at the Airfield Lighting (AFL) building.
 Switch-over time: 15 SEC.
 5
 Remarks
@@ -485,15 +487,16 @@ Remarks
 APP
 Ratchasima Approach
 123.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Ratchasima Tower
 119.8 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
-A
+ATIS
 Ratchasima Airport
 126.6 MHz
 As AD OPR HR
@@ -571,8 +574,8 @@ Using RWY 06 by entering right traffic circuit only.
 1.2 Details of VFR entry and exit procedures, see charts.
 2. NAKHON RATCHASIMA CORRIDOR (NTC)
 In order to facilitate all aircraft to/from Nakhon Ratchasima Airport Temporary Transition Corridor is established within Khorat Control Zone as follow:
-Nakhon Ratchasima Transition Corridor (NTC) an area bounded by a line joining the following points: 143746.50N 1013621.56E to 144624.59N 1014902.48E to 145944.02N 1021819.43E to 150243.62N 1024312.81E then along a 35 NM arc clockwise from KR VOR/DME (145502.35N 1020823.32E) to 145644.78N 1024358.14E to 145345.19N 1021905.45E to 144128.44N 1015235.14E to 143250.36N 1013954.53E then along a 35 NM arc clockwise from KR VOR/DME (145502.35N 1020823.32E) to the starting point.
-Vertical Limit : 3 000 F / 11 000 F
+Nakhon Ratchasima Transition Corridor (NTC) an area bounded by a line joining the following points: 143746.50N 1013621.56E to 144624.59N 1014902.48E to 145944.02N 1021819.43E to 150243.62N 1024312.81E then along a 35 NM arc clockwise from KRT VOR/DME (145502.35N 1020823.32E) to 145644.78N 1024358.14E to 145345.19N 1021905.45E to 144128.44N 1015235.14E to 143250.36N 1013954.53E then along a 35 NM arc clockwise from KRT VOR/DME (145502.35N 1020823.32E) to the starting point.
+Vertical Limit : 3 000 FT / 11 000 FT
 Period of Activity : To be notified by ATC
 Type of Airspace : Temporary Airspace delegated turning point Nakhon Ratchasima Approach
 Class of Airspace : C

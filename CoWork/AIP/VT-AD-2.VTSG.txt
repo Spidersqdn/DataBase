@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSG
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSG-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSG
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSG-en-GB.html
+Aedrome/Heliport VTSG
 VTSG
 — Krabi
 VTSG
@@ -12,6 +13,8 @@ AD 2.2 AERODROME GEOGRAPHICAL AND ADMINISTRATIVE DATA
 ARP coordinates and site at AD
 080545N
 0985920E
+Centre line of RWY 14/32, 1500 m
+FM THR RWY 32
 2
 Direction and distance from (city)
 10 km NE from city
@@ -22,11 +25,13 @@ Elevation/Reference temperature
 -75 ft
 5
 MAG VAR/Annual change
-0° 24’WTAD_HP;Annotation:4305.eng;377 (2025)/0° 2’ETAD_HP;Annotation:4306.eng;377
+0° 24’W (2025)/0° 2’E
 6
 AD Administration, address, telephone,
 telefax, telex, AFS
 Director of Krabi Airport
+Krabi Airport
+Nuea Khlong District
 Krabi Airport
 Amphoe Naua Khlong
 Krabi Province
@@ -62,7 +67,7 @@ ATS Reporting Office (ARO)
 H24
 6
 MET Briefing Office
-H24
+NIL
 7
 ATS
 H24
@@ -95,10 +100,10 @@ Fuel/oil types
 JET A-1
 3
 Fuelling facilities/capacity
-1 JET A-1 Refueller @ 60,000 LTFUEL;Annotation:1459.eng;537
-1 JET A-1 Refueller @ 45,000 LTFUEL;Annotation:1460.eng;537
-1 JET A-1 Refueller @ 18,000 LTFUEL;Annotation:1461.eng;537
-2 JET A-1 Refueller @ 12,000 LTFUEL;Annotation:1462.eng;537
+1 JET A-1 Refueller @ 60,000 L
+1 JET A-1 Refueller @ 45,000 L
+1 JET A-1 Refueller @ 18,000 L
+2 JET A-1 Refueller @ 12,000 L
 4
 De-icing facilities
 NIL
@@ -115,24 +120,24 @@ VTSG
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near the AD and in the cityTPASSENGER_FACILITY;Annotation:1463.eng;732
+Near the AD and in the city
 2
 Restaurants
-At AD and in the cityTPASSENGER_FACILITY;Annotation:1464.eng;733
+At AD and in the city
 3
 Transportation
-LimousinesTPASSENGER_FACILITY;Annotation:1465.eng;734, car rentTPASSENGER_FACILITY;Annotation:1466.eng;734 and shuttle busTPASSENGER_FACILITY;Annotation:2041.eng;734
+Limousines, car rent and shuttle bus
 4
 Medical facilities
-First Aid at AD and hospital in the cityTPASSENGER_FACILITY;Annotation:1467.eng;735
+First Aid at AD and hospital in the city
 5
 Bank and Post Office
-Money exchange service available between 0200-1100 UTCTPASSENGER_FACILITY;Annotation:1468.eng;736, but postal services not available
+Money exchange service available between 0200-1100 UTC, but postal services not available
 6
 Tourist Office
 At AD open
 1) 0000 - 0800
-2) 0700 - 1500TPASSENGER_FACILITY;Annotation:1469.eng;737
+2) 0700 - 1500
 7
 Remarks
 NIL
@@ -143,7 +148,7 @@ AD category for fire fighting
 Category 9
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1470.eng;566
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -165,14 +170,15 @@ VTSG
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCR 1200/R/C/X/
-2 | Taxiway width, surface and strength | Taxiway A, B, C
+Strength: PCR 1200/R/C/X/T
+2 | Taxiway width, surface and strength | Taxiway A, B, C, D, E and P
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCR 800/F/C/X/
+Strength: PCR 800/F/C/X/T
 3
 Altimeter checkpoint location and elevation
-NIL
+Location: At apron
+Elevation: 86 ft
 4
 VOR checkpoints
 NIL
@@ -186,10 +192,16 @@ VTSG
 AD 2.9 SURFACE MOVEMENT GUIDANCE AND CONTROL SYSTEM AND MARKINGS
 1
 Use of aircraft stand ID signs, TWY guide lines and visual docking/parking guidance system of aircraft stands
-NIL
+Aircraft stand ID signs: Marked
+TWY guide lines: Yes
+Nose-wheel guide lines at apron
+VDGS of aircraft stands: NIL
 2
 RWY and TWY markings and LGT
-RWY and TWY: Marked
+RWY marking: RWY Designation, THR, TDZ, RCL, Aiming Point and Side Stripe.
+RWY LGT: THR, RWY Edge and RWY End.
+TWY marking: TWY CL, TWY Edge, Intermediate Holding Position and RWY Holding Position.
+TWY LGT: TWY Edge.
 3
 Stop bars
 NIL
@@ -212,15 +224,106 @@ Elevation
 Markings/LGT
 Coordinates
 a | b | c | a | b
-RWY 32
-Chimney
-HGT 171 m
+APCH RWY 14/TKOF RWY 32
+DME
+ELEV 101 ft (31 m)
+Painted red/white
 LGTD
-075930.0N
+080629.4N
+0985840.3E
 0990306.0E
+AWOS 1
+ELEV 109 ft (33 m)
+Painted red/white
+LGTD
+080617.8N
+0985857.8E
 NIL
+Mountain
+ELEV 255 m
+See
+Aerodrome
+Obstacle
+Chart Type A
+AWOS 2
+ELEV 112 ft (34 m)
+Painted red/white
+LGTD
+080617.7N
+0985857.9E
+Mountain
+ELEV 285 m
+AWOS 3
+ELEV 123 ft (37 m)
+Painted red/white
+LGTD
+080519.6N
+0985945.8E
+Mountain
+ELEV 415 m
+AWOS 4
+ELEV 119 ft (36 m)
+Painted red/white
+LGTD
+080519.5N
+0985945.9E
+Mountain
+ELEV 445 m
+GP
+ELEV 141 ft (43 m)
+Painted red/white
+LGTD
+080518.9N
+0985946.5E
+APCH RWY 32/TKOF RWY 14
+High-voltage
+transmission tower
+ELEV 186 ft (57 m)
+NIL/LGTD
+080434.2N
+0990029.7E
+Telecommunication mast
+ELEV 239 ft (73 m)
+Painted red/white
+LGTD
+080530.7N
+0985855.8E
+High-voltage
+transmission tower
+ELEV 203 ft (62 m)
+NIL/LGTD
+080425.6N
+0990036.7E
+Telecommunication mast
+ELEV 272 ft (83 m)
+Painted red/white
+LGTD
+080618.8N
+0985651.4E
+High-voltage
+transmission tower
+ELEV 231 ft (70 m)
+NIL/NIL
+080417.1N
+0990043.8E
+Telecommunication mast
+ELEV 288 ft (88 m)
+Painted red/white
 NIL
-NIL
+080653.8N
+0990020.4E
+High-voltage
+transmission tower
+ELEV 286 ft (87 m)
+NIL/NIL
+080408.8N
+0990050.6E
+Telecommunication mast
+ELEV 251 ft (77 m)
+Painted red/white
+LGTD
+080346.1N
+0990019.9E
 VTSG
 AD 2.11 METEOROLOGICAL INFORMATION PROVIDED
 1
@@ -241,11 +344,12 @@ Supply TAF from Southern West-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2470.eng;831
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2471.eng;831
-Tel: +667 570 1576TSERVICE;Annotation:2472.eng;831
+Personal Consultation
+Tel: +667 570 1576
 6
 Flight documentation
 Language(s) used
@@ -253,7 +357,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2473.eng;831, U85TSERVICE;Annotation:2474.eng;831, Daily Weather ForecastTSERVICE;Annotation:2475.eng;831, satellite and radar imagesTSERVICE;Annotation:2476.eng;831
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -280,7 +384,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 14
 140.61°
 3000x45
-PCR 800/F/C/X/
+PCR 800/F/C/X/T
 Asphaltic concrete
 080623.19N
 0985848.49E-76 ft
@@ -288,7 +392,7 @@ THR 85 ft
 32
 320.61°
 3000x45
-PCR 800/F/C/X/
+PCR 800/F/C/X/T
 Asphaltic concrete
 080507.73N
 0985950.66E-75 ft
@@ -302,7 +406,7 @@ description of
 arresting system | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
 -0.4% 0% +0.5% +0.8% 0%
-(1050m 1575m 2250m 2750m 3000m)TRWY_DIRECTION;Annotation:423.eng;364
+(1050m 1575m 2250m 2750m 3000m)
 60x60
 NIL
 3240x300
@@ -311,7 +415,7 @@ NIL
 NIL
 Concrete drainage channels are located in the Runway strips, parallel to and at 150 m. offset from the Runway centre lines.
 0% -0.8% -0.5% 0% +0.4%
-(250m 750m 1425m 1950m 3000m)TRWY_DIRECTION;Annotation:424.eng;365
+(250m 750m 1425m 1950m 3000m)
 60x60
 NIL
 3240x300
@@ -379,45 +483,69 @@ SALS
 Green
 PAPI
 Left 3.6°
-(28.24 m)
+(92.65 ft)
 NIL
 NIL
-3000 m
-60 m
-White, LIH
+3000 m,
+60 m,
+FM 0 m - 2400 m
+White
+,
+FM 2400 m - 3000 m
+Yellow,
+5 steps, LIH
 Red
-NIL
+60 m
+Red
 NIL
 32
 SALS
-420 m
+600
+m
 Green
 PAPI
 Left 3.2°
-(25.25 m)
+(82.84 ft)
 NIL
 NIL
-3000 m
-60 m
-White, LIH
+3000 m,
+60 m,
+FM 0 m - 2400 m
+White
+,
+FM 2400 m - 3000 m
+Yellow,
+5 steps,
+LIH
 Red
-NIL
+60 m
+Red
 NIL
 VTSG
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1473.eng;550 FLG W G EV 7 SECTAERO_GND_LGT;Annotation:1474.eng;550
+ABN: At tower building FLG W G EV 3 SEC
+IBN: NIL
 2
 LDI location and LGT
 Anemometer location and LGT
-NIL
+LDI: NIL
+Anemometer: 2 Anemometers, 300 m FM THR 14, and
+360 m FM THR 32 and LGTD
+WDI:
+1. Wind cone at 480 m from THR 14 off set to the left side 90 m
+from RCL, illuminated.
+2. Wind cone at 900 m from THR 14 off set to the right side 140 m
+from RCL, illuminated.3. Wind cone at 480 m from THR 32 off set to the left side 90 m
+from RCL, illuminated.
 3
 TWY edge and centre line lighting
-EDGE: All Taxiways
+TWY Edge: All TWY
+TWY Centre Line: NIL
 4
 Secondary power supply/switch-over time
-Secondary power supply at tower and Air Field Lighting (AFL).TAD_HP;Annotation:1476.eng;377
+Secondary power supply to all lighting at the Air Field Lighting (AFL) building. Switch-over time: 15 SEC.
 5
 Remarks
 NIL
@@ -479,9 +607,10 @@ Remarks
 APP
 Krabi Approach
 120.05 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Krabi Tower
 122.5 MHz
 236.6 MHz
@@ -490,7 +619,7 @@ As AD OPR HR
 GND
 Krabi Ground
 121.9 MHz | As AD OPR HR
-A
+ATIS
 Krabi Airport
 132.4 MHz | As AD OPR HR
 VTSG
@@ -539,11 +668,20 @@ GP 32
 0985946.5E
 VTSG
 AD 2.20 LOCAL AERODROME REGULATIONS
-1. For preventing runway pavement structural damage, aircraft with weight equivalent to or heavier than B737 or A319 are not allowed to make 180 degree turn on the runway. The turn shall be made on the runway turn pad located near the threshold of runway 32.
-2. Traffic departing runway 14 may be delayed in the apron or on the appropriate taxiway in case there is a landing traffic on runway 32.
-3. USE OF RUNWAYS
+1. 180 Degrees turn on the runway
+For preventing runway pavement structural damage, aircraft with weight equivalent to or heavier than B737 or A319 are not allowed to make 180 degree turn on the runway. The turn shall be made on the runway turn pad located near the threshold of runway 32.
+2. The apron area between aircraft stand no. 5 - 20 including taxilane behind and taxiway A, B, C and P are blind spot area. When ATC instruction is issued, aircraft are to manoeuvre by pilot discretion.
+3.
+USE OF RUNWAYS
 Runway landing restriction for aircraft requiring the use of aerodrome:
 Runway 14/32: For AOC holder, minimum RVR by MET is 750 m. or minimum visibility by MET is 1,000 m. Less are not permitted.
+4. Low Visibility Procedures (LVP)
+4.1 Low visibility procedures will be activated when visibility is less than RVR 500 m.
+4.2 LVP Warning will be activated when RVR is less than 500 m.
+4.3 LVP will be activated when RVR is less than 300 m.
+4.3.1 All ground operators will be informed to stop operations in the apron.
+4.4 LVP will be terminated when RVR is greater than 500 m.
+4.4.1 All ground operators shall resume normal operations.
 VTSG
 AD 2.21 NOISE ABATEMENT PROCEDURES
 NIL
@@ -568,6 +706,12 @@ Chart name
 Page
 Aerodrome Chart - ICAO
 AD 2-VTSG-2-1
+Aircraft Parking/Docking Chart - ICAO
+AD 2-VTSG-2-3
+Aircraft Parking/Docking Chart - ICAO (Tabular description)
+AD 2-VTSG-2-4
+Aerodrome Ground Movement Chart - ICAO
+AD 2-VTSG-2-5
 Aerodrome Obstacle Chart - ICAO Type A - RWY14/32
 AD 2-VTSG-3-1
 Standard Departure Chart - Instrument (SID) - ICAO - RWY 14 - SURAT2H TRANG2D PHUKET2F

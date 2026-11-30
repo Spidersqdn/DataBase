@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTCC
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCC-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCC
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCC-en-GB.html
+Aedrome/Heliport VTCC
 VTCC
 — Chiang Mai/ Chiang Mai International Airport
 VTCC
@@ -36,7 +37,7 @@ Tel:
 Fax:
 +665 392 2020
 AFS:
-V
+VTCCYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -93,7 +94,7 @@ Trucks 1.5-3.5 t up to 10 t
 Handling/Possible
 2
 Fuel/oil types
-JET A-1 and AV GAS 100 LLTFUEL;Annotation:4322.eng;522
+JET A-1 and AV GAS 100 LL
 3
 Fuelling facilities/capacity
 Fuelling provide by PTT Public Company Limited.
@@ -103,10 +104,10 @@ JET A-1
 5 JET A-1 Storage Tank Capacity 2,550,000 L
 2 JET A-1 Refueller Truck @ 18,000 L
 1 JET A-1 Refueller Truck @ 12,000 L
-3 JET A-1 Dispenser TruckTFUEL;Annotation:4323.eng;522
+3 JET A-1 Dispenser Truck
 AV GAS 100 LL
 1 AVGAS DC Motor Trailer from drum 200 L
-5 AVGAS 100LL (Drum200 L) Capacity 1,000 LTFUEL;Annotation:4322.eng;522
+5 AVGAS 100LL (Drum200 L) Capacity 1,000 L
 4
 De-icing facilities
 NIL
@@ -120,14 +121,13 @@ NIL
 Remarks
 Chiang Mai International Airport has provided ground handling agents as the following number:
 Thai Airways International Public Co.,ltd (TG)
-URL:
-www.thaiairways.com
+URL: www.thaiairways.com
 Tel:
 +665 392 2284
 Email:
 [email protected]
 [email protected]
-[email protected]TONLINE_CONTACT;Annotation:4381.eng;436
+[email protected]
 BAGS Ground Services Co.,Ltd
 URL:
 www.bags-groundservices.com
@@ -140,17 +140,14 @@ Tel:
 Email:
 [email protected]
 [email protected]
-[email protected]
 Hs Aviation Co., Ltd.
 Tel:
 +668 1901 2070 , +668 5485 3307
-URL:
-www.hsavia.aero
+URL: www.hsavia.aero
 Email:
 [email protected]
 Thai Ground Handling
-URL:
-www.thai-handling.com
+URL: www.thai-handling.com
 Tel:
 +668 0502 5184
 Email:
@@ -159,13 +156,13 @@ VTCC
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near ADTPASSENGER_FACILITY;Annotation:1150.eng;661 and in the cityTPASSENGER_FACILITY;Annotation:1159.eng;661
+Near AD and in the city
 2
 Restaurants
-At the ADTPASSENGER_FACILITY;Annotation:1151.eng;662 and in the cityTPASSENGER_FACILITY;Annotation:1160.eng;662
+At the AD and in the city
 3
 Transportation
-Public BusTPASSENGER_FACILITY;Annotation:1154.eng;663, Airport TaxiTPASSENGER_FACILITY;Annotation:1155.eng;663 and LimousinesTPASSENGER_FACILITY;Annotation:1156.eng;663
+Public Bus, Airport Taxi and Limousines
 4
 Medical facilities
 Medical clinic at AD (Domestic terminal, level 1)
@@ -173,7 +170,7 @@ and ambulance service is available H24.
 Emergency number is +665 392 2222
 5
 Bank and Post Office
-Bank: Currency Exchange service: Available at AD DailyTPASSENGER_FACILITY;Annotation:1161.eng;665 0000TTMSHT;Annotation:1449.eng;1391-1600TTMSHT;Annotation:1450.eng;1391
+Bank: Currency Exchange service: Available at AD Daily 0000-1600
 Post Office: Available at AD Daily 0130 – 1300
 6
 Tourist Office
@@ -192,7 +189,7 @@ Rescue equipment
 Adequately provided as recommended by ICAO
 3
 Capability for removal of disabled aircraft
-Available - Up to B-747 TAD_HP_GND_SER;Annotation:1164.eng;554
+Available - Up to B-747
 4
 Remarks
 For removal of disabled aircraft, please contact:
@@ -224,32 +221,32 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 South Apron Aircraft Stand NR 1-19
 Surface: Concrete
-Strength: PCR 660/R/A/W/
+Strength: PCR 660/R/A/W/T
 South Apron Aircraft Stand NR 20L, 20 And 20R
 Surface: Concrete
-Strength: PCR 660/R/A/W/
+Strength: PCR 660/R/A/W/T
 2 | Taxiway width, surface and strength
 Taxiway A
-Width: 23 m, Surface: Concrete, PCR 660/R/A/W/
+Width: 23 m, Surface: Concrete, PCR 660/R/A/W/T
 Taxiway B, G
-Width: 23 m, Surface: Asphalt, PCR 660/R/A/W/
+Width: 23 m, Surface: Asphalt, PCR 660/R/A/W/T
 Taxiway C
-Width: 23 m, Surface: Asphalt, PCR 700/F/C/X/
+Width: 23 m, Surface: Asphalt, PCR 700/F/C/X/T
 Taxiway D Rapid exit taxiway
-Width: 28 m, Surface: Asphalt, PCR 700/F/C/X/
+Width: 28 m, Surface: Asphalt, PCR 700/F/C/X/T
 Taxiway E
-Width: 28 m, Surface: Asphalt, PCR 1350/R/D/W/
+Width: 28 m, Surface: Asphalt, PCR 1350/R/D/W/T
 Taxiway F
-Width: 23 m, Surface: Concrete, PCR 660/R/A/W/
+Width: 23 m, Surface: Concrete, PCR 660/R/A/W/T
 Taxiway H
-Width: 23 m, Surface: Concrete, PCR 660/R/A/W/
+Width: 23 m, Surface: Concrete, PCR 660/R/A/W/T
 Taxiway P
-Width: 23 m, Surface: Asphalt, PCR 950/F/D/X/
-Width: 23 m, Surface: ConcreteTTWY;Annotation:179.eng;239, PCR 660TTWY;Annotation:180.eng;239/RTTWY;Annotation:181.eng;239/ATTWY;Annotation:182.eng;239/WTTWY;Annotation:184.eng;239/TTTWY;Annotation:183.eng;239
+Width: 23 m, Surface: Asphalt, PCR 950/F/D/X/T
+Width: 23 m, Surface: Concrete, PCR 660/R/A/W/T
 Taxiway P5, P6
-Width: 35 m, Surface: Concrete, PCR 660/R/A/W/
+Width: 35 m, Surface: Concrete, PCR 660/R/A/W/T
 Taxiway Q
-Width: 23 m, Surface: Concrete, PCR 660/R/A/W/
+Width: 23 m, Surface: Concrete, PCR 660/R/A/W/T
 3
 Altimeter checkpoint location and elevation
 Location: At Apron
@@ -274,10 +271,10 @@ Nose-in guidance at aircraft stands.
 Safegate Docking System at stand number 3, 4, 5, 6, 7 and 8.
 2
 RWY and TWY markings and LGT
-RWY marking: DESIG, , , CL, AIM and Side StripeTRWY_MARKING;Annotation:193.eng;146
-RWY LGT: , RWY Edge and RWY End lights
+RWY marking: DESIG, THR, TDZ, CL, AIM and Side Stripe
+RWY LGT: THR, RWY Edge and RWY End lights
 TWY marking: Centre line, Edge, RWY Holding Positions
-TTWY_MARKING;Annotation:163.eng;363 and Intermediate Holding PositionsTTWY_MARKING;Annotation:164.eng;363
+and Intermediate Holding Positions
 TWY LGT: TWY Edge lights
 3
 Stop bars
@@ -363,21 +360,22 @@ Northern Meteorological Center,
 4
 Type of landing forecast
 Interval of issuance
-30 MinTSERVICE;Annotation:2152.eng;820
+TREND
+30 Min
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:1167.eng;820
-Tel: +665 320 3801TSERVICE;Annotation:1168.eng;820
-Fax: +665 320 3801TSERVICE;Annotation:1169.eng;820
+Personal Consultation
+Tel: +665 320 3801
+Fax: +665 320 3801
 6
 Flight documentation
 Language(s) used
-ChartsTSERVICE;Annotation:2153.eng;820, Tabular formsTSERVICE;Annotation:2154.eng;820 and Abbreviated Plain Language Texts.TSERVICE;Annotation:2155.eng;820
+Charts, Tabular forms and Abbreviated Plain Language Texts.
 English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2156.eng;820, U85TSERVICE;Annotation:2157.eng;820, U70TSERVICE;Annotation:2158.eng;820, U50TSERVICE;Annotation:2159.eng;820, U40TSERVICE;Annotation:2160.eng;820, U30TSERVICE;Annotation:2161.eng;820, U25TSERVICE;Annotation:2162.eng;820, U20TSERVICE;Annotation:2163.eng;820, SWHTSERVICE;Annotation:2164.eng;820, SWMTSERVICE;Annotation:2165.eng;820, SWLTSERVICE;Annotation:2166.eng;820, P85TSERVICE;Annotation:2167.eng;820, P70TSERVICE;Annotation:2168.eng;820, P50TSERVICE;Annotation:2169.eng;820, P40TSERVICE;Annotation:2170.eng;820, P30TSERVICE;Annotation:2171.eng;820, P25TSERVICE;Annotation:2172.eng;820, P20TSERVICE;Annotation:2173.eng;820, P15TSERVICE;Annotation:2174.eng;820, satellite and radar imagesTSERVICE;Annotation:2175.eng;820
+S, U85, U70, U50, U40, U30, U25, U20, SWH, SWM, SWL, P85, P70, P50, P40, P30, P25, P20, P15, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -404,32 +402,31 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 180.00°
 3400x45
-PCR 650/F/B/X/Asphalt
+PCR 650/F/B/X/TAsphalt
 300 m BFR THR
 (Displacement) and
 100 m RWY ENDS
-are PCR 660TRWY;Annotation:196.eng;253/RTRWY;Annotation:197.eng;253/ATRWY;Annotation:198.eng;253/WTRWY;Annotation:199.eng;253/TTRWY;Annotation:200.eng;253ConcreteTRWY;Annotation:195.eng;253
+are PCR 660/R/A/W/TConcrete
 184651.80N
 0985746.52E-39 m (-129 ft)
-316 m/ 1036 ft
+THR 316 m/ 1036 ft
 36
 360.00°
-3100TRWY;Annotation:1901.eng;253x45
-PCR 650TRWY;Annotation:196.eng;253/F/B/X/
+3100x45
+PCR 650/F/B/X/T
 Asphalt
 100 m FM THR36
-is PCR 660TRWY;Annotation:196.eng;253/RTRWY;Annotation:197.eng;253/ATRWY;Annotation:198.eng;253/WTRWY;Annotation:199.eng;253/TTRWY;Annotation:200.eng;253ConcreteTRWY;Annotation:195.eng;253
+is PCR 660/R/A/W/TConcrete
 184510.94N
 0985746.26E-39.4 m (-129.3 ft)
-306.9 m/ 1006.9 ft
-307.5 m/ 1008.9 ft
+THR 306.9 m/ 1006.9 ft
+TDZ 307.5 m/ 1008.9 ft
 Slope of RWY-SWY
 SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | RESA dimensions (m) | Location and description of arresting system | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
 0% -0.05% -0.50% -0.34% -0.49% -0.10% -0.02% -0.06%
 (300m 669m 1200m 1750m 2479m 2875m 3300m 3400m)
-TRWY_DIRECTION;Annotation:194.eng;177
 NIL
 NIL
 3520x300
@@ -439,10 +436,9 @@ NIL
 NIL
 +0.06% +0.02% +0.10% +0.49% +0.34% +0.50% +0.05%
 (100m 525m 921m 1650m 2200m 2731m 3100m)
-TRWY_DIRECTION;Annotation:201.eng;178
 NIL
 NIL
-3220TRWY;Annotation:1902.eng;253x300
+3220x300
 240x150
 NIL
 Yes
@@ -538,13 +534,13 @@ VTCC
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower buildingTAERO_GND_LGT;Annotation:1170.eng;508, FLG W G EV 2.5 SEC
+ABN: At Tower building, FLG W G EV 2.5 SEC
 IBN: NIL
 As AD Administration
 2
 LDI location and LGT
 Anemometer location and LGT
-Wind ConeTAD_HP;Annotation:1172.eng;310 near right PAPI 36, illuminated
+Wind Cone near right PAPI 36, illuminated
 Anemometer: NIL
 3
 TWY edge and centre line lighting
@@ -553,7 +549,7 @@ Centre Line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting At AD
-switch-overtime : 15 SECTAD_HP;Annotation:1264.eng;310
+switch-overtime : 15 SEC
 5
 Remarks
 NIL
@@ -617,22 +613,23 @@ APP
 Chiang Mai Approach
 129.6 MHz
 305.4 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 H24
 1)Emergency frequency
+TWR
 Chiang Mai Tower
 118.1 MHz
 236.6 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 H24
 GND
 Chiang Mai Ground
 121.9 MHz
 275.8 MHz
 H24
-A
+ATIS
 Chiang Mai Int Airport
 127.425 MHz
 301.5 MHz
@@ -697,16 +694,17 @@ CH36X
 184521.6N 0985742.1E
 300 m
 (1000 ft)
+TACAN
 CHM
-CH 109TTACAN;Annotation:222.eng;104
-184631.9NTTACAN;Annotation:223.eng;104
-985738.7ETTACAN;Annotation:224.eng;104
+CH 109
+184631.9N
+985738.7E
 PN to ATC
 VTCC
 AD 2.20 LOCAL AERODROME REGULATIONS
 1. VFR REPORTING POINTS AND LOCAL PROCEDURES
 1.1
-CHIANG MAI INTERNATIONAL AIRPOR
+CHIANG MAI INTERNATIONAL AIRPORT
 1.1.1 Reporting points for VFR flight
 In order to expedite and maintain and orderly flow of air traffic into Chiang Mai International Airport, the procedures of the inbound traffic of VFR flight, conventional and prop-jet aircraft, be set up as follow:
 Aircraft entering to land from north of Chiang Mai International Airport, shall report over Mae Rim District, designated as MIKE ROMEO (1855.0N 9857.1E), Which is approximately 9 NM on R-353 of CMA VOR. When reaching MR the aircraft will be instructed to join aerodrome traffic circuit accordingly.
@@ -942,7 +940,7 @@ AD 2.21 NOISE ABATEMENT PROCEDURES
 NIL
 VTCC
 AD 2.22 FLIGHT PROCEDURE
-1. VFR HELICOPTER ROUTES WITHIN CHIANG MAI INTERNATIONAL AIRPOR AREA
+1. VFR HELICOPTER ROUTES WITHIN CHIANG MAI INTERNATIONAL AIRPORT AREA
 Helicopter Operating Procedures as follow;
 1.1 Helicopters flying VFR shall operate on the VFR helicopter routes under VMC while entering, leaving or transiting over Chiang Mai controlled airspace, in accordance with the attached chart, except when directed by air traffic controllers.
 1.2 Helicopters shall maintain 500 ft above ground level when following the VFR helicopter routes and make position reports of each reporting point on the VFR helicopter routes, unless otherwise advised by air traffic controllers.
@@ -1037,7 +1035,7 @@ If the pilots do not comply, the flight shall follow ATC instruction for re-sequ
 NOTE - an instruction to “RESUME NORMAL SPEED” does not cancel speed restrictions that applicable to published procedure of upcoming segments of flight, aircraft shall comply speed restrictions specified in a) b) c) and d)
 VTCC
 AD 2.23 ADDITIONAL INFORMATION
-1. OPERATION OF ALL NON-SCHEDULED FLIGHT AT CHIANG MAI INTERNATIONAL AIRPOR
+1. OPERATION OF ALL NON-SCHEDULED FLIGHT AT CHIANG MAI INTERNATIONAL AIRPORT
 1.1 All aircrafts wishing to operate at Chiang Mai International Airport shall adhere to the following procedures
 1.1.1 All flights, including flight selecting Chiang Mai International Airport as alternate aerodromes shall have handling agent at Chiang Mai International Airport.
 1.1.2 Nose-in parking is applicable to all aircrafts.

@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTUL
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTUL-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTUL
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTUL-en-GB.html
+Aedrome/Heliport VTUL
 VTUL
 — Loei
 VTUL
@@ -38,7 +39,7 @@ Tel:
 Fax:
 +664 281 2654
 AFS:
-V
+VTULYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -114,10 +115,10 @@ VTUL
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1498.eng;743
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1499.eng;744
+In the city
 3
 Transportation
 NIL
@@ -140,13 +141,25 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1500.eng;568
+Yes
 3
 Capability for removal of disabled aircraft
-NIL
+Available up to 320
+For removal of disabled aircraft by contracted external resource
+please contact aerodrome coordinator:
+Airport coordinator
+Director of Loei Airport
+Tel: +664 2811 521 ext. 1111
+Airside Operations Department
+Head of Airport Security Department
+Tel: +664 2811 521 ext. 1124
+Head of Airport Safety Department
+Tel: +664 2811 521 ext. 1131
+Rescue and Fire Fighting Department
+Tel: +664 2811 521 ext. 1133
 4
 Remarks
-NIL
+All aircraft capable of aerodrome use can be removed using contracted external resource.
 VTUL
 AD 2.7 SEASONAL AVAILABILITY - CLEARING
 1
@@ -162,11 +175,11 @@ VTUL
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/C/X/
+Strength: PCN 45/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 42/F/C/X/
+Strength: PCN 42/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
@@ -359,11 +372,12 @@ Supply TAF from Upper Northeastern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2345.eng;833
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2346.eng;833
-Tel: +664 281 4639 ext. 6715TSERVICE;Annotation:2347.eng;833
+Personal Consultation
+Tel: +664 281 4639 ext. 6715
 6
 Flight documentation
 Language(s) used
@@ -371,7 +385,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2348.eng;833, U85TSERVICE;Annotation:2349.eng;833, Daily Weather ForecastTSERVICE;Annotation:2350.eng;833, satellite and radar imagesTSERVICE;Annotation:2351.eng;833
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -397,7 +411,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 01
 016.47°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Asphaltic concrete
 172548.17N
 1014309.17E
@@ -405,7 +419,7 @@ THR 821 ft
 19
 196.47°
 2100x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Asphaltic concrete
 172653.56N
 1014329.81E
@@ -510,7 +524,7 @@ VTUL
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1501.eng;517 FLG W G EV 3 SECTAERO_GND_LGT;Annotation:838.eng;517
+ABN: At Tower Building FLG W G EV 3 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -591,17 +605,18 @@ Remarks
 APP
 Loei Approach
 122.55 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Loei Tower
 118.35 MHz
 236.6 MHz
 121.5 MHz 1)
 As AD OPR HR
-A
+ATIS
 Loei Airport
-126.25 MHz;;
+126.25 MHz
 As AD OPR HR
 VTUL
 AD 2.19 RADIO NAVIGATION AND LANDING AIDS
@@ -700,6 +715,10 @@ AD 2.23 ADDITIONAL INFORMATION
 (2300-0300 UTC)
 - Vanellus indicus weighting: 0.2-0.5 KG Period: May to October
 1.1.2 There could be some activities to reduce birds and make the area unattractive for birds such as devices generating sound, mowing the grass and other plants.
+2. EXEMPTION GRANTED BY THE CIVIL AVIATION AUTHORITY OF THAILAND (CAAT):
+CAAT has granted an exemption, vide letter dated 1 August 2026, for non-compliant clearance between an aircraft taxiing into or
+out of an aircraft stand and adjacent objects, contrary to the provisions of the Civil Aviation Authority of Thailand Requirement No. 37
+on Aerodrome Standards, Article 239, for the period up to 31 July 2027.
 VTUL
 AD 2.24 CHARTS RELATED TO AN AERODROME
 Chart name

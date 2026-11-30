@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSK
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSK-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSK
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSK-en-GB.html
+Aedrome/Heliport VTSK
 VTSK
 — Pattani
 VTSK
@@ -98,7 +99,7 @@ Fuel/oil types
 JP8
 3
 Fuelling facilities/capacity
-1 JP8 Truck 12,000 LTFUEL;Annotation:4242.eng;2061
+1 JP8 Truck 12,000 L
 4
 De-icing facilities
 NIL
@@ -118,19 +119,19 @@ VTSK
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1661.eng;798
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1662.eng;799
+In the city
 3
 Transportation
-MinibusTPASSENGER_FACILITY;Annotation:1824.eng;841, Van
+Minibus, Van
 4
 Medical facilities
-First aid at AD, Hospital near the AD and in the city TPASSENGER_FACILITY;Annotation:4245.eng;2361
+First aid at AD, Hospital near the AD and in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:4246.eng;2362
+In the city
 6
 Tourist Office
 NIL
@@ -141,7 +142,7 @@ VTSK
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
 AD category for fire fighting
-Category 4TAD_HP_GND_SER;Annotation:4247.eng;2131
+Category 4
 2
 Rescue equipment
 Yes
@@ -167,11 +168,11 @@ VTSK
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete and asphalt
-Strength: PCN 37/F/A/X/
+Strength: PCN 37/F/A/X/T
 2 | Taxiway width, surface and strength | Taxiway A and B
 Width: 22 m
 Surface: Concrete and asphalt
-Strength: PCN 30/F/A/X/
+Strength: PCN 30/F/A/X/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -439,7 +440,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 08
 085.05°
 1400x40
-PCN 30/F/A/X/
+PCN 30/F/A/X/T
 Concrete and asphalt
 064706.12N
 1010850.08E
@@ -448,7 +449,7 @@ TDZ 7 ft
 26
 265.05°
 1400x40
-PCN 30/F/A/X/
+PCN 30/F/A/X/T
 Concrete and asphalt
 064709.17N
 1010935.62E
@@ -559,7 +560,7 @@ VTSK
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1665.eng;521, FLG WG EV 7 SECTAERO_GND_LGT;Annotation:846.eng;521
+ABN: At Tower Building, FLG WG EV 7 SEC
 IBN: NIL
 Available on request
 2
@@ -567,7 +568,7 @@ LDI location and LGT
 Anemometer location and LGT
 LDI: NIL
 1 Anemometer: At the top of tower building, No LGTD
-1 Windsock: 140 m left side from THR 08, 1460 m right side from THR 26, No LGTDTAD_HP;Annotation:4250.eng;439
+1 Windsock: 140 m left side from THR 08, 1460 m right side from THR 26, No LGTD
 3
 TWY edge and centre line lighting
 Edge: All TWY
@@ -576,10 +577,10 @@ Centre Line: NIL
 Secondary power supply/switch-over time
 Secondary power supply to all air field lighting(AFL)
 Secondary power supply to Tower
-Switch-over time: 20 secTAD_HP;Annotation:1667.eng;439
+Switch-over time: 20 sec
 5
 Remarks
-Flares 2 HR PNTAERO_GND_LGT;Annotation:1668.eng;521
+Flares 2 HR PN
 VTSK
 AD 2.16 HELICOPTER LANDING AREA
 1
@@ -638,14 +639,14 @@ Remarks
 APP
 Pattani Approach
 126.0 MHz
-23:00-11:00)
+23:00-11:002)
 1)Emergency frequency
 2)Outside this period and Holiday 1 HR PN to ATC
 TWR
 Pattani Tower
 119.3 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 23:00-11:002)
 VTSK
 AD 2.19 RADIO NAVIGATION AND LANDING AIDS
@@ -661,7 +662,7 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 Mobile TACAN
-B
+BTG
 93X
 TX 118.0 MHz
 RX 111.7 MHz | On request

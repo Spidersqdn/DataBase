@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTUN
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTUN-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTUN
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTUN-en-GB.html
+Aedrome/Heliport VTUN
 VTUN
 — Nakhon Ratchasima / Khorat
 VTUN
@@ -35,7 +36,7 @@ Tel:
 Tel: +668 7248 6083
 Fax: NIL
 AFS:
-V
+VTUNYXYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -109,22 +110,22 @@ VTUN
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Near the ADTPASSENGER_FACILITY;Annotation:1575.eng;768 and in the cityTPASSENGER_FACILITY;Annotation:1576.eng;768
+Near the AD and in the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1577.eng;769
+In the city
 3
 Transportation
-Car hire from and to the cityTPASSENGER_FACILITY;Annotation:1578.eng;770
+Car hire from and to the city
 4
 Medical facilities
-First aid at AerodromeTPASSENGER_FACILITY;Annotation:1579.eng;771, hospital in the cityTPASSENGER_FACILITY;Annotation:1580.eng;771
+First aid at Aerodrome, hospital in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1581.eng;772
+In the city
 6
 Tourist Office
-Office in the cityTPASSENGER_FACILITY;Annotation:1583.eng;774
+Office in the city
 7
 Remarks
 NIL
@@ -157,18 +158,18 @@ VTUN
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 50/R/B/W/
+Strength: PCN 50/R/B/W/T
 2 | Taxiway width, surface and strength
 Width: 23 M
 Surface: Concrete
 Strength:
-TWY A: PCN 46/R/B/W/
-TWY B: PCN 46/R/B/W/
-TWY C: PCN 53/R/B/W/
-TWY D: PCN 47/R/B/W/
-TWY E: PCN 47/R/B/W/
-TWY J: PCN 39/R/B/W/
-TWY G: PCN 39/R/B/W/
+TWY A: PCN 46/R/B/W/T
+TWY B: PCN 46/R/B/W/T
+TWY C: PCN 53/R/B/W/T
+TWY D: PCN 47/R/B/W/T
+TWY E: PCN 47/R/B/W/T
+TWY J: PCN 39/R/B/W/T
+TWY G: PCN 39/R/B/W/T
 3
 Altimeter checkpoint location and elevation
 Elevation: 221 M (727 FT)
@@ -249,8 +250,8 @@ Periods of validity
 4
 Type of landing forecast
 Interval of issuance
-TrendTSERVICE;Annotation:1585.eng;839
-2 HRTSERVICE;Annotation:1586.eng;839
+Trend
+2 HR
 5
 Briefing/consultation provided
 Personal Consultation
@@ -265,11 +266,11 @@ NIL
 8
 Supplementary equipment available for
 providing information
-TelefaxTSERVICE;Annotation:1587.eng;839
-Self-Briefing TerminalTSERVICE;Annotation:1588.eng;839
+Telefax
+Self-Briefing Terminal
 9
 ATS units provided with information
-Khorat
+Khorat TWR
 Khorat APP
 10
 Additional information (limitation of service, etc.)
@@ -290,7 +291,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 06
 062.5°
 3000x45
-PCN 59/R/B/W/
+PCN 59/R/B/W/T
 Concrete
 145541.63N
 1020358.39E
@@ -298,7 +299,7 @@ Concrete
 24
 242.5°
 3000x45
-PCN 59/R/B/W/
+PCN 59/R/B/W/T
 Concrete
 145627.20N
 1020527.42E
@@ -387,7 +388,7 @@ CAT1
 900 m
 Green
 PAPI
-Both 3°.19 ft
+Both 3°53.19 ft
 NIL
 NIL
 3000 m
@@ -415,8 +416,8 @@ VTUN
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: Alternating white and green lightsTAERO_GND_LGT;Annotation:1590.eng;555 installed on The top of water tank towerTAERO_GND_LGT;Annotation:1589.eng;555.
-ABN: Installed at location 145543NE
+ABN: Alternating white and green lights installed on The top of water tank tower.
+ABN: Installed at location 145543N1020505E
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -471,7 +472,7 @@ Designation and lateral limits
 A circle of 10 NM radius centred on 1456.1N 10204.8E
 2
 Vertical limits
-3000 F/AGL
+3000 FT/AGL
 3
 Airspace classification
 C
@@ -482,7 +483,7 @@ Khorat Tower
 English, Thai
 5
 Transition altitude
-11000 F
+11000 FT
 6
 Remarks
 NIL
@@ -545,14 +546,14 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 TACAN
-KR
+KRT
 CH125X | 2300-1100
 145606.0N
 1020421.8E
 NIL
 315 m (Centre line of RWY)
 DVOR/DME
-KR
+KRT
 113.7 MHz
 CH84X
 H24
@@ -564,7 +565,7 @@ Radial 281°-080° altitude should not below 3 500 ft
 ILS (CAT I)
 LOC
 GP/DME
-IKR
+IKRT
 109.9 MHz
 CH36X
 MON-FRI 2300-1100

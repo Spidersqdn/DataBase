@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBD
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBD-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBD
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBD-en-GB.html
+Aedrome/Heliport VTBD
 AD 2 AERODROMES
 VTBD
 — Bangkok/ Don Mueang International Airport
@@ -46,7 +47,7 @@ Email:
 URL:
 www.airportthai.co.th
 AFS:
-V
+VTBDYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -145,14 +146,14 @@ Fax:
 +662 504 3825
 AOT GROUND AVIATION SERVICES CO., LTD. (AOTGA)
 URL: www.aotga.com
-Ground Handling InquiryTTEL_CONTACT;Annotation:2504.eng;1048:
-- Marketing DepartmentTTEL_CONTACT;Annotation:2021.eng;1048
+Ground Handling Inquiry:
+- Marketing Department
 Email:
 [email protected]
 Tel:
 +666 4182 5396
-Operation InquiryTTEL_CONTACT;Annotation:2505.eng;1050:
-- Ground Operations Control/Operations DepartmentTONLINE_CONTACT;Annotation:2022.eng;986
+Operation Inquiry:
+- Ground Operations Control/Operations Department
 Email:
 [email protected], [email protected],
 Tel:
@@ -163,17 +164,17 @@ Tel:
 +662 535 3818 (24 hrs.)
 Radio contact Call sign: Blue Port Don Mueang
 Frequency:129.350MHz
-- GA Aviation Channel (Private aircraft) and AOTGA Premium LoungeTTEL_CONTACT;Annotation:3161.eng;1708
-Ground & Operation DepartmentTTEL_CONTACT;Annotation:3162.eng;1708
+- GA Aviation Channel (Private aircraft) and AOTGA Premium Lounge
+Ground & Operation Department
 Email:
 [email protected]
 Tel:
 +666 4182 5389 (24 hrs.)
-BANGKOK AIR CATERING DON MUEANG CO., L
+BANGKOK AIR CATERING DON MUEANG CO., LTD
 Email:
 [email protected]
-MJETS LIMI (Private Aircraft only)
-Handling ServiceTONLINE_CONTACT;Annotation:282.eng;279
+MJETS LIMITED (Private Aircraft only)
+Handling Service
 Email:
 [email protected]
 Tel:
@@ -194,7 +195,7 @@ Tel:
 Fax:
 +662 157 3540
 SITA:
-DMK, DMK
+DMKTPXH, DMKTAXH
 THAI AIRWAYS INTERNATIONAL PUBLIC CO.,LTD. (TG)
 Email:
 [email protected]
@@ -203,9 +204,9 @@ Tel:
 Fax:
 +662 563 8106
 SITA:
-DMKZM
+DMKZMTG
 AFS:
-V
+VTBDTHAK
 VTBD
 AD 2.5 PASSENGER FACILITIES
 1
@@ -213,34 +214,34 @@ Hotels
 At the 4th floor (Terminal 2)
 Tel:
 +662 535 7555-8
-Also near AD and in the cityTPOSTAL_ADDR;Annotation:1086.eng;709
+Also near AD and in the city
 2
 Restaurants
-At the AD and in the cityTPASSENGER_FACILITY;Annotation:1087.eng;636
+At the AD and in the city
 3
 Transportation
-Public TaxiTPASSENGER_FACILITY;Annotation:1088.eng;637, Airport TaxiTPASSENGER_FACILITY;Annotation:1089.eng;637, Limousine serviceTPASSENGER_FACILITY;Annotation:1090.eng;637, Airport Shuttle BusTPASSENGER_FACILITY;Annotation:1091.eng;637, Limo BusTPASSENGER_FACILITY;Annotation:1092.eng;637, TrainTPASSENGER_FACILITY;Annotation:1093.eng;637, BusTPASSENGER_FACILITY;Annotation:1094.eng;637 and Car rental serviceTPASSENGER_FACILITY;Annotation:1095.eng;637.
+Public Taxi, Airport Taxi, Limousine service, Airport Shuttle Bus, Limo Bus, Train, Bus and Car rental service.
 4
 Medical facilities
-First aid at Airport Clinic, H24TPASSENGER_FACILITY;Annotation:1096.eng;638
+First aid at Airport Clinic, H24
 5
 Bank and Post Office
-Bank: At Terminal 1 & 2TPASSENGER_FACILITY;Annotation:1097.eng;639
+Bank: At Terminal 1 & 2
 Post office: At the 3rd Floor (Terminal 1 & 2)
 Tel:
-+662 504 3070 (Terminal 1TTEL_CONTACT;Annotation:1098.eng;899)
++662 504 3070 (Terminal 1)
 Tel:
-+662 504 3181 (Terminal 2TTEL_CONTACT;Annotation:1099.eng;900)
-Open : Daily 0130 - 1200TPASSENGER_FACILITY;Annotation:1100.eng;640
++662 504 3181 (Terminal 2)
+Open : Daily 0130 - 1200
 6
 Tourist Office
 Office at the 1st Floor (Terminal 1)
-Arrival hallTTEL_CONTACT;Annotation:1101.eng;901;
+Arrival hall;
 Tel:
 +662 535 3433
 7
 Remarks
-For further informationTPASSENGER_FACILITY;Annotation:1102.eng;642
+For further information
 Tel:
 +662 535 1192
 Tel:
@@ -257,7 +258,7 @@ Rescue equipment
 Adequately provided as recommended by ICAO
 3
 Capability for removal of disabled aircraft
-Available up to B747TAD_HP_GND_SER;Annotation:1104.eng;545
+Available up to B747
 4
 Remarks
 For removal of disabled aircraft by contracted external resource please contact aerodrome coordinator:
@@ -284,25 +285,25 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 North Apron
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 Pier 2-3
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 Pier 3-4
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 Pier 4-5
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 Pier 5-6
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 Pier 6
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 South Apron
 Surface: Concrete
-Strength: PCR 830/R/B/W/
+Strength: PCR 830/R/B/W/T
 2 | Taxiway width, surface and strength
 Width: 23 m - 50 m
 Surface: Concrete
@@ -422,22 +423,22 @@ Aeronautical Meteorology Division
 4
 Type of landing forecast
 Interval of issuance
-TRENDTSERVICE;Annotation:1201.eng;818
-30 MinTSERVICE;Annotation:1202.eng;818
+TREND
+30 Min
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2104.eng;818
-Tel: +662 535 1256TSERVICE;Annotation:2105.eng;818
-Fax: +662 535 1252TSERVICE;Annotation:2106.eng;818
+Personal Consultation
+Tel: +662 535 1256
+Fax: +662 535 1252
 6
 Flight documentation
 Language(s) used
-Charts, Tabular formsTSERVICE;Annotation:1108.eng;818 and Abbreviated Plain Language TextsTSERVICE;Annotation:1107.eng;818.
+Charts, Tabular forms and Abbreviated Plain Language Texts.
 English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2107.eng;818, U85TSERVICE;Annotation:2108.eng;818, SWHTSERVICE;Annotation:2109.eng;818, SWMTSERVICE;Annotation:2110.eng;818, SWLTSERVICE;Annotation:2111.eng;818, P85TSERVICE;Annotation:2112.eng;818, P70TSERVICE;Annotation:2113.eng;818, P50TSERVICE;Annotation:2114.eng;818,P40TSERVICE;Annotation:2115.eng;818, P30TSERVICE;Annotation:2116.eng;818, P25TSERVICE;Annotation:2117.eng;818, P20TSERVICE;Annotation:2118.eng;818, P15TSERVICE;Annotation:2119.eng;818, satellite and radar picturesTSERVICE;Annotation:2120.eng;818
+S, U85, SWH, SWM, SWL, P85, P70, P50,P40, P30, P25, P20, P15, satellite and radar pictures
 8
 Supplementary equipment available for
 providing information
@@ -463,7 +464,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 03L
 029.00°
 3700x60
-PCR 1200/R/C/W/
+PCR 1200/R/C/W/T
 Asphalt
 217 m FM THR and
 122 m RWY ends
@@ -475,7 +476,7 @@ THR 2.0 m/7.0
 21R
 209.00°
 3700x60
-PCR 1200/R/C/W/
+PCR 1200/R/C/W/T
 Asphalt
 122 m FM THR and
 217 m RWY ends
@@ -487,7 +488,7 @@ THR 2.0 m/7.0
 03R
 028.00°
 3500x45
-PCR 1000/F/C/X/
+PCR 1000/F/C/X/T
 Asphalt
 135358.45N
 1003605.50E
@@ -495,7 +496,7 @@ THR 1 m/5
 21L
 208.00°
 3500x45
-PCR 1000/F/C/X/
+PCR 1000/F/C/X/T
 Asphalt
 135528.33N
 1003655.97E
@@ -505,7 +506,7 @@ SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | RESA dimensions (m) | Location and description of arresting system | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
 -0.05% 0% -0.05%
-(350m 2 850m 500m)TRWY_DIRECTION;Annotation:61.eng;97
+(350m 2 850m 500m)
 NIL
 150x150
 3820x260
@@ -514,7 +515,7 @@ NIL
 NIL
 NIL
 +0.056% 0% -0.05%
-(500m 2 850m 350m)TRWY_DIRECTION;Annotation:62.eng;98
+(500m 2 850m 350m)
 NIL
 150x150
 3820x260
@@ -523,7 +524,7 @@ NIL
 NIL
 NIL
 +0.03% -0.036%
-(2 000m 1 500m)TRWY_DIRECTION;Annotation:63.eng;99
+(2 000m 1 500m)
 NIL
 150x150
 3620x160
@@ -532,7 +533,7 @@ NIL
 NIL
 NIL
 +0.036% -0.03%
-(1 500m 2 000m)TRWY_DIRECTION;Annotation:64.eng;100
+(1 500m 2 000m)
 NIL
 150x150
 3620x160
@@ -697,15 +698,15 @@ VTBD
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At the top of TWR-S BuildingTAERO_GND_LGT;Annotation:1109.eng;507 FLG WG EV 3 SecTAERO_GND_LGT;Annotation:823.eng;507
+ABN: At the top of TWR-S Building FLG WG EV 3 Sec
 IBN: NIL
 HN: IMC
 2
 LDI location and LGT
 Anemometer location and LGT
 WDI
-: 1 WDI 375 m FM THR RWY 21R AND 179 m FM RWY 21R CL, BTN RWY 21R AND 21L illuminatedTAD_HP;Annotation:1131.eng;229
-: 1 WDI left side of THR RWY 21L, 158 m FM RWY CL illuminatedTAD_HP;Annotation:1132.eng;229
+: 1 WDI 375 m FM THR RWY 21R AND 179 m FM RWY 21R CL, BTN RWY 21R AND 21L illuminated
+: 1 WDI left side of THR RWY 21L, 158 m FM RWY CL illuminated
 3
 TWY edge and centre line lighting
 Edge: All TWY
@@ -713,9 +714,9 @@ Centre Line: TWY D, E, F, J, O, R, S, C, C (south)
 4
 Secondary power supply/switch-over time
 -Secondary power supply to all lighting at RWY 21L/03R
-Switch-over time: 0 SecTAD_HP;Annotation:1133.eng;229
+Switch-over time: 0 Sec
 -Secondary power supply to all lighting at RWY 21R/03L
-Switch-over time: 0 SecTAD_HP;Annotation:1134.eng;229
+Switch-over time: 0 Sec
 5
 Remarks
 NIL
@@ -747,7 +748,7 @@ VTBD
 AD 2.17 ATS AIRSPACE
 1
 Designation and lateral limits
-Don Mueang Aerodrome Traffic Zone (ATZ) a circle, radius 5 NM centred on V ARP (135452N 1003620E)
+Don Mueang Aerodrome Traffic Zone (ATZ) a circle, radius 5 NM centred on VTBD ARP (135452N 1003620E)
 2
 Vertical limits
 2000
@@ -781,8 +782,8 @@ Bangkok Approach
 122.35 MHz / 274.5 MHz
 124.35 MHz / 274.5 MHz
 125.2 MHz / 274.5 MHz 133.4 MHz / 274.5 MHz
-125.8 MHz)
-121.5 MHz) / 243.0MHz)
+125.8 MHz2)
+121.5 MHz1) / 243.0MHz1)
 H24
 1) Emergency frequency
 2)Clearance delivery for
@@ -792,15 +793,16 @@ BKK CTR
 4)Departure ATIS
 Don Mueang Approach
 119.4 MHz / 274.5 MHz
-121.5 MHz) / 243.0MHz)
+121.5 MHz1) / 243.0MHz1)
 H24
 Don Mueang Arrival
 133.0 MHz / 274.5 MHz
-121.5 MHz) / 243.0MHz)
+121.5 MHz1) / 243.0MHz1)
 H24
+TWR
 Don Mueang Tower
 118.1 MHz / 236.6 MHz
-121.5 MHz) / 243.0 MHz)
+121.5 MHz1) / 243.0 MHz1)
 H24
 Don Mueang Ground
 121.9 MHz / 257.8 MHz
@@ -810,7 +812,7 @@ Don Mueang Delivery
 127.7 MHz | H24
 ATIS
 Don Mueang Intl Airport
-126.4 MHz)/ 344.6 MHz)/ 118.55 MHz)
+126.4 MHz3)/ 344.6 MHz3)/ 118.55 MHz4)
 H24
 VTBD
 AD 2.19 RADIO NAVIGATION AND LANDING AIDS
@@ -845,7 +847,7 @@ IBKK
 135340.6N
 1003540.6E
 Instrument Landing System
-- Reference Datum Height (RDH) is 16.46 m (54 ftTILS_GP;Annotation:285.eng;146).
+- Reference Datum Height (RDH) is 16.46 m (54 ft).
 A. Localizer
 - LOC 300 m. (984 ft.) from THR RWY 03L, along RWY centre line. Course width 3°
 B. Glide Path 3°
@@ -1754,7 +1756,7 @@ Osprey | 1.3 - 1.8 | December
 Before Airbus A380 and Boeing 747-8 aircraft may use Don Mueang International Airport, all airlines must comprehend and agree with the requirement, thence shall inform airport authority and received approval prior to any operations.
 Runway 03L/21R has been approved for the designated primary arrivals and departures runway for Airbus A380 and Boeing 747-8 aircraft ONLY.
 The parking position is assigned at the aircraft stand No.80 and the alternate parking positions are at aircraft stand No.90 and Taxiway B North.
-The maneuvering area designation system is illustrated on V aerodrome – Airbus A380 and Boeing 747-8 ground movement chart.
+The maneuvering area designation system is illustrated on VTBD aerodrome – Airbus A380 and Boeing 747-8 ground movement chart.
 Upon operating to and from the aircraft stand, the Airbus A380 and Boeing 747-8 aircraft are required to strictly follow the “Follow me” guidance and be ensure that aircraft clearances and wingtips are escorted by wingman.
 Taxi and ground movement procedures are prescribed as follow:
 Taxi aid camera system is used for aircraft taxiing and ground operation. (If applicable)

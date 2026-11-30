@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-ENR-4.1
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-ENR-4.1-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-ENR-4.1
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-4.1-en-GB.html
+RADIO NAVIGATION AIDS - EN-ROUTE
 ENR 4 RADIO NAVIGATION AIDS/SYSTEMS
 ENR 4.1 RADIO NAVIGATION AIDS - EN-ROUTE
 Name of station (VOR/VAR) | Id | Frequency (CH) | Hours of operation | Co-ordinates | ELEV DME antenna | Remarks
@@ -19,9 +20,9 @@ Radial 321°-030° altitude should not below 2 500 ft
 Radial 031°-060° altitude should not below 4 000 ft
 Radial 061°-120° altitude should not below 3 000 ft
 Radial 121°-320° altitude should not below 4 000 ft
-BE
+BETONG
 DVOR/DME
-BE
+BET
 113.1 MHz
 (CH 78X)
 H24
@@ -70,7 +71,7 @@ Radial 181º-240º altitude should not below 9 000 ft
 Radial 241º-349º altitude should not below 12 000 ft
 CHIANG RAI
 DVOR/DME
-C
+CTR
 116.5
 MHz
 (CH 112X)
@@ -143,7 +144,7 @@ Radial 231°-270° altitude should not below 5 000 ft
 Radial 271°-010° altitude should not below 5 000 ft
 HAT YAI
 DVOR/DME
-H
+HTY
 115.3
 MHz
 (CH 100X)
@@ -203,9 +204,9 @@ DVOR/DME restriction due to terrain surround DVOR/DME station, coverage check do
 Radial 001°-080° altitude should not below 2 500 ft
 Radial 081°-220° altitude should not below 2 000 ft
 Radial 221°-360° altitude should not below 3 500 ft
-KHORA
+KHORAT
 DVOR/DME
-KR
+KRT
 113.7 MHz
 (CH 84X)
 H24
@@ -293,9 +294,9 @@ Radial 060°-080° altitude should not below 8 500 ft
 Radial 081°-140° altitude should not below 13 000 ft
 Radial 141°-190° altitude should not below 9 000 ft
 Radial 191°-059° unable to perform due to border limited
-MAE SO
+MAE SOT
 DVOR/DME
-MS
+MST
 116.7 MHz
 (CH 114X)
 H24
@@ -317,7 +318,7 @@ Radial 121°-360° unable to perform due to border limited
 NAKHON PHANOM
 DVOR/DME
 NKP
-111.6 MHz;;
+111.6 MHz
 (CH 53X)
 H24
 172318N
@@ -329,7 +330,7 @@ Radial 181°-190° altitude should not below 2 500 ft
 Radial 191°-260° altitude should not below 4 000 ft
 Radial 261°-320° altitude should not below 2 500 ft
 Radial 321°-180° unable to check (Due to border limited)
-NAKHON SI
+NAKHON SI THAMMARAT
 DVOR/DME
 NKS
 117.4 MHz
@@ -361,8 +362,7 @@ Radial 111º-160º at 20 NM should not below 6 000 ft
 Radial 161º-180º at 40 NM should not below 6 000 ft
 Radial 181º-330º at 40 NM should not below 7 000 ft
 Radial 311º-010º at 40 NM should not below 8 000 ft
-;;
-NARA
+NARATHIWAT
 DVOR/DME
 NTW
 116.3 MHz
@@ -382,7 +382,7 @@ Radial 301º-020º altitude should not below 2 000 ft
 Radial 021º-130º altitude should not below 2 000 ft
 Radial 131º-270º altitude should not below 5 000 ft
 Due to the out-of-tolerance 30 Hz FM deviation ratio on radial 294º unusable within 10-40 NM.
-PHE
+PHETCHABUN
 DVOR/DME
 PCB
 115.4 MHz
@@ -398,7 +398,7 @@ Due to mountainous terrain surround DVOR/DME station, coverage check does not pr
 Radial 061°-230° beyond 30 NM altitude should not below 6 500 ft
 Radial 231°-320° beyond 30 NM altitude should not below 8 000 ft
 Radial 321°-060° beyond 40 NM altitude should not below 7 500 ft
-PHI
+PHITSANULOK
 DVOR/DME
 PSL
 114.1 MHz
@@ -431,9 +431,9 @@ Radial 081º-160º altitude should not below 11 000 ft
 Radial 161º-180º altitude should not below 8 000 ft
 Radial 181º-350º altitude should not below 6 000 ft
 Radial 351º-054º altitude should not below 6 500 ft
-PHUKE
+PHUKET
 DVOR/DME
-PU
+PUT
 116.9 MHz
 (CH 116X)
 H24
@@ -483,9 +483,9 @@ Radial 041º-050º altitude should not below 4 000 ft
 Radial 051º-080º altitude should not below 6 000 ft
 Radial 081º-240º altitude should not below 4 000 ft
 Radial 240º-010º altitude should not below 5 000 ft
-ROI-E
+ROI-ET
 DVOR/DME
-RO
+ROT
 111.2 MHz
 (CH 49X)
 H24
@@ -515,7 +515,7 @@ Radial 281º-359º altitude should not below 2 100 ft
 SONGKHLA
 DVOR/DME
 SKL
-113.5 MHz;;
+113.5 MHz
 (CH 82X)
 H24
 071119.65N
@@ -542,9 +542,9 @@ Radial 181º-210º beyond 25 NM altitude should not below 8 000 ft
 Radial 211º-260º beyond 20 NM altitude should not below 9 000 ft
 Radial 261º-280º beyond 25 NM altitude should not below 7 000 ft
 Radial 281º-360º beyond 40 NM altitude should not below 8 000 ft
-SURAT
+SURAT THANI
 DVOR/DME
-S
+STN
 110.6 MHz
 (CH 43X)
 H24
@@ -559,9 +559,10 @@ Radial 091º-150º altitude should not below 5 000 ft
 Radial 151º-190º altitude should not below 1 500 ft
 Radial 191º-360º altitude should not below 4 000 ft
 Radial 227º distance approximate 10-13 DME out of tolerance roughness and scalloping
-SUKHO
+SUKHOTHAI
 NDB
-292 kHz;;
+THS
+292 kHz
 H24
 171407N
 0994919E
@@ -571,16 +572,19 @@ Bearing 041°-100° at altitude 4 000 ft
 Bearing 101°-190° at altitude 2 000 ft
 Bearing 191°-040° at altitude
 5 000 ft
+TAKHLI
 NDB
+TL
 350 kHz
 H24
 151633.45N
 1001751.11E
 -
+TRANG
 DVOR/DME
-115.9
-116.6 MHz
-(CH 106XX)
+TRN
+115.9 MHz
+(CH 106X)
 H24
 073032N
 0993734E
@@ -593,7 +597,9 @@ Radial 081°-130° altitude should not below 6 000 ft
 Radial 131°-350° altitude should not below 4 000 ft
 Radial 351°-030° altitude should not below 6 000 ft
 Radial 031°-080° altitude should not below 7 000 ft
+TRAT
 NDB
+TRT
 384 kHz
 (CH 36X)
 H24
@@ -647,9 +653,9 @@ RDL 191º- 268º ALT should not below 5000 ft
 RDL 269º- 276º ALT should not below 8000 ft
 RDL 281º- 330º ALT should not below 5000 ft
 The En-route radial 275 (W15) beyond 20 NM ALT 6500 ft the DVOR/DME signal out of tolerance.
-U-
+U-TAPAO
 DVOR/DME
-BU
+BUT
 110.8
 MHz
 (CH 45X)

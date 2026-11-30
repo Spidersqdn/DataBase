@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSP
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSP-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSP
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSP-en-GB.html
+Aedrome/Heliport VTSP
 VTSP
 — Phuket/ Phuket International Airport
 VTSP
@@ -36,7 +37,7 @@ Tel:
 Fax:
 +667 632 7478
 AFS:
-V
+VTSPYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -104,14 +105,14 @@ Tel:
 +667 632 8220
 Tel:
 +667 632 7190
-Jet A-1 Storage Tank:TAD_HP_SPLY_SER;Annotation:2768.eng;523 3 Tanks Total Volume 12,000,000 LTAD_HP_SPLY_SER;Annotation:1226.eng;523
-Jet A-1 Refueller: 3TAD_HP_SPLY_SER;Annotation:2764.eng;523
-- 1 Refueller Capacity: 22,000 LTAD_HP_SPLY_SER;Annotation:1227.eng;523
-- 2 Refueller Capacity: 12,000 LTAD_HP_SPLY_SER;Annotation:1228.eng;523
-Jet A-1 Hydrant Dispensers: 10TAD_HP_SPLY_SER;Annotation:1229.eng;523
-AVGAS 100LLTAD_HP_SPLY_SER;Annotation:2765.eng;523:
-- 5 Drums Capacity: 1,000 LTAD_HP_SPLY_SER;Annotation:2766.eng;523
-- 1 Trailer Capacity: 3,000 LTAD_HP_SPLY_SER;Annotation:2767.eng;523
+Jet A-1 Storage Tank: 3 Tanks Total Volume 12,000,000 L
+Jet A-1 Refueller: 3
+- 1 Refueller Capacity: 22,000 L
+- 2 Refueller Capacity: 12,000 L
+Jet A-1 Hydrant Dispensers: 10
+AVGAS 100LL:
+- 5 Drums Capacity: 1,000 L
+- 1 Trailer Capacity: 3,000 L
 4
 De-icing facilities
 NIL
@@ -126,14 +127,14 @@ Remarks
 The Airport has provided ground handling agents as following:
 AOT Ground Aviation Services Co., Ltd. (AOTGA)
 URL: www.aotga.com
-Ground Handling & Private Aircraft Handling InquiryTONLINE_CONTACT;Annotation:2746.eng;1325:
-- Marketing DepartmentTONLINE_CONTACT;Annotation:2747.eng;1325
+Ground Handling & Private Aircraft Handling Inquiry:
+- Marketing Department
 Email:
 [email protected]
 Tel:
 +666 4182 5396
-Operation InquiryTONLINE_CONTACT;Annotation:2748.eng;1327:
-- Ground & Operation DepartmentTONLINE_CONTACT;Annotation:2749.eng;1327
+Operation Inquiry:
+- Ground & Operation Department
 Email:
 [email protected]
 Email:
@@ -144,7 +145,7 @@ Tel:
 +666 4707 7918 (24 hrs.)
 Air To Ground Communication Frequency: 129.350 MHz
 Call sign: Blue Port Phuket
-- Cargo DepartmentTONLINE_CONTACT;Annotation:2942.eng;1485
+- Cargo Department
 Email:
 [email protected]
 Tel:
@@ -152,7 +153,7 @@ Tel:
 Tel:
 +668 4202 3372
 Siam Land Flying Co.,Ltd (Private Aircraft only)
-Ground Handling and Operations InquiryTONLINE_CONTACT;Annotation:2752.eng;1329:
+Ground Handling and Operations Inquiry:
 Email:
 [email protected]
 Tel:
@@ -160,14 +161,14 @@ Tel:
 Fax:
 +667 668 8805
 AFS:
-V
+VTSPSLFX
 Air To Ground Communication Frequency: 131.325 MHz
 Call sign: Siamland PJT
 Bangkok Air Catering Phuket Co.,Ltd (BAC)
-Sales and Customer ServicesTONLINE_CONTACT;Annotation:2758.eng;1333:
+Sales and Customer Services:
 Email:
 [email protected]
-Operations DepartmentTONLINE_CONTACT;Annotation:2759.eng;1334:
+Operations Department:
 Email:
 [email protected]
 Tel:
@@ -182,13 +183,13 @@ VTSP
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-Adjacent to airport terminalTPASSENGER_FACILITY;Annotation:1232.eng;678 and in the cityTPASSENGER_FACILITY;Annotation:1233.eng;678
+Adjacent to airport terminal and in the city
 2
 Restaurants
-At ADTPASSENGER_FACILITY;Annotation:1234.eng;679 and in the cityTPASSENGER_FACILITY;Annotation:1235.eng;679
+At AD and in the city
 3
 Transportation
-LimousinesTPASSENGER_FACILITY;Annotation:1236.eng;680, Airport busTPASSENGER_FACILITY;Annotation:1237.eng;680, TaxisTPASSENGER_FACILITY;Annotation:1238.eng;680 and Car rentalTPASSENGER_FACILITY;Annotation:1239.eng;680 service are available
+Limousines, Airport bus, Taxis and Car rental service are available
 At International and Domestic terminal arrival hall, level 1
 4
 Medical facilities
@@ -196,24 +197,24 @@ Medical clinic at the airport, located at the International and Domestic termina
 Emergency number is +667 635 1113
 5
 Bank and Post Office
-Bank: At the InternationalTPASSENGER_FACILITY;Annotation:1240.eng;681 and Domestic terminalTPASSENGER_FACILITY;Annotation:1241.eng;681
-Post office: At the International terminal, level 1TPASSENGER_FACILITY;Annotation:1242.eng;682
+Bank: At the International and Domestic terminal
+Post office: At the International terminal, level 1
 6
 Tourist Office
-Office at the International terminalTTEL_CONTACT;Annotation:1245.eng;915 level 1
+Office at the International terminal level 1
 Tel:
 +667 621 9878
 Fax:
 +667 632 7100
-Office in the cityTTEL_CONTACT;Annotation:1244.eng;916
+Office in the city
 Tel:
 +667 622 2177
 Fax: +667 635 4139
 7
 Remarks
 URL:
-http://www.airportthai.co.th/phuketTONLINE_CONTACT;Annotation:1247.eng;837
-for airport and flight informationTPASSENGER_FACILITY;Annotation:1248.eng;684
+http://www.airportthai.co.th/phuket
+for airport and flight information
 VTSP
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
@@ -225,7 +226,7 @@ Adequately provided as recommended by ICAO
 Boat of 6 people, Rescue truck, Ambulance
 3
 Capability for removal of disabled aircraft
-Available – Up to B747TAD_HP_GND_SER;Annotation:1250.eng;556
+Available – Up to B747
 For removal of disabled aircraft by contracted external resource please contact aerodrome coordinator:
 - Airport coordinator:
 Tel: +667 635 1581
@@ -255,7 +256,7 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/positions DATA
 1 | Apron surface and strength
 -Apron A,B,D
 Surface: Concrete
-Strength: PCR 780/R/A/W/
+Strength: PCR 780/R/A/W/T
 Apron E
 Surface: Concrete
 Strength: PCR 580/R/C/W/T
@@ -263,37 +264,37 @@ Strength: PCR 580/R/C/W/T
 Taxiway A, B, E, F and G
 Width: 30 m.
 Surface: Concrete
-Strength: PCR 710/R/A/W/
+Strength: PCR 710/R/A/W/T
 Taxiway C
 Width: 30 m.
 Surface: Asphalt
-Strength: PCR 380/F/A/X/
+Strength: PCR 380/F/A/X/T
 Taxiway D
 Width: 23 m.
 Surface: Asphalt
-Strength: PCR 380/F/A/X/
+Strength: PCR 380/F/A/X/T
 Taxiway P
 Width: 23 m.
 Surface: Asphalt
 Strength: PCR 800/F/C/X/T
-Surface: ConcreteTTWY;Annotation:1945.eng;278
-Strength: PCR 710TTWY;Annotation:249.eng;278/RTTWY;Annotation:250.eng;278/ATTWY;Annotation:251.eng;278/W/
+Surface: Concrete
+Strength: PCR 710/R/A/W/T
 Taxiway K
 Width: 20 m.
 Surface: Asphalt
-Strength: PCR 550/F/D/X/
+Strength: PCR 550/F/D/X/T
 Taxiway H and J
 Width: 29.5 m.
 Surface: Concrete
-Strength: PCR 1240/R/C/W/
+Strength: PCR 1240/R/C/W/T
 Taxilane T1
 Width from taxilane centre line to taxilane shouder: 13.42 m,
-Surface: Concrete, PCR 780/R/A/W/
+Surface: Concrete, PCR 780/R/A/W/T
 Taxilane T2
 Width from taxilane centre line to taxilane shouder: 13.67 m.,
-Surface: Concrete, PCR 780/R/A/W/
+Surface: Concrete, PCR 780/R/A/W/T
 Taxilane T3, T4, T5, T6, T7
-Surface: Concrete, PCR 780/R/A/W/
+Surface: Concrete, PCR 780/R/A/W/T
 3
 Altimeter checkpoint location and elevation
 Location: At Apron
@@ -321,7 +322,7 @@ Apron B at stand number 1-6
 Apron D at stand number 31-40 (included Multi-Aircraft Ramp System (MARS) stands 32L, 32R, 33L, 33R, 34L, 34R)
 2
 RWY and TWY markings and LGT
-RWY marking: RWY Designation, , , Centre line, Aiming Point Side StripTRWY_MARKING;Annotation:253.eng;186, and Displace THR
+RWY marking: RWY Designation, THR, TDZ, Centre line, Aiming Point Side Strip, and Displace THR
 RWY LGT: THR, RWY Edge and RWY End lights
 TWY marking: Centre line, Edge and RWY Holding Position and Intermediate Holding Position
 TWY LGT: TWY Edge lights, TWY Centre line lights (TWY P, H and J)
@@ -399,21 +400,22 @@ Southern West-Coast Meteorological Center
 4
 Trend forecast
 Interval of issuance
-30 MinTSERVICE;Annotation:2207.eng;822
+TREND
+30 Min
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2208.eng;822
-Tel: +667 632 8149TSERVICE;Annotation:2209.eng;822
-Fax: +667 632 8148TSERVICE;Annotation:2210.eng;822
+Personal Consultation
+Tel: +667 632 8149
+Fax: +667 632 8148
 6
 Flight documentation
 Language(s) used
-ChartsTSERVICE;Annotation:2211.eng;822, Tabular formsTSERVICE;Annotation:2212.eng;822 and Abbreviated Plain Language TextsTSERVICE;Annotation:2213.eng;822
+Charts, Tabular forms and Abbreviated Plain Language Texts
 English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2214.eng;822, U85TSERVICE;Annotation:2215.eng;822, U70TSERVICE;Annotation:2216.eng;822, U50TSERVICE;Annotation:2217.eng;822, U40TSERVICE;Annotation:2218.eng;822, U30TSERVICE;Annotation:2219.eng;822, U25TSERVICE;Annotation:2220.eng;822, U20TSERVICE;Annotation:2221.eng;822, SWHTSERVICE;Annotation:2222.eng;822, SWMTSERVICE;Annotation:2223.eng;822, SWLTSERVICE;Annotation:2224.eng;822, P85TSERVICE;Annotation:2225.eng;822, P70TSERVICE;Annotation:2226.eng;822, P50TSERVICE;Annotation:2227.eng;822, P40TSERVICE;Annotation:2228.eng;822, P30TSERVICE;Annotation:2229.eng;822, P25TSERVICE;Annotation:2230.eng;822, P20TSERVICE;Annotation:2231.eng;822, P15TSERVICE;Annotation:2232.eng;822, satellite and radar imagesTSERVICE;Annotation:2233.eng;822
+S, U85, U70, U50, U40, U30, U25, U20, SWH, SWM, SWL, P85, P70, P50, P40, P30, P25, P20, P15, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -439,17 +441,17 @@ THR geoid undulation
 THR elevation and highest elevation of TDZ of precision APP RWY
 1 | 2 | 3 | 4 | 5 | 6
 09
-085°
+085.00°
 3000x45
-PCR 800/F/A/X/
+PCR 800/F/A/X/T
 Asphalt
 080643.05N
 0981811.90E
-7 m/22 ft
+THR 7 m/22 ft
 27
-265°
+265.00°
 3100x45
-PCR 800/F/A/X/
+PCR 800/F/A/X/T
 Asphalt
 100 m BFR THR
 (Displacement)
@@ -457,7 +459,7 @@ Is PCR 1240/R/C/W/T
 Concrete
 080652.23N
 0981949.46E
-25.6 m/84.0 ft
+THR 25.6 m/84.0 ft
 TDZ 25.6 m/84.0 ft
 Slope of RWY-SWY
 SWY dimensions (m)
@@ -465,7 +467,6 @@ CWY dimensions (m) | Strip dimensions (m) | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12
 +0.25% +0.05% +090% +0.80%
 (500m 1000m 2500m 3000m)
-TRWY_DIRECTION;Annotation:254.eng;217
 NIL
 NIL
 3120x150
@@ -473,7 +474,6 @@ NIL
 NIL
 -0.80% -0.90% -0.05% -0.25%
 (600m 2100m 2600m 3100m)
-TRWY_DIRECTION;Annotation:256.eng;218
 NIL
 NIL
 3220x150
@@ -550,7 +550,7 @@ FM 2400 m - 3000 m
 Yellow: LIH
 Red
 NIL
-RTILTRWY_DIRECTION_ALS;Annotation:255.eng;184
+RTIL
 27
 SALS
 (7 Barrettes)
@@ -578,15 +578,15 @@ VTSP
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: On the top of control towerTAERO_GND_LGT;Annotation:1254.eng;523 FLG W G EV 2.5 secTAERO_GND_LGT;Annotation:850.eng;523. / IBN: NIL,
+ABN: On the top of control tower FLG W G EV 2.5 sec. / IBN: NIL,
 H24
 2
 LDI location and LGT
 Anemometer location and LGT
 WDI
-: 1 Wind Direction Indicator near left PAPI 09TAD_HP;Annotation:1259.eng;349
-: 1 Wind Direction Indicator 350 m. left side FM THR 27TAD_HP;Annotation:1260.eng;349,
-100 m FM RCLTAD_HP;Annotation:1261.eng;349, illuminatedTAD_HP;Annotation:1262.eng;349
+: 1 Wind Direction Indicator near left PAPI 09
+: 1 Wind Direction Indicator 350 m. left side FM THR 27,
+100 m FM RCL, illuminated
 Anemometer: See AD Ground Movement Chart
 3
 TWY edge and centre line lighting
@@ -595,7 +595,7 @@ CENTRE LINE: TWY H,J and P
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at RWY 27/09
-Switch over time : 0 sec.(UPS)TAD_HP;Annotation:1266.eng;349
+Switch over time : 0 sec.(UPS)
 5
 Remarks
 NIL
@@ -657,19 +657,20 @@ APP
 Phuket Approach
 124.7 MHz
 284.0 MHz
-121.5 MHz)
-243.0 MHz)2)
+121.5 MHz1)
+243.0 MHz1)2)
 H24
 1)Emergency frequency
 2)On radial 130, radial 170 and radial 210 at distance 15 NM altitude 2 500 ft are blind spot.
 ARR
 Phuket Arrival
 120.7 MHz | H24
+TWR
 Phuket Tower
 118.1 MHz
-236.6 MHz)
-121.5 MHz)
-243.0 MHz)2)
+236.6 MHz2)
+121.5 MHz1)
+243.0 MHz1)2)
 H24
 GND
 Phuket Ground
@@ -678,7 +679,7 @@ H24
 CDC
 Phuket Delivery
 118.55 MHz | H24
-A
+ATIS
 Phuket Intl Airport
 128.0 MHz
 H24
@@ -696,7 +697,7 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 DVOR/DME
-PU
+PUT
 116.9 MHz
 CH 116X
 H24
@@ -712,7 +713,7 @@ Radial 221º-359º altitude should not below 3 000 ft.
 ILS CAT I
 LOC
 27
-IPK
+IPKT
 109.9 MHz
 H24
 080647.7N
@@ -834,7 +835,7 @@ marshaller.
 52, 52L, 52R, 53, 53L, 53R and 54 | Aircraft shall taxi to “basic marshaller and towing stop line” via taxiway “K” by follow marshaller then shut down engine and enter to aircraft parking stand by towing only.
 Remarks: For aircraft that taxiing into Apron E, pilot shall be reminded that engine power is not permitted after “Basic Marshaller and Towing Stop Line” for parking at aircraft parking stand number 52 – 54. Idle power can be used for aircraft taxiing into aircraft parking stand number 51 only.
 5.5 The area between aircraft stands safety line belonging to aircraft stands number 1 through 6, 7 through 16 and 31 through 40 can be used as a temporary parking (during aircraft being in service only) for vehicles and ground service equipment.
-6. PROCEDURES FOR PRIVATE JET TAKING OFF AND LANDING AT PHUKET INTERNATIONAL AIRPOR
+6. PROCEDURES FOR PRIVATE JET TAKING OFF AND LANDING AT PHUKET INTERNATIONAL AIRPORT
 (Except private jet aircraft operated at Siam Land Private Jet Terminal (Apron E)
 6.1 All private jet aircraft which has the permission granted by The Civil Aviation Authority of Thailand (CAAT) concerned to take off and land at Phuket International Airport, shall have Ground Handling Agent.
 6.2 Procedures for private jet aircraft wishing to stay overnight.
@@ -855,7 +856,7 @@ Fax: +667 632 7478
 E-mail: [email protected]
 7. 180 DEGREES TURN ON THE RUNWAY
 To prevent runway pavement damage which may result in the closure of the aerodrome if such damage is severe, aircraft with wingspan of 24 m and greater are not allowed to make 180 degrees turn on the runway. The turn shall be made on the runway turn pad located near the threshold of runway 27. Any breach done by the aircraft operator shall be recorded and reported to The Civil Aviation Authority of Thailand (CAAT)/ The Headquarter of that operator and shall be liable for the compensation caused by such violation.
-8. SAFEGATE DOCKING SYSTEM – IN SYSTEM AT PHUKET INTERNATIONAL AIRPOR
+8. SAFEGATE DOCKING SYSTEM – IN SYSTEM AT PHUKET INTERNATIONAL AIRPORT
 8.1 INTRODUCTIONS
 8.1.1 The SAFEGATE Docking System – in system is install at aircraft stand identification no. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16 and 31, 32L, 32, 32R, 33L, 33, 33R, 34L, 34, 34R, 35, 36, 37, 38, 39 and 40
 8.1.2 The system enables the pilots seated on the left of the cockpit to position his aircraft on the correct stand centre line and stop position
@@ -1034,6 +1035,18 @@ Note: When a departing aircraft is occupying a gate that has been assigned to an
 A-CDM Contact Desk
 Tel: +667 635 1875 / +667 635 1886
 E-mail: [email protected]
+13. Operation of mode S transponders and ADS-B on the ground
+13.1 Phuket International Airport is equipped with an SSR mode S and ADS-B receiver locate at BANG-DUK hill, Phuket (080801.67N 0981946.52E). All aircraft indicating ADS-B Out capability and/or equipped with a Mode S transponder in Item 10 of the ICAO Flight Plan shall ensure that such equipment is activated and operated accordingly during all ground movements, including push-back, taxiing and runway operations. This requirement is intended to support ATS surveillance, aircraft identification and airport surface surveillance operations.
+13.2 For aircraft that are capable of reporting aircraft identification (i.e. call signs used in flight), the aircraft identification should also be entered via FMS or control panel. The ICAO defined format for aircraft identification (i.e. same format as used in ICAO flight plan e.g. THA640, CPA701, SIA068) shall be used.
+13.3 Flight crew should select XPDR or the equivalent according to specific installation. It shall also be ensured that the transponder is operating (i.e. OUT OF STAND-BY or OFF POSITION) and the assigned mode A code is selected in accordance with the following:
+13.3.1 for a departing flight, upon received airway clearance; except that subject to ATFM measures or departure time restrictions, the action should be done when starting up engine.
+13.3.2 for arriving flight, continuously until the aircraft is fully parked at the stand.
+13.4 To prevent possible interference to radar surveillance systems, TCAS should be functioned;
+13.4.1 for departure, when aircraft are entering the runway or line up clearance is received;
+13.4.2 for arrival, until aircraft have vacated the runway.
+13.5 During on ground, pilot of aircraft not equipped with mode S transponder shall operate the transponder and select mode A code as individually directed by the ATC unit:
+13.5.1 for departure, when starting up engine;
+13.5.2 for arrival, until aircraft have completely parked.
 VTSP
 AD 2.21 NOISE ABATEMENT PROCEDURES
 NIL

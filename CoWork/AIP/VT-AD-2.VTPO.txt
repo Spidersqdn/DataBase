@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPO
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPO-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPO
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPO-en-GB.html
+Aedrome/Heliport VTPO
 VTPO
 — Sukhothai
 VTPO
@@ -37,7 +38,7 @@ Fax: +665 564 7221
 Email: [email protected]
 URL: http://www.sukhothaiairport.com
 AFS:
-V
+VTPOYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -128,19 +129,19 @@ VTPO
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-At ADTPASSENGER_FACILITY;Annotation:1114.eng;643
+At AD
 2
 Restaurants
-At ADTPASSENGER_FACILITY;Annotation:1115.eng;644
+At AD
 3
 Transportation
 Public Transportation, Limousines and Car Rentals
 4
 Medical facilities
-First aid at airportTPASSENGER_FACILITY;Annotation:1117.eng;646
+First aid at airport
 5
 Bank and Post Office
-Available in townTPASSENGER_FACILITY;Annotation:1118.eng;647
+Available in town
 6
 Tourist Office
 Tourism Authority of Thailand (Office in Town)
@@ -160,7 +161,7 @@ Category 5
 2
 Rescue equipment
 AVBL at Fire Fighting Truck (Foam 600 L., Water 5400 L.) and
-Water Truck 12000 L.TAD_HP_GND_SER;Annotation:1135.eng;546
+Water Truck 12000 L.
 3
 Capability for removal of disabled aircraft
 Available up to ATR72
@@ -188,14 +189,14 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 APRON 1
 Surface:Concrete and asphalt
-Strength: PCR 430/F/D/X/
+Strength: PCR 430/F/D/X/T
 APRON 2
 Surface: Concrete
-Strength: PCR 470/R/D/W/
+Strength: PCR 470/R/D/W/T
 2 | Taxiway width, surface and strength
 Width: 30 m
 Surface: Concrete and asphalt
-Strength: PCR 370/F/C/X/
+Strength: PCR 370/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 ALC location: At Apron
@@ -330,11 +331,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2290.eng;819
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2291.eng;819
-Tel: +665 564 7225 ext. 7251TSERVICE;Annotation:2292.eng;819
+Personal Consultation
+Tel: +665 564 7225 ext. 7251
 6
 Flight documentation
 Language(s) used
@@ -342,11 +344,11 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2293.eng;819, U85TSERVICE;Annotation:2294.eng;819, Daily Weather ForecastTSERVICE;Annotation:2295.eng;819, satellite and radar imagesTSERVICE;Annotation:2296.eng;819
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
-BarometerTSERVICE;Annotation:2297.eng;819, AnemometerTSERVICE;Annotation:2298.eng;819 and Thermometer ScreenTSERVICE;Annotation:2299.eng;819
+Barometer, Anemometer and Thermometer Screen
 9
 ATS units provided with information
 Sukhothai TWR
@@ -368,7 +370,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 181.12°
 2100x45
-PCR 370/F/C/X/
+PCR 370/F/C/X/T
 Concrete and asphalt
 171449.85N
 0994906.69E-123 ft (-37 m)
@@ -376,7 +378,7 @@ Concrete and asphalt
 36
 001.12°
 2100x45
-PCR 370/F/C/X/
+PCR 370/F/C/X/T
 Concrete and asphalt
 171341.56N
 0994905.30E-123 ft (-37 m)
@@ -459,7 +461,7 @@ Remarks
 -
 Green
 PAPI
-LEF 3°
+LEFT 3°
 49.90 ft (15.21 m)
 -
 -
@@ -477,7 +479,7 @@ RTIL
 -
 Green
 PAPI
-LEF 3°.93 ft (16.44 m)
+LEFT 3°53.93 ft (16.44 m)
 -
 -
 2100 m
@@ -494,7 +496,7 @@ VTPO
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1789.eng;567. FLG W/G EV 3 Sec.TAERO_GND_LGT;Annotation:1790.eng;567
+ABN: At tower building. FLG W/G EV 3 Sec.
 0000-1100
 2
 LDI location and LGT
@@ -502,13 +504,13 @@ Anemometer location and LGT
 -
 At MET Station, 1000 m. from THR 18
 WDI left side, 350 m from THR 36 and 64.30 m from RCL
-WDI left side, 350 m from THR 18 and 64.30 m from RCLTAD_HP;Annotation:1795.eng;461
+WDI left side, 350 m from THR 18 and 64.30 m from RCL
 3
 TWY edge and centre line lighting
 NIL
 4
 Secondary power supply/switch-over time
-Secondary power supply to all lighting at the Air Field Lighting (AFL), STBY power switch-overtime 15 SECTAD_HP;Annotation:1794.eng;461
+Secondary power supply to all lighting at the Air Field Lighting (AFL), STBY power switch-overtime 15 SEC
 5
 Remarks
 NIL
@@ -569,12 +571,13 @@ Remarks
 APP
 Sukhothai Approach
 120.7 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Sukhothai Tower
 122.9 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 VTPO
 AD 2.19 RADIO NAVIGATION AND LANDING AIDS
@@ -590,6 +593,7 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 NDB
+THS
 292 KHz
 H24
 171406.7N
@@ -601,7 +605,7 @@ Bearing 101°-190° at altitude 2 000 ft
 Bearing 191°-040° at altitude 5 000 ft
 LOC 36
 ILS CAT I
-ISK
+ISKT
 109.5 MHz
 H24
 171458.0N
@@ -612,7 +616,7 @@ GP 36
 171351.0N
 0994902.1E
 DME 36
-ISK
+ISKT
 CH32X
 (109.5 MHz)
 H24
@@ -622,8 +626,9 @@ H24
 DME: Paired with LOC Freq
 VTPO
 AD 2.20 LOCAL AERODROME REGULATIONS
-Establishment of significance reporting point for inbound and outbound route within Sukhothai are as follows:
+Establishment of significance reporting point for inbound and outbound route within Sukhothai TMA are as follows:
 NAME | CO-ORDINATES | BEARING /DISTANCE FM THS (NDB)
+TOPAS
 172916.19N
 0992358.16E
 BRG 302 / 28NM
@@ -638,12 +643,12 @@ BRG 190 / 25 NM
 In order to facilitates all IFR aircraft to / from Sukhothai airport arrival / departure preference routes are established at Sukhothai airport as follows:
 Inbound to Sukhothai Airport
 Bangkok to Sukhothai
-The flight plan route: BKK(DVOR/DME)-W9-PSL(DVOR/DME) –DCT-(NDB).
+The flight plan route: BKK(DVOR/DME)-W9-PSL(DVOR/DME) –DCT-THS(NDB).
 Chiang Mai to Sukhothai
-The flight plan route: CMA (DVOR/DME)-W9-SARIM(173029.97N.09E)-DCT-(NDB)
+The flight plan route: CMA (DVOR/DME)-W9-SARIM(173029.97N0994737.09E)-DCT-THS(NDB)
 Outbound from Sukhothai Airport
 Sukhothai to Bangkok
-The flight plan route: (NDB)-DCT-KIMET(164927.60N0994429.23E)-DCT-BEKOD-A464-BKK(DVOR/DME).
+The flight plan route: THS (NDB)-DCT-KIMET(164927.60N0994429.23E)-DCT-BEKOD-A464-BKK(DVOR/DME).
 Sukhothai to Chiang Mai
 The flight plan route: THS(NDB)-DCT-TOPAS(172916.19N0992358.16E)-A464-CMA(DVOR/DME).
 Due to temporary area at the right side of the threshold runway 36, the aircraft extremely caution while landing.

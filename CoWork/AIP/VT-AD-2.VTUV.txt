@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTUV
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTUV-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTUV
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTUV-en-GB.html
+Aedrome/Heliport VTUV
 VTUV
 — Roi Et
 VTUV
@@ -12,7 +13,7 @@ AD 2.2 AERODROME GEOGRAPHICAL AND ADMINISTRATIVE DATA
 ARP coordinates and site at AD
 160700N
 1034626E
-Centre of RWY 1050 m. from RWY 18
+Centre of RWY 1050 m. from THR RWY 18
 2
 Direction and distance from (city)
 19 km E from city
@@ -37,7 +38,7 @@ Tel:
 Fax:
 +664 351 8253
 AFS:
-V
+VTUVYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -112,22 +113,22 @@ VTUV
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:956.eng;596
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:955.eng;595
+In the city
 3
 Transportation
-TaxiTPASSENGER_FACILITY;Annotation:957.eng;597 and car rentalTPASSENGER_FACILITY;Annotation:1747.eng;597
+Taxi and car rental
 4
 Medical facilities
-First aid at airportTPASSENGER_FACILITY;Annotation:4252.eng;594, Hospital in the cityTPASSENGER_FACILITY;Annotation:954.eng;594
+First aid at airport, Hospital in the city
 5
 Bank and Post Office
-Bank and Post office in the cityTPASSENGER_FACILITY;Annotation:1748.eng;820
+Bank and Post office in the city
 6
 Tourist Office
-In the cityTPASSENGER_FACILITY;Annotation:2142.eng;943
+In the city
 7
 Remarks
 NIL
@@ -138,7 +139,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1749.eng;535
+Yes
 3
 Capability for removal of disabled aircraft
 For the removal of disable aircraft operated by the owner of aircraft and the removal equipment operated by contracted external resource, Please contact aerodrome coordinator:
@@ -165,15 +166,15 @@ VTUV
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/C/X/
+Strength: PCN 45/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 42/F/C/X/
+Strength: PCN 42/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
-Elevation: 452 ft (138 m)TAD_HP;Annotation:4253.eng;453
+Elevation: 452 ft (138 m)
 4
 VOR checkpoints
 NIL
@@ -321,11 +322,12 @@ Supply TAF from Lower Northeastern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2412.eng;806
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2413.eng;806
-Tel: +664 351 9886 ext. 7408TSERVICE;Annotation:2414.eng;806
+Personal Consultation
+Tel: +664 351 9886 ext. 7408
 6
 Flight documentation
 Language(s) used
@@ -333,7 +335,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2415.eng;806, U85TSERVICE;Annotation:2416.eng;806, Daily Weather ForecastTSERVICE;Annotation:2417.eng;806, satellite and radar imagesTSERVICE;Annotation:2418.eng;806
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -359,18 +361,20 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 182.69°
 2100x45
-PCN 42/F/D/X/
+PCN 42/F/D/X/T
 Asphaltic concrete
 160734.53N
 1034627.20E
+THR
 451 ft
 36
 002.69°
 2100x45
-PCN 42/F/D/X/
+PCN 42/F/D/X/T
 Asphaltic concrete
 160626.14N
 1034624.15E
+THR
 451 ft
 Slope of RWY-SWY
 SWY dimensions (m)
@@ -454,8 +458,8 @@ NIL
 Green
 NIL
 PAPI
-LEF 3°
-(50.58 F)
+LEFT 3°
+(50.58 FT)
 NIL
 NIL
 2100 m
@@ -476,8 +480,8 @@ LIH
 Green
 NIL
 PAPI
-LEF 3°
-(50.58 F)
+LEFT 3°
+(50.58 FT)
 NIL
 NIL
 2100 m
@@ -496,24 +500,24 @@ VTUV
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1751.eng;563 FLG W G EV 3 secTAERO_GND_LGT;Annotation:1750.eng;563
+ABN: At tower building FLG W G EV 3 sec
 IBN: NIL
 2
 LDI location and LGT
 Anemometer location and LGT
-LDI: NILTAD_HP;Annotation:4254.eng;453
+LDI: NIL
 Anemometer: NIL
 WDI: 1. Wind cone at 300 m from THR 18 off set to left side 80 m from RCL, illuminated.
 2. Wind cone at 1050 m from THR 18 off set to left side 180 m from RCL, illuminated.
-3. Wind cone at 300 m from THR 36 off set to left side 80 m from RCL, illuminated.TAD_HP;Annotation:4255.eng;453
+3. Wind cone at 300 m from THR 36 off set to left side 80 m from RCL, illuminated.
 3
 TWY edge and centre line lighting
 TWY edge: All TWY
 TWY centre line: NIL
 4
 Secondary power supply/switch-over time
-Secondary power supply at tower and air field lighting (AFL).TAD_HP;Annotation:1753.eng;453
-Switch-over time: 15 SECTAD_HP;Annotation:2145.eng;453
+Secondary power supply at tower and air field lighting (AFL).
+Switch-over time: 15 SEC
 5
 Remarks
 NIL
@@ -576,15 +580,16 @@ Remarks
 APP
 Roi Et Approach
 125.4 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Roi Et Tower
 119.75 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
-A
+ATIS
 Roi Et Airport
 128.275 MHz
 As AD OPR HR
@@ -614,7 +619,7 @@ Bearing 341°-030° at altitude 3 000 ft
 Bearing 031°-060° at altitude 3 000 ft
 Bearing 061°-340° at altitude 2 000 ft
 DVOR/DME
-RO
+ROT
 111.2 MHz
 CH 49X
 H24
@@ -627,7 +632,7 @@ Coverage orbit data refer from commissioning checked as follows:
 Airway W5 flown to 40 nm at 2 000 ft was checked and found satisfactory
 LOC 36
 ILS CAT I
-IRO
+IROT
 109.5 MHz
 H24
 160744.2N
@@ -639,7 +644,7 @@ GP 36
 1034620.5E
 GP: 3 GEG, RDH 50 ft
 DME 36
-IRO
+IROT
 CH 32X
 (109.5 MHz)
 H24

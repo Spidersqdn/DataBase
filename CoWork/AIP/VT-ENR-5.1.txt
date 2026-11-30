@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-ENR-5.1
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-ENR-5.1-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-ENR-5.1
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-5.1-en-GB.html
+PROHIBITED, RESTRICTED, DANGER AREAS
 ENR 5 NAVIGATION WARNINGS
 ENR 5.1 PROHIBITED, RESTRICTED, DANGER AREAS
 1. All airspace in which a potential hazard to aircraft operations may exist and all areas over which the operation of civil aircraft may, for one reason or another, be restricted either temporarily or permanently, are classified, according to the following types of areas as defined by ICAO.
@@ -41,7 +42,7 @@ specified in AUP/UUP or NOTAM.
 Permission to entry : Only authorized aircraft
 Inflight information : Chandy Tower freq. 134.75 MHz or 285.4 MHz
 Contact agency : Chandy Tower, Tel: +662 534 6000 ext. 25884
-VTP7 SA
+VTP7 SATTAHIP
 Circle of 4NM radius centred on point
 123845N
 1005300E
@@ -52,7 +53,7 @@ Time of activity : H24
 Permission to entry : Only authorized aircraft by RTN
 Inflight information : U-Tapao Approach freq. 119.7 MHz or 273.3 MHz
 Contact agency : Royal Thai Naval Air Division, Tel. +663 824 5193, +663 824 5600
-VTP36 KHAO SOIDAO
+VTP36 KHAO SOIDAO TAI
 A semi-circle 17 NM radius of
 125613N
 1021250E from 0° to 180°
@@ -103,7 +104,7 @@ Upper limit / Lower limit
 Remarks
 (time of activity, type of restric tion, nature of hazard, risk of inter ception)
 1 | 2 | 3
-VTR1 BANGKOK CI
+VTR1 BANGKOK CITY
 Circle of 10 NM radius centred on point
 134554N
 1003218E
@@ -171,7 +172,7 @@ HOSP or MEDEVAC aircraft, prior coordination with ATC is required .
 Any occurrence of entry into restricted area shall be reported to CAAT.
 Inflight information : Narathiwat Approach, AEROTHAI
 Contact agency : CAAT, Air Navigation Service Standards Department
-VTR8 KAMPHAENG SAEN JE
+VTR8 KAMPHAENG SAEN JETTISON
 Area bounded by lines joining successively the following points:
 125300N
 1002000E -
@@ -190,7 +191,7 @@ Time of activity : H24
 Permission to entry : Only authorized aircraft
 Inflight information : Kamphaeng Saen Approach freq. 127.7 MHz or 237.0 MHz before entering.
 Contact agency : Kamphaeng Saen Flying Training School Air Traffic Control branch, Tel.+662 534 6000 ext 37517, 37522
-VTR11 KO HIN CHALAM, SA
+VTR11 KO HIN CHALAM, SATTAHIP
 Circle of 2 NM radius centred on point
 122753N
 1005819E
@@ -508,12 +509,12 @@ Area bounded by lines joining successively the following points: 140500N 1001251
 ALT 5000 ft / GND
 AMC - Manageable Area Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat
 manoeuvring Time of activity : Everyday, 2300 - 1000 Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information : Don Mueang Approach freq. 119.4 MHz or 262.5 MHz Pilots are advised to contact prior to entering. Contact agency : 604 Squadron, Tel. +662 534 6000 ext. 22553
-VTD8A RA
+VTD8A RATCHABURI
 Area bounded by lines joining successively the following points: 134900N 0992300E - 135410N 0995819E - 132604N 1000707E then follow the coastline westward to 130000N 1000414E - 130000N 0994000E - 134900N 0992300E
 FL 460 / GND
 AMC - Manageable Area Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat
 manoeuvring Time of activity : MON - FRI, 0000 - 1100 Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information : Kamphaeng Saen Approach freq. 127.75 MHz or 237.0 MHz Pilots are advised to contact prior to entering. Contact agency : Kamphaeng Saen Flying Training School Air Traffic Control branch, Tel. +662 534 6000 ext. 37517, 37522
-VTD8B RA
+VTD8B RATCHABURI
 Area bounded by lines joining successively the following points: 133200N1001600E then follow the coastline westward to 132806N 1001320E - 132604N 1000707E - 135410N 0995819E - 135600N 1001100E - 134800N 1001100E - 133200N 1001600E
 ALT 12000 ft / GND
 AMC - Manageable Area Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat manoeuvring Time of activity : MON - FRI, 0000 - 1100 Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information : Kamphaeng Saen Approach freq. 127.75 MHz or 237.0 MHz Pilots are advised to contact prior to entering. Contact agency : Kamphaeng Saen Flying Training School Air Traffic Control branch, Tel. +662 534 6000 ext. 37517, 37522
@@ -551,7 +552,7 @@ Area bounded by lines joining the following points:
 then along the arc of 30 NM radius centred on HHN DVOR/DME (123804.04N 0995704.23E)
 1300N
 09937E
-Excluding Hua Hin C, Hua Hin and G458
+Excluding Hua Hin CTR, Hua Hin TMA and G458
 ALT 11 000 ft / GND
 Type of restriction : Civil Flight Training Area
 Nature of hazard/activity : Flight school training
@@ -604,7 +605,7 @@ Area bounded by lines joining successively the following points:
 1220N
 10058E
 FL 150 / GND
-VTD22 KO KHRAM, SA
+VTD22 KO KHRAM, SATTAHIP
 Area bounded by lines joining successively the following points:
 1251.3N
 10040E -
@@ -642,7 +643,7 @@ Time of activity : Notified by NOTAM
 Inflight information : U-Tapao Approach freq. 119.7 MHz or 273.3 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Royal Thai Naval Air Division, Tel. +663 824 5193, +663 824 5196
-VTD24 KO CHANG,
+VTD24 KO CHANG, TRAT
 Circle of 5 NM radius centred on point
 1203.1N
 10214.6E
@@ -664,7 +665,7 @@ Time of activity : Notified by NOTAM
 Inflight information : Samui Approach freq. 129.6 MHz or 305.4 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 7, Surat Thani Air Force Base, Tel. +667 744 1132
-VTD26 CHONG SAMAE SAN, SA
+VTD26 CHONG SAMAE SAN, SATTAHIP
 Area bounded by lines joining successively the following points:
 1233.5N
 10055.3E -
@@ -683,7 +684,7 @@ Time of activity : Notified by NOTAM
 Inflight information : U-Tapao Approach freq. 119.7 MHz or 273.3 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Royal Thai Naval Air Division, Tel. +663 824 5193, +663 824 5196
-VTD27 PONG NAM RON, CHAN
+VTD27 PONG NAM RON, CHANTHABURI
 Area bounded by lines joining successively the following points:
 1255.2N
 10217.1E -
@@ -702,7 +703,7 @@ Time of activity : Notified by NOTAM
 Inflight information : U-Tapao Approach freq. 119.7 MHz or 273.3 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Royal Thai Naval Air Division, Tel. +663 824 5193, +663 824 5196
-VTD28 SA
+VTD28 SATTAHIP
 Area bounded by lines joining successively the following points:
 1250.5N
 10049.7E -
@@ -721,7 +722,7 @@ Time of activity : Notified by NOTAM
 Inflight information : U-Tapao Approach freq. 119.7 MHz or 273.3 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Royal Thai Naval Air Division, Tel. +663 824 5193, +663 824 5196
-VTD29 HIN RAKIT PA
+VTD29 HIN RAKIT PATTANI
 Circle of 3 NM radius centred on point
 0644N
 10144E
@@ -764,8 +765,8 @@ Area bounded by lines joining successively the following points:
 151305.7N
 1032146.8E
 UNL / GND
-VTD32 NAKHON RA
-Circle of 50 NM radius centred on point KR (145606.0N 1020421.8E).
+VTD32 NAKHON RATCHASIMA
+Circle of 50 NM radius centred on point KRT TACAN (145606.0N 1020421.8E).
 Excluding Khorat Control Zone and Buri Ram Terminal Control Area.
 ALT 5 500 ft / GND
 Type of restriction : RTAF Flying Training
@@ -774,7 +775,7 @@ Time of activity : MON - FRI, 2300-1400
 Inflight information : OSCAR Control freq. 127.0 MHz or 331.3 MHz, if unable Khorat Approach freq. 129.75 MHz or 349.0 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 1 Air Traffic Control branch, Tel. +662 534 6000 ext 40555, 40556
-VTD33 NAKHON SAWAN, CHAI NA
+VTD33 NAKHON SAWAN, CHAI NAT
 Area1
 Area bounded by lines joining successively the following points:
 154125.79N
@@ -796,41 +797,41 @@ Pilots are advised to contact prior to entering.
 Contact agency : Wing 4 Air Traffic Control branch, Tel. +662 534 6000 ext 53544, 53546
 Area 2
 Area bounded by lines joining successively the Following points:
-.34N
+163705.34N
 0992523.13E -
-.79N
+154125.79N
 0994345.28E -
-.18N
+150006.18N
 0995717.24E -
-.17N
+150012.17N
 0992327.39E -
-.73N
+153847.73N
 0983417.53E -
 then follow the boundary to
-.84N
+163508.84N
 0983522.41E -
-.10N
+163705.10N
 0985248.80E -
-.34N
+163705.34N
 0992523.13E
 UNL / GND
-VTD34 PHETCHABUN, PHICHI
+VTD34 PHETCHABUN, PHICHIT
 Area 1
 Area bounded by lines joining successively the following points:
-.60N
+151305.60N
 1010147.90E -
-.60N
+151305.60N
 1002648.10E -
-.50N
+152405.50N
 1002148.20E -
-.05N
+161623.05N
 1002148.10E -
 then follow the arc 30 NM counter clockwise from PSL DVOR/DME (164613.34N 1001728.70E) to
-.20N
+163458.20N
 1004628.25E -
-.30N
+163205.30N
 1012647.60E -
-.60N
+151305.60N
 1010147.90E
 Excluding Airway W21
 FL 280 / GND
@@ -842,20 +843,20 @@ Pilots are advised to contact prior to entering.
 Contact agency : Wing 4 Air Traffic Control branch, Tel. +662 534 6000 ext 53544, 53546
 Area 2
 Area bounded by lines joining successively the following points:
-.60N
+151305.60N
 1010147.90E -
-.69N
+151305.69N
 1002803.35E -
-.66N
+153222.66N
 1002148.11E -
-.05N
+161623.05N
 1002148.10E -
 then follow the arc 30 NM counter clockwise from PSL DVOR/DME (164613.34N 1001728.70E) to
-.20N
+163458.20N
 1004628.25E -
-.30N
+163205.30N
 1012647.60E -
-.60N
+151305.60N
 1010147.90E
 Excluding Airway W21
 UNL / GND
@@ -884,7 +885,7 @@ Time of activity : MON - FRI, 0100-0900
 Inflight information : OSCAR Control freq. 127.0 or 331.3 MHz , if unable contact Khorat Approach freq. 129.75 MHz or 285.0 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 1 Air Traffic Control branch, Tel. +662 534 6000 ext 40555, 40556
-VTD44 UBON, YASO
+VTD44 UBON, YASOTHON
 Area bounded by lines joining successively the following points:
 152100N
 1043800E -
@@ -901,7 +902,7 @@ Time of activity : MON - FRI, 2300-1000
 Inflight information : OSCAR Control freq. 127.0 or 331.3 MHz , if unable contact Khorat Approach freq. 123.5 MHz or 257.8 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 21 Air Traffic Control branch, Tel. +662 534 6000 ext 43506, 43502
-VTD45 UBON, SI SA KE
+VTD45 UBON, SI SA KET
 Area bounded by lines joining successively the following points:
 145800N
 1053700E -
@@ -923,24 +924,24 @@ Time of activity : MON - FRI, 2200-1300
 Inflight information : OSCAR Control freq. 127.0 or 331.3 MHz, if unable contact Khorat Approach freq. 123.5 MHz or 257.8 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 21 Air Traffic Control branch, Tel. +662 534 6000 ext 43506, 43502
-VTD46 NAKHON RA
-Area bounded by 20 NM arc from KR (145606.0N 1020421.8E)
+VTD46 NAKHON RATCHASIMA
+Area bounded by 20 NM arc from KRT TACAN (145606.0N 1020421.8E)
 beginning at point
-N
+143600N
 1020200E -
 then counter clockwise, along the arc to
-N
+145100N
 1022500E -
-N
+145100N
 1032500E -
-N
+142200N
 1032500E -
 then follow the boundary to
-N
+135600N
 1024700E -
-N
+135600N
 1015600E -
-N
+143600N
 1020200E
 FL 200 / GND
 Type of restriction : RTAF Flying Training
@@ -991,7 +992,7 @@ Inflight information : OSCAR Control freq. 127.0 MHz or 331.3 MHz, if unable con
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 21 Air Traffic Control branch , Tel. +662 534 6000 ext 43506, 43502
 VTD55 UBON
-Area bounded by 15 NM arc from UBL (151544.70N 1045300.00E) beginning at point
+Area bounded by 15 NM arc from UBL TACAN (151544.70N 1045300.00E) beginning at point
 152900N
 1045300E -
 161400N
@@ -1015,7 +1016,7 @@ VTD56 SONGKHLA
 Area bounded by lines joining successively the following points: 080843N 1003941E - 081826N 1005159E - 065600N 1012500E - 065600N 1004600E - 071100N 1003700E - 080843N 1003941E
 FL 460 / GND
 AMC - Manageable Area Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat manoeuvring Time of activity : MON - FRI, 0000 - 1000 Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information : BIG SHELL Control freq. 127.0 MHz or 331.3 MHz, if unable contact Hat Yai Approach freq. 126.7 MHz or 301.5 MHz Pilots are advised to contact prior to entering. Contact agency : Wing 56 Air Traffic Control branch, Tel. +662 534 6000 ext. 63555, 63520
-VTD58 SURAT
+VTD58 SURAT THANI
 Area bounded by lines joining successively the following points:
 112554.32N
 0992354.41E Thai-Myanmar border to
@@ -1026,7 +1027,7 @@ Area bounded by lines joining successively the following points:
 083301.22N
 0983331.55E -
 then follow the arc 30 NM clockwise from
-PU DVOR/DME (080654.83N 0981822.69E) to
+PUT DVOR/DME (080654.83N 0981822.69E) to
 083625.96N
 0982432.98E -
 090818.00N
@@ -1045,7 +1046,7 @@ Time of activity : Notified by NOTAM
 Inflight information : BIG SHELL Control freq. 127.0 MHz or 331.3 MHz, if unable, contact Surat Approach freq. 119.3 MHz or 236.6 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 7 Air Traffic Control branch, Tel. +662 534 6000 ext 65556, 65513
-VTD59 SURAT
+VTD59 SURAT THANI
 Area 1
 Area bounded by lines joining successively the following points:
 1058.0N
@@ -1054,12 +1055,12 @@ Area bounded by lines joining successively the following points:
 09934.5E -
 0933.0N
 09911.0E -
-then follow the arc 25 NM counter clockwise from S DVOR/DME (090746.24N 0990805.09E) to
+then follow the arc 25 NM counter clockwise from STN DVOR/DME (090746.24N 0990805.09E) to
 0852.3N
 09849.5E -
 0833.0N
 09833.5E -
-then follow the arc 30 NM counter clockwise from PU DVOR/DME (080654.83N 0981822.69E) to
+then follow the arc 30 NM counter clockwise from PUT DVOR/DME (080654.83N 0981822.69E) to
 0836.0N
 09812.0E -
 0929.0N
@@ -1071,7 +1072,7 @@ then follow the arc 30 NM counter clockwise from PU DVOR/DME (080654.83N 0981822
 0955.0N
 09832.0E -
 then follow the boundary to the starting point.
-Excluding Chumpon and Ranong and C.
+Excluding Chumpon TMA and Ranong TMA and CTR.
 UNL / GND
 Type of restriction : RTAF Flying Training
 Nature of hazard/activity : High speed combat manoeuvring
@@ -1085,7 +1086,7 @@ Beginning at
 09736.0E -
 0836.0N
 09812.0E -
-then follow the arc 30 NM counter clockwise from PU DVOR/DME (080654.83N 0981822.69E) to
+then follow the arc 30 NM counter clockwise from PUT DVOR/DME (080654.83N 0981822.69E) to
 0820.0N
 09751.5E -
 0820.0N
@@ -1095,7 +1096,7 @@ then follow the arc 30 NM counter clockwise from PU DVOR/DME (080654.83N 0981822
 0929.0N
 09736.0E
 ALT 12 000 ft / GND
-VTD60 SURAT
+VTD60 SURAT THANI
 Area 1
 Area bounded by lines joining successively the following points:
 092108.45N
@@ -1140,7 +1141,7 @@ Time of activity : Notified by NOTAM
 Inflight information : BIG SHELL control freq. 127.0 MHz or 331.3 MHz, if unable contact Samui Approach freq. 129.6 MHz or 305.4 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Wing 7 Air Traffic Control branch, Tel. +662 534 6000 ext 65556, 65513
-VTD61 SURAT
+VTD61 SURAT THANI
 Area bounded by lines joining successively the following points:
 0845.0N
 09929.0E -
@@ -1152,7 +1153,7 @@ Area bounded by lines joining successively the following points:
 09842.0E -
 0845.7N
 09857.2E -
-then follow the arc 25 NM from S DVOR/DME (090746.24N 0990805.09E) counter clockwise to
+then follow the arc 25 NM from STN DVOR/DME (090746.24N 0990805.09E) counter clockwise to
 0844.5N
 09917.3E -
 0840.4N
@@ -1170,7 +1171,7 @@ VTD63 UDON, LOEI
 Area 1 Udon, Loei
 Area bounded by lines joining successively the following points:
 1750.8N
-10235.5E on Thai-Laotian border;;;;
+10235.5E on Thai-Laotian border
 then follow the arc 30 NM counter clockwise from UDN TACAN (1722.9N 10248.1E) to
 1700.0N
 10228.0E -
@@ -1190,7 +1191,7 @@ Area 2 Udon, Loei, Khon Kaen
 Beginning at
 1700.0N
 10228.0E -
-then follow the arc 30 NM counter clockwise from UDN (1722.9N 10248.1E) to
+then follow the arc 30 NM counter clockwise from UDN TACAN (1722.9N 10248.1E) to
 1656.0N
 10239.5E -
 then follow the arc 30 NM counter clockwise from KN NDB (162743.41N 1024704.18E)
@@ -1209,7 +1210,7 @@ Area bounded by lines joining successively the following points:
 10247.0E on Thai-Laotian border to
 1753.0N
 10247.5E -
-then follow the arc 30 NM clockwise from UDN (1722.9N 10248.1E) to
+then follow the arc 30 NM clockwise from UDN TACAN (1722.9N 10248.1E) to
 1725.53N
 10319.35E -
 1731.94N
@@ -1296,7 +1297,7 @@ Time of activity : Notified by NOTAM
 Inflight information : Kanchanaburi Tower freq. 122.0 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Air Operation Division, Tel. +662 280 2499
-VTD70 CHAN
+VTD70 CHANTHANBURI
 Area bounded by the line joining the following points
 1253N
 10213E -
@@ -1313,7 +1314,7 @@ Time of activity : MON - FRI, 0130-0930 except public holidays
 Inflight information : U-Tapao Approach freq. 119.7 MHz or 273.3 MHz
 Pilots are advised to contact prior to entering.
 Contact agency : Royal Thai Naval Air Division, Tel. +663 824 5193, +663 824 5196
-VTD71 GULF OF
+VTD71 GULF OF THAILAND
 Area bounded by the line joining the following points:
 1100N
 10135E -
@@ -1410,18 +1411,18 @@ Time of activity : SAT and SUN, 2300 - 1400 after this period will be notified b
 Inflight information : Roi Et Approach freq. 125.4MHz, if unable contact Khon Kaen Tower
 Pilots are advised to contact prior to entering.
 Contact agency : -
-VTD77 KHON KAEN / ROI-E
+VTD77 KHON KAEN / ROI-ET
 Area bounded by the lines joining successively the following point:
 160000N
 1033915E -
 154615N
 1032430E -
-then along the arc of 30 NM radius centred on RO DVOR/DME (160700.59N 1034619.45E)
+then along the arc of 30 NM radius centred on ROT DVOR/DME (160700.59N 1034619.45E)
 162800N
 1032430E -
 161400N
 1033915E -
-then along the arc of 10 NM radius centred on RO DVOR/DME to starting point.
+then along the arc of 10 NM radius centred on ROT DVOR/DME to starting point.
 ALT 6 000 ft / GND
 Type of restriction : Civil Flight Training Area
 Nature of hazard/activity : Flight school training
@@ -1429,7 +1430,7 @@ Time of activity : SAT and SUN, 2300 - 1400 after this period will be notified b
 Inflight information : Roi Et Approach freq. 125.4MHz, if unable contact Khon Kaen Tower
 Pilots are advised to contact prior to entering.
 Contact agency : -
-VTD461 PHI
+VTD461 PHITSANULOK
 Area bounded by lines joining successively the following points: 165257N 0992221E - 165300N 0995502E - 155216N 1001522E - 152300N 1001511E - 152300N 1000500E - 155216N 0994251E - 165257N 0992221E Excluding Phitsanulok TMA AND Sukhothai TMA
 ALT 6500 ft / GND
 AMC - Manageable Area Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat manoeuvring Time of activity : MON - FRI, 0000 - 1000 Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information : FOCAL freq. 127.0 MHz or 331.3 MHz, if unable contact Phitsanulok Approach freq. 120.7 MHz or 284.0 MHz Pilots are advised to contact prior to entering. Contact agency : Wing 46 Air Traffic Control branch , Tel. +662 534 6000 ext. 55164, 55157
@@ -1459,7 +1460,7 @@ VTTRA5 PRACHUAP, KHIRI KHAN
 Area bounded by lines joining successively the following points: 112651N 0992422E on boundary to 112651N 0993721E - 110000N 0993149E - 110000N 0990545E on Thai-Myanmar border then follow the boundary to starting point.
 ALT 6500 ft / GND
 Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat manoeuvring Time of activity : MON - FRI Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information : Prachuap Tower freq. 135.9 MHz or 351.1 MHz Pilots are advised to contact prior to entering. Contact agency : Wing 5 Air Traffic Control branch, Tel. +662 534 6000 ext. 40555, 40556
-VTTRA46 PHI
+VTTRA46 PHITSANULOK
 Area bounded by lines joining successively the following points: 165313N 1003248E - 165313N 1004314E - 164305N 1004308E - 164305N 1003248E - 165313N 1003248E
 ALT 6500 ft / GND
 Type of restriction : RTAF Flying Training Nature of hazard/activity : High speed combat manoeuvring Time of activity : MON - FRI Planned activation time and level to be specified in AUP/UUP or NOTAM. Inflight information: Phitsanulok Approach freq. 120.7 MHz or 284.0 MHz, if unable contact FOCAL freq. 127.0 MHz or 331.3 MHz Pilots are advised to contact prior to entering. Contact agency : Wing 46 Air Traffic Control branch , Tel. +662 534 6000 ext. 55164, 55157

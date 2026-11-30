@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBU
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBU-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBU
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBU-en-GB.html
+Aedrome/Heliport VTBU
 VTBU
 — Rayong/ U-Tapao Rayong Pattaya International Airport
 VTBU
@@ -50,7 +51,7 @@ Tel:
 Fax:
 +663 824 5600 (Airport Authority)
 AFS:
-V
+VTBUZPZX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -105,13 +106,13 @@ Fuel/oil types
 Jet A-1, AVGAS, JP8
 3
 Fuelling facilities/capacity
-1 JET A-1 Refueller @ 40,000 LTFUEL;Annotation:1343.eng;529
-2 JET A-1 Refueller @ 12,000 LTFUEL;Annotation:1344.eng;529
-1 Hydrant Dispenser for JET A-1TFUEL;Annotation:1345.eng;529
-1 JET A-1 Refueller @ 45,000 LTFUEL;Annotation:1346.eng;529
-1 JET A-1 Refueller @ 12,000 LTFUEL;Annotation:1347.eng;529
-3 Hydrant Cart for JP-8TFUEL;Annotation:1348.eng;531
-1 AVGAS DC Motor dispenser from drum 200 LTFUEL;Annotation:1349.eng;530
+1 JET A-1 Refueller @ 40,000 L
+2 JET A-1 Refueller @ 12,000 L
+1 Hydrant Dispenser for JET A-1
+1 JET A-1 Refueller @ 45,000 L
+1 JET A-1 Refueller @ 12,000 L
+3 Hydrant Cart for JP-8
+1 AVGAS DC Motor dispenser from drum 200 L
 4
 De-icing facilities
 NIL
@@ -128,22 +129,22 @@ VTBU
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-5 km from ADTPASSENGER_FACILITY;Annotation:1350.eng;701 and in the cityTPASSENGER_FACILITY;Annotation:1351.eng;701
+5 km from AD and in the city
 2
 Restaurants
-In Pattaya cityTPASSENGER_FACILITY;Annotation:1352.eng;702 and BanchangTPASSENGER_FACILITY;Annotation:1353.eng;702
+In Pattaya city and Banchang
 3
 Transportation
-Airport busesTPASSENGER_FACILITY;Annotation:1354.eng;703 and limousinesTPASSENGER_FACILITY;Annotation:1355.eng;703
+Airport buses and limousines
 4
 Medical facilities
-First aid stationTPASSENGER_FACILITY;Annotation:1356.eng;704 and queen Sirikit Hospital in the ADTPASSENGER_FACILITY;Annotation:1357.eng;704
+First aid station and queen Sirikit Hospital in the AD
 5
 Bank and Post Office
-2 km from ADTPASSENGER_FACILITY;Annotation:1358.eng;705
+2 km from AD
 6
 Tourist Office
-In Pattaya cityTPASSENGER_FACILITY;Annotation:1360.eng;707
+In Pattaya city
 7
 Remarks
 NIL
@@ -151,13 +152,13 @@ VTBU
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
 AD category for fire fighting
-24 HRTAD_HP_GND_SER;Annotation:1361.eng;560: Category 10
+24 HR: Category 10
 2
 Rescue equipment
-2 boats of 10 peopleTAD_HP_GND_SER;Annotation:1362.eng;560, Rescue truckTAD_HP_GND_SER;Annotation:1363.eng;560, AmbulanceTAD_HP_GND_SER;Annotation:1364.eng;560
+2 boats of 10 people, Rescue truck, Ambulance
 3
 Capability for removal of disabled aircraft
-Available up to A320TAD_HP_GND_SER;Annotation:2917.eng;560
+Available up to A320
 4
 Remarks
 U-Tapao Airport Authority
@@ -178,21 +179,21 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Apron A and D
 Surface: Concrete
-Strength: PCR 460/R/A/W/
+Strength: PCR 460/R/A/W/T
 Apron B and C
 Surface: Concrete
-Strength: PCR 360/R/A/W/
+Strength: PCR 360/R/A/W/T
 2 | Taxiway width, surface and strength
 Width: 23 m
 Surface: Concrete
-A, B, E and H
-Strength: PCR 700/R/A/W/
+TWY A, B, E and H
+Strength: PCR 700/R/A/W/T
 TWY C, D and G
-Strength: PCR 520/R/A/W/
+Strength: PCR 520/R/A/W/T
 TWY F
-Strength: PCR 460/R/A/W/
+Strength: PCR 460/R/A/W/T
 TWY I
-Strength: PCR 130/R/A/W/
+Strength: PCR 130/R/A/W/T
 3
 Altimeter checkpoint location and elevation
 Location at Apron
@@ -213,8 +214,8 @@ Use of aircraft stand ID signs, TWY guide lines and visual docking/parking guida
 Taxi guidance signs, all RWY and TWY intersections and holding positions.
 2
 RWY and TWY markings and LGT
-RWY marking: RWY Designation, , , CL, Aiming Point and Edge
-RWY LGT: , RWY Edge and RWY End
+RWY marking: RWY Designation, THR, TDZ, CL, Aiming Point and Edge
+RWY LGT: THR, RWY Edge and RWY End
 TWY marking: NIL
 TWY LGT: TWY Edge
 3
@@ -310,19 +311,19 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 184.00°
 3505x60
-PCR 700/R/A/W/
+PCR 700/R/A/W/T
 Asphalt
 124144.26N
 1010022.66E
-59.0 ft (18.0 m)
+THR 59.0 ft (18.0 m)
 36
 004.00°
 3505x60
-PCR 700/R/A/W/
+PCR 700/R/A/W/T
 Asphalt
 123950.42N
 1010013.26E
-24 ft (8 m)
+THR 24 ft (8 m)
 Slope of RWY-SWY
 SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | OFZ | Remarks
@@ -428,21 +429,21 @@ VTBU
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: On top of control towerTAERO_GND_LGT;Annotation:1365.eng;524, FLG WG EV 2 SEC.TAERO_GND_LGT;Annotation:852.eng;524 Sunset to sunrise and daylight when low visibility.
+ABN: On top of control tower, FLG WG EV 2 SEC. Sunset to sunrise and daylight when low visibility.
 IBN: NIL
 2
 LDI location and LGT
 Anemometer location and LGT
 WDI
-- 1 WDI left side of THR RWY 36 (500 m from RWY THR)TAD_HP;Annotation:2918.eng;369
-- 1 WDI right side of THR RWY 18 (500 m from RWY THR)TAD_HP;Annotation:2919.eng;369
+- 1 WDI left side of THR RWY 36 (500 m from RWY THR)
+- 1 WDI right side of THR RWY 18 (500 m from RWY THR)
 3
 TWY edge and centre line lighting
 TWY edge lights (blue)
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at RWY 18/36
-Switch-over time: 0 SECTAD_HP;Annotation:1367.eng;369
+Switch-over time: 0 SEC
 5
 Remarks
 NIL
@@ -469,7 +470,7 @@ APP and FATO lighting
 NIL
 7
 Remarks
-Landing on E.
+Landing on TWY E.
 VTBU
 AD 2.17 ATS AIRSPACE
 1
@@ -511,6 +512,7 @@ U-Tapao Approach
 243.0 MHz/EMERG
 H24
 UHF reserved for military use
+TWR
 U-Tapao Tower
 118.3 MHz
 121.5 MHz/EMERG
@@ -524,7 +526,7 @@ U-Tapao Ground
 275.8 MHz
 H24
 UHF reserved for military use
-A
+ATIS
 U-Tapao Int Airport
 127.2 MHz
 H24
@@ -554,7 +556,7 @@ refer from commissioning shall be as follows
 -Bearing 051-100 degree altitude 6,000 feet.
 -Bearing 101-320 degree altitude 2,000 feet.
 DVOR/DME
-BU
+BUT
 110.8 MHz
 CH 45X
 H24
@@ -569,7 +571,7 @@ Radial 321°-050° altitude should not below 6 000 ft
 Radial 051°-100° altitude should not below 4 000 ft
 ILS CAT I LOC
 RWY 18
-IBU
+IBUT
 111.9 MHz
 H24
 123937.3N

@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTCN
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCN-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCN
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCN-en-GB.html
+Aedrome/Heliport VTCN
 VTCN
 — Nan/ Nan Nakhon
 VTCN
@@ -39,7 +40,7 @@ Tel:
 Fax:
 +665 477 1308
 AFS:
-V
+VTCNYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -115,19 +116,19 @@ VTCN
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1641.eng;790
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1642.eng;791
+In the city
 3
 Transportation
-Car rentTPASSENGER_FACILITY;Annotation:1643.eng;792, TaxiTPASSENGER_FACILITY;Annotation:1644.eng;792 and motorbike taxi servicesTPASSENGER_FACILITY;Annotation:1645.eng;792
+Car rent, Taxi and motorbike taxi services
 4
 Medical facilities
-First aid at ADTPASSENGER_FACILITY;Annotation:1646.eng;793 and hospital in the cityTPASSENGER_FACILITY;Annotation:1647.eng;793
+First aid at AD and hospital in the city
 5
 Bank and Post Office
-Automatic teller machine(ATM)TPASSENGER_FACILITY;Annotation:1648.eng;794 available but bank and post office in the cityTPASSENGER_FACILITY;Annotation:1650.eng;794
+Automatic teller machine(ATM) available but bank and post office in the city
 6
 Tourist Office
 NIL
@@ -141,7 +142,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1651.eng;578
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -163,11 +164,11 @@ VTCN
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/C/X/
+Strength: PCN 45/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 20 M
 Surface: Concrete and asphalt
-Strength: PCN 37/F/C/X/
+Strength: PCN 37/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -239,11 +240,12 @@ Supply TAF from Northern Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2250.eng;842
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2251.eng;842
-Tel: +665 471 8670TSERVICE;Annotation:2252.eng;842
+Personal Consultation
+Tel: +665 471 8670
 6
 Flight documentation
 Language(s) used
@@ -251,7 +253,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2253.eng;842, U85TSERVICE;Annotation:2254.eng;842, Daily Weather ForecastTSERVICE;Annotation:2255.eng;842, satellite and radar imagesTSERVICE;Annotation:2256.eng;842
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -277,21 +279,21 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 02
 020.12°
 2075x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Concrete and asphalt
 184800.52N
 1004649.21E
-THR 679 F
-TDZ 681 F
+THR 679 FT
+TDZ 681 FT
 20
 200.12°
 2075x45
-PCN 42/F/C/X/
+PCN 42/F/C/X/T
 Concrete and asphalt
 184858.74N
 1004712.31E
-THR 682 F
-TDZ 685 F
+THR 682 FT
+TDZ 685 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | RESA dimensions (M) | Location and description of arresting system | OFZ | Remarks
@@ -373,7 +375,7 @@ Green
 Green
 PAPI
 Left 3.4°
-(60.29 F)
+(60.29 FT)
 NIL
 NIL
 2075 M
@@ -416,7 +418,7 @@ VTCN
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1652.eng;519, FLG W G EV 7 SECTAERO_GND_LGT;Annotation:842.eng;519
+ABN: At tower building, FLG W G EV 7 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -428,10 +430,10 @@ Edge: TWY A, B
 4
 Secondary power supply/switch-over time
 Secondary power supply to all tower, PAPI
-Switch-over time: 15 SECTAD_HP;Annotation:1654.eng;435
+Switch-over time: 15 SEC
 5
 Remarks
-Flares 2 HR PNTAERO_GND_LGT;Annotation:1821.eng;519
+Flares 2 HR PN
 VTCN
 AD 2.16 HELICOPTER LANDING AREA
 1
@@ -490,13 +492,13 @@ Remarks
 APP
 Nan Approach
 120.25 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
 TWR
 Nan Tower
 118.55 MHz
-121.5 MHz)
+121.5 MHz1)
 236.6 MHz
 As AD OPR HR
 ATIS

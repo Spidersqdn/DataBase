@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSC
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSC-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSC
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSC-en-GB.html
+Aedrome/Heliport VTSC
 VTSC
 — Narathiwat
 VTSC
@@ -35,7 +36,7 @@ Tel:
 Fax:
 +667 356 5066
 AFS:
-V
+VTSCYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -110,14 +111,13 @@ VTSC
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1655.eng;796
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1656.eng;797
+In the city
 3
 Transportation
 Limousines
-NIL
 4
 Medical facilities
 NIL
@@ -137,7 +137,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1657.eng;579
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -159,16 +159,15 @@ VTSC
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 65/R/C/X/
+Strength: PCN 65/R/C/X/T
 2 | Taxiway width, surface and strength
-Width: 23 Mm
+Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCN 65/F/C/X/
+Strength: PCN 65/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 Location: At apron
 Elevation: 23 ft (7 m)
-NIL
 4
 VOR checkpoints
 NIL
@@ -215,51 +214,35 @@ Elevation
 Markings/LGT
 Coordinates
 a | b | c | a | b
-NIL
-NIL
-NIL
-NIL
-NIL
-NIL
-NIL
-NIL
-NIL
-AWOS 1
+NIL | NIL | NIL | AWOS 1
 ELEV 48 ft
 Painted red/white
-LGTD
-063131.7N
-1014451.6E
-NIL
+LGTD | 063131.7N
+1014451.6E | NIL
 AWOS 2
 ELEV 49 ft
 Painted red/white
-LGTD
-063131.5N
+LGTD | 063131.5N
 1014451.5E
 GP
 ELEV 71 ft
 Painted red/white
-LGTD
-063035.6N
+LGTD | 063035.6N
 1014424.9E
 NDB 1
 ELEV 110 ft
 Painted red/white
-LGTD
-063141.7N
+LGTD | 063141.7N
 1014458.2E
 NDB 2
 ELEV 110 ft
 Painted red/white
-LGTD
-063141.0N
+LGTD | 063141.0N
 1014459.9E
 Radio mast
 ELEV 102 ft
 Painted red/white
-LGTD
-063110.3N
+LGTD | 063110.3N
 1014446.6E
 Telecommunication
 mast 1
@@ -277,20 +260,17 @@ Telecommunication
 mast 3
 ELEV 183 ft
 Painted red/white
-LGTD
-063056.1N
+LGTD | 063056.1N
 1014519.2E
 Guard tower
 ELEV 64 ft
 Painted red/white
-NIL
-063128.5N
+NIL | 063128.5N
 1014435.8E
 Pole on top of Fire
 station
 ELEV 87 ft
-NIL / NIL
-063120.0N
+NIL / NIL | 063120.0N
 1014449.8E
 VTSC
 AD 2.11 METEOROLOGICAL INFORMATION PROVIDED
@@ -312,11 +292,12 @@ Supply TAF from Southern East-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2427.eng;843
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2428.eng;843
-Tel: +667 356 5077 ext. 6606TSERVICE;Annotation:2429.eng;843
+Personal Consultation
+Tel: +667 356 5077 ext. 6606
 6
 Flight documentation
 Language(s) used
@@ -324,7 +305,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2430.eng;843, U85TSERVICE;Annotation:2431.eng;843, Daily Weather ForecastTSERVICE;Annotation:2432.eng;843, satellite and radar imagesTSERVICE;Annotation:2433.eng;843
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -350,7 +331,7 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 02
 023.43°
 2500x45
-PCN 65/F/C/X/Asphaltic concrete
+PCN 65/F/C/X/TAsphaltic concrete
 063026.88N
 1014416.86E
 -34.6 ft
@@ -358,7 +339,7 @@ THR 22.9 ft
 20
 203.43°
 2500x45
-PCN 65/F/C/X/
+PCN 65/F/C/X/T
 Asphaltic concrete
 063141.55N
 1014449.22E
@@ -448,7 +429,6 @@ Remarks
 CAT1
 900 m
 LIH
-Green
 GREEN
 GREEN
 PAPI
@@ -457,8 +437,7 @@ Left 3°
 NIL
 NIL
 2500 m
-50
-60 m
+50 m
 FM 0 m - 1900 m
 White,
 FM 1900 m - 2500 m
@@ -466,25 +445,21 @@ Yellow,
 LIH
 RED
 NIL
-Red
 NIL
 NIL
 20
-SALS
 SALS
 300 m
 LIH
 GREEN
 NIL
-Green
 PAPI
 Left 3°
 (53.51 ft)
 NIL
 NIL
 2500 m
-50
-60 m
+50 m
 FM 0 m - 1900 m
 White,
 FM 1900 m - 2500 m
@@ -492,14 +467,13 @@ Yellow,
 LIH
 RED
 NIL
-Red
 NIL
 NIL
 VTSC
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At tower buildingTAERO_GND_LGT;Annotation:1660.eng;520, FLG W G EV 3 SECTAERO_GND_LGT;Annotation:844.eng;520FLG W G EV 7 SEC
+ABN: At tower building, FLG W G EV 3 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -508,16 +482,14 @@ LDI: NIL
 Anemometer: NIL
 WDI: 1. Wind cone at 350 m from THR 02 off set to left side 84 m from RCL, Illuminated.
 2. Wind cone at 300 m from THR 20 off set to left side 120 m from RCL, Illuminated.
-NIL
 3
 TWY edge and centre line lighting
-EDGE
 TWY edge: ALL TWY
 TWY centre line: NIL
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at the airport
-Switch-over time: 15 SECTAD_HP;Annotation:1823.eng;437
+Switch-over time: 15 SEC
 5
 Remarks
 NIL
@@ -549,7 +521,7 @@ VTSC
 AD 2.17 ATS AIRSPACE
 1
 Designation and lateral limits
-A circle of 5 nmNM radius centred on N DVOR/DME
+A circle of 5 NM radius centred on NTW DVOR/DME
 (063138N 1014443E)
 2
 Vertical limits
@@ -579,18 +551,18 @@ Remarks
 APP
 Narathiwat Approach
 125.55 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
 TWR
 Narathiwat Tower
 122.7 MHz
 236.6 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 GND | Narathiwat Ground
 121.9 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 ATIS
 Narathiwat Airport
@@ -609,7 +581,7 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 NDB
-N
+NT
 383 KHz
 H24
 063141.3N
@@ -619,7 +591,7 @@ Bearing 260º-300º altitude should not below 5 500 ft
 Bearing 301º-055º altitude should not below 1 500 ft
 Bearing 056º-259º unable to perform flight inspection due to border limited
 DVOR/DME
-N
+NTW
 116.3 MHz
 CH110X
 H24
@@ -637,7 +609,7 @@ Radial 131º-270º altitude should not below 5 000 ft
 Due to the out-of-tolerance 30 Hz FM deviation ratio on radial 294º unusable within 10-40 nm.
 ILS CAT I
 LOC RWY 02
-IN
+INTW
 110.1 MHz
 H24
 063150.9N
@@ -699,13 +671,13 @@ Chart name
 Page
 Aerodrome Chart - ICAO
 AD 2-VTSC-2-1
-Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 02 - ERVES1A NUBKA1A
+Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 02 - BIKSA1A ERVES1A NUBKA1A
 AD 2-VTSC-6-1
-Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 02 - ERVES1A NUBKA1A (Tabular description)
+Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 02 - BIKSA1A ERVES1A NUBKA1A (Tabular description)
 AD 2-VTSC-6-2
-Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 20 - ERVES1B NUBKA1B
+Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 20 - BIKSA1B ERVES1B NUBKA1B
 AD 2-VTSC-6-3
-Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 20 - ERVES1B NUBKA1B (Tabular description)
+Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 20 - BIKSA1B ERVES1B NUBKA1B (Tabular description)
 AD 2-VTSC-6-4
 Instrument Approach Chart - ICAO - VOR RWY 02
 AD 2-VTSC-8-1

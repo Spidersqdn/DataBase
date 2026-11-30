@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTCI
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTCI-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCI
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCI-en-GB.html
+Aedrome/Heliport VTCI
 VTCI
 — Mae Hong Son / Pai
 VTCI
@@ -26,18 +27,18 @@ MAG VAR/Annual change
 6
 AD Administration, address, telephone,
 telefax, telex, AFS
-Director Of Mae Hong Son Airport
-Mae Hong Son Airports
+Director of Pai Airport
+Pai Airports
+Pai district,
 Niwet Pisan Road
 Amphoe Muang
-Mae Hong Son 58000
+Mae Hong Son 58130
 Thailand
 Tel:
-+665 361 2057
++665 369 9209
 Tel:
-+665 361 1499
-Fax:
-+665 361 1499
++668 9956 2709
+AFS: VTCIYDYX
 7
 Types of traffic permitted (IFR/VFR)
 VFR only
@@ -109,10 +110,10 @@ VTCI
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1532.eng;754
+In the city
 2
 Restaurants
-Available at the cityTPASSENGER_FACILITY;Annotation:1533.eng;755
+Available at the city
 3
 Transportation
 NIL
@@ -132,7 +133,7 @@ VTCI
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
 AD category for fire fighting
-NIL
+Category 3
 2
 Rescue equipment
 NIL
@@ -157,14 +158,15 @@ VTCI
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/Positions DATA
 1 | Apron surface and strength
 Surface: Concrete and asphalt
-Strength: 5700 KG / 0.50 MPA
+Strength: 5700 kg / 0.50 MPa
 2 | Taxiway width, surface and strength
-Width: 10 M
+Width: 10 m
 Surface: Concrete and asphalt
-Strength: 5700 KG / 0.50 MPA
+Strength: 5700 kg / 0.50 MPa
 3
 Altimeter checkpoint location and elevation
-NIL
+Location: At apron
+Elevation: 1677 ft (511 m)
 4
 VOR checkpoints
 NIL
@@ -178,10 +180,15 @@ VTCI
 AD 2.9 SURFACE MOVEMENT GUIDANCE AND CONTROL SYSTEM AND MARKINGS
 1
 Use of aircraft stand ID signs, TWY guide lines and visual docking/parking guidance system of aircraft stands
-NIL
+TWY centre lines are painted in yellow.
+TWY edge and TWY holding position are provided.
+Guide lines at apron.
 2
 RWY and TWY markings and LGT
-NIL
+RWY markings: RWY Designation, THR, RCL and Side Stripe.
+RWY LGT: NIL
+TWY markings: Edge and RWY Holding Position.
+TWY LGT: NIL
 3
 Stop bars
 NIL
@@ -204,54 +211,138 @@ Elevation
 Markings/LGT
 Coordinates
 a | b | c | a | b
-01/APP
+APCH RWY 19/ TKOF RWY01
+Tree
+ELEV 1753 ft
+NIL/NIL
+192242.9N
+0982617.3E
+AWOS
+ELEV 1690 ft
+Painted red/white
+LGTD
+192215.7N
+0982609.7E
 NIL
-NIL
-MAST (C)
-525 m
-192209.0N
-0982604.0E
-NIL
-TREE (D)
-534 m
-192204.4N
-0982607.9E
-MAST (E)
-525 m
-192205.2N
-0982603.1E
-MAST (F)
-525 m
-192206.5N
-0982603.4E
-MAST (G)
-525 m
-192207.7N
-0982603.8E
-MAST (H)
-525 m
-192210.3N
-0982604.0E
-MAST (I)
-525 m
-192211.6N
-0982603.9E
-MAST (J)
-525 m
-192212.9N
-0982603.9E
-MAST (O)
-525 m
-192226.5N
-0982608.2E
-MAST (P)
-525 m
-192227.7N
-0982608.7E
-MAST (Q)
-525 m
-192229.0N
-0982608.9E
+APCH RWY 01/ TKOF RWY19
+Telecommunication mast
+ELEV 1955 ft
+NIL/LGTD
+192111.6N
+0982551.9E
+Tree
+ELEV
+1762 ft
+NIL/NIL
+192212.5N
+0982610.5E
+Tree
+ELEV 1787 ft
+NIL/NIL
+192210.5N
+0982603.5E
+Gable roof (House)
+ELEV 2045 ft
+NIL/NIL
+192117.0N
+0982518.0E
+Apron flood light
+pole 1
+ELEV
+1704 ft
+Painted red/white
+LGTD
+192214.3N
+0982609.9E
+Apron flood light
+pole 2
+ELEV 1705 ft
+Painted red/white
+LGTD
+192213.4N
+0982609.6E
+Apron flood light
+pole 3
+ELEV 1706 ft
+Painted red/white
+LGTD
+192212.5N
+0982609.4E
+Radio mast
+ELEV 1833 ft
+Painted red/white
+LGTD
+192122.3N
+0982607.7E
+Radio mast
+ELEV 1929 ft
+Painted red/white
+LGTD
+192146.5N
+0982530.0E
+Radio mast
+ELEV 2020 ft
+Painted red/white
+LGTD
+192329.3N
+0982541.6E
+Radio mast
+ELEV 1728 ft
+Painted red/white
+LGTD
+192213.4N
+0982610.1E
+Telecommunication mast
+ELEV 1870 ft
+Painted red/white
+LGTD
+192120.6N
+0982616.0E
+Telecommunication mast
+ELEV 1825 ft
+Painted red/white
+LGTD
+192123.6N
+0982620.8E
+Telecommunication mast
+ELEV 2165 ft
+Painted red/white
+LGTD
+192307.6N
+0982516.2E
+Telecommunication mast
+ELEV 2068 ft
+Painted red/white
+LGTD
+192311.7N
+0982513.3E
+Telecommunication mast
+ELEV 1979 ft
+NIL/LGTD
+192246.5N
+0982540.8E
+Telecommunication mast
+ELEV 1917 ft
+Painted red/white
+LGTD
+192111.6N
+0982653.9E
+Telecommunication mast
+ELEV 1819 ft
+Painted red/white
+LGTD
+192029.6N
+0982620.2E
+Roof of Fire station
+ELEV 1714 ft
+NIL/NIL
+192214.1N
+0982610.5E
+Roof of Terminal building
+ELEV 1711 ft
+NIL/NIL
+192212.1N
+0982609.9E
 VTCI
 AD 2.11 METEOROLOGICAL INFORMATION PROVIDED
 1
@@ -407,10 +498,13 @@ NIL
 2
 LDI location and LGT
 Anemometer location and LGT
-NIL
+LDI: NIL
+Anemometer: NIL
+WDI: Wind cone at 220 m from THR 01 off set to right side 45 m from RCL, illuminated.
 3
 TWY edge and centre line lighting
-NIL
+TWY edge: NIL
+TWY centre line: NIL
 4
 Secondary power supply/switch-over time
 NIL

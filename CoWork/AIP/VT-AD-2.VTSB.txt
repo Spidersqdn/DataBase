@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSB
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSB-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSB
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSB-en-GB.html
+Aedrome/Heliport VTSB
 VTSB
 — Surat Thani
 VTSB
@@ -22,7 +23,7 @@ Elevation/Reference temperature
 NIL
 5
 MAG VAR/Annual change
-0° 27’WTAD_HP;Annotation:4301.eng;463(2025)/0° 2’ETAD_HP;Annotation:4302.eng;463
+0° 27’W(2025)/0° 2’E
 6
 AD Administration, address, telephone,
 telefax, telex, AFS
@@ -38,7 +39,7 @@ Tel:
 Fax:
 +667 744 1225
 AFS:
-V
+VTSBYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -97,9 +98,9 @@ Fuel/oil types
 JET A-1, AVGAS
 3
 Fuelling facilities/capacity
-1 JET A-1 Refueller @ 12,000 LTFUEL;Annotation:1310.eng;526
-1 JET A-1 Refueller @ 22,000 LTFUEL;Annotation:1311.eng;526
-1 AVGAS DC Motor Dispenser from drum 50 LTFUEL;Annotation:1798.eng;527
+1 JET A-1 Refueller @ 12,000 L
+1 JET A-1 Refueller @ 22,000 L
+1 AVGAS DC Motor Dispenser from drum 50 L
 4
 De-icing facilities
 NIL
@@ -116,13 +117,13 @@ VTSB
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1312.eng;692
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1313.eng;693
+In the city
 3
 Transportation
-LimosineTPASSENGER_FACILITY;Annotation:1799.eng;694, Car rentalTPASSENGER_FACILITY;Annotation:1800.eng;694, TaxiTPASSENGER_FACILITY;Annotation:1801.eng;694
+Limosine, Car rental, Taxi
 4
 Medical facilities
 NIL
@@ -142,7 +143,7 @@ AD category for fire fighting
 Category 8
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1317.eng;558
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -164,20 +165,20 @@ VTSB
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/positions DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCR 1200/R/C/X/
+Strength: PCR 1200/R/C/X/T
 2 | Taxiway width, surface and strength
 TWY A, B and m
 Width: 23 m
 Surface: Asphaltic concrete
-Strength: PCR 800/F/C/X/
+Strength: PCR 800/F/C/X/T
 TWY C (Parallel TWY), D, E, F, G, H, I and J
 Width: 23 m
 Surface: Concrete
-Strength: PCR 550/R/C/X/
+Strength: PCR 550/R/C/X/T
 3
 Altimeter checkpoint location and elevation
-Location: At apronTAD_HP;Annotation:4303.eng;463
-ELEV: 19 FTTAD_HP;Annotation:4304.eng;463
+Location: At apron
+ELEV: 19 FT
 4
 VOR checkpoints
 NIL
@@ -256,11 +257,12 @@ Supply TAF from Southern East-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2444.eng;824
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2445.eng;824
-Tel: +667 744 1132 ext. 5514TSERVICE;Annotation:2446.eng;824
+Personal Consultation
+Tel: +667 744 1132 ext. 5514
 6
 Flight documentation
 Language(s) used
@@ -268,7 +270,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2447.eng;824, U85TSERVICE;Annotation:2448.eng;824, Daily Weather ForecastTSERVICE;Annotation:2449.eng;824, satellite and radar imagesTSERVICE;Annotation:2450.eng;824
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -295,19 +297,19 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 04
 044.09°
 3000x45
-PCR 800/F/C/X/
+PCR 800/F/C/X/T
 Asphaltic concrete
 090722.19N
 0990733.72E
-20 ft
+THR 20 ft
 22
 224.09
 3000x45
-PCR 800/F/C/X/
+PCR 800/F/C/X/T
 Asphaltic concrete
 090832.55N
 0990842.50E
-18.0 ft
+THR 18.0 ft
 Slope of RWY-SWY
 SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | RESA
@@ -420,7 +422,7 @@ VTSB
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1318.eng;525, FLG W G EV 7 SECTAERO_GND_LGT;Annotation:854.eng;525
+ABN: At Tower Building, FLG W G EV 7 SEC
 IBN: NIL
 2
 LDI location and LGT
@@ -432,10 +434,10 @@ EDGE: ALL TWY
 4
 Secondary power supply/switch-over time
 Secondary power supply to all air field lighting (AFL)
-Switch-over time: 20 SECTAD_HP;Annotation:1320.eng;463
+Switch-over time: 20 SEC
 5
 Remarks
-Flares 2 HR PNTAERO_GND_LGT;Annotation:1802.eng;525
+Flares 2 HR PN
 VTSB
 AD 2.16 HELICOPTER LANDING AREA
 1
@@ -464,7 +466,7 @@ VTSB
 AD 2.17 ATS AIRSPACE
 1
 Designation and lateral limits
-A circle of 5 NM radius centred on S DVOR/DME
+A circle of 5 NM radius centred on STN DVOR/DME
 (090746N 0990805E)
 2
 Vertical limits
@@ -494,21 +496,22 @@ Remarks
 APP
 Surat Thani Approach
 123.35 / 240.0 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Surat Thani Tower
 122.7 MHz
 274.5 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 As AD OPR HR
 GND
 Surat Thani Ground
 121.9 MHz
 275.8 MHz
 As AD OPR HR
-A
+ATIS
 Surat Thani Airport
 125.95 MHz
 As AD OPR HR
@@ -526,7 +529,7 @@ Elevation of DME transmitting antenna
 Remarks
 1 | 2 | 3 | 4 | 5 | 6 | 7
 DVOR/DME
-S
+STN
 110.6 MHz
 CH43X
 H24
@@ -542,7 +545,7 @@ RDL 191-360 DEG ALT should not below 4000 ft
 RDL 227 DEG distance approximate 10-13 DME out of tolerance roughness and scalloping.
 ILS CAT I
 LOC 22
-IS
+ISTN
 109.5 MHz
 H24
 090715.0N
@@ -561,7 +564,8 @@ CH32X
 090821.7N
 0990837.4E
 - DME co-located with GlideSlope power output 100 wattsUni-directional
-SR
+TACAN
+SRT
 CH79
 2300-1100
 0907.9N

@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTBS
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTBS-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBS
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBS-en-GB.html
+Aedrome/Heliport VTBS
 VTBS
 — Bangkok/ Suvarnabhumi International Airport
 VTBS
@@ -33,10 +34,10 @@ Tel:
 Fax: +662 132 1889
 URL: https://suvarnabhumi.airportthai.co.th
 AFS:
-V
+VTBSYDYX
 7
 Types of traffic permitted (IFR/VFR)
-IFR / AuthorizedTRULES_PROC_AD_HP;Annotation:1267.eng;528 VFR
+IFR / Authorized VFR
 8
 Remarks
 Operator: Airports of Thailand Public Company Limited (AOT)
@@ -190,7 +191,7 @@ URL: www.thaicatering.com
 Email:
 [email protected]
 SITA:
-BKKDC
+BKKDCTG
 Tel:
 +662 137 2101-5
 Tel:
@@ -219,27 +220,27 @@ VTBS
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-At ADTPASSENGER_FACILITY;Annotation:1268.eng;685 and in the cityTPASSENGER_FACILITY;Annotation:1269.eng;685.
+At AD and in the city.
 2
 Restaurants
-At ADTPASSENGER_FACILITY;Annotation:1270.eng;686 and in the cityTPASSENGER_FACILITY;Annotation:1271.eng;686.
+At AD and in the city.
 3
 Transportation
-Airport Rail LinkTPASSENGER_FACILITY;Annotation:1272.eng;687, busesTPASSENGER_FACILITY;Annotation:1273.eng;687, taxisTPASSENGER_FACILITY;Annotation:1274.eng;687 and car hireTPASSENGER_FACILITY;Annotation:1275.eng;687 from the AD.
+Airport Rail Link, buses, taxis and car hire from the AD.
 4
 Medical facilities
-Medical clinic which provides first aid and emergency response at ADTPASSENGER_FACILITY;Annotation:1276.eng;688 is open 24 hours.
+Medical clinic which provides first aid and emergency response at AD is open 24 hours.
 Emergency number is +662 132 7777.
 5
 Bank and Post Office
-At ADTPASSENGER_FACILITY;Annotation:1278.eng;689.
+At AD.
 6
 Tourist Office
-At ADTPASSENGER_FACILITY;Annotation:1477.eng;738.
+At AD.
 7
 Remarks
 For further information visit Internet address :
-https://suvarnabhumi.airportthai.co.thTPASSENGER_FACILITY;Annotation:1280.eng;691
+https://suvarnabhumi.airportthai.co.th
 VTBS
 AD 2.6 RESCUE AND FIRE FIGHTING SERVICES
 1
@@ -247,10 +248,10 @@ AD category for fire fighting
 Category 10
 2
 Rescue equipment
-Adequately provided as recommended by ICAOTAD_HP_GND_SER;Annotation:1282.eng;557
+Adequately provided as recommended by ICAO
 3
 Capability for removal of disabled aircraft
-Capable of handling all aircraft up to B744TAD_HP_GND_SER;Annotation:1283.eng;557 dimensions & weight, operated by Thai Airways International Plc.
+Capable of handling all aircraft up to B744 dimensions & weight, operated by Thai Airways International Plc.
 For removal of disabled aircraft, please contact:
 Airside Operations Department
 Tel: +662 132 6801
@@ -277,9 +278,9 @@ AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
 Main Apron, East Apron and West Apron
-Strength: PCR 1360/R/D/W/
+Strength: PCR 1360/R/D/W/T
 SAT-1 Apron
-Strength: PCR 1010/R/A/W/
+Strength: PCR 1010/R/A/W/T
 2 | Taxiway width, surface and strength
 Minimum Width: 25 m
 Taxiways: B2, B3, B4, B5, B6, B7, B8, B9, B10, B11, B12 and B13
@@ -289,10 +290,10 @@ Taxiways: E, E1, E2, E3, E5, E6, E7, E8, E9, E10, E12, E13, E15, E17, E19 and E2
 H, H1 and H2
 Taxilanes: T1, T2, T3, T4, T5, T10, T11, T12, T13 and T14
 Surface: Asphalt
-Strength: PCR 1730/F/D/X/
+Strength: PCR 1730/F/D/X/T
 Taxiways: F3, F5, F6, F7, F9, F10 and F15
 Surface: Asphalt
-Strength: PCR 870/F/C/X/
+Strength: PCR 870/F/C/X/T
 Taxiways: B1
 Taxilanes: T6, T7, T8, T9, T15, T16 and T17
 Surface: Concrete
@@ -332,7 +333,7 @@ Strength: PCR 1220/R/C/W/T
 3
 Altimeter checkpoint location and elevation
 Location : At Apron
-Elevation : 4 ft TAD_HP;Annotation:50.eng;209
+Elevation : 4 ft
 4
 VOR checkpoints
 NIL
@@ -352,7 +353,7 @@ Nose-in guidance at aircraft stands.
 Description of the Visual Docking Guidance System (VDGS) is provided in AIP-Thailand VTBS AD 2.20 LOCAL AERODROME REGULATIONS Item 13 VISUAL DOCKING GUIDANCE SYSTEM
 2
 RWY and TWY markings and LGT
-RWY: Designation, , , Centre line, edge and runway end marked and lighted.
+RWY: Designation, THR, TDZ, Centre line, edge and runway end marked and lighted.
 TWY: Centre line and edge marked and lighted.
 3
 Stop bars
@@ -1106,22 +1107,22 @@ Aeronautical Meteorology Division
 4
 Trend forecast
 Interval of issuance
-TRENDTSERVICE;Annotation:1478.eng;823
-30 MinTSERVICE;Annotation:1479.eng;823
+TREND
+30 Min
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:1482.eng;823
-Tel: +662 134 0006-07TSERVICE;Annotation:1480.eng;823
-Fax: +662 134 0009TSERVICE;Annotation:1481.eng;823
+Personal Consultation
+Tel: +662 134 0006-07
+Fax: +662 134 0009
 6
 Flight documentation
 Language(s) used
-ChartsTSERVICE;Annotation:1288.eng;823, Tabular FormsTSERVICE;Annotation:1289.eng;823 and Abbreviated Plain Language Texts
+Charts, Tabular Forms and Abbreviated Plain Language Texts
 English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:1290.eng;823, U85TSERVICE;Annotation:1291.eng;823, U70TSERVICE;Annotation:1292.eng;823, U50TSERVICE;Annotation:1293.eng;823, U40TSERVICE;Annotation:1294.eng;823, U30TSERVICE;Annotation:1295.eng;823, U25TSERVICE;Annotation:1296.eng;823, U20TSERVICE;Annotation:1297.eng;823, SWHTSERVICE;Annotation:1298.eng;823, SWMTSERVICE;Annotation:2101.eng;823, SWLTSERVICE;Annotation:1299.eng;823, P85TSERVICE;Annotation:1300.eng;823, P70TSERVICE;Annotation:1301.eng;823, P50TSERVICE;Annotation:1302.eng;823, P40TSERVICE;Annotation:1303.eng;823, P30TSERVICE;Annotation:1304.eng;823, P25TSERVICE;Annotation:1305.eng;823, P20TSERVICE;Annotation:1306.eng;823, P15TSERVICE;Annotation:1307.eng;823, satellite and radar picturesTSERVICE;Annotation:1308.eng;823
+S, U85, U70, U50, U40, U30, U25, U20, SWH, SWM, SWL, P85, P70, P50, P40, P30, P25, P20, P15, satellite and radar pictures
 8
 Supplementary equipment available for
 providing information
@@ -1149,10 +1150,10 @@ RWY end coordinates
 THR geoid undulation
 THR elevation and highest elevation of TDZ of precision APP RWY
 1 | 2 | 3 | 4 | 5 | 6
-;;02R
+02R
 014.42°
 3700x60
-1650/F/D/X/
+1650/F/D/X/T
 Asphalt
 134016.60N
 1004404.79E
@@ -1161,7 +1162,7 @@ THR/TDZ 4.2 ft (1.3 m)
 20L
 194.42°
 3700x60
-1650/F/D/X/
+1650/F/D/X/T
 Asphalt
 134213.21N
 1004435.44E
@@ -1170,7 +1171,7 @@ THR/TDZ 4.0 ft (1.2 m)
 01
 014.42°
 4000x60
-1650/F/D/X/
+1650/F/D/X/T
 Asphalt
 133924.11N
 1004506.59E
@@ -1179,7 +1180,7 @@ THR/TDZ 3.7 ft (1.1 m)
 19
 194.42°
 4000x60
-1650/F/D/X/
+1650/F/D/X/T
 Asphalt
 134130.17N
 1004539.72E
@@ -1187,11 +1188,11 @@ Asphalt
 THR/TDZ 3.7 ft (1.1 m)
 02L
 014.00°
-4000x60 | PCR 840/F/C/X/Asphalt
+4000x60 | PCR 840/F/C/X/TAsphalt
 133954.63N 1004345.28E-94 ft (-29 m) | THR 8 ft (2 m)
 20R
 194.00°
-4000x60 | PCR 840/F/C/X/Asphalt
+4000x60 | PCR 840/F/C/X/TAsphalt
 134200.68N 1004418.41E-94 ft (-29 m) | THR 8 ft (2 m)
 Slope of RWY-SWY
 SWY dimensions (m)
@@ -1330,7 +1331,7 @@ LIH;
 with FLG
 Green
 PAPI
-LEF/3°
+LEFT/3°
 (63.82 ft)
 900 m
 3700 m, 30 m
@@ -1358,7 +1359,7 @@ LIH;
 with FLG
 Green
 PAPI
-LEF/3°
+LEFT/3°
 (63.82 ft)
 900 m
 3700 m, 30 m
@@ -1386,7 +1387,7 @@ LIH;
 with FLG
 Green
 PAPI
-LEF/3°
+LEFT/3°
 (63.82 ft)
 900 m
 4000 m, 30 m
@@ -1414,7 +1415,7 @@ LIH;
 with FLG
 Green
 PAPI
-LEF/3°
+LEFT/3°
 (63.82 ft)
 900 m
 4000 m, 30 m
@@ -1441,7 +1442,7 @@ CAT II
 LIH
 Green
 PAPI
-LEF/3°
+LEFT/3°
 (63.82 ft)
 900 m
 4000 m, 30 m
@@ -1468,7 +1469,7 @@ CAT II
 LIH
 Green
 PAPI
-LEF/3°
+LEFT/3°
 (63.82 ft)
 900 m
 4000 m, 30 m
@@ -1492,17 +1493,17 @@ VTBS
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: On top of ATC towerTAERO_GND_LGT;Annotation:1309.eng;47 (134147N 1004458E), H24, Flashing White/Green every 2 - 3 secondsTAERO_GND_LGT;Annotation:45.eng;47
+ABN: On top of ATC tower (134147N 1004458E), H24, Flashing White/Green every 2 - 3 seconds
 IBN: NIL
 2
 LDI location and LGT
 Anemometer location and LGT
 6 WDIs are lighted and installed at following locations:
-- 4 WDIs 300 m from THR 01, THR 19, THR 02R, THR 20L, 115 m off-set from RWY Centre Line.TAD_HP;Annotation:46.eng;209
+- 4 WDIs 300 m from THR 01, THR 19, THR 02R, THR 20L, 115 m off-set from RWY Centre Line.
 - 1 WDI 280 m from THR 02L, 120 m off-set from RWY Centre Line.
 - 1 WDI 300 m from THR 20R, 120 m off-set from RWY Centre Line.
 6 Anemometers are lighted and installed at following locations:
-- 4 Anemometers 350 m from THR 01, THR 19, THR 02R, THR 20L.TAD_HP;Annotation:1484.eng;209
+- 4 Anemometers 350 m from THR 01, THR 19, THR 02R, THR 20L.
 - 2 Anemometers 371 m from THR 02L, THR 20R.
 3
 TWY edge and centre line lighting
@@ -1520,7 +1521,7 @@ Switch-over time: Lights Associated to Runway 0 sec (UPS) include
 - Runway Guard Lights
 - Runway End Lights
 - Runway Threshold Lights
-: Other lighting 15 secTAD_HP;Annotation:47.eng;209
+: Other lighting 15 sec
 5
 Remarks
 NIL
@@ -1580,13 +1581,13 @@ Remarks
 1 | 2 | 3 | 4 | 5
 APP
 Bangkok Approach
-119.1 MHz / 274.5 MHz.3 MHz / 274.5 MHz
+119.1 MHz / 274.5 MHz120.3 MHz / 274.5 MHz
 122.35 MHz / 274.5 MHz
 124.35 MHz / 274.5 MHz
 125.2 MHz / 274.5 MHz
 133.4 MHz / 274.5 MHz
-125.8 MHz)
-121.5 MHz) / 243.0 MHz)
+125.8 MHz2)
+121.5 MHz1) / 243.0 MHz1)
 H24
 1)Emergency frequency
 2)Clearance delivery for aircraft departing to adjacent aerodromes and helicopters operating within BKK CTR
@@ -1596,18 +1597,18 @@ H24
 6)Departure ATIS
 Suvarnabhumi Departure
 119.25 MHz / 274.5 MHz
-121.5 MHz) / 243.0 MHz)
+121.5 MHz1) / 243.0 MHz1)
 H24
 Suvarnabhumi Arrival
 121.1 MHz / 274.5 MHz
 126.3 MHz / 274.5 MHz
-121.5 MHz) / 243.0MHz)
+121.5 MHz1) / 243.0MHz1)
 H24
 TWR
 Suvarnabhumi Tower
-118.2 MHz) / 262.5 MHz
-119.0 MHz)
-121.5 MHz) / 243.0 MHz)
+118.2 MHz3) / 262.5 MHz
+119.0 MHz4)
+121.5 MHz1) / 243.0 MHz1)
 H24
 Suvarnabhumi Ground
 121.65 MHz / 275.8 MHz
@@ -1619,9 +1620,9 @@ Suvarnabhumi Delivery
 128.7 MHz
 133.8 MHz
 H24
-A
+ATIS
 Suvarnabhumi Airport
-133.6 MHz)/ 278.6 MHz)/ 127.65 MHz)
+133.6 MHz5)/ 278.6 MHz5)/ 127.65 MHz6)
 H24
 VTBS
 AD 2.19 RADIO NAVIGATION AND LANDING AIDS

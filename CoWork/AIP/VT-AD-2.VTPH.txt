@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTPH
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTPH-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTPH
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTPH-en-GB.html
+Aedrome/Heliport VTPH
 VTPH
 — Prachuap Khiri Khan/ Hua Hin
 VTPH
@@ -36,7 +37,7 @@ Tel:
 Fax:
 +663 252 0182
 AFS:
-V
+VTPHYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
@@ -94,9 +95,9 @@ Fuel/oil types
 JET A-1, AVGAS 100KK, JP8
 3
 Fuelling facilities/capacity
-2 JET A-1 Refuellers @ 12,000 LTFUEL;Annotation:1720.eng;557
-1 AVGAS 100LL Refueller @ 5,000 LTFUEL;Annotation:1721.eng;558
-750-1100 L/MinTFUEL;Annotation:1722.eng;559
+2 JET A-1 Refuellers @ 12,000 L
+1 AVGAS 100LL Refueller @ 5,000 L
+750-1100 L/Min
 4
 De-icing facilities
 NIL
@@ -113,19 +114,19 @@ VTPH
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1723.eng;815
+In the city
 2
 Restaurants
-In the airportTPASSENGER_FACILITY;Annotation:1724.eng;816
+In the airport
 3
 Transportation
-LimousinesTPASSENGER_FACILITY;Annotation:1725.eng;817, car rentTPASSENGER_FACILITY;Annotation:1726.eng;817, TaxiTPASSENGER_FACILITY;Annotation:1727.eng;817
+Limousines, car rent, Taxi
 4
 Medical facilities
-First AID at ADTPASSENGER_FACILITY;Annotation:1728.eng;818 and hospital in the cityTPASSENGER_FACILITY;Annotation:1729.eng;818
+First AID at AD and hospital in the city
 5
 Bank and Post Office
-In the cityTPASSENGER_FACILITY;Annotation:1730.eng;819
+In the city
 6
 Tourist Office
 NIL
@@ -139,7 +140,7 @@ AD category for fire fighting
 Category 6
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1731.eng;584
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -161,15 +162,15 @@ VTPH
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 45/R/B/Y/
+Strength: PCN 45/R/B/Y/T
 2 | Taxiway width, surface and strength
 Width: 23 m
 Surface: Concrete and asphalt
-Strength: PCN 42/F/B/Y/
+Strength: PCN 42/F/B/Y/T
 3
 Altimeter checkpoint location and elevation
 Location : At Apron
-Elevation : 7 m (22 ft) TALTIMETER_SOURCE_STS;Annotation:3942.eng;1761
+Elevation : 7 m (22 ft)
 4
 VOR checkpoints
 NIL
@@ -416,11 +417,12 @@ Supply TAF from Southern East-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2454.eng;849
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2455.eng;849
-Tel: +663 252 0831 ext. 5229TSERVICE;Annotation:2456.eng;849
+Personal Consultation
+Tel: +663 252 0831 ext. 5229
 6
 Flight documentation
 Language(s) used
@@ -428,7 +430,7 @@ NIL
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2457.eng;849, U85TSERVICE;Annotation:2458.eng;849, Daily Weather ForecastTSERVICE;Annotation:2459.eng;849, satellite and radar imagesTSERVICE;Annotation:2460.eng;849
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
@@ -454,21 +456,21 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 16
 159.96°
 2100x35
-PCN 42/F/B/Y/
+PCN 42/F/B/Y/T
 Concrete and asphalt
 123841.01N
 0995652.75E
-THR 62 F
-TDZ 62 F
+THR 62 FT
+TDZ 62 FT
 34
 339.96°
 2100x35
-PCN 42/F/B/Y/
+PCN 42/F/B/Y/T
 Concrete and asphalt
 123741.54N
 0995715.28E
-THR 17 F
-TDZ 22 F
+THR 17 FT
+TDZ 22 FT
 Slope of RWY-SWY
 SWY dimensions (M)
 CWY dimensions (M) | Strip dimensions (M) | OFZ | Remarks
@@ -571,7 +573,7 @@ VTPH
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1734.eng;512, FLG W EV 7 SECTAERO_GND_LGT;Annotation:830.eng;512
+ABN: At Tower Building, FLG W EV 7 SEC
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -582,7 +584,7 @@ EDGE: All TWY
 4
 Secondary power supply/switch-over time
 Secondary power supply to all lighting at AD.
-Switch-over time 12 SEC.TAD_HP;Annotation:1736.eng;449
+Switch-over time 12 SEC.
 5
 Remarks
 NIL
@@ -644,20 +646,21 @@ Remarks
 APP
 Hua Hin Approach
 126.2 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Hua Hin Tower
 122.7 MHz
 236.6 MHz
-121.5 MHz)
-243.0 MHz)
+121.5 MHz1)
+243.0 MHz1)
 As AD OPR HR
 GND
 Hua Hin Ground
 121.9 MHz
 As AD OPR HR
-A
+ATIS
 Hua Hin Airport
 126.8 MHz
 As AD OPR HR

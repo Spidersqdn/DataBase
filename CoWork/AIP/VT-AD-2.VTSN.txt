@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSN
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSN-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSN
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSN-en-GB.html
+Aedrome/Heliport VTSN
 VTSN
 — Nakhon Si Thammarat / Cha - Ian
 VTSN
@@ -37,7 +38,7 @@ Tel:
 Fax:
 +667 534 3052
 AFS:
-V
+VTSNYDYX
 7
 Types of traffic permitted (IFR/VFR)
 VFR
@@ -109,10 +110,10 @@ VTSN
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the cityTPASSENGER_FACILITY;Annotation:1637.eng;788
+In the city
 2
 Restaurants
-In the cityTPASSENGER_FACILITY;Annotation:1638.eng;789
+In the city
 3
 Transportation
 NIL
@@ -135,7 +136,7 @@ AD category for fire fighting
 Category 4
 2
 Rescue equipment
-YesTAD_HP_GND_SER;Annotation:1639.eng;577
+Yes
 3
 Capability for removal of disabled aircraft
 NIL
@@ -157,11 +158,11 @@ VTSN
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength
 Surface: Concrete
-Strength: PCN 61/R/C/X/
+Strength: PCN 61/R/C/X/T
 2 | Taxiway width, surface and strength
 Width: 23 M
 Surface: Concrete and asphalt
-Strength: PCN 41/F/C/X/
+Strength: PCN 41/F/C/X/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -266,14 +267,14 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 18
 NIL
 2300x45
-PCN 20/F/B/Y/
+PCN 20/F/B/Y/T
 Concrete and asphalt
 NIL
 NIL
 36
 NIL
 2300x45
-PCN 20/F/B/Y/
+PCN 20/F/B/Y/T
 Concrete and asphalt
 NIL
 NIL
@@ -372,7 +373,7 @@ VTSN
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: At Tower BuildingTAERO_GND_LGT;Annotation:1640.eng;558
+ABN: At Tower Building
 2
 LDI location and LGT
 Anemometer location and LGT
@@ -417,7 +418,7 @@ Designation and lateral limits
 A circle of 5 NM radius centred on Nakhon Si Thammarat NDB (0827.7N 9957.7E)
 2
 Vertical limits
-2000 F/AGL
+2000 FT/AGL
 3
 Airspace classification
 D

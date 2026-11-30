@@ -1,5 +1,6 @@
-# AIP Thailand AIRAC 2026-11-26 VT-AD-2.VTSM
-# https://aip.caat.or.th/2026-11-26-AIRAC/html/eAIP/VT-AD-2.VTSM-en-GB.html
+# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSM
+# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSM-en-GB.html
+Aedrome/Heliport VTSM
 VTSM
 — Surat Thani/ Samui
 VTSM
@@ -23,7 +24,7 @@ Elevation/Reference temperature
 -24 m (-78 ft)
 5
 MAG VAR/Annual change
-0°26' WTAD_HP;Annotation:4286.eng;465(2025)/0°2' ETAD_HP;Annotation:4287.eng;465/year
+0°26' W(2025)/0°2' E/year
 6
 AD Administration, address, telephone,
 telefax, telex, AFS
@@ -33,22 +34,22 @@ Amphoe Koh Samui
 Surat Thani Province 84320
 Thailand
 Tel:
-+667 742 8526 TTEL_CONTACT;Annotation:4288.eng;2690
++667 742 8526
 Fax:
-+667 725 6270TTEL_CONTACT;Annotation:4289.eng;2690
++667 725 6270
 Email:
 [email protected],
-[email protected]TTEL_CONTACT;Annotation:4290.eng;2690
+[email protected]
 URL:
 www.samuiairport.com
 AFS:
-V
+VTSMYDYX
 7
 Types of traffic permitted (IFR/VFR)
 IFR/VFR
 8
 Remarks
-Operator: BANGKOK AIRPORT MANAGEMENT COMPANY LIMI
+Operator: BANGKOK AIRPORT MANAGEMENT COMPANY LIMITED
 VTSM
 AD 2.3 OPERATIONAL HOURS
 1
@@ -125,20 +126,20 @@ VTSM
 AD 2.5 PASSENGER FACILITIES
 1
 Hotels
-In the vicinity of ADTPASSENGER_FACILITY;Annotation:1323.eng;695
+In the vicinity of AD
 2
 Restaurants
-At ADTPASSENGER_FACILITY;Annotation:1324.eng;696
+At AD
 3
 Transportation
-LimousineTPASSENGER_FACILITY;Annotation:1325.eng;697 service
+Limousine service
 Car rental service
 4
 Medical facilities
-First aid at ADTPASSENGER_FACILITY;Annotation:1326.eng;698
+First aid at AD
 5
 Bank and Post Office
-Money ExchangeTPASSENGER_FACILITY;Annotation:1327.eng;699: Available
+Money Exchange: Available
 Post Office: NIL
 6
 Tourist Office
@@ -161,7 +162,7 @@ Rescue equipment
 NISSAN (UD) (5,700 L water, 570 L foam).
 3
 Capability for removal of disabled aircraft
-Available up to A319TAD_HP_GND_SER;Annotation:2721.eng;586
+Available up to A319
 4
 Remarks
 For removal of disabled aircraft by contracted external resource,
@@ -186,17 +187,17 @@ VTSM
 AD 2.8 APRONS, TAXIWAYS AND CHECK LOCATIONS/POSITIONS DATA
 1 | Apron surface and strength | - East Apron
 Surface: Concrete
-Strength: PCR 440/R/B/W/
+Strength: PCR 440/R/B/W/T
 - West Apron
 Surface: Concrete
-Strength: PCR 400/R/A/W/
+Strength: PCR 400/R/A/W/T
 2 | Taxiway width, surface and strength
-- Taxiway AWidth: 30 mSurface: ConcreteStrength: PCR 440/R/C/W/- Taxiway B Width: 30 mSurface: ConcreteStrength: PCR 400/R/A/W/- Taxiway CWidth: 30 mSurface: ConcreteStrength: PCR 480/R/D/W/- Taxiway D
-Width: 30 mSurface: ConcreteStrength: PCR 410/R/C/W/- Taxiway E
-Width: 30 mSurface: ConcreteStrength: PCR 450/R/C/W/- Taxiway F
+- Taxiway AWidth: 30 mSurface: ConcreteStrength: PCR 440/R/C/W/T- Taxiway B Width: 30 mSurface: ConcreteStrength: PCR 400/R/A/W/T- Taxiway CWidth: 30 mSurface: ConcreteStrength: PCR 480/R/D/W/T- Taxiway D
+Width: 30 mSurface: ConcreteStrength: PCR 410/R/C/W/T- Taxiway E
+Width: 30 mSurface: ConcreteStrength: PCR 450/R/C/W/T- Taxiway F
 Width: 30 m
 Surface: Concrete
-Strength: PCR 570/R/C/W/
+Strength: PCR 570/R/C/W/T
 3
 Altimeter checkpoint location and elevation
 NIL
@@ -277,23 +278,24 @@ Supply TAF from Southern East-Coast Meteorological Center
 4
 Type of landing forecast
 Interval of issuance
-1 HRTSERVICE;Annotation:2434.eng;825
+TREND
+1 HR
 5
 Briefing/consultation provided
-Personal ConsultationTSERVICE;Annotation:2435.eng;825
-Tel: +667 742 8520TSERVICE;Annotation:2436.eng;825
+Personal Consultation
+Tel: +667 742 8520
 6
 Flight documentation
 Language(s) used
-ThaiTSERVICE;Annotation:1805.eng;825/EnglishTSERVICE;Annotation:1806.eng;825
+Thai/English
 7
 Charts and other information available for
 briefing or consultation
-STSERVICE;Annotation:2437.eng;825, U85TSERVICE;Annotation:2438.eng;825, Daily Weather ForecastTSERVICE;Annotation:2439.eng;825, satellite and radar imagesTSERVICE;Annotation:2440.eng;825
+S, U85, Daily Weather Forecast, satellite and radar images
 8
 Supplementary equipment available for
 providing information
-BarometerTSERVICE;Annotation:2441.eng;825, AnemometerTSERVICE;Annotation:2442.eng;825 and Thermometer ScreenTSERVICE;Annotation:2443.eng;825
+Barometer, Anemometer and Thermometer Screen
 9
 ATS units provided with information
 Samui TWR
@@ -315,18 +317,20 @@ THR elevation and highest elevation of TDZ of precision APP RWY
 17
 174.48°
 2100x45
-PCR 680/F/C/X/
+PCR 680/F/C/X/T
 Asphalt
-093319.40N
-1000342.26E
+093319.46N
+1000342.25E
+-79 ft (-24 m)
 43 ft
 35
 354.48°
 2100x45
-PCR 680/F/C/X/
+PCR 680/F/C/X/T
 Asphalt
-093227.55N
-1000347.31E
+093227.61N
+1000347.32E
+-78 ft (-24 m)
 56 ft
 Slope of RWY-SWY
 SWY dimensions (m)
@@ -334,24 +338,22 @@ CWY dimensions (m) | Strip dimensions (m) | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12
 0% / 0.8%
 1300 m / 800 m
-TRWY_DIRECTION;Annotation:485.eng;423
 225x45
 60x150
-2085TRWY;Annotation:1335.eng;477x150
+2085x150
 NIL
 See below
 -0.8% / 0%
 800 m / 1300 m
-TRWY_DIRECTION;Annotation:486.eng;424
 (See of Type A chart)
 60x45
 60x150
-2020TRWY;Annotation:1334.eng;477x150
+2020x150
 NIL
 See below
 Remarks
 Infringement of RWY strips
-Infringement maximum of 52.5 m start at 376 m to 480 m from runway threshold 35, located on left side of runway 35.TRWY;Annotation:483.eng;477
+Infringement maximum of 52.5 m start at 376 m to 480 m from runway threshold 35, located on left side of runway 35.
 VTSM
 AD 2.13 DECLARED DISTANCES
 RWY Designator
@@ -414,7 +416,7 @@ PAPI
 Right 3°
 (49.30 ft)
 White
-2 PairsTRWY_DIRECTION_LGT_SYS;Annotation:1333.eng;906
+2 Pairs
 646m
 2100 m,30 m
 White
@@ -432,7 +434,7 @@ FM 1500-2100 m,
 LIH
 Red
 NIL
-RTILTRWY_DIRECTION_ALS;Annotation:1332.eng;705
+RTIL
 35
 NIL
 Green
@@ -440,7 +442,7 @@ PAPI
 Left 3.2°
 (46.92 ft)
 White
-2 PairsTRWY_DIRECTION_LGT_SYS;Annotation:1331.eng;905
+2 Pairs
 647m
 2100 m,30 m
 White
@@ -458,24 +460,24 @@ FM 1500-2100 m,
 LIH
 Red
 NIL
-RTILTRWY_DIRECTION_ALS;Annotation:1330.eng;704
+RTIL
 VTSM
 AD 2.15 OTHER LIGHTING, SECONDARY POWER SUPPLY
 1
 ABN/IBN location, characteristics and hours of operation
-ABN: at Control TowerTAERO_GND_LGT;Annotation:1342.eng;547 FLG/WG. EV 3 SecTAERO_GND_LGT;Annotation:1341.eng;547
+ABN: at Control Tower FLG/WG. EV 3 Sec
 2300-1500
 2
 LDI location and LGT
 Anemometer location and LGT
-LDI: 3 Wind cone with illumination at THR 17TAD_HP;Annotation:1337.eng;465, 500 m and 800 m from THR 17TAD_HP;Annotation:1338.eng;465 and 180 m from THR 35TAD_HP;Annotation:1339.eng;465
-Anemometer: At MET Station 410 m from THR 17TAD_HP;Annotation:1336.eng;465
+LDI: 3 Wind cone with illumination at THR 17, 500 m and 800 m from THR 17 and 180 m from THR 35
+Anemometer: At MET Station 410 m from THR 17
 3
 TWY edge and centre line lighting
 TWY edge Lighted
 4
 Secondary power supply/switch-over time
-Electrical Generator / 0 Sec (UPS)TAD_HP;Annotation:1340.eng;465
+Electrical Generator / 0 Sec (UPS)
 5
 Remarks
 NIL
@@ -537,18 +539,19 @@ Remarks
 APP
 Samui Approach
 129.6 MHz / 305.4 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 1)Emergency frequency
+TWR
 Samui Tower
 118.9 MHz
-121.5 MHz)
+121.5 MHz1)
 As AD OPR HR
 GND
 Samui Ground
 121.9 MHz
 As AD OPR HR
-A
+ATIS
 Samui Airport
 128.6 MHz
 As AD OPR HR
@@ -600,10 +603,10 @@ When another aircraft is on the runway, an aircraft shall commence its take-off 
 Aircraft must commence takeoff roll within 260 seconds (4.20 minutes) from aircraft entering the Runway.
 VTSM
 AD 2.21 NOISE ABATEMENT PROCEDURES
-1. ICAO Noise Abatement Departure Procedure RWY/35
+1. ICAO Noise Abatement Departure Procedure RWY17/35
 1.1 ICAO have developed aircraft operating procedures, Noise Abatement Departure Procedure 1 (NADP 1) and Noise Abatement Departure Procedure 2 (NADP 2), for the take-off climb to ensure that the necessary safety of flight operations is maintained whilst minimizing exposure to noise on the ground.
 1.2 NADP 1 is intended to provide noise reduction for noise sensitive areas in close proximity to the departure end of the runway. NADP 2 provides noise reduction to areas more distant from the runway end.
-1.3 All operators are to adopt NADP 1 procedures for all take-offs from Samui Airport on RWY or RWY
+1.3 All operators are to adopt NADP 1 procedures for all take-offs from Samui Airport on RWY17 or RWY35
 1.4 Full details of NADP 1 and NADP 2 are contained in ICAO Procedures for Air Navigation Services – Aircraft Operations, Volume 1 – Flight Procedures (PANSOPS, Doc 8168 Volume 1).
 1.5 For Propeller and Turboprop Aeroplane, after take-off Pilot-in-Command should aim to use an airspeed giving the best rate of climb.
 2. Noise Mitigating Measures
@@ -612,7 +615,7 @@ Preferential use of Runway
 APU Restrictions
 Reverse Thrust Use
 2.2 Preferential use of Runway
-RWY for take-off and RWY for landing are preferentially to be used. However, in order to achieve maximum flight safety, this procedure is not applied under the following circumstances.
+RWY35 for take-off and RWY17 for landing are preferentially to be used. However, in order to achieve maximum flight safety, this procedure is not applied under the following circumstances.
 The use of other runway is necessary in consideration of safety of the aircraft operation.
 The condition of the specified runway is not suitable for landing or take-off.
 The tail wind component, including gusts, exceeds 5 kt.
@@ -679,7 +682,7 @@ AD 2.23 ADDITIONAL INFORMATION
 1.1 Bird concentrations in the vicinity of Samui International Airport.
 It has been noted that the vicinity of Samui International Airport frequently has the presence of both migratory and resident bird species. While migratory species mostly occur from October to June, resident birds are present throughout the year, and their populations fluctuate due to a variety of factors.
 Resident bird species that have potential hazard to aircraft are as follows:
-Species | Weight (KG) | Zone | Period
+Species | Weight (kg) | Zone | Period
 Rock Pigeon | 0.201-1.000 | Threshold 35 | All year
 Common Myna | 0.051-0.200 | All over | All year
 Large - billed Crow | > 5.000 | All over | All year
@@ -690,7 +693,7 @@ Medium Egret | > 5.000 | All over | All year
 Brahminy Kite | > 5.000 | All over | All year
 Red-wattled Lapwing | 1.000-5.000 | Threshold 35 | All year
 Migratory bird species that have potential hazard to aircraft are as follows:
-Species | Weight (KG) | Zone | Period
+Species | Weight (kg) | Zone | Period
 Blue-tailed Bee-eater | 0.051-0.200 | All over | December-June
 Chinese Pond-Heron | > 5.000 | All over | October-April
 Pacific Golden-Plover | 1.000-5.000 | All over | October-March
@@ -700,7 +703,7 @@ Samui International Airport implements measures to reduce bird populations and t
 Pilots are requested to report bird strikes to the Safety Manager of the airport via wildlife control staff as follows:
 E-mail: [email protected]
 2. Exemption granted by The Civil Aviation Authority of Thailand (CAAT):
-Civil Aviation Authority of Thailand (CAAT) has granted an exemption, as per letter no. 09/5257 dated 21 May 2025, for non-compliance with certain requirements. Samui Airport is exempt from compliance with the CAAT Requirements No.37 – Aerodrome Standards, as follows:
+Civil Aviation Authority of Thailand (CAAT) has granted an exemption, as per letter no. 09/9239 dated 25 August 2026, for non-compliance with certain requirements. Samui Airport is exempt from compliance with the CAAT Requirements No.37 – Aerodrome Standards, as follows:
 Runway strips – Article 146 and 152
 Reservoir – Article 149
 Obstacle Limitations Requirements – Article 268 and 272
@@ -708,7 +711,7 @@ Runway End Safety Area (RESA) – Article 165, 169, 170 and 172
 Taxiway Minimum Separation Distance – Article 195
 Simple Approach Lighting System – Article 451
 Siting of Equipment and Installations in Operational Areas (DVOR/DME) – Article 1056
-This exemption is valid for the period up to 21 May 2026
+This exemption is valid for the period up to 22 November 2026
 3. Voluntary Safety Report Channel
 Voluntary reporting of any defect, fault, safety hazard, safety accident, serious incident and occurrence should be reported to the aerodrome operator on the following:
 email: [email protected]
