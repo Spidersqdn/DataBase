@@ -701,29 +701,33 @@ details.collapsible .collapsible-body {
   align-items: center;
   justify-content: center;
   padding: 12px;
+  overscroll-behavior: contain;
+  touch-action: none;
 }
 
 .osm-modal {
   width: 100%;
   max-width: 960px;
-  height: min(88vh, 720px);
+  height: min(90vh, 740px);
   background: #fff;
   border-radius: 14px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  touch-action: manipulation;
 }
 
 .osm-modal-head {
   background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
   color: #fff;
-  padding: 12px 16px;
+  padding: 10px 14px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   border-bottom: 2px solid var(--gold);
+  flex-shrink: 0;
 }
 
 .osm-toolbar {
@@ -734,14 +738,52 @@ details.collapsible .collapsible-body {
   padding: 8px 12px;
   background: #f1f5f9;
   border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.osm-toolbar-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.osm-zoom-badge {
+  display: inline-block;
+  width: 46px;
+  text-align: center;
+  font-size: 0.84rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.osm-coord-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 220px;
+  min-width: 210px;
+}
+
+.osm-coord-input {
+  flex: 1;
+  min-width: 0;
+  padding: 5px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.88rem;
 }
 
 .osm-canvas-wrap {
   position: relative;
   flex: 1;
-  min-height: 280px;
+  min-height: 260px;
   background: #e2e8f0;
   overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: none;
 }
 
 .osm-canvas {
@@ -777,6 +819,25 @@ details.collapsible .collapsible-body {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  flex-shrink: 0;
+}
+
+.osm-label-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 220px;
+  min-width: 200px;
+}
+
+.osm-label-input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.9rem;
 }
 
 /* Responsive */
