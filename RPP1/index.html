@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#142a42" />
+  <meta name="description" content="แบบฟอร์มประวัติบุคคล รปภ.๑ แบบ Offline PWA ข้อมูลเก็บในเครื่องเท่านั้น ส่งออกเป็น PDF พร้อมนำเข้าฐานข้อมูลได้ทันที" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self';" />
+  <title>แบบฟอร์ม รปภ.๑ (Offline PWA)</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="./assets/icon.svg" alt="รปภ.๑" class="brand-icon" />
+        <div>
+          <div class="brand-title">แบบฟอร์มประวัติบุคคล รปภ.๑</div>
+          <div class="brand-sub">
+            <span class="badge-privacy" id="offlineBadge">🔒 Offline 100% • เก็บข้อมูลในเครื่องเท่านั้น</span>
+            <span>ไม่เชื่อมต่อ Cloud • ส่งออก PDF ครบ ๑๐ หน้า</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-ghost-light btn-sm hidden" id="btnInstallPwa">📲 ติดตั้งแอป (PWA)</button>
+        <button type="button" class="btn btn-ghost-light btn-sm" id="btnImportFile" title="เปิดไฟล์ PDF รปภ.๑ เดิม หรือไฟล์สำรอง .json มาแก้ไขต่อ">📂 นำเข้า PDF / JSON</button>
+        <button type="button" class="btn btn-ghost-light btn-sm" id="btnBackupJson" title="บันทึกร่างเป็นไฟล์ .json เก็บไว้ในเครื่อง">💾 สำรอง .JSON</button>
+        <button type="button" class="btn btn-gold btn-sm" id="btnExportPdfTop">📄 ส่งออก PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="status-strip">
+      <div class="progress-wrap">
+        <strong style="font-size:0.9rem; color:var(--navy);">ความครบถ้วน:</strong>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        <strong id="progressPct" style="min-width:42px;">0%</strong>
+      </div>
+      <div class="save-meta">
+        <span><span class="save-dot"></span><span id="saveStatusText">บันทึกอัตโนมัติลงเครื่องแล้ว</span></span>
+        <button type="button" class="btn btn-danger-outline btn-sm" id="btnClearAll" title="ลบข้อมูลร่างทั้งหมดออกจากเครื่องนี้">🗑 ล้างข้อมูลในเครื่อง</button>
+      </div>
+    </section>
+
+    <nav class="stepper" id="stepper" aria-label="ขั้นตอนการกรอกแบบฟอร์ม"></nav>
+
+    <div id="stepContent"></div>
+  </main>
+
+  <footer class="bottom-nav">
+    <div class="bottom-nav-inner">
+      <button type="button" class="btn" id="btnPrevStep">← ขั้นตอนก่อนหน้า</button>
+      <div style="font-size:0.88rem; color:var(--muted); font-weight:600;" id="stepIndicator">ขั้นตอนที่ 1 / 7</div>
+      <button type="button" class="btn btn-primary" id="btnNextStep">ขั้นตอนถัดไป →</button>
+    </div>
+  </footer>
+
+  <input type="file" id="hiddenImportInput" accept=".pdf,.json,application/pdf,application/json" class="hidden" />
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Local Offline Libraries (Zero CDN) -->
+  <script src="./vendor/pdf-lib.min.js"></script>
+  <script src="./vendor/fontkit.umd.min.js"></script>
+  <script src="./js/schema.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/pdfEngine.js"></script>
+  <script src="./js/sketchCanvas.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
