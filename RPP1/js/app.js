@@ -693,27 +693,34 @@
         <div class="card-header">
           <div>
             <h2 class="card-title">หน้า ๙ แผนที่สังเขปแสดงที่ตั้งที่อยู่ปัจจุบัน</h2>
-            <div class="card-hint">เลือกอัปโหลดรูปภาพแผนที่ หรือวาดแผนที่บนหน้าจอได้โดยตรง (Offline 100%)</div>
+            <div class="card-hint">กดที่กรอบแผนที่เพื่อเปิดแผนที่ OSM เลือกจุดพร้อมครอปรัศมี 5 กม. (ใส่สัญลักษณ์ที่หมายและทิศเหนือมุมขวาบนอัตโนมัติ) หรืออัปโหลด/วาดเอง</div>
           </div>
         </div>
 
-        <div class="map-tabs">
-          <button type="button" class="btn btn-sm ${!isCanvas ? 'btn-primary' : ''}" id="tabMapUpload">🖼 อัปโหลดรูปแผนที่</button>
-          <button type="button" class="btn btn-sm ${isCanvas ? 'btn-primary' : ''}" id="tabMapCanvas">✏️ วาดแผนที่บนหน้าจอ</button>
+        <div class="map-tabs" style="flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm btn-gold" id="btnOpenOsmMap">🗺️ เลือกจุดบนแผนที่ OSM (รัศมี 5 กม.)</button>
+          <button type="button" class="btn btn-sm ${!isCanvas ? 'btn-primary' : ''}" id="tabMapUpload">🖼 ดู/อัปโหลดรูปแผนที่</button>
+          <button type="button" class="btn btn-sm ${isCanvas ? 'btn-primary' : ''}" id="tabMapCanvas">✏️ วาดเพิ่มเติมบนหน้าจอ</button>
           ${state.sketchMapDataUrl ? `<button type="button" class="btn btn-danger-outline btn-sm" id="btnRemoveMap">ลบภาพแผนที่</button>` : ''}
         </div>
 
         ${!isCanvas
           ? `
-            <div style="padding:14px; background:#f8fafc; border:1px dashed #b7c4d4; border-radius:10px;">
-              <label class="btn btn-primary btn-sm" style="margin:0;">
-                📁 เลือกรูปแผนที่ (JPG / PNG)
-                <input type="file" id="mapFileInput" accept="image/png,image/jpeg,image/webp" class="hidden" />
-              </label>
-              <span class="card-hint" style="margin-left:8px;">ภาพจะถูกฝังลงกรอบแผนที่หน้า ๙ อัตโนมัติ</span>
+            <div class="map-click-box" id="mapClickBox" title="คลิกเพื่อเปิดแผนที่ OSM เลือกจุดและครอปรัศมี 5 กม.">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:8px;">
+                <span style="font-weight:700; color:var(--navy);">🗺️ กดที่กรอบแผนที่นี้เพื่อเปิดแผนที่ OSM เลือกจุด (รัศมี 5 กม.)</span>
+                <label class="btn btn-sm" style="margin:0;" id="lblUploadMapFile">
+                  📁 หรืออัปโหลดรูปเอง
+                  <input type="file" id="mapFileInput" accept="image/png,image/jpeg,image/webp" class="hidden" />
+                </label>
+              </div>
               ${state.sketchMapDataUrl
                 ? `<img src="${state.sketchMapDataUrl}" alt="แผนที่สังเขป" class="map-preview-img" />`
-                : `<div class="card-hint" style="margin-top:10px;">ยังไม่ได้เลือกรูปแผนที่</div>`}
+                : `<div style="padding:36px 16px; text-align:center; color:var(--muted); background:#fff; border-radius:8px; border:1px solid var(--border);">
+                    <div style="font-size:1.8rem; margin-bottom:4px;">🗺️</div>
+                    <div style="font-weight:700; color:var(--navy);">แตะ / คลิกที่นี่เพื่อเปิดแผนที่ OpenStreetMap</div>
+                    <div style="font-size:0.84rem; margin-top:4px;">ปักหมุดบ้านพัก → ครอปรัศมี 5 กม. + สัญลักษณ์ที่หมาย + ทิศเหนือมุมขวาบนอัตโนมัติ</div>
+                  </div>`}
             </div>
           `
           : `
@@ -734,13 +741,16 @@
       </section>
 
       <section class="export-panel">
-        <h2 class="card-title" style="margin:0 0 6px;">ส่งออกไฟล์ PDF รปภ.๑ (ครบทั้ง ๑๐ หน้า)</h2>
+        <h2 class="card-title" style="margin:0 0 6px;">ส่งออก / แชร์ไฟล์ PDF รปภ.๑ (ครบทั้ง ๑๐ หน้า)</h2>
         <div class="card-hint" style="color:#334155;">
           สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย Sarabun รูปถ่ายหน้า ๑ และแผนที่หน้า ๙
         </div>
         <div class="export-actions">
           <button type="button" class="btn btn-gold" id="btnExportDbPdf">
             📄 ส่งออก PDF สำหรับนำเข้าฐานข้อมูล (แนะนำ)
+          </button>
+          <button type="button" class="btn btn-line" id="btnSharePdfBottom">
+            📤 แชร์เข้า LINE หน่วย
           </button>
           <button type="button" class="btn btn-primary" id="btnExportFlatPdf">
             🖨 ส่งออก PDF แบบล็อกช่องสำหรับพิมพ์ (Flatten)
@@ -750,7 +760,7 @@
           </button>
         </div>
         <div class="card-hint" style="margin-top:10px;">
-          * โหมด <strong>"สำหรับนำเข้าฐานข้อมูล"</strong> จะคงช่องข้อมูล AcroForm ไว้ เพื่อให้ระบบฐานข้อมูล (SpiderINT) อ่านข้อมูลเข้าฐานข้อมูลได้แม่นยำ 100% ทุกช่อง และยังเปิดดูหรือสั่งพิมพ์ได้ตามปกติ
+          * โหมด <strong>"สำหรับนำเข้าฐานข้อมูล"</strong> และปุ่ม <strong>"แชร์เข้า LINE หน่วย"</strong> จะคงช่องข้อมูล AcroForm ไว้ เพื่อให้ระบบฐานข้อมูล (SpiderINT) อ่านข้อมูลเข้าฐานข้อมูลได้แม่นยำ 100% ทุกช่อง
         </div>
       </section>
     `;
@@ -866,6 +876,36 @@
       });
     }
 
+    const openOsmHandler = () => {
+      if (!window.Rpp1OsmPicker) {
+        showToast('ไม่พบโมดูลแผนที่ OSM');
+        return;
+      }
+      const p = state.data.personal;
+      const defaultLabel = p.first_name ? `บ้านพัก ${p.prefix_rank || ''}${p.first_name}`.trim() : 'ที่หมาย (บ้านพัก)';
+      window.Rpp1OsmPicker.openOsmPicker({
+        initialLabel: defaultLabel,
+        onSelect: (pngDataUrl) => {
+          state.sketchMapDataUrl = pngDataUrl;
+          state.mapTab = 'upload';
+          scheduleSave(true);
+          renderCurrentStep();
+          showToast('ครอปแผนที่ OSM รัศมี 5 กม. พร้อมสัญลักษณ์ที่หมายและทิศเหนือเรียบร้อยแล้ว');
+        },
+      });
+    };
+
+    const btnOpenOsm = document.getElementById('btnOpenOsmMap');
+    if (btnOpenOsm) btnOpenOsm.addEventListener('click', openOsmHandler);
+
+    const mapClickBox = document.getElementById('mapClickBox');
+    if (mapClickBox) {
+      mapClickBox.addEventListener('click', (e) => {
+        if (e.target.closest('#lblUploadMapFile') || e.target.id === 'mapFileInput') return;
+        openOsmHandler();
+      });
+    }
+
     const mapInput = document.getElementById('mapFileInput');
     if (mapInput) {
       mapInput.addEventListener('change', async (e) => {
@@ -900,16 +940,18 @@
       });
     }
 
-    // Export buttons on Step 7
+    // Export & Share buttons on Step 7
     const btnDb = document.getElementById('btnExportDbPdf');
+    const btnShareB = document.getElementById('btnSharePdfBottom');
     const btnFlat = document.getElementById('btnExportFlatPdf');
     const btnJsonB = document.getElementById('btnBackupJsonBottom');
     if (btnDb) btnDb.addEventListener('click', () => exportPdf(false));
+    if (btnShareB) btnShareB.addEventListener('click', () => sharePdf(false));
     if (btnFlat) btnFlat.addEventListener('click', () => exportPdf(true));
     if (btnJsonB) btnJsonB.addEventListener('click', exportJsonBackup);
   }
 
-  // ==================== EXPORT / IMPORT ACTIONS ====================
+  // ==================== EXPORT / SHARE / IMPORT ACTIONS ====================
   function buildFileName(ext, suffix = '') {
     const p = state.data.personal;
     const raw = [p.prefix_rank, p.first_name, p.last_name].filter(Boolean).join('_').trim();
@@ -947,6 +989,44 @@
     } catch (err) {
       console.error(err);
       showToast(`เกิดข้อผิดพลาดในการสร้าง PDF: ${err.message}`, 6000);
+    } finally {
+      state.exporting = false;
+    }
+  }
+
+  async function sharePdf(flatten = false) {
+    if (state.exporting) return;
+    state.exporting = true;
+    showToast('กำลังเตรียมไฟล์ PDF สำหรับแชร์เข้า LINE...', 6000);
+    try {
+      const pdfBytes = await window.Rpp1PdfEngine.generateRpp1Pdf(state.data, {
+        photoDataUrl: state.photoDataUrl,
+        sketchMapDataUrl: state.sketchMapDataUrl,
+        flatten,
+      });
+      const filename = buildFileName('pdf', flatten ? '_สำหรับพิมพ์' : '');
+      const pdfFile = new File([pdfBytes], filename, { type: 'application/pdf' });
+
+      if (navigator.share && navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
+        await navigator.share({
+          files: [pdfFile],
+          title: filename,
+          text: `แบบฟอร์มประวัติบุคคล รปภ.๑ (${filename})`,
+        });
+        showToast('เปิดหน้าต่างแชร์ไฟล์เรียบร้อยแล้ว');
+      } else {
+        // Fallback for desktop browsers that do not support Web Share with files
+        const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+        triggerDownload(blob, filename);
+        showToast(`ดาวน์โหลด ${filename} แล้ว — สามารถลากไฟล์ส่งเข้า LINE PC ได้ทันที`, 5500);
+      }
+    } catch (err) {
+      if (err && err.name === 'AbortError') {
+        showToast('ยกเลิกการแชร์');
+      } else {
+        console.error(err);
+        showToast(`ไม่สามารถแชร์ไฟล์ได้: ${err.message}`, 6000);
+      }
     } finally {
       state.exporting = false;
     }
@@ -1077,6 +1157,7 @@
 
     // Topbar buttons
     document.getElementById('btnExportPdfTop').addEventListener('click', () => exportPdf(false));
+    document.getElementById('btnSharePdfTop').addEventListener('click', () => sharePdf(false));
     document.getElementById('btnBackupJson').addEventListener('click', exportJsonBackup);
 
     const importInput = document.getElementById('hiddenImportInput');

@@ -665,6 +665,120 @@ details.collapsible .collapsible-body {
   display: none !important;
 }
 
+.btn-line {
+  background: #06c755;
+  border-color: #05b34c;
+  color: #ffffff;
+}
+
+.btn-line:hover {
+  background: #05b34c;
+  border-color: #049c42;
+}
+
+.map-click-box {
+  padding: 16px;
+  background: #f8fafc;
+  border: 2px dashed #94a3b8;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.map-click-box:hover {
+  border-color: var(--navy);
+  background: #f1f5f9;
+}
+
+/* OSM Interactive Map Modal */
+.osm-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 28, 46, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.osm-modal {
+  width: 100%;
+  max-width: 960px;
+  height: min(88vh, 720px);
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.osm-modal-head {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+  color: #fff;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 2px solid var(--gold);
+}
+
+.osm-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #f1f5f9;
+  border-bottom: 1px solid var(--border);
+}
+
+.osm-canvas-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 280px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.osm-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+.osm-canvas:active {
+  cursor: grabbing;
+}
+
+.osm-coord-pill {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: rgba(15, 23, 42, 0.84);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  pointer-events: none;
+}
+
+.osm-modal-foot {
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .stepper {
@@ -687,5 +801,12 @@ details.collapsible .collapsible-body {
   }
   .card {
     padding: 14px;
+  }
+  .osm-modal-backdrop {
+    padding: 0;
+  }
+  .osm-modal {
+    height: 100vh;
+    border-radius: 0;
   }
 }

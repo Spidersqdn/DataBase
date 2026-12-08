@@ -1,5 +1,5 @@
 // Service Worker — Pre-cache every asset for 100% Offline operation
-const CACHE_NAME = 'rpp1-offline-pwa-v1';
+const CACHE_NAME = 'rpp1-offline-pwa-v2';
 
 const PRECACHE_ASSETS = [
   './',
@@ -10,6 +10,7 @@ const PRECACHE_ASSETS = [
   './js/storage.js',
   './js/pdfEngine.js',
   './js/sketchCanvas.js',
+  './js/osmPicker.js',
   './js/app.js',
   './vendor/pdf-lib.min.js',
   './vendor/fontkit.umd.min.js',
