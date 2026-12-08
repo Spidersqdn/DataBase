@@ -1,0 +1,30 @@
+{
+  "name": "แบบฟอร์ม รปภ.๑ (Offline PWA)",
+  "short_name": "รปภ.๑ Offline",
+  "description": "กรอกแบบประวัติบุคคล รปภ.๑ แบบ Offline 100% ข้อมูลเก็บในเครื่องเท่านั้น ส่งออกเป็น PDF พร้อมนำเข้าฐานข้อมูล",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#142a42",
+  "lang": "th",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
