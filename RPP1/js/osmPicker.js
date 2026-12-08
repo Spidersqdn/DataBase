@@ -1,20 +1,50 @@
-// Interactive OpenStreetMap Picker & 5 km Radius Cropper for Page 9 of RPP.1
-// Pure HTML5 Canvas + OSM Tiles (Zero external JS/CSS libraries)
-// Draws: 5 km radius circle, target house marker, top-right North arrow, and scale bar
+// Interactive Map Picker (OSM Street / Satellite / Hybrid) & WYSIWYG Cropper for Page 9 of RPP.1
+// Pure HTML5 Canvas (Zero external JS/CSS libraries)
+// - Pan, zoom (buttons, scroll wheel, 2-finger pinch), tap to place target pin
+// - Crops exactly what is visible inside the 486:326 Page 9 frame
+// - Draws target house marker, top-right North arrow, and dynamic scale bar
 
 (function (global) {
   const TILE_SIZE = 256;
   const EARTH_CIRC = 40075016.68557849;
   const OUTPUT_W = 972; // 2x of MAP_BOX (486 x 326)
   const OUTPUT_H = 652;
-  const RADIUS_M = 5000;
+  const FRAME_ASPECT = OUTPUT_W / OUTPUT_H;
 
-  // Default center: Lopburi / Central Thailand (14.7995, 100.6534)
+  // Default center: Lopburi / Central Thailand
   let lastLat = 14.7995;
   let lastLon = 100.6534;
+  let lastZoom = 14;
+  let lastLayer = 'osm'; // 'osm' | 'sat' | 'hybrid'
+
+  const LAYERS = {
+    osm: {
+      name: 'ถนน (OSM)',
+      urls: [(z, x, y) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`],
+      credit: '© OpenStreetMap contributors',
+    },
+    sat: {
+      name: 'ดาวเทียม',
+      urls: [(z, x, y) => `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`],
+      credit: 'Imagery © Esri, Maxar, Earthstar Geographics',
+    },
+    hybrid: {
+      name: 'ดาวเทียม+ชื่อถนน',
+      urls: [
+        (z, x, y) => `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`,
+        (z, x, y) => `https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/${z}/${y}/${x}`,
+        (z, x, y) => `https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/${z}/${y}/${x}`,
+      ],
+      credit: 'Imagery & Labels © Esri',
+    },
+  };
 
   function clampLat(lat) {
     return Math.max(-85.0511, Math.min(85.0511, lat));
+  }
+
+  function clampZoom(z) {
+    return Math.max(5, Math.min(18, z));
   }
 
   function latLonToWorldPx(lat, lon, zoom) {
@@ -37,21 +67,17 @@
     return (EARTH_CIRC * Math.cos((lat * Math.PI) / 180)) / (TILE_SIZE * Math.pow(2, zoom));
   }
 
-  // Shared tile cache for smooth panning
+  // Shared tile cache keyed by URL
   const tileCache = new Map();
 
-  function loadTile(z, x, y, onReady) {
-    const maxT = Math.pow(2, z);
-    const wrappedX = ((x % maxT) + maxT) % maxT;
-    if (y < 0 || y >= maxT) return null;
-    const key = `${z}/${wrappedX}/${y}`;
-    const existing = tileCache.get(key);
+  function loadTileByUrl(url, onReady) {
+    const existing = tileCache.get(url);
     if (existing) return existing;
 
     const img = new Image();
     img.crossOrigin = 'anonymous';
     const entry = { img, loaded: false, failed: false };
-    tileCache.set(key, entry);
+    tileCache.set(url, entry);
 
     img.onload = () => {
       entry.loaded = true;
@@ -61,23 +87,19 @@
       entry.failed = true;
       if (onReady) onReady();
     };
-    img.src = `https://tile.openstreetmap.org/${z}/${wrappedX}/${y}.png`;
+    img.src = url;
     return entry;
   }
 
-  function loadTilePromise(z, x, y) {
-    const maxT = Math.pow(2, z);
-    const wrappedX = ((x % maxT) + maxT) % maxT;
-    if (y < 0 || y >= maxT) return Promise.resolve(null);
-    const key = `${z}/${wrappedX}/${y}`;
-    const existing = tileCache.get(key);
+  function loadTilePromiseByUrl(url) {
+    const existing = tileCache.get(url);
     if (existing && existing.loaded) return Promise.resolve(existing.img);
 
     return new Promise((resolve) => {
       const img = new Image();
       img.crossOrigin = 'anonymous';
       const entry = { img, loaded: false, failed: false };
-      tileCache.set(key, entry);
+      tileCache.set(url, entry);
       const timer = setTimeout(() => resolve(null), 12000);
       img.onload = () => {
         clearTimeout(timer);
@@ -89,17 +111,51 @@
         entry.failed = true;
         resolve(null);
       };
-      img.src = `https://tile.openstreetmap.org/${z}/${wrappedX}/${y}.png`;
+      img.src = url;
     });
   }
 
+  // Compute centered 486:326 crop frame rectangle inside interactive canvas
+  function getCropRect(W, H) {
+    const padX = Math.max(16, Math.round(W * 0.05));
+    const padY = Math.max(16, Math.round(H * 0.06));
+    const availW = Math.max(120, W - padX * 2);
+    const availH = Math.max(80, H - padY * 2);
+    let fw = availW;
+    let fh = fw / FRAME_ASPECT;
+    if (fh > availH) {
+      fh = availH;
+      fw = fh * FRAME_ASPECT;
+    }
+    return {
+      x: Math.round((W - fw) / 2),
+      y: Math.round((H - fh) / 2),
+      w: Math.round(fw),
+      h: Math.round(fh),
+    };
+  }
+
   // ==================== OVERLAY DRAWING HELPERS ====================
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
   function drawTargetMarker(ctx, cx, cy, labelText) {
     ctx.save();
     // Outer pulse ring
     ctx.beginPath();
     ctx.arc(cx, cy, 18, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(220, 38, 38, 0.22)';
+    ctx.fillStyle = 'rgba(220, 38, 38, 0.24)';
     ctx.fill();
     ctx.lineWidth = 2;
     ctx.strokeStyle = '#dc2626';
@@ -109,14 +165,14 @@
     ctx.strokeStyle = '#dc2626';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.moveTo(cx - 26, cy);
-    ctx.lineTo(cx - 8, cy);
-    ctx.moveTo(cx + 8, cy);
-    ctx.lineTo(cx + 26, cy);
-    ctx.moveTo(cx, cy - 26);
-    ctx.lineTo(cx, cy - 8);
-    ctx.moveTo(cx, cy + 8);
-    ctx.lineTo(cx, cy + 26);
+    ctx.moveTo(cx - 24, cy);
+    ctx.lineTo(cx - 7, cy);
+    ctx.moveTo(cx + 7, cy);
+    ctx.lineTo(cx + 24, cy);
+    ctx.moveTo(cx, cy - 24);
+    ctx.lineTo(cx, cy - 7);
+    ctx.moveTo(cx, cy + 7);
+    ctx.lineTo(cx, cy + 24);
     ctx.stroke();
 
     // Red pin + house icon above center
@@ -152,7 +208,7 @@
     const bx = cx - boxW / 2;
     const by = cy + 16;
 
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.94)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.95)';
     ctx.strokeStyle = '#b91c1c';
     ctx.lineWidth = 1.8;
     roundRect(ctx, bx, by, boxW, boxH, 6);
@@ -166,91 +222,99 @@
     ctx.restore();
   }
 
-  function drawNorthArrowTopRight(ctx, canvasW) {
-    const cx = canvasW - 54;
-    const cy = 56;
-    const r = 34;
+  function drawNorthArrowTopRight(ctx, rightEdgeX, topEdgeY) {
+    const cx = rightEdgeX - 48;
+    const cy = topEdgeY + 48;
+    const r = 30;
 
     ctx.save();
-    // White circular compass badge
     ctx.beginPath();
     ctx.arc(cx, cy, r, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.93)';
     ctx.fill();
-    ctx.lineWidth = 2.5;
+    ctx.lineWidth = 2.4;
     ctx.strokeStyle = '#142a42';
     ctx.stroke();
 
-    // Inner subtle ring
     ctx.beginPath();
     ctx.arc(cx, cy, r - 5, 0, Math.PI * 2);
     ctx.lineWidth = 1;
     ctx.strokeStyle = 'rgba(20, 42, 66, 0.25)';
     ctx.stroke();
 
-    // North red pointer (top half)
+    // North red pointer
     ctx.beginPath();
-    ctx.moveTo(cx, cy - 22);
-    ctx.lineTo(cx - 8, cy + 2);
+    ctx.moveTo(cx, cy - 20);
+    ctx.lineTo(cx - 7.5, cy + 2);
     ctx.lineTo(cx, cy - 3);
     ctx.closePath();
     ctx.fillStyle = '#dc2626';
     ctx.fill();
 
     ctx.beginPath();
-    ctx.moveTo(cx, cy - 22);
-    ctx.lineTo(cx + 8, cy + 2);
+    ctx.moveTo(cx, cy - 20);
+    ctx.lineTo(cx + 7.5, cy + 2);
     ctx.lineTo(cx, cy - 3);
     ctx.closePath();
     ctx.fillStyle = '#991b1b';
     ctx.fill();
 
-    // South navy pointer (bottom half)
+    // South navy pointer
     ctx.beginPath();
-    ctx.moveTo(cx, cy + 20);
-    ctx.lineTo(cx - 7, cy + 2);
+    ctx.moveTo(cx, cy + 18);
+    ctx.lineTo(cx - 6.5, cy + 2);
     ctx.lineTo(cx, cy - 3);
-    ctx.lineTo(cx + 7, cy + 2);
+    ctx.lineTo(cx + 6.5, cy + 2);
     ctx.closePath();
     ctx.fillStyle = '#142a42';
     ctx.fill();
 
-    // Center dot
     ctx.beginPath();
-    ctx.arc(cx, cy - 1, 2.5, 0, Math.PI * 2);
+    ctx.arc(cx, cy - 1, 2.3, 0, Math.PI * 2);
     ctx.fillStyle = '#ffffff';
     ctx.fill();
 
-    // Label "N / เหนือ" below circle
-    ctx.font = 'bold 15px Sarabun, sans-serif';
+    ctx.font = 'bold 14px Sarabun, sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'top';
-    const badgeW = 68;
-    const badgeH = 22;
-    ctx.fillStyle = 'rgba(20, 42, 66, 0.9)';
+    const badgeW = 64;
+    const badgeH = 21;
+    ctx.fillStyle = 'rgba(20, 42, 66, 0.92)';
     roundRect(ctx, cx - badgeW / 2, cy + r + 4, badgeW, badgeH, 5);
     ctx.fill();
     ctx.fillStyle = '#ffffff';
-    ctx.fillText('N • เหนือ', cx, cy + r + 7);
+    ctx.fillText('N • เหนือ', cx, cy + r + 6);
     ctx.restore();
   }
 
-  function drawScaleAndCredit(ctx, canvasW, canvasH, radiusPx, lat, lon) {
+  function pickNiceMeters(maxMeters) {
+    const steps = [50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000];
+    let best = steps[0];
+    for (const s of steps) {
+      if (s <= maxMeters) best = s;
+    }
+    return best;
+  }
+
+  function formatDist(m) {
+    return m >= 1000 ? `${(m / 1000).toFixed(m % 1000 === 0 ? 0 : 1)} กม.` : `${m} ม.`;
+  }
+
+  function drawDynamicScaleAndCredit(ctx, canvasW, canvasH, mppOut, pinLat, pinLon, creditText) {
     ctx.save();
-    // Bottom-left scale bar (representing 5 km = radiusPx)
-    const barW = Math.min(radiusPx, 280);
-    const barKm = (barW / radiusPx) * 5;
+    const maxBarPx = 220;
+    const niceM = pickNiceMeters(maxBarPx * mppOut);
+    const barW = Math.max(70, Math.round(niceM / mppOut));
     const x0 = 18;
     const y0 = canvasH - 36;
 
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.9)';
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
     ctx.strokeStyle = '#cbd5e1';
     ctx.lineWidth = 1;
-    roundRect(ctx, x0 - 8, y0 - 20, barW + 20, 44, 6);
+    roundRect(ctx, x0 - 8, y0 - 20, Math.max(barW + 20, 185), 44, 6);
     ctx.fill();
     ctx.stroke();
 
-    // Alternating scale segments
     const segs = 4;
     const sw = barW / segs;
     for (let i = 0; i < segs; i++) {
@@ -265,21 +329,19 @@
     ctx.font = 'bold 12px Sarabun, sans-serif';
     ctx.textAlign = 'left';
     ctx.fillText('0', x0, y0 - 5);
-    ctx.textAlign = 'center';
-    ctx.fillText(`${(barKm / 2).toFixed(1)} กม.`, x0 + barW / 2, y0 - 5);
     ctx.textAlign = 'right';
-    ctx.fillText(`${barKm.toFixed(1)} กม.`, x0 + barW, y0 - 5);
+    ctx.fillText(formatDist(niceM), x0 + barW, y0 - 5);
 
     ctx.font = '11px Sarabun, sans-serif';
     ctx.textAlign = 'left';
     ctx.fillStyle = '#475569';
-    ctx.fillText(`พิกัด ${lat.toFixed(5)}, ${lon.toFixed(5)} • รัศมี 5 กม.`, x0, y0 + 20);
+    ctx.fillText(`พิกัด ${pinLat.toFixed(5)}, ${pinLon.toFixed(5)}`, x0, y0 + 20);
 
-    // Bottom-right OSM attribution
-    const credit = '© OpenStreetMap contributors';
+    // Bottom-right credit
+    const credit = creditText || '© OpenStreetMap contributors';
     ctx.font = '11px sans-serif';
     const cw = ctx.measureText(credit).width + 12;
-    ctx.fillStyle = 'rgba(255,255,255,0.85)';
+    ctx.fillStyle = 'rgba(255,255,255,0.88)';
     ctx.fillRect(canvasW - cw - 8, canvasH - 22, cw, 16);
     ctx.fillStyle = '#334155';
     ctx.textAlign = 'right';
@@ -287,110 +349,90 @@
     ctx.restore();
   }
 
-  function roundRect(ctx, x, y, w, h, r) {
-    ctx.beginPath();
-    ctx.moveTo(x + r, y);
-    ctx.lineTo(x + w - r, y);
-    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
-    ctx.lineTo(x + w, y + h - r);
-    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
-    ctx.lineTo(x + r, y + h);
-    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
-    ctx.lineTo(x, y + r);
-    ctx.quadraticCurveTo(x, y, x + r, y);
-    ctx.closePath();
-  }
+  // ==================== WYSIWYG CROP RENDERER ====================
+  async function renderCroppedViewportMap(opts) {
+    const {
+      viewLat,
+      viewLon,
+      viewZoom,
+      frameW,
+      frameH,
+      pinLat,
+      pinLon,
+      layerKey,
+      labelText,
+    } = opts;
 
-  // ==================== HIGH-RES 5 KM CROP RENDERER ====================
-  async function renderCropped5KmMap(lat, lon, labelText) {
-    // Desired scale: 5 km radius fits nicely in 44% of output height (~286 px)
-    const desiredRadiusPx = Math.round(OUTPUT_H * 0.44);
-    const targetMpp = RADIUS_M / desiredRadiusPx;
+    const layer = LAYERS[layerKey] || LAYERS.osm;
+    // Choose a high-res integer tile zoom >= viewZoom (cap at 18) for crisp A4 output
+    const scaleToOut = OUTPUT_W / frameW;
+    const idealTileZoom = Math.min(18, Math.max(5, Math.round(viewZoom + Math.log2(Math.max(1, scaleToOut)))));
+    const viewMpp = metersPerPx(viewLat, viewZoom);
+    const outMpp = viewMpp / scaleToOut;
+    const tileMpp = metersPerPx(viewLat, idealTileZoom);
+    const tileDrawScale = tileMpp / outMpp;
 
-    // Fetch zoom 14 tiles for crisp high-res detail, fallback to 13 if far from equator
-    const tileZoom = 14;
-    const tileMpp = metersPerPx(lat, tileZoom);
-    const scaleFactor = tileMpp / targetMpp; // draw each 256px tile scaled by this
-
-    const centerWorld = latLonToWorldPx(lat, lon, tileZoom);
-    const halfSpanWorldX = (OUTPUT_W / 2) / scaleFactor;
-    const halfSpanWorldY = (OUTPUT_H / 2) / scaleFactor;
+    const centerWorld = latLonToWorldPx(viewLat, viewLon, idealTileZoom);
+    const halfSpanWorldX = (OUTPUT_W / 2) / tileDrawScale;
+    const halfSpanWorldY = (OUTPUT_H / 2) / tileDrawScale;
 
     const minTileX = Math.floor((centerWorld.x - halfSpanWorldX) / TILE_SIZE);
     const maxTileX = Math.floor((centerWorld.x + halfSpanWorldX) / TILE_SIZE);
     const minTileY = Math.floor((centerWorld.y - halfSpanWorldY) / TILE_SIZE);
     const maxTileY = Math.floor((centerWorld.y + halfSpanWorldY) / TILE_SIZE);
-
-    const jobs = [];
-    for (let tx = minTileX; tx <= maxTileX; tx++) {
-      for (let ty = minTileY; ty <= maxTileY; ty++) {
-        jobs.push({ tx, ty, promise: loadTilePromise(tileZoom, tx, ty) });
-      }
-    }
-
-    const loaded = await Promise.all(jobs.map((j) => j.promise));
-    const okCount = loaded.filter(Boolean).length;
-    if (okCount === 0) {
-      throw new Error('ไม่สามารถโหลดแผนที่ OpenStreetMap ได้ (กรุณาตรวจสอบอินเทอร์เน็ต)');
-    }
+    const maxT = Math.pow(2, idealTileZoom);
 
     const outCanvas = document.createElement('canvas');
     outCanvas.width = OUTPUT_W;
     outCanvas.height = OUTPUT_H;
     const ctx = outCanvas.getContext('2d');
-
     ctx.fillStyle = '#e5e7eb';
     ctx.fillRect(0, 0, OUTPUT_W, OUTPUT_H);
 
-    // Draw scaled tiles
-    const drawTileSize = TILE_SIZE * scaleFactor;
-    jobs.forEach((j, idx) => {
-      const img = loaded[idx];
-      if (!img) return;
-      const worldX = j.tx * TILE_SIZE;
-      const worldY = j.ty * TILE_SIZE;
-      const dx = (worldX - centerWorld.x) * scaleFactor + OUTPUT_W / 2;
-      const dy = (worldY - centerWorld.y) * scaleFactor + OUTPUT_H / 2;
-      ctx.drawImage(img, dx, dy, drawTileSize + 0.6, drawTileSize + 0.6);
-    });
+    const drawTileSize = TILE_SIZE * tileDrawScale;
+    let totalLoaded = 0;
 
-    // Draw 5 km dashed radius circle
-    const cx = OUTPUT_W / 2;
-    const cy = OUTPUT_H / 2;
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(cx, cy, desiredRadiusPx, 0, Math.PI * 2);
-    ctx.fillStyle = 'rgba(20, 42, 66, 0.05)';
-    ctx.fill();
-    ctx.lineWidth = 2.5;
-    ctx.setLineDash([10, 7]);
-    ctx.strokeStyle = 'rgba(185, 28, 28, 0.85)';
-    ctx.stroke();
-    ctx.setLineDash([]);
+    // Render each URL sub-layer in order (base imagery -> overlays)
+    for (const urlFn of layer.urls) {
+      const jobs = [];
+      for (let tx = minTileX; tx <= maxTileX; tx++) {
+        for (let ty = minTileY; ty <= maxTileY; ty++) {
+          if (ty < 0 || ty >= maxT) continue;
+          const wrappedX = ((tx % maxT) + maxT) % maxT;
+          const url = urlFn(idealTileZoom, wrappedX, ty);
+          jobs.push({ tx, ty, promise: loadTilePromiseByUrl(url) });
+        }
+      }
+      const imgs = await Promise.all(jobs.map((j) => j.promise));
+      jobs.forEach((j, idx) => {
+        const img = imgs[idx];
+        if (!img) return;
+        totalLoaded += 1;
+        const worldX = j.tx * TILE_SIZE;
+        const worldY = j.ty * TILE_SIZE;
+        const dx = (worldX - centerWorld.x) * tileDrawScale + OUTPUT_W / 2;
+        const dy = (worldY - centerWorld.y) * tileDrawScale + OUTPUT_H / 2;
+        ctx.drawImage(img, dx, dy, drawTileSize + 0.6, drawTileSize + 0.6);
+      });
+    }
 
-    // Radius tag at top of circle
-    const rTag = 'รัศมี 5 กม.';
-    ctx.font = 'bold 13px Sarabun, sans-serif';
-    const rw = ctx.measureText(rTag).width + 14;
-    ctx.fillStyle = 'rgba(185, 28, 28, 0.9)';
-    roundRect(ctx, cx - rw / 2, cy - desiredRadiusPx - 11, rw, 22, 11);
-    ctx.fill();
-    ctx.fillStyle = '#ffffff';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.fillText(rTag, cx, cy - desiredRadiusPx);
-    ctx.restore();
+    if (totalLoaded === 0) {
+      throw new Error('ไม่สามารถโหลดภาพแผนที่ได้ (กรุณาตรวจสอบอินเทอร์เน็ต)');
+    }
 
-    // Target marker at center
-    drawTargetMarker(ctx, cx, cy, labelText);
+    // Target marker positioned accurately relative to cropped viewport
+    const pinWorld = latLonToWorldPx(pinLat, pinLon, idealTileZoom);
+    const pinX = (pinWorld.x - centerWorld.x) * tileDrawScale + OUTPUT_W / 2;
+    const pinY = (pinWorld.y - centerWorld.y) * tileDrawScale + OUTPUT_H / 2;
+    drawTargetMarker(ctx, pinX, pinY, labelText);
 
     // North arrow at top-right corner
-    drawNorthArrowTopRight(ctx, OUTPUT_W);
+    drawNorthArrowTopRight(ctx, OUTPUT_W, 0);
 
-    // Scale bar & OSM credit at bottom
-    drawScaleAndCredit(ctx, OUTPUT_W, OUTPUT_H, desiredRadiusPx, lat, lon);
+    // Dynamic scale bar & credit
+    drawDynamicScaleAndCredit(ctx, OUTPUT_W, OUTPUT_H, outMpp, pinLat, pinLon, layer.credit);
 
-    // Subtle crisp border around entire map
+    // Crisp outer border
     ctx.strokeStyle = '#142a42';
     ctx.lineWidth = 3;
     ctx.strokeRect(1.5, 1.5, OUTPUT_W - 3, OUTPUT_H - 3);
@@ -406,30 +448,45 @@
     let viewLon = lastLon;
     let pinLat = lastLat;
     let pinLon = lastLon;
-    let zoom = 12;
+    let zoom = lastZoom;
+    let layerKey = lastLayer;
 
-    // Create modal overlay
+    // Lock background page scroll so zooming map never moves underlying inputs
+    const prevBodyOverflow = document.body.style.overflow;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+
     const backdrop = document.createElement('div');
     backdrop.className = 'osm-modal-backdrop';
     backdrop.innerHTML = `
-      <div class="osm-modal" role="dialog" aria-modal="true" aria-label="เลือกจุดบนแผนที่ OpenStreetMap">
+      <div class="osm-modal" role="dialog" aria-modal="true" aria-label="เลือกจุดและครอปแผนที่">
         <div class="osm-modal-head">
           <div>
-            <div style="font-weight:700; font-size:1.02rem;">🗺️ เลือกจุดที่ตั้งบ้านพักบนแผนที่ OSM</div>
-            <div style="font-size:0.8rem; color:#cbd5e1;">ลากเลื่อนแผนที่ • แตะ/คลิกเพื่อปักหมุดที่หมาย • ระบบจะครอปรัศมี 5 กม. พร้อมสัญลักษณ์ที่หมายและทิศเหนือให้อัตโนมัติ</div>
+            <div style="font-weight:700; font-size:1rem;">🗺️ เลือกจุดและปรับซูมแผนที่ (ครอปตามกรอบที่เห็น)</div>
+            <div style="font-size:0.78rem; color:#cbd5e1;">ลากเลื่อน • ซูมเข้า-ออก • แตะเพื่อย้ายหมุดที่หมาย • เลือกแผนที่ถนนหรือดาวเทียมได้</div>
           </div>
           <button type="button" class="btn btn-ghost-light btn-sm" id="osmBtnClose">✕ ปิด</button>
         </div>
 
         <div class="osm-toolbar">
-          <button type="button" class="btn btn-sm btn-primary" id="osmBtnGps">📍 ตำแหน่งปัจจุบัน (GPS)</button>
-          <div style="display:flex; gap:4px; align-items:center;">
+          <div class="osm-toolbar-group" role="group" aria-label="เลือกชั้นแผนที่">
+            <button type="button" class="btn btn-sm ${layerKey === 'osm' ? 'btn-primary' : ''}" data-layer="osm">🗺️ ถนน</button>
+            <button type="button" class="btn btn-sm ${layerKey === 'sat' ? 'btn-primary' : ''}" data-layer="sat">🛰️ ดาวเทียม</button>
+            <button type="button" class="btn btn-sm ${layerKey === 'hybrid' ? 'btn-primary' : ''}" data-layer="hybrid">🛰️+🏷️ ผสม</button>
+          </div>
+
+          <div class="osm-toolbar-group">
+            <button type="button" class="btn btn-sm btn-primary" id="osmBtnGps">📍 GPS</button>
             <button type="button" class="btn btn-sm" id="osmBtnZoomOut" title="ซูมออก">➖</button>
-            <span id="osmZoomLabel" style="font-size:0.84rem; font-weight:700; min-width:54px; text-align:center;">Z12</span>
+            <span id="osmZoomLabel" class="osm-zoom-badge">Z${zoom}</span>
             <button type="button" class="btn btn-sm" id="osmBtnZoomIn" title="ซูมเข้า">➕</button>
           </div>
-          <input type="text" id="osmCoordInput" placeholder="พิมพ์พิกัด เช่น 14.7995, 100.6534" style="flex:1; min-width:165px; padding:5px 8px; border:1px solid #cbd5e1; border-radius:7px; font-family:inherit; font-size:0.88rem;" />
-          <button type="button" class="btn btn-sm" id="osmBtnGoCoord">ไปพิกัด</button>
+
+          <div class="osm-coord-group">
+            <input type="text" id="osmCoordInput" placeholder="14.7995, 100.6534" class="osm-coord-input" />
+            <button type="button" class="btn btn-sm" id="osmBtnGoCoord">ไปพิกัด</button>
+          </div>
         </div>
 
         <div class="osm-canvas-wrap">
@@ -438,13 +495,13 @@
         </div>
 
         <div class="osm-modal-foot">
-          <div style="display:flex; align-items:center; gap:8px; flex:1; min-width:200px;">
+          <div class="osm-label-group">
             <label for="osmLabelInput" style="font-size:0.84rem; font-weight:700; white-space:nowrap;">ป้ายที่หมาย:</label>
-            <input type="text" id="osmLabelInput" value="${initialLabel.replace(/"/g, '&quot;')}" style="flex:1; padding:6px 9px; border:1px solid #cbd5e1; border-radius:7px; font-family:inherit; font-size:0.9rem;" />
+            <input type="text" id="osmLabelInput" value="${initialLabel.replace(/"/g, '&quot;')}" class="osm-label-input" />
           </div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <div style="display:flex; gap:8px; flex-wrap:wrap; flex-shrink:0;">
             <button type="button" class="btn" id="osmBtnCancel">ยกเลิก</button>
-            <button type="button" class="btn btn-gold" id="osmBtnConfirm">✓ ครอปแผนที่รัศมี 5 กม. ใส่หน้า ๙</button>
+            <button type="button" class="btn btn-gold" id="osmBtnConfirm">✓ ครอปตามกรอบใส่หน้า ๙</button>
           </div>
         </div>
       </div>
@@ -460,17 +517,23 @@
     const labelInput = backdrop.querySelector('#osmLabelInput');
     const confirmBtn = backdrop.querySelector('#osmBtnConfirm');
 
+    function updateZoomBadge() {
+      zoomLabel.textContent = `Z${Math.round(zoom)}`;
+    }
+
+    function updateCoordUI(syncInput = false) {
+      coordPill.textContent = `หมุดที่หมาย: ${pinLat.toFixed(5)}, ${pinLon.toFixed(5)} • ปรับซูมแล้วกดครอปตามกรอบ`;
+      if (syncInput && document.activeElement !== coordInput) {
+        coordInput.value = `${pinLat.toFixed(5)}, ${pinLon.toFixed(5)}`;
+      }
+      updateZoomBadge();
+    }
+
     function resizeCanvas() {
       const rect = canvas.parentElement.getBoundingClientRect();
       canvas.width = Math.max(320, Math.floor(rect.width));
-      canvas.height = Math.max(300, Math.floor(rect.height));
+      canvas.height = Math.max(260, Math.floor(rect.height));
       drawMap();
-    }
-
-    function updateCoordDisplay() {
-      coordPill.textContent = `หมุดที่หมาย: ${pinLat.toFixed(5)}, ${pinLon.toFixed(5)} (วงกลมแดง = รัศมี 5 กม.)`;
-      coordInput.value = `${pinLat.toFixed(5)}, ${pinLon.toFixed(5)}`;
-      zoomLabel.textContent = `Z${zoom}`;
     }
 
     function drawMap() {
@@ -479,82 +542,156 @@
       ctx.fillStyle = '#e2e8f0';
       ctx.fillRect(0, 0, W, H);
 
-      const center = latLonToWorldPx(viewLat, viewLon, zoom);
-      const minX = Math.floor((center.x - W / 2) / TILE_SIZE);
-      const maxX = Math.floor((center.x + W / 2) / TILE_SIZE);
-      const minY = Math.floor((center.y - H / 2) / TILE_SIZE);
-      const maxY = Math.floor((center.y + H / 2) / TILE_SIZE);
+      const tileZ = Math.min(18, Math.max(5, Math.round(zoom)));
+      const zoomScale = Math.pow(2, zoom - tileZ);
+      const center = latLonToWorldPx(viewLat, viewLon, tileZ);
+      const halfSpanX = (W / 2) / zoomScale;
+      const halfSpanY = (H / 2) / zoomScale;
 
-      for (let tx = minX; tx <= maxX; tx++) {
-        for (let ty = minY; ty <= maxY; ty++) {
-          const entry = loadTile(zoom, tx, ty, drawMap);
-          const dx = Math.floor(tx * TILE_SIZE - center.x + W / 2);
-          const dy = Math.floor(ty * TILE_SIZE - center.y + H / 2);
-          if (entry && entry.loaded) {
-            ctx.drawImage(entry.img, dx, dy, TILE_SIZE, TILE_SIZE);
-          } else {
-            ctx.strokeStyle = '#cbd5e1';
-            ctx.strokeRect(dx, dy, TILE_SIZE, TILE_SIZE);
+      const minX = Math.floor((center.x - halfSpanX) / TILE_SIZE);
+      const maxX = Math.floor((center.x + halfSpanX) / TILE_SIZE);
+      const minY = Math.floor((center.y - halfSpanY) / TILE_SIZE);
+      const maxY = Math.floor((center.y + halfSpanY) / TILE_SIZE);
+      const maxT = Math.pow(2, tileZ);
+
+      const layer = LAYERS[layerKey] || LAYERS.osm;
+      const drawTileSize = TILE_SIZE * zoomScale;
+
+      for (const urlFn of layer.urls) {
+        for (let tx = minX; tx <= maxX; tx++) {
+          for (let ty = minY; ty <= maxY; ty++) {
+            if (ty < 0 || ty >= maxT) continue;
+            const wrappedX = ((tx % maxT) + maxT) % maxT;
+            const url = urlFn(tileZ, wrappedX, ty);
+            const entry = loadTileByUrl(url, drawMap);
+            const dx = (tx * TILE_SIZE - center.x) * zoomScale + W / 2;
+            const dy = (ty * TILE_SIZE - center.y) * zoomScale + H / 2;
+            if (entry && entry.loaded) {
+              ctx.drawImage(entry.img, dx, dy, drawTileSize + 0.6, drawTileSize + 0.6);
+            } else if (urlFn === layer.urls[0]) {
+              ctx.strokeStyle = '#cbd5e1';
+              ctx.strokeRect(dx, dy, drawTileSize, drawTileSize);
+            }
           }
         }
       }
 
-      // Draw 5 km circle & target marker at pinLat, pinLon
-      const pinWorld = latLonToWorldPx(pinLat, pinLon, zoom);
-      const px = pinWorld.x - center.x + W / 2;
-      const py = pinWorld.y - center.y + H / 2;
-      const rPx = RADIUS_M / metersPerPx(pinLat, zoom);
+      // Draw target marker at pinLat, pinLon
+      const pinWorld = latLonToWorldPx(pinLat, pinLon, tileZ);
+      const px = (pinWorld.x - center.x) * zoomScale + W / 2;
+      const py = (pinWorld.y - center.y) * zoomScale + H / 2;
+      drawTargetMarker(ctx, px, py, labelInput.value || 'ที่หมาย (บ้านพัก)');
 
+      // Draw WYSIWYG crop frame (exact 486:326 Page 9 aspect ratio) with dark outer mask
+      const frame = getCropRect(W, H);
       ctx.save();
+      ctx.fillStyle = 'rgba(12, 28, 46, 0.42)';
       ctx.beginPath();
-      ctx.arc(px, py, rPx, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(220, 38, 38, 0.08)';
+      ctx.rect(0, 0, W, H);
+      ctx.rect(frame.x, frame.y, frame.w, frame.h);
+      ctx.fill('evenodd');
+
+      ctx.strokeStyle = '#d4a848';
+      ctx.lineWidth = 2.5;
+      ctx.strokeRect(frame.x, frame.y, frame.w, frame.h);
+
+      // Corner ticks
+      const cLen = 18;
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 3;
+      const corners = [
+        [frame.x, frame.y, 1, 1],
+        [frame.x + frame.w, frame.y, -1, 1],
+        [frame.x, frame.y + frame.h, 1, -1],
+        [frame.x + frame.w, frame.y + frame.h, -1, -1],
+      ];
+      for (const [cx, cy, sx, sy] of corners) {
+        ctx.beginPath();
+        ctx.moveTo(cx, cy + sy * cLen);
+        ctx.lineTo(cx, cy);
+        ctx.lineTo(cx + sx * cLen, cy);
+        ctx.stroke();
+      }
+
+      // Top-left label on crop frame
+      ctx.font = 'bold 12px Sarabun, sans-serif';
+      const tag = 'กรอบครอปแผนที่หน้า ๙';
+      const tw = ctx.measureText(tag).width + 14;
+      ctx.fillStyle = 'rgba(20, 42, 66, 0.88)';
+      roundRect(ctx, frame.x + 8, frame.y + 8, tw, 22, 5);
       ctx.fill();
-      ctx.lineWidth = 2;
-      ctx.setLineDash([8, 6]);
-      ctx.strokeStyle = 'rgba(185, 28, 28, 0.9)';
-      ctx.stroke();
+      ctx.fillStyle = '#ffffff';
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(tag, frame.x + 15, frame.y + 19);
       ctx.restore();
 
-      drawTargetMarker(ctx, px, py, labelInput.value || 'ที่หมาย (บ้านพัก)');
-      drawNorthArrowTopRight(ctx, W);
+      // North arrow preview at top-right inside crop frame
+      drawNorthArrowTopRight(ctx, frame.x + frame.w, frame.y);
     }
 
-    // Pan & tap-to-pin pointer logic
-    let isDown = false;
+    // Pan, tap-to-pin, and 2-finger pinch-zoom pointer logic
+    const activePointers = new Map();
+    let panStartCenter = null;
+    let panDownX = 0;
+    let panDownY = 0;
     let moved = false;
-    let downX = 0;
-    let downY = 0;
-    let startCenter = null;
+    let pinchStartDist = 0;
+    let pinchStartZoom = zoom;
+
+    function getPointerDist() {
+      const pts = Array.from(activePointers.values());
+      if (pts.length < 2) return 0;
+      return Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+    }
 
     canvas.addEventListener('pointerdown', (e) => {
       e.preventDefault();
       canvas.setPointerCapture(e.pointerId);
-      isDown = true;
-      moved = false;
-      downX = e.clientX;
-      downY = e.clientY;
-      startCenter = latLonToWorldPx(viewLat, viewLon, zoom);
-    });
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
 
-    canvas.addEventListener('pointermove', (e) => {
-      if (!isDown) return;
-      const dx = e.clientX - downX;
-      const dy = e.clientY - downY;
-      if (Math.abs(dx) > 5 || Math.abs(dy) > 5) moved = true;
-      if (moved) {
-        const next = worldPxToLatLon(startCenter.x - dx, startCenter.y - dy, zoom);
-        viewLat = clampLat(next.lat);
-        viewLon = next.lon;
-        drawMap();
+      if (activePointers.size === 1) {
+        moved = false;
+        panDownX = e.clientX;
+        panDownY = e.clientY;
+        panStartCenter = latLonToWorldPx(viewLat, viewLon, zoom);
+      } else if (activePointers.size === 2) {
+        moved = true;
+        pinchStartDist = getPointerDist();
+        pinchStartZoom = zoom;
       }
     });
 
-    canvas.addEventListener('pointerup', (e) => {
-      if (!isDown) return;
-      isDown = false;
-      if (!moved) {
-        // Click / Tap -> move pin here
+    canvas.addEventListener('pointermove', (e) => {
+      if (!activePointers.has(e.pointerId)) return;
+      e.preventDefault();
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+      if (activePointers.size === 2 && pinchStartDist > 0) {
+        const curDist = getPointerDist();
+        const deltaZ = Math.log2(curDist / pinchStartDist);
+        zoom = clampZoom(pinchStartZoom + deltaZ);
+        updateZoomBadge();
+        drawMap();
+      } else if (activePointers.size === 1 && panStartCenter) {
+        const dx = e.clientX - panDownX;
+        const dy = e.clientY - panDownY;
+        if (Math.abs(dx) > 5 || Math.abs(dy) > 5) moved = true;
+        if (moved) {
+          const next = worldPxToLatLon(panStartCenter.x - dx, panStartCenter.y - dy, zoom);
+          viewLat = clampLat(next.lat);
+          viewLon = next.lon;
+          drawMap();
+        }
+      }
+    });
+
+    const handlePointerEnd = (e) => {
+      if (!activePointers.has(e.pointerId)) return;
+      const wasSingle = activePointers.size === 1;
+      activePointers.delete(e.pointerId);
+
+      if (wasSingle && !moved && e.type === 'pointerup') {
         const rect = canvas.getBoundingClientRect();
         const cx = e.clientX - rect.left;
         const cy = e.clientY - rect.top;
@@ -562,30 +699,58 @@
         const target = worldPxToLatLon(center.x + (cx - canvas.width / 2), center.y + (cy - canvas.height / 2), zoom);
         pinLat = clampLat(target.lat);
         pinLon = target.lon;
-        updateCoordDisplay();
+        updateCoordUI(true);
         drawMap();
+      } else if (activePointers.size === 1) {
+        // Reset pan anchor smoothly after lifting 1 finger from pinch
+        const rem = Array.from(activePointers.values())[0];
+        panDownX = rem.x;
+        panDownY = rem.y;
+        panStartCenter = latLonToWorldPx(viewLat, viewLon, zoom);
       }
-    });
+    };
 
+    canvas.addEventListener('pointerup', handlePointerEnd);
+    canvas.addEventListener('pointercancel', handlePointerEnd);
+
+    // Wheel zoom (prevent page scroll/zoom)
     canvas.addEventListener('wheel', (e) => {
       e.preventDefault();
-      const nextZ = e.deltaY < 0 ? Math.min(17, zoom + 1) : Math.max(6, zoom - 1);
+      e.stopPropagation();
+      const step = e.deltaY < 0 ? 1 : -1;
+      const nextZ = clampZoom(Math.round(zoom) + step);
       if (nextZ !== zoom) {
         zoom = nextZ;
-        updateCoordDisplay();
+        updateZoomBadge();
         drawMap();
       }
     }, { passive: false });
 
-    // Toolbar actions
+    // Prevent wheel/pinch bubbling on backdrop
+    backdrop.addEventListener('wheel', (e) => {
+      if (e.target === backdrop) e.preventDefault();
+    }, { passive: false });
+
+    // Layer switcher buttons
+    backdrop.querySelectorAll('button[data-layer]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        layerKey = btn.dataset.layer;
+        backdrop.querySelectorAll('button[data-layer]').forEach((b) => {
+          b.classList.toggle('btn-primary', b === btn);
+        });
+        drawMap();
+      });
+    });
+
+    // Zoom buttons (do not touch coordInput so input stays completely steady)
     backdrop.querySelector('#osmBtnZoomIn').addEventListener('click', () => {
-      zoom = Math.min(17, zoom + 1);
-      updateCoordDisplay();
+      zoom = clampZoom(Math.round(zoom) + 1);
+      updateZoomBadge();
       drawMap();
     });
     backdrop.querySelector('#osmBtnZoomOut').addEventListener('click', () => {
-      zoom = Math.max(6, zoom - 1);
-      updateCoordDisplay();
+      zoom = clampZoom(Math.round(zoom) - 1);
+      updateZoomBadge();
       drawMap();
     });
     labelInput.addEventListener('input', drawMap);
@@ -595,8 +760,8 @@
       if (parts.length >= 2 && Math.abs(parts[0]) <= 85 && Math.abs(parts[1]) <= 180) {
         pinLat = viewLat = parts[0];
         pinLon = viewLon = parts[1];
-        zoom = Math.max(zoom, 12);
-        updateCoordDisplay();
+        zoom = Math.max(zoom, 14);
+        updateCoordUI(false);
         drawMap();
       } else {
         alert('กรุณากรอกพิกัดรูปแบบ ละติจูด, ลองจิจูด เช่น 14.7995, 100.6534');
@@ -610,21 +775,21 @@
       }
       const btn = backdrop.querySelector('#osmBtnGps');
       btn.disabled = true;
-      btn.textContent = '⏳ กำลังหาพิกัด...';
+      btn.textContent = '⏳...';
       navigator.geolocation.getCurrentPosition(
         (pos) => {
           pinLat = viewLat = pos.coords.latitude;
           pinLon = viewLon = pos.coords.longitude;
-          zoom = 13;
-          updateCoordDisplay();
+          zoom = 15;
+          updateCoordUI(true);
           drawMap();
           btn.disabled = false;
-          btn.textContent = '📍 ตำแหน่งปัจจุบัน (GPS)';
+          btn.textContent = '📍 GPS';
         },
         (err) => {
           alert(`ไม่สามารถดึงพิกัด GPS ได้: ${err.message}`);
           btn.disabled = false;
-          btn.textContent = '📍 ตำแหน่งปัจจุบัน (GPS)';
+          btn.textContent = '📍 GPS';
         },
         { enableHighAccuracy: true, timeout: 10000 }
       );
@@ -632,6 +797,8 @@
 
     const closeModal = () => {
       window.removeEventListener('resize', resizeCanvas);
+      document.body.style.overflow = prevBodyOverflow;
+      document.documentElement.style.overflow = prevHtmlOverflow;
       backdrop.remove();
     };
     backdrop.querySelector('#osmBtnClose').addEventListener('click', closeModal);
@@ -639,29 +806,42 @@
 
     confirmBtn.addEventListener('click', async () => {
       confirmBtn.disabled = true;
-      confirmBtn.textContent = '⏳ กำลังครอปแผนที่รัศมี 5 กม....';
+      confirmBtn.textContent = '⏳ กำลังครอปแผนที่...';
       try {
-        lastLat = pinLat;
-        lastLon = pinLon;
-        const pngDataUrl = await renderCropped5KmMap(pinLat, pinLon, labelInput.value);
+        lastLat = viewLat;
+        lastLon = viewLon;
+        lastZoom = Math.round(zoom);
+        lastLayer = layerKey;
+        const frame = getCropRect(canvas.width, canvas.height);
+        const pngDataUrl = await renderCroppedViewportMap({
+          viewLat,
+          viewLon,
+          viewZoom: zoom,
+          frameW: frame.w,
+          frameH: frame.h,
+          pinLat,
+          pinLon,
+          layerKey,
+          labelText: labelInput.value,
+        });
         closeModal();
         if (typeof onSelect === 'function') {
-          onSelect(pngDataUrl, { lat: pinLat, lon: pinLon });
+          onSelect(pngDataUrl, { lat: pinLat, lon: pinLon, zoom: lastZoom, layer: layerKey });
         }
       } catch (err) {
         alert(err.message);
         confirmBtn.disabled = false;
-        confirmBtn.textContent = '✓ ครอปแผนที่รัศมี 5 กม. ใส่หน้า ๙';
+        confirmBtn.textContent = '✓ ครอปตามกรอบใส่หน้า ๙';
       }
     });
 
     window.addEventListener('resize', resizeCanvas);
-    updateCoordDisplay();
+    updateCoordUI(true);
     setTimeout(resizeCanvas, 20);
   }
 
   global.Rpp1OsmPicker = {
     openOsmPicker,
-    renderCropped5KmMap,
+    renderCroppedViewportMap,
   };
 })(window);

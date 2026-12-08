@@ -693,12 +693,12 @@
         <div class="card-header">
           <div>
             <h2 class="card-title">หน้า ๙ แผนที่สังเขปแสดงที่ตั้งที่อยู่ปัจจุบัน</h2>
-            <div class="card-hint">กดที่กรอบแผนที่เพื่อเปิดแผนที่ OSM เลือกจุดพร้อมครอปรัศมี 5 กม. (ใส่สัญลักษณ์ที่หมายและทิศเหนือมุมขวาบนอัตโนมัติ) หรืออัปโหลด/วาดเอง</div>
+            <div class="card-hint">กดที่กรอบแผนที่เพื่อเปิดแผนที่ (ถนน OSM / ดาวเทียม) ปรับซูมเข้า-ออกและครอปตามที่เห็น พร้อมใส่สัญลักษณ์ที่หมายและทิศเหนือมุมขวาบนอัตโนมัติ</div>
           </div>
         </div>
 
         <div class="map-tabs" style="flex-wrap:wrap;">
-          <button type="button" class="btn btn-sm btn-gold" id="btnOpenOsmMap">🗺️ เลือกจุดบนแผนที่ OSM (รัศมี 5 กม.)</button>
+          <button type="button" class="btn btn-sm btn-gold" id="btnOpenOsmMap">🗺️ เปิดแผนที่ (ถนน / ดาวเทียม)</button>
           <button type="button" class="btn btn-sm ${!isCanvas ? 'btn-primary' : ''}" id="tabMapUpload">🖼 ดู/อัปโหลดรูปแผนที่</button>
           <button type="button" class="btn btn-sm ${isCanvas ? 'btn-primary' : ''}" id="tabMapCanvas">✏️ วาดเพิ่มเติมบนหน้าจอ</button>
           ${state.sketchMapDataUrl ? `<button type="button" class="btn btn-danger-outline btn-sm" id="btnRemoveMap">ลบภาพแผนที่</button>` : ''}
@@ -706,9 +706,9 @@
 
         ${!isCanvas
           ? `
-            <div class="map-click-box" id="mapClickBox" title="คลิกเพื่อเปิดแผนที่ OSM เลือกจุดและครอปรัศมี 5 กม.">
+            <div class="map-click-box" id="mapClickBox" title="คลิกเพื่อเปิดแผนที่เลือกจุด ปรับซูม และครอปตามกรอบ">
               <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:8px;">
-                <span style="font-weight:700; color:var(--navy);">🗺️ กดที่กรอบแผนที่นี้เพื่อเปิดแผนที่ OSM เลือกจุด (รัศมี 5 กม.)</span>
+                <span style="font-weight:700; color:var(--navy);">🗺️ กดที่กรอบแผนที่นี้เพื่อเปิดแผนที่ (ถนน / ดาวเทียม) ปรับซูมและครอป</span>
                 <label class="btn btn-sm" style="margin:0;" id="lblUploadMapFile">
                   📁 หรืออัปโหลดรูปเอง
                   <input type="file" id="mapFileInput" accept="image/png,image/jpeg,image/webp" class="hidden" />
@@ -718,8 +718,8 @@
                 ? `<img src="${state.sketchMapDataUrl}" alt="แผนที่สังเขป" class="map-preview-img" />`
                 : `<div style="padding:36px 16px; text-align:center; color:var(--muted); background:#fff; border-radius:8px; border:1px solid var(--border);">
                     <div style="font-size:1.8rem; margin-bottom:4px;">🗺️</div>
-                    <div style="font-weight:700; color:var(--navy);">แตะ / คลิกที่นี่เพื่อเปิดแผนที่ OpenStreetMap</div>
-                    <div style="font-size:0.84rem; margin-top:4px;">ปักหมุดบ้านพัก → ครอปรัศมี 5 กม. + สัญลักษณ์ที่หมาย + ทิศเหนือมุมขวาบนอัตโนมัติ</div>
+                    <div style="font-weight:700; color:var(--navy);">แตะ / คลิกที่นี่เพื่อเปิดแผนที่ (ถนน OSM / ดาวเทียม)</div>
+                    <div style="font-size:0.84rem; margin-top:4px;">ปักหมุดบ้านพัก • ปรับซูมเข้า-ออก • ครอปตามกรอบที่เห็น + สัญลักษณ์ที่หมาย + ทิศเหนือมุมขวาบน</div>
                   </div>`}
             </div>
           `
@@ -890,7 +890,7 @@
           state.mapTab = 'upload';
           scheduleSave(true);
           renderCurrentStep();
-          showToast('ครอปแผนที่ OSM รัศมี 5 กม. พร้อมสัญลักษณ์ที่หมายและทิศเหนือเรียบร้อยแล้ว');
+          showToast('ครอปแผนที่ตามกรอบพร้อมสัญลักษณ์ที่หมายและทิศเหนือเรียบร้อยแล้ว');
         },
       });
     };
