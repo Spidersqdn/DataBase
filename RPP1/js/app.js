@@ -973,33 +973,16 @@
   }
 
   async function exportPdf(flatten = false) {
-    if (state.exporting) return;
-    state.exporting = true;
-    showToast('กำลังสร้างไฟล์ PDF รปภ.๑ ครบ ๑๐ หน้า (ประมวลผลในเครื่อง)...', 6000);
-    try {
-      const pdfBytes = await window.Rpp1PdfEngine.generateRpp1Pdf(state.data, {
-        photoDataUrl: state.photoDataUrl,
-        sketchMapDataUrl: state.sketchMapDataUrl,
-        flatten,
-      });
-      const blob = new Blob([pdfBytes], { type: 'application/pdf' });
-      const filename = buildFileName('pdf', flatten ? '_สำหรับพิมพ์' : '');
-      triggerDownload(blob, filename);
-      showToast(`ส่งออกไฟล์ ${filename} เรียบร้อยแล้ว!`);
-    } catch (err) {
-      console.error(err);
-      showToast(`เกิดข้อผิดพลาดในการสร้าง PDF: ${err.message}`, 6000);
-    } finally {
-      state.exporting = false;
-    }
+    return openGeneratedPdfPreview(flatten, 'export');
   }
 
-  function openPdfSharePreviewModal(pdfBytes, filename) {
+  function openPdfSharePreviewModal(pdfBytes, filename, flatten = false) {
     const blob = new Blob([pdfBytes], { type: 'application/pdf' });
     const blobUrl = URL.createObjectURL(blob);
     const pdfFile = new File([pdfBytes], filename, { type: 'application/pdf' });
     const sizeKb = Math.max(1, Math.round(pdfBytes.length / 1024));
     const sizeLabel = sizeKb >= 1024 ? `${(sizeKb / 1024).toFixed(2)} MB` : `${sizeKb} KB`;
+    const modeLabel = flatten ? 'โหมดล็อกช่องสำหรับพิมพ์ (Flatten)' : 'รูปแบบ AcroForm พร้อมนำเข้าฐานข้อมูล';
 
     const prevBodyOverflow = document.body.style.overflow;
     const prevHtmlOverflow = document.documentElement.style.overflow;
@@ -1009,29 +992,31 @@
     const backdrop = document.createElement('div');
     backdrop.className = 'osm-modal-backdrop';
     backdrop.innerHTML = `
-      <div class="osm-modal" role="dialog" aria-modal="true" aria-label="ตรวจสอบไฟล์ PDF ก่อนแชร์">
+      <div class="osm-modal" role="dialog" aria-modal="true" aria-label="ตัวอย่างไฟล์ PDF รปภ.๑">
         <div class="osm-modal-head">
           <div>
-            <div style="font-weight:700; font-size:1rem;">📄 ตัวอย่างไฟล์ PDF ก่อนแชร์ (${escapeHtml(filename)})</div>
-            <div style="font-size:0.78rem; color:#cbd5e1;">ขนาด ${sizeLabel} • ครบ ๑๐ หน้า • รูปแบบ AcroForm พร้อมนำเข้าฐานข้อมูล</div>
+            <div style="font-weight:700; font-size:1rem;">📄 ตัวอย่างไฟล์ PDF (${escapeHtml(filename)})</div>
+            <div style="font-size:0.78rem; color:#cbd5e1;">ขนาด ${sizeLabel} • ครบ ๑๐ หน้า • ${modeLabel}</div>
           </div>
           <button type="button" class="btn btn-ghost-light btn-sm" id="previewBtnClose">✕ ปิด</button>
         </div>
 
         <div class="osm-toolbar" style="justify-content:space-between;">
-          <span style="font-size:0.84rem; color:#334155;">ตรวจสอบความถูกต้องของข้อมูล รูปถ่าย และแผนที่ ก่อนกดแชร์เข้า LINE</span>
+          <span style="font-size:0.84rem; color:#334155;">ตรวจสอบความถูกต้องของข้อมูล รูปถ่าย และแผนที่ ก่อนดาวน์โหลดหรือแชร์เข้า LINE</span>
           <a href="${blobUrl}" target="_blank" rel="noopener" class="btn btn-sm" style="text-decoration:none;">🔎 เปิดดูเต็มจอ</a>
         </div>
 
         <div class="pdf-preview-wrap">
-          <iframe src="${blobUrl}#toolbar=1&navpanes=0" class="pdf-preview-frame" title="ตัวอย่างไฟล์ PDF รปภ.๑"></iframe>
+          <object data="${blobUrl}#toolbar=1&navpanes=0" type="application/pdf" class="pdf-preview-frame" aria-label="ตัวอย่างไฟล์ PDF รปภ.๑">
+            <iframe src="${blobUrl}#toolbar=1&navpanes=0" class="pdf-preview-frame" title="ตัวอย่างไฟล์ PDF รปภ.๑"></iframe>
+          </object>
         </div>
 
         <div class="osm-modal-foot">
           <button type="button" class="btn" id="previewBtnBack">← กลับไปแก้ไข</button>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button type="button" class="btn btn-gold" id="previewBtnDownload">💾 ดาวน์โหลดไฟล์นี้</button>
-            <button type="button" class="btn btn-line" id="previewBtnConfirmShare">📤 ยืนยันแชร์เข้า LINE</button>
+            <button type="button" class="btn btn-gold" id="previewBtnDownload">💾 ดาวน์โหลดไฟล์ PDF</button>
+            <button type="button" class="btn btn-line" id="previewBtnConfirmShare">📤 แชร์เข้า LINE</button>
           </div>
         </div>
       </div>
@@ -1079,10 +1064,10 @@
     });
   }
 
-  async function sharePdf(flatten = false) {
+  async function openGeneratedPdfPreview(flatten = false) {
     if (state.exporting) return;
     state.exporting = true;
-    showToast('กำลังสร้างตัวอย่างไฟล์ PDF รปภ.๑ เพื่อตรวจสอบก่อนแชร์...', 5000);
+    showToast('กำลังสร้างตัวอย่างไฟล์ PDF รปภ.๑ ครบ ๑๐ หน้า (ประมวลผลในเครื่อง)...', 5000);
     try {
       const pdfBytes = await window.Rpp1PdfEngine.generateRpp1Pdf(state.data, {
         photoDataUrl: state.photoDataUrl,
@@ -1090,13 +1075,17 @@
         flatten,
       });
       const filename = buildFileName('pdf', flatten ? '_สำหรับพิมพ์' : '');
-      openPdfSharePreviewModal(pdfBytes, filename);
+      openPdfSharePreviewModal(pdfBytes, filename, flatten);
     } catch (err) {
       console.error(err);
       showToast(`ไม่สามารถสร้างตัวอย่าง PDF ได้: ${err.message}`, 6000);
     } finally {
       state.exporting = false;
     }
+  }
+
+  async function sharePdf(flatten = false) {
+    return openGeneratedPdfPreview(flatten);
   }
 
   function exportJsonBackup() {
