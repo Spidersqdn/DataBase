@@ -4,7 +4,7 @@
 
 (function (global) {
   const TEMPLATE_URL = './assets/rpp1-template.pdf';
-  const FONT_URL = './assets/Sarabun-Regular.ttf';
+  const FONT_URL = './assets/THSarabunPSK.ttf';
 
   // Bounding boxes (A4 595.32 x 841.92 pt)
   const PHOTO_BOX = { x: 472, y: 675, w: 94, h: 106 }; // Page 1 top-right photo frame
@@ -142,16 +142,39 @@
     const form = pdfDoc.getForm();
     const pages = pdfDoc.getPages();
 
+    // Signature rank boxes in the original PDF template are only ~21-26pt wide,
+    // which clips Thai ranks like "น.ท.", "จ.ส.อ.", "ว่าที่ ร.ต." down to 1-2 chars.
+    const RANK_SIG_FIELDS = new Set(['Text558', 'Text559', 'Text561', 'Text563', 'Text564']);
+
     const setTextSafe = (name, value, fontSize = 11) => {
       const val = s(value);
       if (!val) return;
       try {
         const field = form.getField(name);
         if (field instanceof PDFTextField) {
-          field.setText(val);
-          if (fontSize) {
-            try { field.setFontSize(fontSize); } catch {}
+          const widgets = field.acroField.getWidgets();
+          if (RANK_SIG_FIELDS.has(name) && widgets && widgets.length > 0) {
+            for (const w of widgets) {
+              const r = w.getRectangle();
+              if (r.width < 72) {
+                w.setRectangle({ x: r.x, y: r.y, width: 72, height: r.height });
+              }
+            }
           }
+          field.setText(val);
+          // TH SarabunPSK metrics are ~1.36x smaller than standard fonts;
+          // map nominal 9/10/11pt to 13/14/15pt to match the official form text.
+          let finalSize = Math.round((fontSize || 11) * 1.36);
+          if (widgets && widgets.length > 0) {
+            const availW = Math.max(12, widgets[0].getRectangle().width - 6);
+            try {
+              const textW = thaiFont.widthOfTextAtSize(val, finalSize);
+              if (textW > availW) {
+                finalSize = Math.max(8, Math.floor((finalSize * (availW / textW)) * 2) / 2);
+              }
+            } catch {}
+          }
+          try { field.setFontSize(finalSize); } catch {}
         }
       } catch {}
     };

@@ -743,7 +743,7 @@
       <section class="export-panel">
         <h2 class="card-title" style="margin:0 0 6px;">ส่งออก / แชร์ไฟล์ PDF รปภ.๑ (ครบทั้ง ๑๐ หน้า)</h2>
         <div class="card-hint" style="color:#334155;">
-          สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย Sarabun รูปถ่ายหน้า ๑ และแผนที่หน้า ๙
+          สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย TH SarabunPSK รูปถ่ายหน้า ๑ และแผนที่หน้า ๙
         </div>
         <div class="export-actions">
           <button type="button" class="btn btn-gold" id="btnExportDbPdf">
@@ -994,10 +994,95 @@
     }
   }
 
+  function openPdfSharePreviewModal(pdfBytes, filename) {
+    const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+    const blobUrl = URL.createObjectURL(blob);
+    const pdfFile = new File([pdfBytes], filename, { type: 'application/pdf' });
+    const sizeKb = Math.max(1, Math.round(pdfBytes.length / 1024));
+    const sizeLabel = sizeKb >= 1024 ? `${(sizeKb / 1024).toFixed(2)} MB` : `${sizeKb} KB`;
+
+    const prevBodyOverflow = document.body.style.overflow;
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+
+    const backdrop = document.createElement('div');
+    backdrop.className = 'osm-modal-backdrop';
+    backdrop.innerHTML = `
+      <div class="osm-modal" role="dialog" aria-modal="true" aria-label="ตรวจสอบไฟล์ PDF ก่อนแชร์">
+        <div class="osm-modal-head">
+          <div>
+            <div style="font-weight:700; font-size:1rem;">📄 ตัวอย่างไฟล์ PDF ก่อนแชร์ (${escapeHtml(filename)})</div>
+            <div style="font-size:0.78rem; color:#cbd5e1;">ขนาด ${sizeLabel} • ครบ ๑๐ หน้า • รูปแบบ AcroForm พร้อมนำเข้าฐานข้อมูล</div>
+          </div>
+          <button type="button" class="btn btn-ghost-light btn-sm" id="previewBtnClose">✕ ปิด</button>
+        </div>
+
+        <div class="osm-toolbar" style="justify-content:space-between;">
+          <span style="font-size:0.84rem; color:#334155;">ตรวจสอบความถูกต้องของข้อมูล รูปถ่าย และแผนที่ ก่อนกดแชร์เข้า LINE</span>
+          <a href="${blobUrl}" target="_blank" rel="noopener" class="btn btn-sm" style="text-decoration:none;">🔎 เปิดดูเต็มจอ</a>
+        </div>
+
+        <div class="pdf-preview-wrap">
+          <iframe src="${blobUrl}#toolbar=1&navpanes=0" class="pdf-preview-frame" title="ตัวอย่างไฟล์ PDF รปภ.๑"></iframe>
+        </div>
+
+        <div class="osm-modal-foot">
+          <button type="button" class="btn" id="previewBtnBack">← กลับไปแก้ไข</button>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-gold" id="previewBtnDownload">💾 ดาวน์โหลดไฟล์นี้</button>
+            <button type="button" class="btn btn-line" id="previewBtnConfirmShare">📤 ยืนยันแชร์เข้า LINE</button>
+          </div>
+        </div>
+      </div>
+    `;
+
+    document.body.appendChild(backdrop);
+
+    const closeModal = () => {
+      document.body.style.overflow = prevBodyOverflow;
+      document.documentElement.style.overflow = prevHtmlOverflow;
+      backdrop.remove();
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 1500);
+    };
+
+    backdrop.querySelector('#previewBtnClose').addEventListener('click', closeModal);
+    backdrop.querySelector('#previewBtnBack').addEventListener('click', closeModal);
+
+    backdrop.querySelector('#previewBtnDownload').addEventListener('click', () => {
+      triggerDownload(blob, filename);
+      showToast(`ดาวน์โหลด ${filename} เรียบร้อยแล้ว`);
+    });
+
+    backdrop.querySelector('#previewBtnConfirmShare').addEventListener('click', async () => {
+      try {
+        if (navigator.share && navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
+          await navigator.share({
+            files: [pdfFile],
+            title: filename,
+            text: `แบบฟอร์มประวัติบุคคล รปภ.๑ (${filename})`,
+          });
+          showToast('เปิดหน้าต่างแชร์ไฟล์เรียบร้อยแล้ว');
+          closeModal();
+        } else {
+          triggerDownload(blob, filename);
+          showToast(`เบราว์เซอร์นี้ไม่รองรับการแชร์ไฟล์ตรง — ดาวน์โหลด ${filename} แล้ว สามารถส่งเข้า LINE PC ได้เลย`, 5500);
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') {
+          showToast('ยกเลิกการแชร์');
+        } else {
+          console.error(err);
+          showToast(`ไม่สามารถแชร์ไฟล์ได้: ${err.message}`, 6000);
+        }
+      }
+    });
+  }
+
   async function sharePdf(flatten = false) {
     if (state.exporting) return;
     state.exporting = true;
-    showToast('กำลังเตรียมไฟล์ PDF สำหรับแชร์เข้า LINE...', 6000);
+    showToast('กำลังสร้างตัวอย่างไฟล์ PDF รปภ.๑ เพื่อตรวจสอบก่อนแชร์...', 5000);
     try {
       const pdfBytes = await window.Rpp1PdfEngine.generateRpp1Pdf(state.data, {
         photoDataUrl: state.photoDataUrl,
@@ -1005,28 +1090,10 @@
         flatten,
       });
       const filename = buildFileName('pdf', flatten ? '_สำหรับพิมพ์' : '');
-      const pdfFile = new File([pdfBytes], filename, { type: 'application/pdf' });
-
-      if (navigator.share && navigator.canShare && navigator.canShare({ files: [pdfFile] })) {
-        await navigator.share({
-          files: [pdfFile],
-          title: filename,
-          text: `แบบฟอร์มประวัติบุคคล รปภ.๑ (${filename})`,
-        });
-        showToast('เปิดหน้าต่างแชร์ไฟล์เรียบร้อยแล้ว');
-      } else {
-        // Fallback for desktop browsers that do not support Web Share with files
-        const blob = new Blob([pdfBytes], { type: 'application/pdf' });
-        triggerDownload(blob, filename);
-        showToast(`ดาวน์โหลด ${filename} แล้ว — สามารถลากไฟล์ส่งเข้า LINE PC ได้ทันที`, 5500);
-      }
+      openPdfSharePreviewModal(pdfBytes, filename);
     } catch (err) {
-      if (err && err.name === 'AbortError') {
-        showToast('ยกเลิกการแชร์');
-      } else {
-        console.error(err);
-        showToast(`ไม่สามารถแชร์ไฟล์ได้: ${err.message}`, 6000);
-      }
+      console.error(err);
+      showToast(`ไม่สามารถสร้างตัวอย่าง PDF ได้: ${err.message}`, 6000);
     } finally {
       state.exporting = false;
     }
