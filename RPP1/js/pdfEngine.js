@@ -119,7 +119,7 @@
   }
 
   async function generateRpp1Pdf(rawData, options = {}) {
-    const { PDFDocument, PDFTextField, PDFCheckBox } = global.PDFLib;
+    const { PDFDocument, PDFTextField, PDFCheckBox, TextAlignment } = global.PDFLib;
     const { photoDataUrl = '', sketchMapDataUrl = '', flatten = false } = options;
     const d = global.Rpp1Schema.normalizeRpp1Data(rawData);
 
@@ -167,6 +167,9 @@
             }
           }
           field.setText(val);
+          try {
+            field.setAlignment(RANK_SIG_FIELDS.has(name) ? TextAlignment.Left : TextAlignment.Center);
+          } catch {}
           // TH SarabunPSK metrics are ~1.36x smaller than standard fonts;
           // map nominal 9/10/11pt to 13/14/15pt to match the official form text.
           let finalSize = Math.round((fontSize || 11) * 1.36);
