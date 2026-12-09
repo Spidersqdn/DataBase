@@ -147,6 +147,38 @@
     const RANK_SIG_FIELDS = new Set(['Text558', 'Text559', 'Text561', 'Text563', 'Text564']);
     // Keep Arabic digits for email and social media handles
     const KEEP_ARABIC_FIELDS = new Set(['Text38', 'Text39', 'Text40', 'Text41', 'Text505']);
+    const THAI_COMBINING_RE = /[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/;
+
+    function splitIntoTwoLines(text, font, size) {
+      const clean = text.replace(/\s+/g, ' ').trim();
+      if (!clean) return [clean, ''];
+
+      // Prefer splitting at a space nearest to visual half-width
+      const totalW = font.widthOfTextAtSize(clean, size);
+      const halfW = totalW / 2;
+      let bestSpaceIdx = -1;
+      let bestSpaceDiff = Infinity;
+      for (let i = 1; i < clean.length - 1; i++) {
+        if (clean[i] === ' ') {
+          const leftW = font.widthOfTextAtSize(clean.slice(0, i), size);
+          const diff = Math.abs(leftW - halfW);
+          if (diff < bestSpaceDiff) {
+            bestSpaceDiff = diff;
+            bestSpaceIdx = i;
+          }
+        }
+      }
+      if (bestSpaceIdx > 0) {
+        return [clean.slice(0, bestSpaceIdx).trim(), clean.slice(bestSpaceIdx + 1).trim()];
+      }
+
+      // Fallback: no spaces (long continuous Thai string) -> split near midpoint avoiding combining marks
+      let splitIdx = Math.floor(clean.length / 2);
+      while (splitIdx < clean.length - 1 && THAI_COMBINING_RE.test(clean[splitIdx])) {
+        splitIdx += 1;
+      }
+      return [clean.slice(0, splitIdx), clean.slice(splitIdx)];
+    }
 
     const setTextSafe = (name, value, fontSize = 11) => {
       const rawVal = s(value);
@@ -166,22 +198,53 @@
               }
             }
           }
-          field.setText(val);
-          try {
-            field.setAlignment(RANK_SIG_FIELDS.has(name) ? TextAlignment.Left : TextAlignment.Center);
-          } catch {}
+
           // TH SarabunPSK metrics are ~1.36x smaller than standard fonts;
           // map nominal 9/10/11pt to 13/14/15pt to match the official form text.
-          let finalSize = Math.round((fontSize || 11) * 1.36);
+          const baseSize = Math.round((fontSize || 11) * 1.36);
+          let finalText = val;
+          let finalSize = baseSize;
+
           if (widgets && widgets.length > 0) {
-            const availW = Math.max(12, widgets[0].getRectangle().width - 6);
+            const rect = widgets[0].getRectangle();
+            const availW = Math.max(12, rect.width - 6);
+            const availH = rect.height || 18;
             try {
-              const textW = thaiFont.widthOfTextAtSize(val, finalSize);
-              if (textW > availW) {
-                finalSize = Math.max(8, Math.floor((finalSize * (availW / textW)) * 2) / 2);
+              const singleW = thaiFont.widthOfTextAtSize(val, baseSize);
+              if (singleW > availW) {
+                const singleFitSize = baseSize * (availW / singleW);
+                // If single line only needs slight shrink (>= 11.5pt), keep single line;
+                // otherwise wrap into 2 balanced lines inside the box when box height allows.
+                if (singleFitSize >= 11.5 || availH < 15) {
+                  finalSize = Math.max(7, Math.floor(singleFitSize * 2) / 2);
+                } else {
+                  const [line1, line2] = splitIntoTwoLines(val, thaiFont, baseSize);
+                  if (line1 && line2) {
+                    field.enableMultiline();
+                    finalText = `${line1}\n${line2}`;
+                    // Fit height for 2 lines inside pdf-lib multiline appearance (TH SarabunPSK)
+                    const maxByHeight = Math.max(5.5, Math.floor(((availH - 2.5) / 2.55) * 2) / 2);
+                    let twoSize = Math.min(baseSize, maxByHeight);
+                    const maxLineW = Math.max(
+                      thaiFont.widthOfTextAtSize(line1, twoSize),
+                      thaiFont.widthOfTextAtSize(line2, twoSize)
+                    );
+                    if (maxLineW > availW) {
+                      twoSize = Math.max(5, Math.floor((twoSize * (availW / maxLineW)) * 2) / 2);
+                    }
+                    finalSize = twoSize;
+                  } else {
+                    finalSize = Math.max(7, Math.floor(singleFitSize * 2) / 2);
+                  }
+                }
               }
             } catch {}
           }
+
+          field.setText(finalText);
+          try {
+            field.setAlignment(RANK_SIG_FIELDS.has(name) ? TextAlignment.Left : TextAlignment.Center);
+          } catch {}
           try { field.setFontSize(finalSize); } catch {}
         }
       } catch {}
@@ -579,7 +642,7 @@
       const name = field.getName();
       try {
         if (field instanceof PDFTextField) {
-          const val = s(field.getText());
+          const val = s(field.getText()).replace(/\s*\r?\n\s*/g, ' ');
           if (val) {
             textMap[name] = val;
             nonEmptyCount += 1;
