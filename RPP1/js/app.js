@@ -1177,18 +1177,18 @@
       }
     });
 
-    // Delegated form inputs (no re-render on typing)
+    // Delegated form inputs (accept both Thai & Arabic digits, store as Arabic)
     const contentEl = document.getElementById('stepContent');
     const handleFieldChange = (e) => {
       const t = e.target;
       if (t.dataset.path) {
-        setVal(state.data, t.dataset.path, t.value);
+        setVal(state.data, t.dataset.path, window.Rpp1Schema.toArabicDigits(t.value));
         scheduleSave();
       } else if (t.dataset.arr !== undefined && t.dataset.idx !== undefined && t.dataset.col) {
         const arr = state.data[t.dataset.arr];
         const idx = Number(t.dataset.idx);
         if (Array.isArray(arr) && arr[idx]) {
-          arr[idx][t.dataset.col] = t.value;
+          arr[idx][t.dataset.col] = window.Rpp1Schema.toArabicDigits(t.value);
           scheduleSave();
         }
       }

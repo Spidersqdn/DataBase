@@ -180,6 +180,30 @@
     };
   }
 
+  const THAI_DIGITS = '๐๑๒๓๔๕๖๗๘๙';
+
+  function toArabicDigits(v) {
+    if (v == null) return '';
+    return String(v).replace(/[๐-๙]/g, (ch) => String(THAI_DIGITS.indexOf(ch)));
+  }
+
+  function toThaiDigits(v) {
+    if (v == null) return '';
+    return String(v).replace(/[0-9]/g, (ch) => THAI_DIGITS[Number(ch)]);
+  }
+
+  function normalizeArrayItems(arr) {
+    if (!Array.isArray(arr)) return [];
+    return arr.map((item) => {
+      if (!item || typeof item !== 'object') return item;
+      const clean = {};
+      for (const key of Object.keys(item)) {
+        clean[key] = typeof item[key] === 'string' ? toArabicDigits(item[key]) : item[key];
+      }
+      return clean;
+    });
+  }
+
   function mergeObject(base, src) {
     const out = { ...base };
     if (!src || typeof src !== 'object') return out;
@@ -188,9 +212,9 @@
         if (typeof base[k] === 'boolean') {
           out[k] = Boolean(src[k]);
         } else if (typeof base[k] === 'string') {
-          out[k] = String(src[k]);
+          out[k] = toArabicDigits(String(src[k]));
         } else if (Array.isArray(base[k])) {
-          out[k] = Array.isArray(src[k]) ? src[k] : [];
+          out[k] = normalizeArrayItems(src[k]);
         } else if (typeof base[k] === 'object') {
           out[k] = mergeObject(base[k], src[k]);
         }
@@ -244,5 +268,7 @@
     emptyAddress,
     emptyParent,
     emptySpouse,
+    toArabicDigits,
+    toThaiDigits,
   };
 })(window);
