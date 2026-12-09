@@ -119,7 +119,7 @@
   }
 
   async function generateRpp1Pdf(rawData, options = {}) {
-    const { PDFDocument, PDFTextField, PDFCheckBox } = global.PDFLib;
+    const { PDFDocument, PDFTextField, PDFCheckBox, TextAlignment } = global.PDFLib;
     const { photoDataUrl = '', sketchMapDataUrl = '', flatten = false } = options;
     const d = global.Rpp1Schema.normalizeRpp1Data(rawData);
 
@@ -145,10 +145,15 @@
     // Signature rank boxes in the original PDF template are only ~21-26pt wide,
     // which clips Thai ranks like "น.ท.", "จ.ส.อ.", "ว่าที่ ร.ต." down to 1-2 chars.
     const RANK_SIG_FIELDS = new Set(['Text558', 'Text559', 'Text561', 'Text563', 'Text564']);
+    // Keep Arabic digits for email and social media handles
+    const KEEP_ARABIC_FIELDS = new Set(['Text38', 'Text39', 'Text40', 'Text41', 'Text505']);
 
     const setTextSafe = (name, value, fontSize = 11) => {
-      const val = s(value);
-      if (!val) return;
+      const rawVal = s(value);
+      if (!rawVal) return;
+      const val = KEEP_ARABIC_FIELDS.has(name)
+        ? global.Rpp1Schema.toArabicDigits(rawVal)
+        : global.Rpp1Schema.toThaiDigits(rawVal);
       try {
         const field = form.getField(name);
         if (field instanceof PDFTextField) {
@@ -162,6 +167,9 @@
             }
           }
           field.setText(val);
+          try {
+            field.setAlignment(RANK_SIG_FIELDS.has(name) ? TextAlignment.Left : TextAlignment.Center);
+          } catch {}
           // TH SarabunPSK metrics are ~1.36x smaller than standard fonts;
           // map nominal 9/10/11pt to 13/14/15pt to match the official form text.
           let finalSize = Math.round((fontSize || 11) * 1.36);
