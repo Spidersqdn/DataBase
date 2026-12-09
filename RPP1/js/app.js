@@ -743,7 +743,7 @@
       <section class="export-panel">
         <h2 class="card-title" style="margin:0 0 6px;">ส่งออก / แชร์ไฟล์ PDF รปภ.๑ (ครบทั้ง ๑๐ หน้า)</h2>
         <div class="card-hint" style="color:#334155;">
-          สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย Sarabun รูปถ่ายหน้า ๑ และแผนที่หน้า ๙
+          สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย TH SarabunPSK รูปถ่ายหน้า ๑ และแผนที่หน้า ๙
         </div>
         <div class="export-actions">
           <button type="button" class="btn btn-gold" id="btnExportDbPdf">

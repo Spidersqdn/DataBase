@@ -1,5 +1,5 @@
 // Service Worker — Pre-cache every asset for 100% Offline operation
-const CACHE_NAME = 'rpp1-offline-pwa-v4';
+const CACHE_NAME = 'rpp1-offline-pwa-v5';
 
 const PRECACHE_ASSETS = [
   './',
@@ -16,6 +16,7 @@ const PRECACHE_ASSETS = [
   './vendor/fontkit.umd.min.js',
   './assets/rpp1-template.pdf',
   './assets/Sarabun-Regular.ttf',
+  './assets/THSarabunPSK.ttf',
   './assets/icon.svg',
   './assets/icon-192.png',
   './assets/icon-512.png',

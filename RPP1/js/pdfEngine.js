@@ -4,7 +4,7 @@
 
 (function (global) {
   const TEMPLATE_URL = './assets/rpp1-template.pdf';
-  const FONT_URL = './assets/Sarabun-Regular.ttf';
+  const FONT_URL = './assets/THSarabunPSK.ttf';
 
   // Bounding boxes (A4 595.32 x 841.92 pt)
   const PHOTO_BOX = { x: 472, y: 675, w: 94, h: 106 }; // Page 1 top-right photo frame
@@ -162,13 +162,15 @@
             }
           }
           field.setText(val);
-          let finalSize = fontSize || 11;
+          // TH SarabunPSK metrics are ~1.36x smaller than standard fonts;
+          // map nominal 9/10/11pt to 13/14/15pt to match the official form text.
+          let finalSize = Math.round((fontSize || 11) * 1.36);
           if (widgets && widgets.length > 0) {
             const availW = Math.max(12, widgets[0].getRectangle().width - 6);
             try {
               const textW = thaiFont.widthOfTextAtSize(val, finalSize);
               if (textW > availW) {
-                finalSize = Math.max(7, Math.floor((finalSize * (availW / textW)) * 2) / 2);
+                finalSize = Math.max(8, Math.floor((finalSize * (availW / textW)) * 2) / 2);
               }
             } catch {}
           }
