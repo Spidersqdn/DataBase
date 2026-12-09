@@ -189,7 +189,16 @@
 
   function toThaiDigits(v) {
     if (v == null) return '';
-    return String(v).replace(/[0-9]/g, (ch) => THAI_DIGITS[Number(ch)]);
+    const text = toArabicDigits(String(v));
+    // If the entire string contains English/Latin letters and no Thai letters, keep Arabic digits
+    if (/[A-Za-z]/.test(text) && !/[\u0E00-\u0E7F]/.test(text)) {
+      return text;
+    }
+    // Otherwise convert token-by-token: keep Arabic digits in any token containing A-Za-z (e.g. OF2000171, UH-60M)
+    return text.replace(/\S+/g, (token) => {
+      if (/[A-Za-z]/.test(token)) return token;
+      return token.replace(/[0-9]/g, (ch) => THAI_DIGITS[Number(ch)]);
+    });
   }
 
   function normalizeArrayItems(arr) {
