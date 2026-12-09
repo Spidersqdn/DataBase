@@ -1,5 +1,5 @@
 // Service Worker — Pre-cache every asset for 100% Offline operation
-const CACHE_NAME = 'rpp1-offline-pwa-v8';
+const CACHE_NAME = 'rpp1-offline-pwa-v9';
 
 const PRECACHE_ASSETS = [
   './',
