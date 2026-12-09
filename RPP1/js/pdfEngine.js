@@ -142,16 +142,37 @@
     const form = pdfDoc.getForm();
     const pages = pdfDoc.getPages();
 
+    // Signature rank boxes in the original PDF template are only ~21-26pt wide,
+    // which clips Thai ranks like "น.ท.", "จ.ส.อ.", "ว่าที่ ร.ต." down to 1-2 chars.
+    const RANK_SIG_FIELDS = new Set(['Text558', 'Text559', 'Text561', 'Text563', 'Text564']);
+
     const setTextSafe = (name, value, fontSize = 11) => {
       const val = s(value);
       if (!val) return;
       try {
         const field = form.getField(name);
         if (field instanceof PDFTextField) {
-          field.setText(val);
-          if (fontSize) {
-            try { field.setFontSize(fontSize); } catch {}
+          const widgets = field.acroField.getWidgets();
+          if (RANK_SIG_FIELDS.has(name) && widgets && widgets.length > 0) {
+            for (const w of widgets) {
+              const r = w.getRectangle();
+              if (r.width < 72) {
+                w.setRectangle({ x: r.x, y: r.y, width: 72, height: r.height });
+              }
+            }
           }
+          field.setText(val);
+          let finalSize = fontSize || 11;
+          if (widgets && widgets.length > 0) {
+            const availW = Math.max(12, widgets[0].getRectangle().width - 6);
+            try {
+              const textW = thaiFont.widthOfTextAtSize(val, finalSize);
+              if (textW > availW) {
+                finalSize = Math.max(7, Math.floor((finalSize * (availW / textW)) * 2) / 2);
+              }
+            } catch {}
+          }
+          try { field.setFontSize(finalSize); } catch {}
         }
       } catch {}
     };
