@@ -384,7 +384,7 @@
         { key: 'year_from', label: 'ตั้งแต่ (พ.ศ.)', width: '95px', placeholder: '2555' },
         { key: 'year_to', label: 'ถึง (พ.ศ.)', width: '95px', placeholder: '2557' },
         { key: 'school_name', label: 'ชื่อสถานศึกษา', placeholder: 'เช่น โรงเรียนเตรียมทหาร' },
-        { key: 'degree_major', label: 'วุฒิการศึกษา (สาขาวิชาเอก)', placeholder: 'เช่น มัธยมศึกษา / วิศวกรรมไฟฟ้า' },
+        { key: 'degree_major', label: 'วุฒิการศึกษา (สาขาวิชาเอก)', placeholder: 'เช่น มัธยมศึกษา / ปริญญาตรี' },
         { key: 'gpa', label: 'คะแนนเฉลี่ยสะสม', width: '120px', placeholder: 'เช่น 3.81' },
       ], 7)}
 
@@ -755,7 +755,7 @@
             🖨 ส่งออก PDF แบบล็อกช่องสำหรับพิมพ์ (Flatten)
           </button>
           <button type="button" class="btn" id="btnBackupJsonBottom">
-            💾 บันทึกไฟล์สำรองร่าง (.JSON)
+            💾 SAVE .json
           </button>
         </div>
         <div class="card-hint" style="margin-top:10px;">
