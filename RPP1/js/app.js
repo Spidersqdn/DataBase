@@ -380,10 +380,12 @@
         { key: 'address', label: 'ที่อยู่ (บ้านเลขที่ หมู่ ตำบล อำเภอ จังหวัด)' },
       ], 7)}
 
-      ${renderDynamicTable('education', 'ข้อ ๑๐ การศึกษา / หลักสูตรทางทหาร', 'ระบุชื่อสถานศึกษา วุฒิการศึกษา สาขา และเกรดเฉลี่ย', [
-        { key: 'year_from', label: 'ตั้งแต่ (พ.ศ.)', width: '110px' },
-        { key: 'year_to', label: 'ถึง (พ.ศ.)', width: '110px' },
-        { key: 'detail', label: 'ชื่อสถานศึกษา / วุฒิการศึกษา / เกรดเฉลี่ย' },
+      ${renderDynamicTable('education', 'ข้อ ๑๐ การศึกษา / หลักสูตรทางทหาร', 'เรียงตามลำดับก่อนหลัง — แยกชื่อสถานศึกษา วุฒิการศึกษา และคะแนนเฉลี่ยสะสมตรงตามแบบฟอร์ม รปภ.๑', [
+        { key: 'year_from', label: 'ตั้งแต่ (พ.ศ.)', width: '95px', placeholder: '2555' },
+        { key: 'year_to', label: 'ถึง (พ.ศ.)', width: '95px', placeholder: '2557' },
+        { key: 'school_name', label: 'ชื่อสถานศึกษา', placeholder: 'เช่น โรงเรียนเตรียมทหาร' },
+        { key: 'degree_major', label: 'วุฒิการศึกษา (สาขาวิชาเอก)', placeholder: 'เช่น มัธยมศึกษา / วิศวกรรมไฟฟ้า' },
+        { key: 'gpa', label: 'คะแนนเฉลี่ยสะสม', width: '120px', placeholder: 'เช่น 3.81' },
       ], 7)}
 
       ${renderDynamicTable('activities', 'ข้อ ๑๑ กิจกรรมพิเศษในสถานศึกษา', 'ชมรม สโมสร กิจกรรมนักศึกษา', [
@@ -741,16 +743,13 @@
       </section>
 
       <section class="export-panel">
-        <h2 class="card-title" style="margin:0 0 6px;">ส่งออก / แชร์ไฟล์ PDF รปภ.๑ (ครบทั้ง ๑๐ หน้า)</h2>
+        <h2 class="card-title" style="margin:0 0 6px;">ส่งออกไฟล์ PDF รปภ.๑ (ครบทั้ง ๑๐ หน้า)</h2>
         <div class="card-hint" style="color:#334155;">
-          สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย TH SarabunPSK รูปถ่ายหน้า ๑ และแผนที่หน้า ๙
+          สร้างไฟล์ PDF ในเครื่องของคุณโดยตรง 100% (ไม่ส่งข้อมูลขึ้นอินเทอร์เน็ต) พร้อมฟอนต์ไทย TH SarabunPSK รูปถ่ายหน้า ๑ และแผนที่หน้า ๙ (กดแล้วจะแสดงตัวอย่างไฟล์ก่อนดาวน์โหลดหรือแชร์เข้า LINE)
         </div>
         <div class="export-actions">
           <button type="button" class="btn btn-gold" id="btnExportDbPdf">
             📄 ส่งออก PDF สำหรับนำเข้าฐานข้อมูล (แนะนำ)
-          </button>
-          <button type="button" class="btn btn-line" id="btnSharePdfBottom">
-            📤 แชร์เข้า LINE หน่วย
           </button>
           <button type="button" class="btn btn-primary" id="btnExportFlatPdf">
             🖨 ส่งออก PDF แบบล็อกช่องสำหรับพิมพ์ (Flatten)
@@ -760,7 +759,7 @@
           </button>
         </div>
         <div class="card-hint" style="margin-top:10px;">
-          * โหมด <strong>"สำหรับนำเข้าฐานข้อมูล"</strong> และปุ่ม <strong>"แชร์เข้า LINE หน่วย"</strong> จะคงช่องข้อมูล AcroForm ไว้ เพื่อให้ระบบฐานข้อมูล (SpiderINT) อ่านข้อมูลเข้าฐานข้อมูลได้แม่นยำ 100% ทุกช่อง
+          * โหมด <strong>"สำหรับนำเข้าฐานข้อมูล"</strong> จะคงช่องข้อมูล AcroForm ไว้ เพื่อให้ระบบฐานข้อมูล (SpiderINT) อ่านข้อมูลเข้าฐานข้อมูลได้แม่นยำ 100% ทุกช่อง
         </div>
       </section>
     `;
@@ -940,13 +939,11 @@
       });
     }
 
-    // Export & Share buttons on Step 7
+    // Export buttons on Step 7
     const btnDb = document.getElementById('btnExportDbPdf');
-    const btnShareB = document.getElementById('btnSharePdfBottom');
     const btnFlat = document.getElementById('btnExportFlatPdf');
     const btnJsonB = document.getElementById('btnBackupJsonBottom');
     if (btnDb) btnDb.addEventListener('click', () => exportPdf(false));
-    if (btnShareB) btnShareB.addEventListener('click', () => sharePdf(false));
     if (btnFlat) btnFlat.addEventListener('click', () => exportPdf(true));
     if (btnJsonB) btnJsonB.addEventListener('click', exportJsonBackup);
   }
@@ -1213,7 +1210,6 @@
 
     // Topbar buttons
     document.getElementById('btnExportPdfTop').addEventListener('click', () => exportPdf(false));
-    document.getElementById('btnSharePdfTop').addEventListener('click', () => sharePdf(false));
     document.getElementById('btnBackupJson').addEventListener('click', exportJsonBackup);
 
     const importInput = document.getElementById('hiddenImportInput');
