@@ -255,12 +255,12 @@
         </div>
 
         <div class="photo-box">
-          <div class="photo-preview">
-            ${state.photoDataUrl ? `<img src="${state.photoDataUrl}" alt="รูปถ่ายหน้า ๑" />` : 'รูปถ่าย ๒ นิ้ว<br/>(หน้า ๑)'}
+          <div class="photo-preview photo-clickable" id="photoPreviewBox" role="button" tabindex="0" title="แตะ / คลิกเพื่อเพิ่มหรือเปลี่ยนรูปถ่าย">
+            ${state.photoDataUrl ? `<img src="${state.photoDataUrl}" alt="รูปถ่ายหน้า ๑" />` : '📷<br/>แตะเพื่อเพิ่ม<br/>รูปถ่าย ๒ นิ้ว'}
           </div>
           <div style="flex:1; min-width:220px;">
             <div style="font-weight:700; color:var(--navy); margin-bottom:4px;">รูปถ่ายหน้าตรง (ฝังลงมุมขวาบนหน้า ๑ ของ PDF)</div>
-            <div class="card-hint" style="margin-bottom:8px;">รองรับ JPG / PNG — เก็บในเครื่องเท่านั้น ไม่อัปโหลดขึ้นอินเทอร์เน็ต</div>
+            <div class="card-hint" style="margin-bottom:8px;">กดที่กรอบรูปหรือปุ่มด้านล่างเพื่อเลือกรูป (JPG / PNG) — เก็บในเครื่องเท่านั้น</div>
             <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
               <label class="btn btn-primary btn-sm" style="margin:0;">
                 📷 เลือกรูปถ่าย
@@ -826,6 +826,16 @@
   function bindStepDynamicWidgets() {
     // Photo upload (Step 1)
     const photoInput = document.getElementById('photoFileInput');
+    const photoPreviewBox = document.getElementById('photoPreviewBox');
+    if (photoPreviewBox && photoInput) {
+      photoPreviewBox.addEventListener('click', () => photoInput.click());
+      photoPreviewBox.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          photoInput.click();
+        }
+      });
+    }
     if (photoInput) {
       photoInput.addEventListener('change', async (e) => {
         const file = e.target.files && e.target.files[0];

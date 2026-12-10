@@ -453,6 +453,16 @@ html, body {
   object-fit: cover;
 }
 
+.photo-clickable {
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.photo-clickable:hover {
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(20, 42, 66, 0.12);
+}
+
 /* Dynamic Tables */
 .table-wrap {
   overflow-x: auto;
