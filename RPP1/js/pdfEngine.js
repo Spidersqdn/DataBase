@@ -359,11 +359,78 @@
       setTextSafe(`Table1_c3_${r}`, row.address, 10);
     });
 
+    const eduPage = pages[1];
     rowsOrDash(d.education, 7).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table2_${r}`, row.year_from, 10);
       setTextSafe(`Table2_c2_${r}`, row.year_to, 10);
-      setTextSafe(`Table2_c3_${r}`, row.detail, 10);
+
+      const schoolVal = row.school_name || row.detail || '';
+      const degreeVal = row.degree_major || '';
+      const gpaVal = row.gpa || '';
+
+      const c3Name = `Table2_c3_${r}`;
+      const c4Name = `Table2_c4_${r}`;
+      const c5Name = `Table2_c5_${r}`;
+
+      try {
+        const c3Field = form.getTextField(c3Name);
+        const c3Widget = c3Field.acroField.getWidgets()[0];
+        if (c3Widget && eduPage) {
+          const orig = c3Widget.getRectangle();
+          // Resize Table2_c3_r to left column (ชื่อสถานศึกษา)
+          c3Widget.setRectangle({
+            x: orig.x + 8,
+            y: orig.y,
+            width: 146,
+            height: orig.height,
+          });
+          // Create middle column (วุฒิการศึกษา/สาขาวิชาเอก)
+          let c4Field;
+          try { c4Field = form.getTextField(c4Name); } catch {
+            c4Field = form.createTextField(c4Name);
+            c4Field.addToPage(eduPage, {
+              x: orig.x + 158,
+              y: orig.y,
+              width: 132,
+              height: orig.height,
+              borderWidth: 0,
+            });
+            const w4 = c4Field.acroField.getWidgets()[0];
+            if (w4) {
+              w4.dict.delete(global.PDFLib.PDFName.of('MK'));
+              w4.dict.delete(global.PDFLib.PDFName.of('BS'));
+            }
+          }
+          // Create right column (คะแนนเฉลี่ยสะสม)
+          let c5Field;
+          try { c5Field = form.getTextField(c5Name); } catch {
+            c5Field = form.createTextField(c5Name);
+            c5Field.addToPage(eduPage, {
+              x: orig.x + 292,
+              y: orig.y,
+              width: Math.max(60, orig.width - 308),
+              height: orig.height,
+              borderWidth: 0,
+            });
+            const w5 = c5Field.acroField.getWidgets()[0];
+            if (w5) {
+              w5.dict.delete(global.PDFLib.PDFName.of('MK'));
+              w5.dict.delete(global.PDFLib.PDFName.of('BS'));
+            }
+          }
+          setTextSafe(c3Name, schoolVal, 10);
+          setTextSafe(c4Name, degreeVal, 10);
+          setTextSafe(c5Name, gpaVal, 10);
+          try { c3Field.setAlignment(TextAlignment.Left); } catch {}
+          try { c4Field.setAlignment(TextAlignment.Left); } catch {}
+          try { c5Field.setAlignment(TextAlignment.Center); } catch {}
+        } else {
+          setTextSafe(c3Name, [schoolVal, degreeVal, gpaVal].filter(Boolean).join(' / '), 10);
+        }
+      } catch {
+        setTextSafe(c3Name, [schoolVal, degreeVal, gpaVal].filter(Boolean).join(' / '), 10);
+      }
     });
 
     rowsOrDash(d.activities, 6).forEach((row, i) => {
@@ -797,11 +864,19 @@
       year_to: g(`Table1_c2_${r}`),
       address: g(`Table1_c3_${r}`),
     }));
-    d.education = readRows(7, (r) => ({
-      year_from: g(`Table2_${r}`),
-      year_to: g(`Table2_c2_${r}`),
-      detail: g(`Table2_c3_${r}`),
-    }));
+    d.education = readRows(7, (r) => {
+      const school_name = g(`Table2_c3_${r}`);
+      const degree_major = g(`Table2_c4_${r}`);
+      const gpa = g(`Table2_c5_${r}`);
+      return {
+        year_from: g(`Table2_${r}`),
+        year_to: g(`Table2_c2_${r}`),
+        school_name,
+        degree_major,
+        gpa,
+        detail: [school_name, degree_major, gpa].filter(Boolean).join(' / '),
+      };
+    });
     d.activities = readRows(6, (r) => ({
       year_from: g(`Table3_${r}`),
       year_to: g(`Table3_c2_${r}`),

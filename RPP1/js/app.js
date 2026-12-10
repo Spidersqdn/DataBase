@@ -380,10 +380,12 @@
         { key: 'address', label: 'ที่อยู่ (บ้านเลขที่ หมู่ ตำบล อำเภอ จังหวัด)' },
       ], 7)}
 
-      ${renderDynamicTable('education', 'ข้อ ๑๐ การศึกษา / หลักสูตรทางทหาร', 'ระบุชื่อสถานศึกษา วุฒิการศึกษา สาขา และเกรดเฉลี่ย', [
-        { key: 'year_from', label: 'ตั้งแต่ (พ.ศ.)', width: '110px' },
-        { key: 'year_to', label: 'ถึง (พ.ศ.)', width: '110px' },
-        { key: 'detail', label: 'ชื่อสถานศึกษา / วุฒิการศึกษา / เกรดเฉลี่ย' },
+      ${renderDynamicTable('education', 'ข้อ ๑๐ การศึกษา / หลักสูตรทางทหาร', 'เรียงตามลำดับก่อนหลัง — แยกชื่อสถานศึกษา วุฒิการศึกษา และคะแนนเฉลี่ยสะสมตรงตามแบบฟอร์ม รปภ.๑', [
+        { key: 'year_from', label: 'ตั้งแต่ (พ.ศ.)', width: '95px', placeholder: '2555' },
+        { key: 'year_to', label: 'ถึง (พ.ศ.)', width: '95px', placeholder: '2557' },
+        { key: 'school_name', label: 'ชื่อสถานศึกษา', placeholder: 'เช่น โรงเรียนเตรียมทหาร' },
+        { key: 'degree_major', label: 'วุฒิการศึกษา (สาขาวิชาเอก)', placeholder: 'เช่น มัธยมศึกษา / วิศวกรรมไฟฟ้า' },
+        { key: 'gpa', label: 'คะแนนเฉลี่ยสะสม', width: '120px', placeholder: 'เช่น 3.81' },
       ], 7)}
 
       ${renderDynamicTable('activities', 'ข้อ ๑๑ กิจกรรมพิเศษในสถานศึกษา', 'ชมรม สโมสร กิจกรรมนักศึกษา', [

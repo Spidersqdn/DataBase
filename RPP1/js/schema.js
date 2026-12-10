@@ -213,6 +213,17 @@
     });
   }
 
+  function normalizeEducationItems(arr) {
+    return normalizeArrayItems(arr).map((item) => {
+      if (!item || typeof item !== 'object') return item;
+      const out = { ...item };
+      if (!out.school_name && out.detail) {
+        out.school_name = out.detail;
+      }
+      return out;
+    });
+  }
+
   function mergeObject(base, src) {
     const out = { ...base };
     if (!src || typeof src !== 'object') return out;
@@ -223,7 +234,7 @@
         } else if (typeof base[k] === 'string') {
           out[k] = toArabicDigits(String(src[k]));
         } else if (Array.isArray(base[k])) {
-          out[k] = normalizeArrayItems(src[k]);
+          out[k] = k === 'education' ? normalizeEducationItems(src[k]) : normalizeArrayItems(src[k]);
         } else if (typeof base[k] === 'object') {
           out[k] = mergeObject(base[k], src[k]);
         }
