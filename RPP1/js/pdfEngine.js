@@ -378,14 +378,16 @@
         const c3Widget = c3Field.acroField.getWidgets()[0];
         if (c3Widget && eduPage) {
           const orig = c3Widget.getRectangle();
-          // Resize Table2_c3_r to left column (ชื่อสถานศึกษา)
-          c3Widget.setRectangle({
-            x: orig.x + 8,
-            y: orig.y,
-            width: 146,
-            height: orig.height,
-          });
-          // Create middle column (วุฒิการศึกษา/สาขาวิชาเอก)
+          // Resize Table2_c3_r only if template still has full-width column
+          if (orig.width > 250) {
+            c3Widget.setRectangle({
+              x: orig.x + 8,
+              y: orig.y,
+              width: 146,
+              height: orig.height,
+            });
+          }
+          // Get or create middle column (วุฒิการศึกษา/สาขาวิชาเอก)
           let c4Field;
           try { c4Field = form.getTextField(c4Name); } catch {
             c4Field = form.createTextField(c4Name);
@@ -402,7 +404,7 @@
               w4.dict.delete(global.PDFLib.PDFName.of('BS'));
             }
           }
-          // Create right column (คะแนนเฉลี่ยสะสม)
+          // Get or create right column (คะแนนเฉลี่ยสะสม)
           let c5Field;
           try { c5Field = form.getTextField(c5Name); } catch {
             c5Field = form.createTextField(c5Name);
