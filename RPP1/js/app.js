@@ -755,7 +755,7 @@
             🖨 ส่งออก PDF แบบล็อกช่องสำหรับพิมพ์ (Flatten)
           </button>
           <button type="button" class="btn" id="btnBackupJsonBottom">
-            💾 บันทึกไฟล์สำรองร่าง (.JSON)
+            💾 SAVE .json
           </button>
         </div>
         <div class="card-hint" style="margin-top:10px;">
