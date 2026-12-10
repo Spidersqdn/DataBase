@@ -147,7 +147,17 @@
     const RANK_SIG_FIELDS = new Set(['Text558', 'Text559', 'Text561', 'Text563', 'Text564']);
     // Keep Arabic digits for email and social media handles
     const KEEP_ARABIC_FIELDS = new Set(['Text38', 'Text39', 'Text40', 'Text41', 'Text505']);
+    // Signature/date/continuation fields that should remain blank if unfilled rather than showing '-'
+    const SKIP_DASH_FIELDS = new Set([
+      'Text67', 'Text65',
+      'Text457', 'Text506',
+      'Text558', 'Text559', 'Text560', 'Text561', 'Text562', 'Text563', 'Text564', 'Text565', 'Text566',
+    ]);
     const THAI_COMBINING_RE = /[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]/;
+
+    function rowsOrDash(arr, max) {
+      return (Array.isArray(arr) && arr.length > 0 ? arr : [{}]).slice(0, max);
+    }
 
     function splitIntoTwoLines(text, font, size) {
       const clean = text.replace(/\s+/g, ' ').trim();
@@ -182,10 +192,12 @@
 
     const setTextSafe = (name, value, fontSize = 11) => {
       const rawVal = s(value);
-      if (!rawVal) return;
-      const val = KEEP_ARABIC_FIELDS.has(name)
-        ? global.Rpp1Schema.toArabicDigits(rawVal)
-        : global.Rpp1Schema.toThaiDigits(rawVal);
+      if (!rawVal && SKIP_DASH_FIELDS.has(name)) return;
+      const val = !rawVal
+        ? '-'
+        : (KEEP_ARABIC_FIELDS.has(name)
+            ? global.Rpp1Schema.toArabicDigits(rawVal)
+            : global.Rpp1Schema.toThaiDigits(rawVal));
       try {
         const field = form.getField(name);
         if (field instanceof PDFTextField) {
@@ -340,21 +352,21 @@
     setTextSafe('Text62', p.scar_mark);
     setTextSafe('Text63', p.blood_type);
 
-    (d.addresses_15y || []).slice(0, 7).forEach((row, i) => {
+    rowsOrDash(d.addresses_15y, 7).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table1_${r}`, row.year_from, 10);
       setTextSafe(`Table1_c2_${r}`, row.year_to, 10);
       setTextSafe(`Table1_c3_${r}`, row.address, 10);
     });
 
-    (d.education || []).slice(0, 7).forEach((row, i) => {
+    rowsOrDash(d.education, 7).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table2_${r}`, row.year_from, 10);
       setTextSafe(`Table2_c2_${r}`, row.year_to, 10);
       setTextSafe(`Table2_c3_${r}`, row.detail, 10);
     });
 
-    (d.activities || []).slice(0, 6).forEach((row, i) => {
+    rowsOrDash(d.activities, 6).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table3_${r}`, row.year_from, 10);
       setTextSafe(`Table3_c2_${r}`, row.year_to, 10);
@@ -363,7 +375,7 @@
     });
 
     // ==================== PAGE 3 ====================
-    (d.languages || []).slice(0, 5).forEach((row, i) => {
+    rowsOrDash(d.languages, 5).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table4_${r}`, row.language, 10);
       setTextSafe(`Table4_c2_${r}`, row.read_level, 10);
@@ -372,7 +384,7 @@
       setTextSafe(`Table4_c5_${r}`, row.speak_level, 10);
     });
 
-    (d.work_history || []).slice(0, 8).forEach((row, i) => {
+    rowsOrDash(d.work_history, 8).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table5_${r}`, row.year_from, 10);
       setTextSafe(`Table5_c2_${r}`, row.year_to, 10);
@@ -400,18 +412,19 @@
     setTextSafe('Text210', mil.exemption_by);
 
     // ==================== PAGE 4 ====================
-    splitLines(d.writing_social, 6).forEach((line, i) => {
+    const writingLines = splitLines(d.writing_social, 6);
+    (writingLines.length ? writingLines : ['-']).forEach((line, i) => {
       setTextSafe(`Table6_${i + 1}`, line, 10);
     });
 
-    (d.organizations || []).slice(0, 7).forEach((row, i) => {
+    rowsOrDash(d.organizations, 7).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table7_${r}`, row.year_from, 10);
       setTextSafe(`Table7_c2_${r}`, row.year_to, 10);
       setTextSafe(`Table7_c3_${r}`, row.detail, 10);
     });
 
-    (d.foreign_travel || []).slice(0, 7).forEach((row, i) => {
+    rowsOrDash(d.foreign_travel, 7).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table8_${r}`, row.year_from, 10);
       setTextSafe(`Table8_c2_${r}`, row.year_to, 10);
@@ -420,7 +433,7 @@
     });
 
     // ==================== PAGE 5 ====================
-    (d.id_documents || []).slice(0, 4).forEach((row, i) => {
+    rowsOrDash(d.id_documents, 4).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table9_${r}`, row.doc_type, 10);
       setTextSafe(`Table9_c2_${r}`, row.doc_no, 10);
@@ -428,7 +441,7 @@
       setTextSafe(`Table9_c4_${r}`, row.issue_expire_date, 10);
     });
 
-    (d.legal_cases || []).slice(0, 4).forEach((row, i) => {
+    rowsOrDash(d.legal_cases, 4).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table10_${r}`, row.date, 10);
       setTextSafe(`Table10_c2_${r}`, row.location, 10);
@@ -436,7 +449,8 @@
       setTextSafe(`Table10_c4_${r}`, row.outcome, 10);
     });
 
-    splitLines(d.disciplinary_history, 3).forEach((line, i) => {
+    const discLines = splitLines(d.disciplinary_history, 3);
+    (discLines.length ? discLines : ['-']).forEach((line, i) => {
       setTextSafe(`Table11_${i + 1}`, line, 10);
     });
 
@@ -472,7 +486,7 @@
       'full_name', 'birth_date', 'race_nat_rel', 'address',
       'occupation', 'school_work', 'phone',
     ];
-    (d.children || []).slice(0, 4).forEach((child, colIdx) => {
+    rowsOrDash(d.children, 4).forEach((child, colIdx) => {
       const colPrefix = colIdx === 0 ? 'Table14_' : `Table14_c${colIdx + 1}_`;
       childKeys.forEach((key, rowIdx) => {
         setTextSafe(`${colPrefix}${rowIdx + 1}`, child[key], 9);
@@ -482,7 +496,7 @@
     // ==================== PAGE 7 ====================
     const sibMainKeys = ['birth_date', 'race_nat_rel', 'national_id', 'address', 'occupation', 'school_work', 'phone'];
     const sibSpouseKeys = ['spouse_race_nat_rel', 'spouse_occupation', 'spouse_school_work', 'spouse_phone'];
-    (d.siblings || []).slice(0, 4).forEach((sib, colIdx) => {
+    rowsOrDash(d.siblings, 4).forEach((sib, colIdx) => {
       const c15 = colIdx === 0 ? 'Table15_1' : `Table15_c${colIdx + 1}_1`;
       const p16 = colIdx === 0 ? 'Table16_' : `Table16_c${colIdx + 1}_`;
       const c17 = colIdx === 0 ? 'Table17_1' : `Table17_c${colIdx + 1}_1`;
@@ -494,25 +508,25 @@
     });
 
     const govRelKeys = ['full_name', 'relation', 'race_nat_rel', 'occupation', 'workplace_phone', 'address_phone'];
-    (d.gov_relatives || []).slice(0, 4).forEach((rel, colIdx) => {
+    rowsOrDash(d.gov_relatives, 4).forEach((rel, colIdx) => {
       const pref = colIdx === 0 ? 'Table19_' : `Table19_c${colIdx + 1}_`;
       govRelKeys.forEach((key, r) => setTextSafe(`${pref}${r + 1}`, rel[key], 9));
     });
 
     const foreignRelKeys = ['full_name', 'relation', 'race_nat_rel', 'occupation', 'school_work', 'address', 'reason_abroad'];
-    (d.foreign_contacts || []).slice(0, 3).forEach((rel, colIdx) => {
+    rowsOrDash(d.foreign_contacts, 3).forEach((rel, colIdx) => {
       const pref = colIdx === 0 ? 'Table20_' : `Table20_c${colIdx + 1}_`;
       foreignRelKeys.forEach((key, r) => setTextSafe(`${pref}${r + 1}`, rel[key], 9));
     });
 
     // ==================== PAGE 8 ====================
-    (d.cohabitants || []).slice(0, 5).forEach((row, i) => {
+    rowsOrDash(d.cohabitants, 5).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table21_${r}`, row.full_name, 10);
       setTextSafe(`Table21_c2_${r}`, row.relation, 10);
     });
 
-    (d.close_friends || []).slice(0, 5).forEach((row, i) => {
+    rowsOrDash(d.close_friends, 5).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table22_${r}`, row.full_name, 9);
       setTextSafe(`Table22_c2_${r}`, row.years_known, 9);
@@ -521,7 +535,7 @@
       setTextSafe(`Table22_c5_${r}`, row.workplace_phone, 9);
     });
 
-    (d.sponsors || []).slice(0, 3).forEach((row, i) => {
+    rowsOrDash(d.sponsors, 3).forEach((row, i) => {
       const r = i + 1;
       setTextSafe(`Table23_${r}`, row.full_name, 9);
       setTextSafe(`Table23_c2_${r}`, row.race_nat_rel, 9);
@@ -643,7 +657,7 @@
       try {
         if (field instanceof PDFTextField) {
           const val = s(field.getText()).replace(/\s*\r?\n\s*/g, ' ');
-          if (val) {
+          if (val && val !== '-') {
             textMap[name] = val;
             nonEmptyCount += 1;
           }
