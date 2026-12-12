@@ -105,7 +105,7 @@ AIP_NAME = re.compile(r'(?:^|[\s_-])AIP$', re.I)
 JEPP_PUBLISHER = re.compile(r'\bJEPPESEN\b', re.I)
 AIP_PUBLISHER = re.compile(
     r'^\s*(?:AIP[\s-]+THAILAND|THAILAND[\s-]+AIP|'
-    r'CIVIL AVIATION AUTHORITY OF THAILAND)\s*
+    r'CIVIL AVIATION AUTHORITY OF THAILAND)\s*$', re.I | re.M)
 
 
 def chart_parts(entry, doc):
@@ -148,113 +148,10 @@ def split_entry(entry, path, source_pages, kind, pymupdf, doc):
             part[key] = [entry[key][i] for i in source_pages]
     with pymupdf.open() as output:
         for i in source_pages:
-            output.insert_pdf(doc, from_page=i, to_page=i, links=False, widgets=False)
-        data = output.tobytes(garbage=4, deflate=True, no_new_id=True)
-    return part, data
-
-
-def publish(plain, root, out):
-    import pymupdf
-
-    plain, root, out = map(Path, (plain, root, out))
-    out.mkdir(parents=True, exist_ok=False)
-    meta, aes = load_meta(root)
-    index = json.loads((plain / 'index.json').read_text(encoding='utf-8'))
-    charts, names = [], set()
-    for entry in index['charts']:
-        rel = Path(entry['f'])
-        doc = pymupdf.open(plain / rel) if rel.suffix.lower() == '.pdf' else None
-        try:
-            parts = chart_parts(entry, doc)
-            for kind, pages in parts:
-                path = rel
-                if kind == 'jepp':
-                    stem = JEPP_NAME.sub('', rel.stem).rstrip(' _-') or 'Chart'
-                    path = rel.with_name(stem + ' JEPP' + rel.suffix)
-                elif kind == 'unknown' and len(parts) > 1:
-                    path = rel.with_name(rel.stem + ' (protected)' + rel.suffix)
-                if doc is not None:
-                    part, data = split_entry(entry, path, pages, kind, pymupdf, doc)
-                else:
-                    part, data = dict(entry, f=path.as_posix()), None
-                    if path != rel:
-                        part['k'] = entry['f']
-                if part['f'] in names:
-                    raise ValueError('Duplicate chart name: ' + part['f'])
-                names.add(part['f'])
-                if kind == 'public':
-                    dest = out / path
-                    source = plain / rel
-                else:
-                    # Keep the existing encrypted URL for complete files so cached copies still work.
-                    part['u'] = (rel if data is None else path).as_posix() + '.enc'
-                    dest = out / part['u']
-                    source = root / part['u']
-                if dest.exists():
-                    raise ValueError('Duplicate chart URL: ' + str(dest.relative_to(out)))
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                if data is None:
-                    copyfile(source, dest)
-                else:
-                    dest.write_bytes(data if kind == 'public' else seal(aes, data))
-                part['bytes'] = dest.stat().st_size
-                charts.append(part)
-                print(kind, part['f'], '-', len(pages), 'page(s)')
-        finally:
-            if doc is not None:
-                doc.close()
-    result = {'charts': sorted(charts, key=lambda e: e['f'])}
-    if any('u' in chart for chart in charts):
-        result['enc'] = {k: meta[k] for k in ('v', 'iter', 'salt', 'check')}
-        pw = os.environ.get('CHART_KEY', '')
-        if pw:
-            result['enc']['ph'] = hashlib.sha256(pw.encode('utf-8')).hexdigest()
-    (out / 'index.json').write_text(json.dumps(result, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-
-
-if __name__ == '__main__':
-    cmd, args = sys.argv[1], sys.argv[2:]
-    {'lock': lock, 'unlock': unlock, 'publish': publish}[cmd](*args)
-, re.I | re.M)
-
-
-def chart_parts(entry, doc):
-    """Group pages by publication status and leave unverified pages encrypted."""
-    stem = Path(entry['f']).stem
-    pages = list(range(len(doc))) if doc is not None else [0]
-    if JEPP_NAME.search(stem):
-        return [('jepp', pages)]
-    if doc is None:
-        return [('public' if AIP_NAME.search(stem) else 'unknown', pages)]
-    chart_marked_aip = bool(AIP_NAME.search(stem))
-    public, protected = [], []
-    has_jepp = False
-    for i, page in enumerate(doc):
-        text = page.get_text()
-        is_jepp = bool(JEPP_PUBLISHER.search(text))
-        has_jepp |= is_jepp
-        if not is_jepp and (chart_marked_aip or AIP_PUBLISHER.search(text)):
-            public.append(i)
-        else:
-            protected.append(i)
-    return ([(('jepp' if has_jepp else 'unknown'), protected)] if protected else []) + \
-        ([('public', public)] if public else [])
-
-
-def split_entry(entry, path, source_pages, kind, pymupdf, doc):
-    part = dict(entry, f=path.as_posix())
-    if len(source_pages) == len(doc):
-        if part['f'] != entry['f']:
-            part['k'] = entry['f']
-        return part, None
-    part.update(pages=len(source_pages), source=entry['f'], sourcePages=[i + 1 for i in source_pages])
-    part['k'] = 'public:' + entry['f'] if kind == 'public' else entry['f']
-    for key in ('labels', 'geo', 'nts'):
-        if key in entry:
-            part[key] = [entry[key][i] for i in source_pages]
-    with pymupdf.open() as output:
-        for i in source_pages:
-            output.insert_pdf(doc, from_page=i, to_page=i, links=False, widgets=False)
+            output.insert_pdf(doc, from_page=i, to_page=i, links=False, annots=False, widgets=False)
+        if kind == 'public':
+            for page in output:
+                page.clean_contents(sanitize=True)
         data = output.tobytes(garbage=4, deflate=True, no_new_id=True)
     return part, data
 
