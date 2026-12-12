@@ -44,6 +44,19 @@ jobs:
       - run: pip install --quiet cryptography pymupdf
       - run: python3 -m unittest discover -s tools -p test_charts_publish.py
 
+      - name: Verify the existing chart collection
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          CHART_KEY: ${{ secrets.CHART_KEY }}
+        run: |
+          if [ -z "$CHART_KEY" ]; then
+            echo "Chart collection verification skipped: no chart secret."
+            exit 0
+          fi
+          python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/chart-source"
+          python3 tools/charts_index.py "$RUNNER_TEMP/chart-source"
+          python3 tools/charts_crypt.py publish "$RUNNER_TEMP/chart-source" AirNavFlow/charts "$RUNNER_TEMP/chart-check"
+
   build:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
