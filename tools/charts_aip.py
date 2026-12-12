@@ -11,7 +11,7 @@ from urllib.parse import urljoin, urlparse
 import pymupdf
 import requests
 from bs4 import BeautifulSoup
-from chart_georef import _lsq
+from chart_georef import _lsq, _segments
 
 SITE = 'https://aip.caat.or.th/'
 REFERENCE = dt.date(2026, 11, 26)
@@ -55,13 +55,11 @@ GRID = re.compile(r"^(\d{1,3})[°º](\d{1,2}(?:\.\d+)?)[′']([NE])$", re.I)
 
 
 def grid_axis(samples, span, cross_span, increasing):
-    # Use coordinate labels repeated on opposite sides of the same chart frame.
     points = []
     for value, ticks in samples.items():
-        low = min(ticks, key=lambda t: t[1])
-        high = max(ticks, key=lambda t: t[1])
-        if high[1] - low[1] >= cross_span * .4 and abs(high[0] - low[0]) < 3:
-            points.append(((low[0] + high[0]) / 2, value))
+        positions = [t[0] for t in ticks]
+        if max(positions) - min(positions) <= 3:
+            points.append((sum(positions) / len(positions), value))
     if len(points) < 3 or max(p for p, _ in points) - min(p for p, _ in points) < .22 * span:
         return None
     fit = _lsq(points)
@@ -77,6 +75,8 @@ def aip_grid(page):
     if page.rotation:
         return None
     words = page.get_text('words')
+    horizontal, vertical = _segments(page)
+    width, height = page.rect.width, page.rect.height
     axes = {'N': {}, 'E': {}}
     for i, word in enumerate(words):
         if not re.match(r'^\d{1,3}[°º]', word[4]):
@@ -96,7 +96,14 @@ def aip_grid(page):
             if max(rect.width, rect.height) > 65:
                 break
             x, y = (rect.x0+rect.x1)/2, (rect.y0+rect.y1)/2
-            axes[hemi].setdefault(value, []).append((y,x) if hemi == 'N' else (x,y))
+            if hemi == 'N':
+                segments, lo, hi, cross, side = horizontal, rect.y0, rect.y1, x, width
+            else:
+                segments, lo, hi, cross, side = vertical, rect.x0, rect.x1, y, height
+            candidates = {round(pos, 1) for pos, a, b in segments if b-a > .25 * side
+                          and a-12 <= cross <= b+12 and lo-5 <= pos <= hi+5}
+            if candidates and max(candidates)-min(candidates) < 1:
+                axes[hemi].setdefault(value, []).append((sum(candidates)/len(candidates),cross))
             break
     width, height = page.rect.width, page.rect.height
     lat = grid_axis(axes['N'], height, width, False)
@@ -163,6 +170,8 @@ def main(root):
             print('Indexed', len(entries), '/', len(charts), flush=True)
     if len({e['f'] for e in entries}) != len(entries):
         raise ValueError('Duplicate chart references')
+    if not any(g for e in entries for g in e['geo']):
+        raise ValueError('No chart overlay passed the printed grid checks')
     index_path = root / 'index.json'
     index = json.loads(index_path.read_text(encoding='utf-8'))
     index['charts'].extend(entries)
