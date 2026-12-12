@@ -57,6 +57,13 @@ jobs:
           python3 tools/charts_index.py "$RUNNER_TEMP/chart-source"
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/chart-source" AirNavFlow/charts "$RUNNER_TEMP/chart-check"
 
+      - name: Verify the effective eAIP chart catalogue
+        run: |
+          pip install --quiet requests beautifulsoup4
+          mkdir -p "$RUNNER_TEMP/aip-test"
+          echo '{"charts":[]}' > "$RUNNER_TEMP/aip-test/index.json"
+          python3 tools/charts_aip.py "$RUNNER_TEMP/aip-test"
+
   build:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
@@ -245,6 +252,8 @@ jobs:
           python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/charts"
           python3 tools/charts_index.py "$RUNNER_TEMP/charts"
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/charts" AirNavFlow/charts "$RUNNER_TEMP/site-charts"
+          pip install --quiet requests beautifulsoup4
+          python3 tools/charts_aip.py "$RUNNER_TEMP/site-charts"
           rm -rf "$RUNNER_TEMP/charts"
 
       - name: Site folder (one folder per project)
