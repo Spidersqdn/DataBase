@@ -10,6 +10,8 @@ name: Build offline map and deploy
 on:
   push:
     branches: [main]
+  pull_request:
+    paths: ['tools/chart*.py', '.github/workflows/build-map-and-deploy.yml']
   schedule:
     - cron: "0 20 2 * *"   # 2nd of each month, 03:00 Bangkok: fresh OSM map
   workflow_dispatch:
@@ -32,7 +34,18 @@ env:
   ELEV_MAXZOOM: "10"
 
 jobs:
+  test-charts:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography pymupdf
+      - run: python3 -m unittest discover -s tools -p test_charts_publish.py
+
   build:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -194,15 +207,14 @@ jobs:
             echo "No release falcon2cp-maps yet, skipping"
           fi
 
-      # Charts are password protected (thread "Login"): stored + served only as AES-GCM .enc files.
-      # Upload a new chart as plain PDF into AirNavFlow/charts/: this step encrypts it, deletes the plain
-      # file and commits. Password = repo secret CHART_KEY (the same password users type in the app).
+      # Keep chart sources encrypted in Git. Build the public/encrypted Pages catalogue separately.
+      # Password = repo secret CHART_KEY (the same password users type for protected charts).
       - name: AirNavFlow charts - encrypt new plain files and commit
         if: hashFiles('AirNavFlow/charts/**') != ''
         env:
           CHART_KEY: ${{ secrets.CHART_KEY }}
         run: |
-          pip install --quiet cryptography pymupdf pypdf || true
+          pip install --quiet cryptography pymupdf
           python3 tools/charts_crypt.py lock AirNavFlow/charts
           if [ -n "$(git status --porcelain AirNavFlow/charts)" ]; then
             git config user.name "github-actions[bot]"
@@ -212,21 +224,25 @@ jobs:
             git pull --rebase origin main && git push origin HEAD:main
           fi
 
-      - name: AirNavFlow charts list (charts/index.json for the CHART box)
+      - name: AirNavFlow charts catalogue and Pages files
         if: hashFiles('AirNavFlow/charts/**') != ''
         env:
           CHART_KEY: ${{ secrets.CHART_KEY }}
         run: |
           python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/charts"
           python3 tools/charts_index.py "$RUNNER_TEMP/charts"
-          python3 tools/charts_crypt.py index "$RUNNER_TEMP/charts" AirNavFlow/charts
+          python3 tools/charts_crypt.py publish "$RUNNER_TEMP/charts" AirNavFlow/charts "$RUNNER_TEMP/site-charts"
           rm -rf "$RUNNER_TEMP/charts"
 
       - name: Site folder (one folder per project)
         run: |
           mkdir -p site
-          for d in AirNavFlow FalCon2CP CoWork RPP1; do cp -r "$d" site/; done
-          find site/AirNavFlow/charts -type f \( -iname "*.pdf" -o -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.webp" \) -delete 2>/dev/null || true   # never serve plain charts
+          for d in FalCon2CP CoWork RPP1; do cp -r "$d" site/; done
+          mkdir -p site/AirNavFlow
+          rsync -a --exclude=/charts/ AirNavFlow/ site/AirNavFlow/
+          if [ -d "$RUNNER_TEMP/site-charts" ]; then
+            cp -r "$RUNNER_TEMP/site-charts" site/AirNavFlow/charts
+          fi
           cp map/thailand.pmtiles map/elevation.pmtiles site/AirNavFlow/
           if [ -f map/enroute.pmtiles ]; then cp map/enroute.pmtiles site/AirNavFlow/; fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
