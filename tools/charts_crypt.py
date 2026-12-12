@@ -108,7 +108,7 @@ AIP_PUBLISHER = re.compile(
     r'CIVIL AVIATION AUTHORITY OF THAILAND)\s*$', re.I | re.M)
 
 
-def chart_parts(entry, doc):
+def chart_parts(entry, doc, reviewed_aip):
     """Group pages by publication status and leave unverified pages encrypted."""
     stem = Path(entry['f']).stem
     pages = list(range(len(doc))) if doc is not None else [0]
@@ -123,7 +123,7 @@ def chart_parts(entry, doc):
         text = page.get_text()
         is_jepp = bool(JEPP_PUBLISHER.search(text))
         has_jepp |= is_jepp
-        if not is_jepp and (chart_marked_aip or AIP_PUBLISHER.search(text)):
+        if not is_jepp and (i + 1 in reviewed_aip or chart_marked_aip or AIP_PUBLISHER.search(text)):
             public.append(i)
         else:
             protected.append(i)
@@ -156,6 +156,17 @@ def split_entry(entry, path, source_pages, kind, pymupdf, doc):
     return part, data
 
 
+def reviewed_aip_pages(root, rel, reviewed):
+    entry = reviewed.get(rel.as_posix())
+    if not entry:
+        return ()
+    encrypted = (root / (rel.as_posix() + '.enc')).read_bytes()
+    blob = ('blob %d\0' % len(encrypted)).encode('ascii') + encrypted
+    if hashlib.sha1(blob, usedforsecurity=False).hexdigest() != entry['blob']:
+        return ()
+    return entry['pages']
+
+
 def publish(plain, root, out):
     import pymupdf
 
@@ -163,12 +174,13 @@ def publish(plain, root, out):
     out.mkdir(parents=True, exist_ok=False)
     meta, aes = load_meta(root)
     index = json.loads((plain / 'index.json').read_text(encoding='utf-8'))
+    reviewed = json.loads(Path(__file__).with_name('charts_aip_pages.json').read_text(encoding='utf-8'))
     charts, names = [], set()
     for entry in index['charts']:
         rel = Path(entry['f'])
         doc = pymupdf.open(plain / rel) if rel.suffix.lower() == '.pdf' else None
         try:
-            parts = chart_parts(entry, doc)
+            parts = chart_parts(entry, doc, reviewed_aip_pages(root, rel, reviewed))
             for kind, pages in parts:
                 path = rel
                 if kind == 'jepp':

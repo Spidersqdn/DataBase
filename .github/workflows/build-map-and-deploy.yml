@@ -55,19 +55,6 @@ jobs:
           fi
           python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/chart-source"
           python3 tools/charts_index.py "$RUNNER_TEMP/chart-source"
-          PYTHONPATH=tools python3 - <<'PY'
-          from pathlib import Path
-          import os
-          import pymupdf
-          from charts_crypt import AIP_PUBLISHER, JEPP_PUBLISHER
-
-          for file in sorted((Path(os.environ['RUNNER_TEMP']) / 'chart-source').rglob('*.pdf')):
-              with pymupdf.open(file) as doc:
-                  unresolved = [p.number + 1 for p in doc
-                                if not any(rx.search(p.get_text()) for rx in (AIP_PUBLISHER, JEPP_PUBLISHER))]
-                  if unresolved:
-                      print('Unresolved pages', file.name, unresolved)
-          PY
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/chart-source" AirNavFlow/charts "$RUNNER_TEMP/chart-check"
 
   build:

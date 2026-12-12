@@ -1,4 +1,5 @@
 """Regression tests for publishing mixed chart collections without exposing protected pages."""
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -8,7 +9,7 @@ from unittest.mock import patch
 
 import pymupdf
 
-from charts_crypt import load_meta, lock, opn, publish, unlock
+from charts_crypt import load_meta, lock, opn, publish, reviewed_aip_pages, unlock
 from charts_index import main as chart_index
 
 
@@ -67,6 +68,18 @@ class ChartsPublishTest(unittest.TestCase):
         self.assertEqual(unknown['f'], 'VTCC.pdf')
         self.assertIn('u', unknown)
         self.assertIn('enc', manifest)
+
+    def test_reviewed_pages_apply_only_to_the_checked_file_revision(self):
+        self.pdf('VTAA.pdf', 'JEPPESEN', 'Scanned AIP page')
+        lock(self.root)
+        file = self.root / 'VTAA.pdf.enc'
+        encrypted = file.read_bytes()
+        blob = ('blob %d\0' % len(encrypted)).encode('ascii') + encrypted
+        reviewed = {'VTAA.pdf': {'blob': hashlib.sha1(blob).hexdigest(), 'pages': [2]}}
+        self.assertEqual(reviewed_aip_pages(self.root, Path('VTAA.pdf'), reviewed), [2])
+        self.pdf('VTAA.pdf', 'JEPPESEN', 'Updated plate with unverified publisher')
+        lock(self.root)
+        self.assertEqual(reviewed_aip_pages(self.root, Path('VTAA.pdf'), reviewed), ())
 
     def test_public_only_catalogue_does_not_require_login(self):
         self.pdf('VTDD.pdf', 'AIP THAILAND\nVFR')
