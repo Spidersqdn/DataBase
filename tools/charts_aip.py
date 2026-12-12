@@ -33,6 +33,8 @@ def airport_charts(pair):
     icao, url = pair
     soup = BeautifulSoup(download(url), 'html.parser')
     result = {}
+    for hidden in soup.select('del, .AmdtDeleted, .amdtDeleted, .SDParams, .sdParams'):
+        hidden.decompose()
     for row in soup.select('tr'):
         cells = row.find_all('td', recursive=False)
         if len(cells) < 2:
@@ -42,7 +44,7 @@ def airport_charts(pair):
             if not re.search(r'AD\s*2\s*[-–]\s*' + icao + r'\s*[-–]', ref, re.I):
                 continue
             pdf = urljoin(url, a['href'])
-            if urlparse(pdf).hostname != 'aip.caat.or.th' or not urlparse(pdf).path.lower().endswith('.pdf'):
+            if urlparse(pdf).hostname != 'aip.caat.or.th' or '/graphics/' not in urlparse(pdf).path:
                 raise ValueError(f'Unexpected chart link {icao}: {pdf}')
             title = ' '.join(cells[0].stripped_strings).split('TACLO;')[0].strip()
             result[pdf] = (icao, ref, title, pdf)
@@ -126,6 +128,20 @@ def publish_chart(chart, data, root, cycle):
                 bytes=len(data), pages=len(geo), geo=geo)
 
 
+def download_chart(url):
+    candidates = [url] if urlparse(url).path.lower().endswith('.pdf') else [url, url + '.pdf']
+    for candidate in candidates:
+        try:
+            data = download(candidate)
+        except requests.HTTPError as exc:
+            if exc.response.status_code == 404:
+                continue
+            raise
+        if b'%PDF-' in data[:1024]:
+            return data
+    raise ValueError('Official chart PDF unavailable: ' + url)
+
+
 def main(root):
     today = dt.datetime.now(dt.timezone.utc).date()
     cycle = REFERENCE + dt.timedelta(days=28 * ((today - REFERENCE).days // 28))
@@ -142,7 +158,7 @@ def main(root):
         entries = []
         for start in range(0, len(charts), 12):
             batch = charts[start:start + 12]
-            for chart, data in zip(batch, pool.map(download, [c[3] for c in batch])):
+            for chart, data in zip(batch, pool.map(download_chart, [c[3] for c in batch])):
                 entries.append(publish_chart(chart, data, root, cycle))
             print('Indexed', len(entries), '/', len(charts), flush=True)
     if len({e['f'] for e in entries}) != len(entries):
