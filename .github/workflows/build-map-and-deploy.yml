@@ -212,6 +212,30 @@ jobs:
             git pull --rebase origin main && git push origin HEAD:main
           fi
 
+      # POC contact files (มทบ.txt, CSAR.txt, ผบ.ฝูง.txt) share CHART_KEY + charts/enc.json.
+      # Upload a plain .txt into AirNavFlow/poc/: this step encrypts it to .txt.enc, removes the plain file and commits.
+      - name: AirNavFlow POC - encrypt plain text files and commit
+        if: hashFiles('AirNavFlow/charts/enc.json') != ''
+        env:
+          CHART_KEY: ${{ secrets.CHART_KEY }}
+        run: |
+          python3 -c "import cryptography" 2>/dev/null || pip install --quiet cryptography
+          mkdir -p AirNavFlow/poc
+          for f in "มทบ.txt" "CSAR.txt" "ผบ.ฝูง.txt"; do
+            if [ ! -f "AirNavFlow/poc/$f.enc" ] && [ ! -f "AirNavFlow/poc/$f" ]; then
+              enc=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "$f")
+              curl -sfL "https://raw.githubusercontent.com/Spidersqdn/AirNavFlow/main/data/$enc" -o "AirNavFlow/poc/$f" || rm -f "AirNavFlow/poc/$f"
+            fi
+          done
+          python3 tools/charts_crypt.py lock-poc AirNavFlow/charts AirNavFlow/poc
+          if [ -n "$(git status --porcelain AirNavFlow/poc)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+            git add -A AirNavFlow/poc
+            git commit -m "poc: encrypt (plain files removed)"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
+
       - name: AirNavFlow charts list (charts/index.json for the CHART box)
         if: hashFiles('AirNavFlow/charts/**') != ''
         env:
@@ -227,6 +251,7 @@ jobs:
           mkdir -p site
           for d in AirNavFlow FalCon2CP CoWork RPP1; do cp -r "$d" site/; done
           find site/AirNavFlow/charts -type f \( -iname "*.pdf" -o -iname "*.png" -o -iname "*.jpg" -o -iname "*.jpeg" -o -iname "*.webp" \) -delete 2>/dev/null || true   # never serve plain charts
+          find site/AirNavFlow/poc -type f -iname "*.txt" -delete 2>/dev/null || true   # never serve plain POC contacts
           cp map/thailand.pmtiles map/elevation.pmtiles site/AirNavFlow/
           if [ -f map/enroute.pmtiles ]; then cp map/enroute.pmtiles site/AirNavFlow/; fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
