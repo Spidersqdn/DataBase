@@ -11,7 +11,7 @@ from urllib.parse import urljoin, urlparse
 import pymupdf
 import requests
 from bs4 import BeautifulSoup
-from charts_index import page_geo
+from chart_georef import _lsq
 
 SITE = 'https://aip.caat.or.th/'
 REFERENCE = dt.date(2026, 11, 26)
@@ -49,19 +49,78 @@ def airport_charts(pair):
     return list(result.values())
 
 
-def publish_chart(chart, root, cycle):
+GRID = re.compile(r"^(\d{1,3})[°º](\d{1,2}(?:\.\d+)?)[′']([NE])$", re.I)
+
+
+def grid_axis(samples, span, cross_span, increasing):
+    # Use coordinate labels repeated on opposite sides of the same chart frame.
+    points = []
+    for value, ticks in samples.items():
+        low = min(ticks, key=lambda t: t[1])
+        high = max(ticks, key=lambda t: t[1])
+        if high[1] - low[1] >= cross_span * .4 and abs(high[0] - low[0]) < 3:
+            points.append(((low[0] + high[0]) / 2, value))
+    if len(points) < 3 or max(p for p, _ in points) - min(p for p, _ in points) < .22 * span:
+        return None
+    fit = _lsq(points)
+    if not fit or (fit[0] if increasing else -fit[0]) <= 0:
+        return None
+    if max(abs((v - fit[1]) / fit[0] - p) for p, v in points) > 2:
+        return None
+    return fit
+
+
+def aip_grid(page):
+    import math
+    if page.rotation:
+        return None
+    words = page.get_text('words')
+    axes = {'N': {}, 'E': {}}
+    for i, word in enumerate(words):
+        if not re.match(r'^\d{1,3}[°º]', word[4]):
+            continue
+        for n in range(1, 5):
+            group = words[i:i+n]
+            m = GRID.fullmatch(''.join(w[4] for w in group))
+            if not m:
+                continue
+            deg, minute, hemi = m.groups()
+            value = int(deg) + float(minute) / 60
+            if float(minute) >= 60 or not ((3 <= value <= 23) if hemi == 'N' else (95 <= value <= 108)):
+                break
+            rect = pymupdf.Rect(group[0][:4])
+            for w in group[1:]:
+                rect |= pymupdf.Rect(w[:4])
+            if max(rect.width, rect.height) > 65:
+                break
+            x, y = (rect.x0+rect.x1)/2, (rect.y0+rect.y1)/2
+            axes[hemi].setdefault(value, []).append((y,x) if hemi == 'N' else (x,y))
+            break
+    width, height = page.rect.width, page.rect.height
+    lat = grid_axis(axes['N'], height, width, False)
+    lon = grid_axis(axes['E'], width, height, True)
+    if not lat or not lon:
+        return None
+    ratio = -lon[0] * math.cos(math.radians(lat[0]*height/2 + lat[1])) / lat[0]
+    if not .95 < ratio < 1.05:
+        return None
+    scale = min(6, 2600 / max(width, height))
+    return [[round(x*scale,1), round(y*scale,1), round(lat[0]*y+lat[1],6), round(lon[0]*x+lon[1],6)]
+            for x,y in [(width*.1,height*.1),(width*.9,height*.1),(width*.1,height*.9),(width*.9,height*.9)]]
+
+
+def publish_chart(chart, data, root, cycle):
     icao, ref, title, url = chart
     identifier = re.sub(r'[^A-Za-z0-9-]+', '-', ref).strip('-')
     filename = f'{icao} AIP/{cycle}/{identifier}.pdf'
     path = root / filename
     path.parent.mkdir(exist_ok=True, parents=True)
-    data = download(url)
     with pymupdf.open(stream=data, filetype='pdf') as doc:
         geo = []
         for page in doc:
             words = page.get_text()
             view_only = re.search(r'NOT\s+TO\s+SCALE|TABULAR DESCRIPTION', title + '\n' + words, re.I)
-            geo.append(None if view_only else page_geo(page))
+            geo.append(None if view_only else aip_grid(page))
     path.write_bytes(data)
     return dict(f=filename, title=f'{icao} {title} ({ref})', aip=True, sourceUrl=url,
                 bytes=len(data), pages=len(geo), geo=geo)
@@ -80,7 +139,12 @@ def main(root):
         charts = [c for group in groups for c in group]
         if not charts:
             raise ValueError('No chart links found')
-        entries = list(pool.map(lambda c: publish_chart(c, root, cycle), charts))
+        entries = []
+        for start in range(0, len(charts), 12):
+            batch = charts[start:start + 12]
+            for chart, data in zip(batch, pool.map(download, [c[3] for c in batch])):
+                entries.append(publish_chart(chart, data, root, cycle))
+            print('Indexed', len(entries), '/', len(charts), flush=True)
     if len({e['f'] for e in entries}) != len(entries):
         raise ValueError('Duplicate chart references')
     index_path = root / 'index.json'
