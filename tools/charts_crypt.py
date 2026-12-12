@@ -12,6 +12,8 @@ Usage (workflow):
   charts_crypt.py lock <dir>            encrypt every plain chart file in <dir> to <file>.enc, delete the plain file
   charts_crypt.py unlock <dir> <out>    decrypt every .enc into <out> (same sub-folders) for charts_index.py
   charts_crypt.py index <plain> <dir>   <plain>/index.json -> <dir>/index.json with 'u' (.enc path), enc sizes, 'enc'
+  charts_crypt.py lock-poc <cdir> <pdir> encrypt plain .txt files in <pdir> using <cdir>/enc.json, delete plain files
+  charts_crypt.py unlock-poc <cdir> <pdir> <out> decrypt .enc files in <pdir> into <out> using <cdir>/enc.json
 """
 import base64, hashlib, json, os, re, sys
 
@@ -23,6 +25,7 @@ MAGIC = b'ANF1'
 CHECK = b'AirNavFlow CHART OK'
 ITER = 310000
 PLAIN = re.compile(r'\.(png|jpe?g|webp|pdf)$', re.I)
+PLAIN_TXT = re.compile(r'\.txt$', re.I)
 b64 = lambda b: base64.b64encode(b).decode()
 
 
@@ -117,6 +120,33 @@ def index(plain, root):
     print(len(j['charts']), 'charts in index (encrypted)')
 
 
+def lock_poc(charts_root, poc_root):
+    os.makedirs(poc_root, exist_ok=True)
+    _, aes = load_meta(charts_root)
+    n = 0
+    for p in walk(poc_root, PLAIN_TXT):
+        with open(p, 'rb') as fh:
+            data = fh.read()
+        with open(p + '.enc', 'wb') as fh:
+            fh.write(seal(aes, data))
+        os.remove(p)
+        n += 1
+        print('locked poc', os.path.relpath(p, poc_root))
+    print(n, 'poc file(s) encrypted')
+
+
+def unlock_poc(charts_root, poc_root, out):
+    _, aes = load_meta(charts_root)
+    for p in walk(poc_root, re.compile(r'\.enc$')):
+        rel = os.path.relpath(p, poc_root)[:-4]
+        q = os.path.join(out, rel)
+        os.makedirs(os.path.dirname(q), exist_ok=True)
+        with open(p, 'rb') as fh:
+            data = opn(aes, fh.read())
+        with open(q, 'wb') as fh:
+            fh.write(data)
+
+
 if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
-    {'lock': lock, 'unlock': unlock, 'index': index}[cmd](*args)
+    {'lock': lock, 'unlock': unlock, 'index': index, 'lock-poc': lock_poc, 'unlock-poc': unlock_poc}[cmd](*args)
