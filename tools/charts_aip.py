@@ -8,16 +8,21 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
+import math
 import pymupdf
-import requests
-from bs4 import BeautifulSoup
-from chart_georef import _lsq, _segments
+from chart_georef import _cands, _merge
 
 SITE = 'https://aip.caat.or.th/'
 REFERENCE = dt.date(2026, 11, 26)
+DEG = r'[°º]'
+PRIME = r"[′'’‘´ʹ]"
+GRID = re.compile(rf'^(\d{{1,3}})\s*{DEG}\s*(\d{{1,2}}(?:\.\d+)?)\s*{PRIME}\s*([NE])?$', re.I)
+SEC_NEXT = re.compile(r'^\d{1,2}(?:\.\d+)?[″"”]|^[″"”]')
+TABULAR_RE = re.compile(r'TABULAR\s+DESCRIPTION|CODING\s+TABLE|WAYPOINT\s+LIST|PATH\s+TERMINATOR', re.I)
 
 
 def download(url):
+    import requests
     for attempt in range(4):
         try:
             response = requests.get(url, timeout=(20, 90))
@@ -30,6 +35,7 @@ def download(url):
 
 
 def airport_charts(pair):
+    from bs4 import BeautifulSoup
     icao, url = pair
     soup = BeautifulSoup(download(url), 'html.parser')
     result = {}
@@ -51,71 +57,153 @@ def airport_charts(pair):
     return list(result.values())
 
 
-GRID = re.compile(r"^(\d{1,3})[°º](\d{1,2}(?:\.\d+)?)[′']([NE])$", re.I)
-
-
-def grid_axis(samples, span, cross_span, increasing):
-    points = []
-    for value, ticks in samples.items():
-        positions = [t[0] for t in ticks]
-        if max(positions) - min(positions) <= 3:
-            points.append((sum(positions) / len(positions), value))
-    if len(points) < 3 or max(p for p, _ in points) - min(p for p, _ in points) < .22 * span:
-        return None
-    fit = _lsq(points)
-    if not fit or (fit[0] if increasing else -fit[0]) <= 0:
-        return None
-    if max(abs((v - fit[1]) / fit[0] - p) for p, v in points) > 2:
-        return None
-    return fit
-
-
-def aip_grid(page):
-    import math
-    if page.rotation:
-        return None
-    words = page.get_text('words')
-    horizontal, vertical = _segments(page)
-    width, height = page.rect.width, page.rect.height
-    axes = {'N': {}, 'E': {}}
-    for i, word in enumerate(words):
-        if not re.match(r'^\d{1,3}[°º]', word[4]):
+def _extract_grid_labels(words):
+    raw_lat, raw_lon, used = [], [], set()
+    for i, w in enumerate(words):
+        if i in used:
             continue
-        for n in range(1, 5):
-            group = words[i:i+n]
-            m = GRID.fullmatch(''.join(w[4] for w in group))
+        t0 = w[4]
+        if not (re.match(rf'^\d{{1,3}}{DEG}', t0) or
+                (re.match(r'^\d{1,3}$', t0) and i + 1 < len(words) and re.fullmatch(DEG, words[i + 1][4]))):
+            continue
+        for n in range(4, 0, -1):
+            if i + n > len(words):
+                continue
+            grp = words[i:i + n]
+            x0 = min(g[0] for g in grp)
+            y0 = min(g[1] for g in grp)
+            x1 = max(g[2] for g in grp)
+            y1 = max(g[3] for g in grp)
+            if (x1 - x0) > 85 or (y1 - y0) > 50:
+                continue
+            m = GRID.fullmatch(''.join(g[4] for g in grp))
             if not m:
                 continue
-            deg, minute, hemi = m.groups()
-            value = int(deg) + float(minute) / 60
-            if float(minute) >= 60 or not ((3 <= value <= 23) if hemi == 'N' else (95 <= value <= 108)):
-                break
-            rect = pymupdf.Rect(group[0][:4])
-            for w in group[1:]:
-                rect |= pymupdf.Rect(w[:4])
-            if max(rect.width, rect.height) > 65:
-                break
-            x, y = (rect.x0+rect.x1)/2, (rect.y0+rect.y1)/2
-            if hemi == 'N':
-                segments, lo, hi, cross, side = horizontal, rect.y0, rect.y1, x, width
-            else:
-                segments, lo, hi, cross, side = vertical, rect.x0, rect.x1, y, height
-            candidates = {round(pos, 1) for pos, a, b in segments if b-a > .25 * side
-                          and a-12 <= cross <= b+12 and lo-5 <= pos <= hi+5}
-            if candidates and max(candidates)-min(candidates) < 1:
-                axes[hemi].setdefault(value, []).append((sum(candidates)/len(candidates),cross))
-            break
+            if i + n < len(words):
+                nw = words[i + n]
+                if SEC_NEXT.match(nw[4]) and abs(nw[0] - x1) < 35 and abs((nw[1] + nw[3]) / 2 - (y0 + y1) / 2) < 20:
+                    used.update(range(i, i + n + 1))
+                    break
+            deg, mn = int(m.group(1)), float(m.group(2))
+            hemi = (m.group(3) or '').upper()
+            if mn >= 60:
+                continue
+            val = deg + mn / 60.0
+            if hemi == 'N' or (not hemi and 4 <= deg <= 22 and len(m.group(1)) <= 2):
+                if 4 <= val <= 22:
+                    raw_lat.append(((x0, y0, x1, y1), val))
+                    used.update(range(i, i + n))
+                    break
+            elif hemi == 'E' or (not hemi and 95 <= deg <= 108):
+                if 95 <= val <= 108:
+                    raw_lon.append(((x0, y0, x1, y1), val))
+                    used.update(range(i, i + n))
+                    break
+    return raw_lat, raw_lon
+
+
+def _border_segments(page, raw_lat, raw_lon):
+    lat_boxes = [(r[0] - 25, r[1] - 4, r[2] + 25, r[3] + 4) for r, _ in raw_lat]
+    lon_boxes = [(r[0] - 4, r[1] - 25, r[2] + 4, r[3] + 25) for r, _ in raw_lon]
+
+    def overlaps(rect, boxes):
+        rx0, ry0, rx1, ry1 = rect
+        for bx0, by0, bx1, by1 in boxes:
+            if rx1 >= bx0 and rx0 <= bx1 and ry1 >= by0 and ry0 <= by1:
+                return True
+        return False
+
+    hs, vs = [], []
+    for dr in page.get_cdrawings():
+        rect = dr['rect']
+        in_lat = overlaps(rect, lat_boxes)
+        in_lon = overlaps(rect, lon_boxes)
+        if not in_lat and not in_lon:
+            continue
+        for it in dr['items']:
+            if it[0] != 'l':
+                continue
+            a, b = it[1], it[2]
+            if in_lat and abs(a[1] - b[1]) < 0.3 and abs(a[0] - b[0]) >= 3:
+                hs.append((a[1], min(a[0], b[0]), max(a[0], b[0])))
+            elif in_lon and abs(a[0] - b[0]) < 0.3 and abs(a[1] - b[1]) >= 3:
+                vs.append((a[0], min(a[1], b[1]), max(a[1], b[1])))
+    return hs, vs
+
+
+def _snap_tick(c, lo, hi, segs, tol=3.0, reach=25.0):
+    hits = []
+    for pos, s0, s1 in segs:
+        d = abs(pos - c)
+        if d <= tol and s0 <= hi + reach and s1 >= lo - reach:
+            hits.append((d, s1 - s0, pos))
+    if not hits:
+        return c
+    close = [h for h in hits if h[0] <= 2.0]
+    if close:
+        close.sort(key=lambda h: (-h[1], h[0]))
+        return close[0][2]
+    hits.sort(key=lambda h: (h[0], -h[1]))
+    return hits[0][2]
+
+
+def aip_page_geo(page, title=''):
+    """Return (geo, nts) for a Thailand eAIP chart page in app-render px (long side 2600 px)."""
+    words = page.get_text('words')
+    if not words:
+        return None, None
+    if TABULAR_RE.search(title + '\n' + page.get_text()):
+        return None, None
+    raw_lat, raw_lon = _extract_grid_labels(words)
+    if not raw_lat or not raw_lon:
+        return None, None
     width, height = page.rect.width, page.rect.height
-    lat = grid_axis(axes['N'], height, width, False)
-    lon = grid_axis(axes['E'], width, height, True)
-    if not lat or not lon:
-        return None
-    ratio = -lon[0] * math.cos(math.radians(lat[0]*height/2 + lat[1])) / lat[0]
-    if not .95 < ratio < 1.05:
-        return None
+    hs, vs = _border_segments(page, raw_lat, raw_lon)
+    lat_pts = _merge([(_snap_tick((r[1] + r[3]) / 2, r[0], r[2], hs), v) for r, v in raw_lat])
+    lon_pts = _merge([(_snap_tick((r[0] + r[2]) / 2, r[1], r[3], vs), v) for r, v in raw_lon])
+    latc = sorted(v for _, v in lat_pts)[len(lat_pts) // 2]
+    cos = math.cos(math.radians(latc))
+    cy = _cands(lat_pts, tol=3.0)
+    cx = _cands(lon_pts, tol=3.0)
+    best = None
+    for ny, ay, by in cy:
+        for nx, ax, bx in cx:
+            if ay >= 0 or ax <= 0:
+                continue
+            k = (-ay) / (ax * cos)
+            if 0.85 < k < 1.18 and (best is None or ny + nx > best[0]):
+                best = (ny + nx, ay, by, ax, bx)
     scale = min(6, 2600 / max(width, height))
-    return [[round(x*scale,1), round(y*scale,1), round(lat[0]*y+lat[1],6), round(lon[0]*x+lon[1],6)]
-            for x,y in [(width*.1,height*.1),(width*.9,height*.1),(width*.1,height*.9),(width*.9,height*.9)]]
+    if best:
+        _, ay, by, ax, bx = best
+    elif cy and not cx and len({round(v, 4) for _, v in lon_pts}) == 1 and cy[0][1] < 0:
+        ay, by = cy[0][1], cy[0][2]
+        ax = -ay / cos
+        bx = lon_pts[0][1] - ax * lon_pts[0][0]
+    elif cx and not cy and len({round(v, 4) for _, v in lat_pts}) == 1 and cx[0][1] > 0:
+        ax, bx = cx[0][1], cx[0][2]
+        ay = -ax * cos
+        by = lat_pts[0][1] - ay * lat_pts[0][0]
+    else:
+        if len(lat_pts) == 1 and len(lon_pts) == 1:
+            p_lat, v_lat = lat_pts[0]
+            p_lon, v_lon = lon_pts[0]
+            return None, [round(p_lon * scale, 1), round(p_lat * scale, 1), round(v_lat, 6), round(v_lon, 6)]
+        return None, None
+    lat_top = ay * (0.1 * height) + by
+    lat_bot = ay * (0.9 * height) + by
+    lon_l = ax * (0.1 * width) + bx
+    lon_r = ax * (0.9 * width) + bx
+    if not (2 <= lat_bot < lat_top <= 24 and 94 <= lon_l < lon_r <= 109):
+        return None, None
+    geo = [[round(u * width * scale, 1), round(v * height * scale, 1),
+            round(ay * v * height + by, 6), round(ax * u * width + bx, 6)]
+           for u, v in ((0.1, 0.1), (0.9, 0.1), (0.1, 0.9), (0.9, 0.9))]
+    return geo, None
+
+
+def aip_grid(page, title=''):
+    return aip_page_geo(page, title)[0]
 
 
 def publish_airport(group, root, cycle, pool, fetch_pdf):
@@ -123,7 +211,7 @@ def publish_airport(group, root, cycle, pool, fetch_pdf):
     filename = f'eAIP/{cycle}/{icao}.pdf'
     path = root / filename
     path.parent.mkdir(parents=True, exist_ok=True)
-    labels, toc = [], []
+    labels, geo, nts, toc = [], [], [], []
     with pymupdf.open() as bundle:
         for start in range(0, len(group), 8):
             batch = group[start:start + 8]
@@ -135,15 +223,23 @@ def publish_airport(group, root, cycle, pool, fetch_pdf):
                         raise ValueError(f'Empty chart: {ref}')
                     toc.append([1, label, bundle.page_count + 1])
                     labels.extend([label] * source.page_count)
+                    for page in source:
+                        pg_geo, pg_nts = aip_page_geo(page, label)
+                        geo.append(pg_geo)
+                        nts.append(pg_nts)
                     bundle.insert_pdf(source)
         bundle.set_toc(toc)
         bundle.set_metadata({'title': icao, 'subject': f'Thailand eAIP AIRAC {cycle}'})
         bundle.save(path, garbage=2, deflate=True)
-    return dict(f=filename, title=icao, aip=True, bytes=path.stat().st_size,
-                pages=len(labels), labels=labels)
+    entry = dict(f=filename, k=f'eAIP/{icao}.pdf', title=icao, aip=True,
+                 bytes=path.stat().st_size, pages=len(labels), labels=labels, geo=geo)
+    if any(nts):
+        entry['nts'] = nts
+    return entry
 
 
 def download_chart(url):
+    import requests
     candidates = [url] if urlparse(url).path.lower().endswith('.pdf') else [url, url + '.pdf']
     for candidate in candidates:
         try:
@@ -172,6 +268,9 @@ def main(root):
             raise ValueError('No chart links found')
         entries = [publish_airport(group, root, cycle, pool, download_chart)
                    for group in groups if group]
+    geo_pages = sum(bool(g) for e in entries for g in e.get('geo') or [])
+    if not geo_pages:
+        raise ValueError('No chart overlay passed the printed grid checks')
     index_path = root / 'index.json'
     index = json.loads(index_path.read_text(encoding='utf-8'))
     index['charts'].extend(entries)
@@ -180,7 +279,7 @@ def main(root):
         print(airport, len(group), 'chart PDFs')
     print('AIRAC', cycle, 'airports', len(airports), 'with charts', sum(bool(g) for g in groups),
           'source PDFs', len(charts), 'airport PDFs', len(entries),
-          'pages', sum(e['pages'] for e in entries), flush=True)
+          'pages', sum(e['pages'] for e in entries), 'grid fits', geo_pages, flush=True)
 
 
 if __name__ == '__main__':
