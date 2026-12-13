@@ -7,8 +7,28 @@ Returns None when the page has no usable grid (NOT TO SCALE charts, text pages).
 import math
 import re
 
-LBL = re.compile(r'^(\d{2,3})-(\d{2}(?:\.\d)?)$')
+LBL = re.compile(r'^[NE]?(\d{2,3})-(\d{2}(?:\.\d+)?)$')
 
+
+
+def _words(page):
+    """page.get_text('words') without invisible text (alpha 0): Jeppesen plates carry a hidden copy of
+    some grid labels about 10 pt off the visible one."""
+    hidden = []
+    try:
+        for b in page.get_text('dict')['blocks']:
+            for ln in b.get('lines', []):
+                for sp in ln['spans']:
+                    if sp.get('alpha', 255) == 0 and sp['text'].strip():
+                        hidden.append(sp['bbox'])
+    except Exception:
+        hidden = []
+    if not hidden:
+        return page.get_text('words')
+    def inside(w):   # the whole word lies in a hidden span
+        return any(h[0] - 0.5 <= w[0] and w[2] <= h[2] + 0.5 and h[1] - 0.5 <= w[1] and w[3] <= h[3] + 0.5
+                   for h in hidden)
+    return [w for w in page.get_text('words') if not inside(w)]
 
 def _segments(page):
     hs, vs = [], []
@@ -24,14 +44,16 @@ def _segments(page):
     return hs, vs
 
 
-def _snap(c, lo, hi, segs, tol, reach):
-    """c = label centre across the line, lo..hi = label extent along it; nearest segment within tol."""
+def _snap(c, lo, hi, segs, tol, reach, flag=False):
+    """c = label centre across the line, lo..hi = label extent along it; nearest segment within tol.
+    flag=True: returns (pos, snapped)."""
     best = None
     for pos, s0, s1 in segs:
         d = abs(pos - c)
         if d <= tol and s0 <= hi + reach and s1 >= lo - reach and (best is None or d < best[0]):
             best = (d, pos)
-    return best[1] if best else c
+    pos = best[1] if best else c
+    return (pos, best is not None) if flag else pos
 
 
 def _lsq(pairs):
@@ -71,7 +93,12 @@ def _cands(pairs, tol=7.0):
 
 
 def _merge(pairs, gap=25):
-    """same label printed on both sides of its tick (or repeated on one line): one point at the mean."""
+    """same label printed on both sides of its tick (or repeated on one line): one point at the mean.
+    pairs may carry a third item 'snapped to a tick': then a copy that found no tick is dropped
+    (Jeppesen plates repeat some labels 10 pt off their tick)."""
+    if pairs and len(pairs[0]) == 3:
+        snapped = {v for _, v, s in pairs if s}
+        pairs = [(p, v) for p, v, s in pairs if s or v not in snapped]
     out = []
     for p, v in sorted(pairs, key=lambda q: (q[1], q[0])):
         if out and out[-1][1] == v and p - out[-1][2] <= gap:
@@ -87,7 +114,7 @@ def page_georef(page):
     W, H = page.rect.width, page.rect.height
     hs, vs = _segments(page)
     lat, lon = [], []
-    for x0, y0, x1, y1, t, *_ in page.get_text('words'):
+    for x0, y0, x1, y1, t, *_ in _words(page):
         m = LBL.match(t)
         if not m:
             continue
@@ -97,9 +124,11 @@ def page_georef(page):
         val = deg + mn / 60
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
         if 0 <= deg <= 30 and len(m.group(1)) == 2:      # latitude label -> horizontal line
-            lat.append((_snap(cy, x0, x1, hs, 6, 14), val))
+            pos, hit = _snap(cy, x0, x1, hs, 6, 14, True)
+            lat.append((pos, val, hit))
         elif 90 <= deg <= 120:                            # longitude label -> vertical line
-            lon.append((_snap(cx, y0, y1, vs, 8, 14), val))
+            pos, hit = _snap(cx, y0, y1, vs, 8, 14, True)
+            lon.append((pos, val, hit))
     if not lat or not lon:
         return None
     lat, lon = _merge(lat), _merge(lon)
@@ -112,7 +141,7 @@ def page_georef(page):
             if ay >= 0 or ax <= 0:        # north must be up, east to the right
                 continue
             k = (1 / -ay) / (1 / ax / cos)  # conformal: 1' lat = 1' lon * cos(lat) on the page
-            if 0.85 < k < 1.15 and (best is None or ny + nx > best[0]):
+            if 0.95 < k < 1.05 and (best is None or ny + nx > best[0]):
                 best = (ny + nx, ay, by, ax, bx)
     if best:
         _, ay, by, ax, bx = best
@@ -140,17 +169,86 @@ def page_anchor(page):
     long label (crossing of the two grid lines). Returns [u, v, lat, lon] or None."""
     hs, vs = _segments(page)
     lat, lon = {}, {}
-    for x0, y0, x1, y1, t, *_ in page.get_text('words'):
+    for x0, y0, x1, y1, t, *_ in _words(page):
         m = LBL.match(t)
         if not m or float(m.group(2)) >= 60:
             continue
         deg, val = int(m.group(1)), int(m.group(1)) + float(m.group(2)) / 60
         if 0 <= deg <= 30 and len(m.group(1)) == 2:
-            lat.setdefault(val, _snap((y0 + y1) / 2, x0, x1, hs, 6, 14))
+            r = _snap((y0 + y1) / 2, x0, x1, hs, 6, 14, True)
+            if val not in lat or (r[1] and not lat[val][1]):
+                lat[val] = r
         elif 90 <= deg <= 120:
-            lon.setdefault(val, _snap((x0 + x1) / 2, y0, y1, vs, 8, 14))
+            r = _snap((x0 + x1) / 2, y0, y1, vs, 8, 14, True)
+            if val not in lon or (r[1] and not lon[val][1]):
+                lon[val] = r
     if not lat or not lon:
         return None
-    la, y = sorted(lat.items())[0]
-    lo, x = sorted(lon.items())[0]
+    la, (y, _) = sorted(lat.items())[0]
+    lo, (x, _) = sorted(lon.items())[0]
     return [round(x / page.rect.width, 4), round(y / page.rect.height, 4), round(la, 6), round(lo, 6)]
+
+
+def page_ruler(page):
+    """Jeppesen plan views carry a NM ruler in the page margin (0, 5, 10, 15 ... evenly spaced, one column
+    or one row). Returns points per NM, or None."""
+    W, H = page.rect.width, page.rect.height
+    nums = []
+    for x0, y0, x1, y1, t, *_ in _words(page):
+        if re.fullmatch(r'\d{1,3}', t) and int(t) % 5 == 0 and int(t) <= 200:
+            nums.append(((x0 + x1) / 2, (y0 + y1) / 2, int(t), x1 - x0, y1 - y0))
+    best = None
+    for axis in (0, 1):   # 0: column (same x, values along y), 1: row (same y, values along x)
+        groups = {}
+        for n in nums:
+            key = round(n[axis] / 3)
+            groups.setdefault(key, []).append(n)
+        merged = {}
+        for k in sorted(groups):
+            tgt = next((m for m in merged if abs(m - k) <= 1), None)
+            merged.setdefault(tgt if tgt is not None else k, []).extend(groups[k])
+        for g in merged.values():
+            if len(g) < 3:
+                continue
+            pos = sorted(((n[1 - axis], n[2]) for n in g))
+            # the ruler counts up from a 0 label; values on one side of 0 only (drop the mirrored side)
+            zero = [p for p, v in pos if v == 0]
+            if not zero:
+                continue
+            z = zero[0]
+            for side in (-1, 1):
+                pts = [(p, v) for p, v in pos if v == 0 or (p - z) * side > 0]
+                if len(pts) < 3:
+                    continue
+                vs = [v for _, v in pts]
+                if len(set(vs)) != len(vs):
+                    continue
+                n = len(pts)
+                mx = sum(v for _, v in pts) / n
+                my = sum(p for p, _ in pts) / n
+                sxx = sum((v - mx) ** 2 for _, v in pts)
+                a = sum((v - mx) * (p - my) for p, v in pts) / sxx
+                res = max(abs(p - (my + a * (v - mx))) for p, v in pts)
+                if abs(a) < 2 or res > 2.5:
+                    continue
+                if best is None or n > best[0]:
+                    best = (n, abs(a))
+    return best[1] if best else None
+
+
+def page_ruler_georef(page):
+    """NM ruler + one lat/long grid crossing (page_anchor) -> north-up georeference, or None.
+    Returns [[u, v, lat, lon], ...] like page_georef."""
+    a = page_anchor(page)
+    k = page_ruler(page)
+    if not a or not k:
+        return None
+    W, H = page.rect.width, page.rect.height
+    x0, y0, la0, lo0 = a[0] * W, a[1] * H, a[2], a[3]
+    kl = k * 60                                   # points per degree of latitude
+    kx = kl * math.cos(math.radians(la0))         # points per degree of longitude
+    pts = []
+    for u, v in ((0.15, 0.2), (0.85, 0.2), (0.15, 0.85), (0.85, 0.85)):
+        x, y = u * W, v * H
+        pts.append([u, v, round(la0 - (y - y0) / kl, 6), round(lo0 + (x - x0) / kx, 6)])
+    return pts

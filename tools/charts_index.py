@@ -16,14 +16,16 @@ try:
 except ImportError:  # labels are a nice-to-have: list the files anyway
     pypdf = None
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from chart_georef import page_anchor, page_georef  # noqa: E402
+from chart_georef import page_anchor, page_georef, page_ruler_georef  # noqa: E402
+from chart_rwy import refine  # noqa: E402
 
 
-def page_geo(page):
+def page_geo(page, icao=''):
     """preset control points in px of the app render (same scale as chartPdfToPng)."""
-    g = page_georef(page)
+    g = page_georef(page) or page_ruler_georef(page)   # grid labels, else one grid crossing + the NM ruler
     if not g:
         return None
+    g, _ = refine(page, g, icao)                       # sit the drawn runway on the surveyed thresholds
     W, H = page.rect.width, page.rect.height
     sc = min(6, 2600 / max(W, H))
     return [[round(u * W * sc, 1), round(v * H * sc, 1), la, lo] for u, v, la, lo in g]
@@ -90,7 +92,7 @@ def main(root):
                     doc = pymupdf.open(p)
                     e['pages'] = len(doc)
                     e['labels'] = [page_label(pg.get_text()) for pg in doc]
-                    e['geo'] = [page_geo(pg) for pg in doc]
+                    e['geo'] = [page_geo(pg, f[:4]) for pg in doc]
                     e['nts'] = [page_nts(pg, g) for pg, g in zip(doc, e['geo'])]
                     for n, mp in (manual.get(rel) or {}).items():
                         i = int(n) - 1
