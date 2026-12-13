@@ -92,5 +92,110 @@ class ChartsPublishTest(unittest.TestCase):
             self.assertEqual(chart['bytes'], (self.out / chart['f']).stat().st_size)
 
 
+from concurrent.futures import ThreadPoolExecutor
+
+from charts_aip import _extract_grid_labels, aip_page_geo, publish_airport
+
+
+class AipGeorefTest(unittest.TestCase):
+    def _grid_pdf(self, lat_labels, lon_labels, extra_text='', draw_ticks=True):
+        doc = pymupdf.open()
+        page = doc.new_page(width=595, height=842)
+        shape = page.new_shape()
+        for y, lines in lat_labels:
+            for idx, txt in enumerate(lines):
+                page.insert_text((42, y - 6 + idx * 9), txt, fontsize=8)
+            if draw_ticks:
+                shape.draw_line((62, y), (74, y))
+        for x, txt in lon_labels:
+            page.insert_text((x - 16, 795), txt, fontsize=8)
+            if draw_ticks:
+                shape.draw_line((x, 770), (x, 782))
+        if draw_ticks:
+            shape.finish(color=(0, 0, 0), width=0.5)
+            shape.commit()
+        if extra_text:
+            page.insert_text((150, 120), extra_text, fontsize=9)
+        data = doc.tobytes()
+        doc.close()
+        return data
+
+    def test_aip_grid_handles_vertical_lat_ticks_and_not_to_scale_inset(self):
+        # 10' = 100 pt, both vertical lat labels and horizontal lon labels
+        data = self._grid_pdf(
+            [(200, ['14°', "10'", 'N']), (300, ['14°', "00'", 'N']), (400, ['13°', "50'", 'N'])],
+            [(150, "100° 20' E"), (250, "100° 30' E"), (350, "100° 40' E")],
+            extra_text='MSA NOT TO SCALE',
+        )
+        with pymupdf.open(stream=data, filetype='pdf') as doc:
+            geo, nts = aip_page_geo(doc[0], 'Instrument Approach Chart (AD 2-VTBD-8-9)')
+        self.assertIsNotNone(geo)
+        self.assertIsNone(nts)
+        self.assertEqual(len(geo), 4)
+        # Verify interpolated lat/lon at 14°00'N (y=300) and 100°30'E (x=250)
+        sc = 2600 / 842
+        lat_slope = (geo[2][2] - geo[0][2]) / (geo[2][1] - geo[0][1])
+        lat_300 = geo[0][2] + lat_slope * (300 * sc - geo[0][1])
+        lon_slope = (geo[1][3] - geo[0][3]) / (geo[1][0] - geo[0][0])
+        lon_250 = geo[0][3] + lon_slope * (250 * sc - geo[0][0])
+        self.assertAlmostEqual(lat_300, 14.0, places=3)
+        self.assertAlmostEqual(lon_250, 100.5, places=3)
+
+        # Verify curly-quote U+2019 (e.g. VTUU) and split degree token (e.g. VTBD ILS)
+        words = [
+            (40, 200, 52, 208, '15', 0, 0, 0), (52, 200, 56, 208, '°', 0, 0, 1), (42, 210, 54, 218, '20’', 0, 0, 2),
+            (100, 785, 118, 793, '104°', 0, 0, 3), (120, 785, 134, 793, '40’', 0, 0, 4), (136, 785, 142, 793, 'E', 0, 0, 5),
+        ]
+        lats, lons = _extract_grid_labels(words)
+        self.assertEqual(len(lats), 1)
+        self.assertAlmostEqual(lats[0][1], 15 + 20 / 60, places=5)
+        self.assertEqual(len(lons), 1)
+        self.assertAlmostEqual(lons[0][1], 104 + 40 / 60, places=5)
+
+    def test_aip_grid_rejects_dms_waypoint_tables_and_tabular_pages(self):
+        with pymupdf.open() as doc:
+            page = doc.new_page(width=595, height=842)
+            page.insert_text((100, 200), '13° 55\' 28.40" N   100° 36\' 06.10" E', fontsize=9)
+            page.insert_text((100, 240), '13° 45\' 12.00" N   100° 40\' 15.00" E', fontsize=9)
+            geo, nts = aip_page_geo(page, 'Aerodrome Chart (AD 2-VTBD-2-1)')
+            self.assertIsNone(geo)
+            self.assertIsNone(nts)
+
+        tab_data = self._grid_pdf(
+            [(200, ['14°', "10'"]), (300, ['14°', "00'"])],
+            [(150, "100° 20' E"), (250, "100° 30' E")],
+            extra_text='TABULAR DESCRIPTION',
+        )
+        with pymupdf.open(stream=tab_data, filetype='pdf') as doc:
+            geo, nts = aip_page_geo(doc[0], 'SID Tabular description')
+        self.assertIsNone(geo)
+        self.assertIsNone(nts)
+
+    def test_publish_airport_writes_geo_nts_and_stable_key(self):
+        grid_pdf = self._grid_pdf(
+            [(200, ['15°', "00'", 'N']), (350, ['14°', "50'", 'N'])],
+            [(150, "100° 30' E"), (300, "100° 40' E"), (450, "100° 50' E")],
+        )
+        single_pdf = self._grid_pdf(
+            [(300, ['14°', "50'", 'N'])],
+            [(250, "100° 40' E")],
+        )
+        files = {'https://aip.caat.or.th/graphics/a.pdf': grid_pdf, 'https://aip.caat.or.th/graphics/b.pdf': single_pdf}
+        group = [
+            ('VTBL', 'AD 2-VTBL-8-1', 'IAC RWY 01', 'https://aip.caat.or.th/graphics/a.pdf'),
+            ('VTBL', 'AD 2-VTBL-8-2', 'IAC RWY 19', 'https://aip.caat.or.th/graphics/b.pdf'),
+        ]
+        with TemporaryDirectory() as tmp, ThreadPoolExecutor(max_workers=2) as pool:
+            entry = publish_airport(group, Path(tmp), '2026-11-26', pool, lambda u: files[u])
+            self.assertEqual(entry['k'], 'eAIP/VTBL.pdf')
+            self.assertEqual(entry['pages'], 2)
+            self.assertEqual(len(entry['geo']), 2)
+            self.assertIsNotNone(entry['geo'][0])
+            self.assertIsNone(entry['geo'][1])
+            self.assertEqual(len(entry['nts']), 2)
+            self.assertIsNone(entry['nts'][0])
+            self.assertIsNotNone(entry['nts'][1])
+
+
 if __name__ == '__main__':
     unittest.main()
