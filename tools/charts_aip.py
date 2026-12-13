@@ -1,16 +1,18 @@
 """Add the effective Thailand eAIP AD 2 chart catalogue to a staged Pages tree."""
 import datetime as dt
 import json
+import os
 import re
 import sys
 import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 import math
 import pymupdf
 from chart_georef import _cands, _merge
+from chart_ocr import ocr_grid_labels
 
 SITE = 'https://aip.caat.or.th/'
 REFERENCE = dt.date(2026, 11, 26)
@@ -147,14 +149,7 @@ def _snap_tick(c, lo, hi, segs, tol=3.0, reach=25.0):
     return hits[0][2]
 
 
-def aip_page_geo(page, title=''):
-    """Return (geo, nts) for a Thailand eAIP chart page in app-render px (long side 2600 px)."""
-    words = page.get_text('words')
-    if not words:
-        return None, None
-    if TABULAR_RE.search(title + '\n' + page.get_text()):
-        return None, None
-    raw_lat, raw_lon = _extract_grid_labels(words)
+def _fit_page(page, raw_lat, raw_lon):
     if not raw_lat or not raw_lon:
         return None, None
     width, height = page.rect.width, page.rect.height
@@ -202,11 +197,34 @@ def aip_page_geo(page, title=''):
     return geo, None
 
 
+def aip_page_geo(page, title='', ocr=True):
+    """Return (geo, nts) for a Thailand eAIP chart page in app-render px (long side 2600 px)."""
+    words = page.get_text('words')
+    if TABULAR_RE.search(title + '\n' + page.get_text()):
+        return None, None
+    geo, nts = _fit_page(page, *_extract_grid_labels(words))
+    if geo is None and nts is None and ocr and not TEXT_PAGE_RE.search(page.get_text()):
+        o_lat, o_lon = ocr_grid_labels(page)      # scanned / outlined plates: read the picture
+        if len(o_lat) >= 2 and len(o_lon) >= 2:
+            geo, nts = _fit_page(page, o_lat, o_lon)
+    return geo, nts
+
+
 def aip_grid(page, title=''):
     return aip_page_geo(page, title)[0]
 
 
-def publish_airport(group, root, cycle, pool, fetch_pdf):
+os.environ.setdefault('OMP_THREAD_LIMIT', '1')     # one Tesseract thread per worker process
+TEXT_PAGE_RE = re.compile(r'WAYPOINT\s+IDENTIFIER|FIX\s*/\s*POINT|WAYPOINT\s+LIST|COMMUNICATION\s+FAILURE', re.I)
+
+
+def _page_job(job):
+    data, index, label = job
+    with pymupdf.open(stream=data, filetype='pdf') as source:
+        return aip_page_geo(source[index], label)
+
+
+def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
     icao = group[0][0]
     filename = f'eAIP/{cycle}/{icao}.pdf'
     path = root / filename
@@ -223,8 +241,11 @@ def publish_airport(group, root, cycle, pool, fetch_pdf):
                         raise ValueError(f'Empty chart: {ref}')
                     toc.append([1, label, bundle.page_count + 1])
                     labels.extend([label] * source.page_count)
-                    for page in source:
-                        pg_geo, pg_nts = aip_page_geo(page, label)
+                    if procs:      # OCR is slow: all pages of the chart in parallel
+                        found = list(procs.map(_page_job, [(data, i, label) for i in range(source.page_count)]))
+                    else:
+                        found = [aip_page_geo(page, label) for page in source]
+                    for pg_geo, pg_nts in found:
                         geo.append(pg_geo)
                         nts.append(pg_nts)
                     bundle.insert_pdf(source)
@@ -266,8 +287,9 @@ def main(root):
         charts = [c for group in groups for c in group]
         if not charts:
             raise ValueError('No chart links found')
-        entries = [publish_airport(group, root, cycle, pool, download_chart)
-                   for group in groups if group]
+        with ProcessPoolExecutor(max_workers=os.cpu_count() or 2) as procs:
+            entries = [publish_airport(group, root, cycle, pool, download_chart, procs)
+                       for group in groups if group]
     geo_pages = sum(bool(g) for e in entries for g in e.get('geo') or [])
     if not geo_pages:
         raise ValueError('No chart overlay passed the printed grid checks')
