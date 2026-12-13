@@ -118,21 +118,29 @@ def aip_grid(page):
             for x,y in [(width*.1,height*.1),(width*.9,height*.1),(width*.1,height*.9),(width*.9,height*.9)]]
 
 
-def publish_chart(chart, data, root, cycle):
-    icao, ref, title, url = chart
-    identifier = re.sub(r'[^A-Za-z0-9-]+', '-', ref).strip('-')
-    filename = f'{icao} AIP/{cycle}/{identifier}.pdf'
+def publish_airport(group, root, cycle, pool, fetch_pdf):
+    icao = group[0][0]
+    filename = f'eAIP/{cycle}/{icao}.pdf'
     path = root / filename
-    path.parent.mkdir(exist_ok=True, parents=True)
-    with pymupdf.open(stream=data, filetype='pdf') as doc:
-        geo = []
-        for page in doc:
-            words = page.get_text()
-            view_only = re.search(r'NOT\s+TO\s+SCALE|TABULAR DESCRIPTION', title + '\n' + words, re.I)
-            geo.append(None if view_only else aip_grid(page))
-    path.write_bytes(data)
-    return dict(f=filename, title=f'{icao} {title} ({ref})', aip=True, sourceUrl=url,
-                bytes=len(data), pages=len(geo), geo=geo)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    labels, toc = [], []
+    with pymupdf.open() as bundle:
+        for start in range(0, len(group), 8):
+            batch = group[start:start + 8]
+            for chart, data in zip(batch, pool.map(fetch_pdf, [c[3] for c in batch])):
+                _, ref, title, _ = chart
+                label = f'{title} ({ref})'
+                with pymupdf.open(stream=data, filetype='pdf') as source:
+                    if not source.page_count:
+                        raise ValueError(f'Empty chart: {ref}')
+                    toc.append([1, label, bundle.page_count + 1])
+                    labels.extend([label] * source.page_count)
+                    bundle.insert_pdf(source)
+        bundle.set_toc(toc)
+        bundle.set_metadata({'title': icao, 'subject': f'Thailand eAIP AIRAC {cycle}'})
+        bundle.save(path, garbage=2, deflate=True)
+    return dict(f=filename, title=icao, aip=True, bytes=path.stat().st_size,
+                pages=len(labels), labels=labels)
 
 
 def download_chart(url):
@@ -162,16 +170,8 @@ def main(root):
         charts = [c for group in groups for c in group]
         if not charts:
             raise ValueError('No chart links found')
-        entries = []
-        for start in range(0, len(charts), 12):
-            batch = charts[start:start + 12]
-            for chart, data in zip(batch, pool.map(download_chart, [c[3] for c in batch])):
-                entries.append(publish_chart(chart, data, root, cycle))
-            print('Indexed', len(entries), '/', len(charts), flush=True)
-    if len({e['f'] for e in entries}) != len(entries):
-        raise ValueError('Duplicate chart references')
-    if not any(g for e in entries for g in e['geo']):
-        raise ValueError('No chart overlay passed the printed grid checks')
+        entries = [publish_airport(group, root, cycle, pool, download_chart)
+                   for group in groups if group]
     index_path = root / 'index.json'
     index = json.loads(index_path.read_text(encoding='utf-8'))
     index['charts'].extend(entries)
@@ -179,8 +179,8 @@ def main(root):
     for airport, group in zip(airports, groups):
         print(airport, len(group), 'chart PDFs')
     print('AIRAC', cycle, 'airports', len(airports), 'with charts', sum(bool(g) for g in groups),
-          'PDFs', len(entries), 'pages', sum(e['pages'] for e in entries),
-          'grid fits', sum(bool(g) for e in entries for g in e['geo']), flush=True)
+          'source PDFs', len(charts), 'airport PDFs', len(entries),
+          'pages', sum(e['pages'] for e in entries), flush=True)
 
 
 if __name__ == '__main__':
