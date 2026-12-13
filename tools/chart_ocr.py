@@ -136,14 +136,53 @@ def ocr_grid_labels(page):
             if id(w) in full:
                 items.append((w, d, full[id(w)]))
                 continue
-            txt = _crop_text(img, (w[0] - 2, w[1] - 3, w[2] + 55, w[3] + 3), 7)
-            txt = _digits(txt)
+            txt = _digits(_crop_text(img, (w[0] - 2, w[1] - 3, w[2] + 55, w[3] + 3), 7))
+            if not re.search(r"\d{2}", txt):
+                txt = _digits(_crop_text(img, (w[0] - 6, w[1] - 6, w[2] + 60, w[3] + 6), 6, 3))
             mm = re.search(r"[°º*]\s*(\d{2})", txt) or re.search(r"\d{1,3}\s+(\d{2})\b", txt)
             minutes = int(mm.group(1)) if mm and int(mm.group(1)) < 60 else None
             items.append((w, d, minutes))
         cy = row[0][0][1]
         raw_lon += _resolve(items, False, cy < 0.2 * height or cy > 0.8 * height, img, width, height)
+    if len(raw_lat) < 2:        # small stacked labels ("08°" / "20'" / "N"): read each edge strip line by line
+        raw_lat = []
+        for items in _strip_lat_items(img, width):
+            raw_lat += _resolve(items, True, True, img, width, height)
     return raw_lat, raw_lon
+
+
+def _strip_lat_items(img, width):
+    """Latitude label stacks in the left / right page margin, found from the closing "N" line:
+    the two lines above it are degrees and minutes; the minutes line sits on the tick."""
+    res = []
+    for x0, x1 in ((0.0, 0.16 * width), (0.84 * width, width)):
+        crop = img.crop((int(x0 * S), 0, int(x1 * S), img.height))
+        crop = crop.resize((crop.width * 2, crop.height * 2))
+        d = pytesseract.image_to_data(crop, config='--psm 6', output_type=pytesseract.Output.DICT)
+        lines = {}
+        for i, t in enumerate(d['text']):
+            if t.strip() and float(d['conf'][i]) >= 10:
+                lines.setdefault((d['block_num'][i], d['par_num'][i], d['line_num'][i]), []).append(i)
+        rows = []
+        for idx in lines.values():
+            txt = ' '.join(d['text'][i].strip() for i in idx)
+            top = min(d['top'][i] for i in idx)
+            bot = max(d['top'][i] + d['height'][i] for i in idx)
+            rows.append(((top + bot) / 2 / (2 * S), _digits(txt)))
+        rows.sort()
+        items = []
+        for k in range(2, len(rows)):
+            if not re.fullmatch(r"[^\w]*[NnMH][^\w]*", rows[k][1]):
+                continue
+            dm = re.fullmatch(r"\D{0,2}(\d{1,2})\s*[°º*'’´′‘]?\W*", rows[k - 2][1])
+            mm = re.fullmatch(r"\D{0,2}(\d{2})\s*[°º*'’´′‘]?\W*", rows[k - 1][1])
+            if not dm or not mm or not 4 <= int(dm.group(1)) <= 22 or int(mm.group(1)) >= 60:
+                continue
+            y = rows[k - 1][0]
+            items.append(((x0, y - 12.3, x0 + 20, y - 4.3), int(dm.group(1)), int(mm.group(1))))
+        if items:
+            res.append(items)
+    return res
 
 
 def _snap_all(img, raw, vertical, width, height):
@@ -208,7 +247,7 @@ def _resolve(items, vertical, edge, img, width, height):
     # value options per label: read minutes, or any multiple of 10' when unreadable
     known = [(p, d + m / 60.0, w) for p, w, d, m in cand if m is not None]
     good = _line_filter([(p, v, w) for p, v, w in known])
-    if len(good) < (2 if edge else 3):
+    if len(good) < 2:
         return []
     a, b = _fit([(p, v) for p, v, _ in good])
     if not 0.0015 < abs(a) < 0.06 or max(v for _, v, _ in good) - min(v for _, v, _ in good) < 0.1:
