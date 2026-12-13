@@ -59,7 +59,8 @@ jobs:
 
       - name: Verify the effective eAIP chart catalogue
         run: |
-          pip install --quiet requests beautifulsoup4
+          sudo apt-get install -y -qq tesseract-ocr
+          pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
           mkdir -p "$RUNNER_TEMP/aip-test"
           echo '{"charts":[]}' > "$RUNNER_TEMP/aip-test/index.json"
           python3 tools/charts_aip.py "$RUNNER_TEMP/aip-test"
@@ -276,7 +277,8 @@ jobs:
           python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/charts"
           python3 tools/charts_index.py "$RUNNER_TEMP/charts"
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/charts" AirNavFlow/charts "$RUNNER_TEMP/site-charts"
-          pip install --quiet requests beautifulsoup4
+          sudo apt-get install -y -qq tesseract-ocr
+          pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
           python3 tools/charts_aip.py "$RUNNER_TEMP/site-charts"
           rm -rf "$RUNNER_TEMP/charts"
 
