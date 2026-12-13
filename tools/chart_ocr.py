@@ -37,6 +37,12 @@ def _crop_text(img, box, psm, scale=2):
     return pytesseract.image_to_string(c, config=f'--psm {psm}')
 
 
+def _digits(t):
+    """Tesseract reads the 0 of "00'" as O/o/Q/D and 1 as l/I: fix them inside a minutes group."""
+    return re.sub(r"(?<![A-Za-z])([0-5OoQDlI|])([0-9OoQDlI|])(?=\s*['’´′‘°]?\s*[NEne]?\b)",
+                  lambda m: m.group(0).translate(str.maketrans('OoQDlI|', '0000111')), t)
+
+
 def _fit(pairs):
     """least squares val = a*pos + b; returns (a, b)."""
     n = len(pairs)
@@ -118,7 +124,7 @@ def ocr_grid_labels(page):
                 continue
             # label stack: "15°" / "00'" / "N" below the degree token
             txt = _crop_text(img, (w[0] - 3, w[1] - 2, w[2] + 40, w[3] + 34), 6)
-            lines = [ln for ln in txt.split('\n') if ln.strip()]
+            lines = [_digits(ln) for ln in txt.split('\n') if ln.strip()]
             mm = re.search(r"\b(\d{2})\b", lines[1]) if len(lines) > 1 else None
             minutes = int(mm.group(1)) if mm and int(mm.group(1)) < 60 else None
             items.append((w, d, minutes))
@@ -131,6 +137,7 @@ def ocr_grid_labels(page):
                 items.append((w, d, full[id(w)]))
                 continue
             txt = _crop_text(img, (w[0] - 2, w[1] - 3, w[2] + 55, w[3] + 3), 7)
+            txt = _digits(txt)
             mm = re.search(r"[°º*]\s*(\d{2})", txt) or re.search(r"\d{1,3}\s+(\d{2})\b", txt)
             minutes = int(mm.group(1)) if mm and int(mm.group(1)) < 60 else None
             items.append((w, d, minutes))
@@ -211,8 +218,8 @@ def _resolve(items, vertical, edge, img, width, height):
         if id(w) in out:
             continue
         v = a * p + b                     # predicted value: snap to the 1' grid that matches the degrees
-        step = round(v * 60)
-        if step // 60 == d and abs(v * 60 - step) < 0.7:
+        step = round(v * 12) * 5            # graticules are on 5' multiples
+        if step // 60 == d and abs(v * 60 - step) < 2.0:
             out[id(w)] = (w, step / 60.0)
     # estimated tick position from the label box (measured offsets on 60 vector pages), then the real tick
     est = []
