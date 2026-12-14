@@ -13,6 +13,11 @@ import math
 import pymupdf
 from chart_georef import _cands, _merge
 from chart_ocr import ocr_grid_labels
+try:
+    import pytesseract
+    from PIL import Image
+except ImportError:  # pragma: no cover
+    pytesseract = None
 
 SITE = 'https://aip.caat.or.th/'
 REFERENCE = dt.date(2026, 11, 26)
@@ -200,13 +205,16 @@ def _fit_page(page, raw_lat, raw_lon):
 def aip_page_geo(page, title='', ocr=True):
     """Return (geo, nts) for a Thailand eAIP chart page in app-render px (long side 2600 px)."""
     words = page.get_text('words')
-    if TABULAR_RE.search(title + '\n' + page.get_text()):
+    text = page.get_text()
+    if TABULAR_RE.search(title + '\n' + text):
         return None, None
     geo, nts = _fit_page(page, *_extract_grid_labels(words))
     if geo is None and nts is None and ocr and not TEXT_PAGE_RE.search(page.get_text()):
         o_lat, o_lon = ocr_grid_labels(page)      # scanned / outlined plates: read the picture
         if len(o_lat) >= 2 and len(o_lon) >= 2:
             geo, nts = _fit_page(page, o_lat, o_lon)
+    if geo is None and TEXT_PAGE_RE.search(page.get_text()):
+        return None, None      # coordinate tables parse as bogus single-point anchors
     return geo, nts
 
 
@@ -233,10 +241,90 @@ def manual_geo(ref, index, page):
     return [[round(u * w * scale, 1), round(v * h * scale, 1), lat, lon] for u, v, lat, lon in entry['geo']]
 
 
+PLAN_RE = re.compile(r'AERODROME|PARKING|DOCKING|GROUND\s+MOVEMENT|OBSTACLE', re.I)
+SKIP_NTS_RE = re.compile(r'TERRAIN|BIRD', re.I)       # profile / area sheets: nothing sensible to pin
+COWORK = Path(__file__).resolve().parent.parent / 'CoWork'
+
+
+def _dms(text):
+    m = re.fullmatch(r'([\d.]+)([NSEW])', text.strip())
+    if not m:
+        return None
+    d = m.group(1)
+    deg = (int(d[:2]) + int(d[2:4]) / 60 + float(d[4:]) / 3600) if m.group(2) in 'NS' else \
+          (int(d[:3]) + int(d[3:5]) / 60 + float(d[5:]) / 3600)
+    return deg
+
+
+def aerodrome_position(icao):
+    """(lat, lon) = runway midpoint from CoWork/RWY.txt (2 lines per runway), else the ARP from AP.txt."""
+    try:
+        rows = [[c.strip() for c in ln.split('|')] for ln in (COWORK / 'RWY.txt').read_text(encoding='utf-8').splitlines()
+                if ln.strip() and not ln.startswith('#')]
+        ends = [r for r in rows if r[0] == icao and len(r) >= 6]
+        if len(ends) >= 2:
+            a, b = ends[0], ends[1]
+            return ((_dms(a[4]) + _dms(b[4])) / 2, (_dms(a[5]) + _dms(b[5])) / 2)
+        for ln in (COWORK / 'AP.txt').read_text(encoding='utf-8').splitlines():
+            c = [x.strip() for x in ln.split('|')]
+            if c[0] == icao and len(c) >= 6:
+                return (float(c[4]), float(c[5]))
+    except (OSError, ValueError, TypeError, IndexError):
+        pass
+    return None
+
+
+def nts_anchor(page, title, icao, ocr=True):
+    """NOT TO SCALE pin [x, y, lat, lon] (app-render px) for a chart page that has a map but no printed grid.
+    Aerodrome / parking / ground-movement plans are pinned on the runway midpoint (page centre); SID / STAR /
+    approach / VFR sheets on the aerodrome label when one is printed, else the page centre.  Text and
+    table pages (radio failure, coordinate tables) get None."""
+    text = page.get_text()
+    if SKIP_NTS_RE.search(title) or TABULAR_RE.search(title + '\n' + text) or TEXT_PAGE_RE.search(text):
+        return None
+    ll = aerodrome_position(icao)
+    if ll is None:
+        return None
+    w, h = page.rect.width, page.rect.height
+    scale = min(6, 2600 / max(w, h))
+    x, y = w / 2, h / 2
+    if not PLAN_RE.search(title):
+        if ocr and pytesseract is not None and _looks_like_text(page):
+            return None
+        for word in page.get_text('words'):
+            if word[4] == icao and word[1] > 0.12 * h:
+                x, y = (word[0] + word[2]) / 2, (word[1] + word[3]) / 2
+                break
+    return [round(x * scale, 1), round(y * scale, 1), round(ll[0], 6), round(ll[1], 6)]
+
+
+KW_OCR_RE = re.compile(r'COMMUNICATION|TRANSPONDER|ACKNOWLEDG|VECTORED|FIXES|FIX\b|COORDINATES|WAYPOINT', re.I)
+COORD_OCR_RE = re.compile(r"\d{1,3}\s*[°º*o]\s*\d{1,2}\s*['’′`‘]\s*\d{1,2}")
+
+
+def _looks_like_text(page):
+    """OCR at 150 dpi: radio-failure text, coordinate tables and near-empty scans are not maps
+    (a map sheet has 190+ words, mostly names; tables are 28 %+ numbers)."""
+    pix = page.get_pixmap(dpi=150, colorspace=pymupdf.csGRAY, alpha=False)
+    text = pytesseract.image_to_string(Image.frombytes('L', (pix.width, pix.height), pix.samples), config='--psm 6')
+    words = text.split()
+    numeric = sum(1 for w in words if re.search(r'\d', w) and not re.search(r'[A-Za-z]{3,}', w))
+    return bool(KW_OCR_RE.search(text) or COORD_OCR_RE.search(text) or len(words) < 110
+                or numeric / max(1, len(words)) >= 0.28)
+
+
+def ca_render(page):
+    pix = page.get_pixmap(dpi=100, colorspace=pymupdf.csGRAY, alpha=False)
+    return Image.frombytes('L', (pix.width, pix.height), pix.samples)
+
+
 def _page_job(job):
-    data, index, label = job
+    data, index, label, icao = job
     with pymupdf.open(stream=data, filetype='pdf') as source:
-        return aip_page_geo(source[index], label)
+        geo, nts = aip_page_geo(source[index], label)
+        if geo is None and nts is None:
+            nts = nts_anchor(source[index], label, icao)
+        return geo, nts
 
 
 def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
@@ -257,10 +345,10 @@ def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
                     toc.append([1, label, bundle.page_count + 1])
                     labels.extend([label] * source.page_count)
                     if procs:      # OCR is slow: all pages of the chart in parallel
-                        found = list(procs.map(_page_job, [(data, i, label) for i in range(source.page_count)]))
+                        found = list(procs.map(_page_job, [(data, i, label, icao) for i in range(source.page_count)]))
                     else:
-                        found = [aip_page_geo(page, label) for page in source]
-                    found = [(manual_geo(ref, i, source[i]), None) if g is None and n is None else (g, n)
+                        found = [_page_job((data, i, label, icao)) for i in range(source.page_count)]
+                    found = [(mg, None) if (mg := manual_geo(ref, i, source[i])) else (g, n)
                              for i, (g, n) in enumerate(found)]
                     for pg_geo, pg_nts in found:
                         geo.append(pg_geo)
