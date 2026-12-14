@@ -250,7 +250,7 @@ def _resolve(items, vertical, edge, img, width, height):
     if len(good) < 2:
         return []
     a, b = _fit([(p, v) for p, v, _ in good])
-    if not 0.0015 < abs(a) < 0.06 or max(v for _, v, _ in good) - min(v for _, v, _ in good) < 0.1:
+    if not 0.0008 < abs(a) < 0.06 or max(v for _, v, _ in good) - min(v for _, v, _ in good) < 0.1:
         return []     # coordinate tables / bearings, not a graticule
     out = {id(w): (w, v) for p, v, w in good}
     for p, w, d, m in cand:

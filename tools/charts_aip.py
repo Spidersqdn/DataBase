@@ -218,6 +218,21 @@ os.environ.setdefault('OMP_THREAD_LIMIT', '1')     # one Tesseract thread per wo
 TEXT_PAGE_RE = re.compile(r'WAYPOINT\s+IDENTIFIER|FIX\s*/\s*POINT|WAYPOINT\s+LIST|COMMUNICATION\s+FAILURE', re.I)
 
 
+MANUAL = json.loads((Path(__file__).with_name('charts_aip_geo_manual.json')).read_text(encoding='utf-8'))
+
+
+def manual_geo(ref, index, page):
+    """Hand georeference (charts_aip_geo_manual.json) in app-render px, or None when the page size changed."""
+    entry = MANUAL.get(ref, {}).get(str(index))
+    if not entry:
+        return None
+    w, h = entry['size']
+    if abs(page.rect.width - w) > 1 or abs(page.rect.height - h) > 1:
+        return None
+    scale = min(6, 2600 / max(page.rect.width, page.rect.height))
+    return [[round(u * w * scale, 1), round(v * h * scale, 1), lat, lon] for u, v, lat, lon in entry['geo']]
+
+
 def _page_job(job):
     data, index, label = job
     with pymupdf.open(stream=data, filetype='pdf') as source:
@@ -245,6 +260,8 @@ def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
                         found = list(procs.map(_page_job, [(data, i, label) for i in range(source.page_count)]))
                     else:
                         found = [aip_page_geo(page, label) for page in source]
+                    found = [(manual_geo(ref, i, source[i]), None) if g is None and n is None else (g, n)
+                             for i, (g, n) in enumerate(found)]
                     for pg_geo, pg_nts in found:
                         geo.append(pg_geo)
                         nts.append(pg_nts)
