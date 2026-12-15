@@ -1,5 +1,141 @@
 {
  "_comment": "Hand georeference for eAIP AD 2 chart pages whose printed lat/long graticule labels cannot be read automatically (old scans). Key = chart ref as in charts_aip (AD 2-ICAO-n-m), then page index from 0. geo = [[u, v, lat, lon], ...] with u, v = fraction of page width / height; read from the printed graticule labels and checked against the runway thresholds in CoWork/RWY.txt. size = page size in pt: the entry is ignored when the chart is re-issued with another page size.",
+ "AD 2-VTBD-9-2": {
+  "0": {
+   "size": [
+    595.0,
+    842.0
+   ],
+   "geo": [
+    [
+     0.1,
+     0.1,
+     14.248216,
+     100.356616
+    ],
+    [
+     0.9,
+     0.1,
+     14.245638,
+     100.756223
+    ],
+    [
+     0.1,
+     0.9,
+     13.695921,
+     100.353029
+    ],
+    [
+     0.9,
+     0.9,
+     13.693343,
+     100.752636
+    ]
+   ]
+  }
+ },
+ "AD 2-VTBD-9-8": {
+  "0": {
+   "size": [
+    595.0,
+    842.0
+   ],
+   "geo": [
+    [
+     0.1,
+     0.1,
+     14.248216,
+     100.356616
+    ],
+    [
+     0.9,
+     0.1,
+     14.245638,
+     100.756223
+    ],
+    [
+     0.1,
+     0.9,
+     13.695921,
+     100.353029
+    ],
+    [
+     0.9,
+     0.9,
+     13.693343,
+     100.752636
+    ]
+   ]
+  }
+ },
+ "AD 2-VTBD-9-16": {
+  "0": {
+   "size": [
+    595.0,
+    842.0
+   ],
+   "geo": [
+    [
+     0.1,
+     0.1,
+     14.172458,
+     100.355994
+    ],
+    [
+     0.9,
+     0.1,
+     14.169917,
+     100.755446
+    ],
+    [
+     0.1,
+     0.9,
+     13.620122,
+     100.352377
+    ],
+    [
+     0.9,
+     0.9,
+     13.617581,
+     100.751829
+    ]
+   ]
+  }
+ },
+ "AD 2-VTBD-9-22": {
+  "0": {
+   "size": [
+    595.0,
+    842.0
+   ],
+   "geo": [
+    [
+     0.1,
+     0.1,
+     14.172458,
+     100.355994
+    ],
+    [
+     0.9,
+     0.1,
+     14.169917,
+     100.755446
+    ],
+    [
+     0.1,
+     0.9,
+     13.620122,
+     100.352377
+    ],
+    [
+     0.9,
+     0.9,
+     13.617581,
+     100.751829
+    ]
+   ]
+  }
+ },
  "AD 2-VTBU-6-1": {
   "0": {
    "size": [
