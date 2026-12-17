@@ -356,7 +356,7 @@ def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
                     bundle.insert_pdf(source)
         bundle.set_toc(toc)
         bundle.set_metadata({'title': icao, 'subject': f'Thailand eAIP AIRAC {cycle}'})
-        bundle.save(path, garbage=2, deflate=True)
+        bundle.save(path, garbage=4, deflate=True, deflate_images=True, deflate_fonts=True, use_objstms=1)
     entry = dict(f=filename, k=f'eAIP/{icao}.pdf', title=icao, aip=True,
                  bytes=path.stat().st_size, pages=len(labels), labels=labels, geo=geo)
     if any(nts):
