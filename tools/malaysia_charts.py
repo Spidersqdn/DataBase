@@ -7,7 +7,7 @@ import argparse, concurrent.futures, datetime as dt, hashlib, json, os, re, sys,
 from collections import defaultdict, Counter
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
-from urllib.request import Request, urlopen
+from urllib.request import Request, HTTPSHandler, HTTPRedirectHandler, build_opener
 from bs4 import BeautifulSoup
 
 ISSUE='2026-11-03'
@@ -22,11 +22,17 @@ def allowed(url):
  u=urlparse(url)
  if u.scheme!='https' or u.hostname!='aip.caam.gov.my' or u.username or u.password or not u.path.startswith(PREFIX):raise ValueError('Unexpected source '+url)
  return url
+class CAAMOnlyRedirect(HTTPRedirectHandler):
+ def redirect_request(self,req,fp,code,msg,headers,newurl):
+  allowed(newurl)
+  return super().redirect_request(req,fp,code,msg,headers,newurl)
+# Restrict download HTTP requests and redirects to the pinned CAAM AIP path.
+opener=build_opener(HTTPSHandler(),CAAMOnlyRedirect())
 def fetch(url,maxbytes=80_000_000):
  allowed(url)
  for i in range(3):
   try:
-   with urlopen(Request(url, headers={'User-Agent':'AirNavFlow chart source review (private processing)'}),timeout=45) as r:
+   with opener.open(Request(url, headers={'User-Agent':'AirNavFlow chart source review (private processing)'}),timeout=45) as r:
     allowed(r.geturl())
     data=r.read(maxbytes+1)
     if len(data)>maxbytes:raise ValueError('Source exceeds byte limit')
