@@ -22,8 +22,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
 
 env:
   # Thailand + border areas: min_lon,min_lat,max_lon,max_lat
@@ -235,6 +235,19 @@ jobs:
           # If either URL/config is unavailable this job fails before deploying.
           # The previous DataBase Pages deployment and original Release are untouched.
 
+      - name: Verify AirNavFlow has completed its Thailand maps Pages cutover
+        run: |
+          set -euo pipefail
+          base=https://spidersqdn.github.io/AirNavFlow/map
+          for map in thailand.pmtiles elevation.pmtiles enroute.pmtiles; do
+            code=$(curl -fsSL --max-time 30 --max-filesize 127 -D "$RUNNER_TEMP/anf-headers" -H 'Range: bytes=0-126' -o "$RUNNER_TEMP/anf-header" -w '%{http_code}' "$base/$map")
+            test "$code" = 206
+            test "$(wc -c < "$RUNNER_TEMP/anf-header")" = 127
+            test "$(head -c 7 "$RUNNER_TEMP/anf-header")" = PMTiles
+            grep -qi '^content-range: bytes 0-126/' "$RUNNER_TEMP/anf-headers"
+            echo "Verified AirNavFlow range endpoint: $map" >> "$GITHUB_STEP_SUMMARY"
+          done
+
       # Keep chart sources encrypted in Git. Build the public/encrypted Pages catalogue separately.
       # Password = repo secret CHART_KEY (the same password users type for protected charts).
       - name: AirNavFlow charts - encrypt new plain files and commit
@@ -290,10 +303,12 @@ jobs:
           rm -rf "$RUNNER_TEMP/charts"
 
       - name: Site folder (one folder per project)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p site
           for d in FalCon2CP CoWork RPP1; do cp -r "$d" site/; done
-          # Never publish the two old mirrored map assets here after the cutover check.
+          # Never publish old mirrored FalCon2CP or AirNavFlow Thailand map assets after verified cutovers.
           rm -f site/FalCon2CP/map250k.pmtiles site/FalCon2CP/map500k.pmtiles
           mkdir -p site/AirNavFlow
           rsync -a --exclude=/charts/ AirNavFlow/ site/AirNavFlow/
@@ -301,8 +316,11 @@ jobs:
             cp -r "$RUNNER_TEMP/site-charts" site/AirNavFlow/charts
           fi
           find site/AirNavFlow/poc -type f -iname "*.txt" -delete 2>/dev/null || true   # never serve plain POC contacts
-          cp map/thailand.pmtiles map/elevation.pmtiles site/AirNavFlow/
-          if [ -f map/enroute.pmtiles ]; then cp map/enroute.pmtiles site/AirNavFlow/; fi
+          # Stage ANF-Malaysia assets from Release "anf-malaysia-maps" into AirNavFlow/packs/MY/ when present.
+          if gh release view anf-malaysia-maps -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' 2>/dev/null | grep -vq '^0$'; then
+            mkdir -p site/AirNavFlow/packs/MY
+            gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
+          fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
 
       - name: Add place-search index to the site (CoWork/places.json)
