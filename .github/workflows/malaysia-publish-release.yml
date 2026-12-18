@@ -1,0 +1,78 @@
+name: Publish ANF-Malaysia release assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: malaysia-release
+  cancel-in-progress: false
+
+jobs:
+  publish-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: anf-malaysia-maps
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          python3 -m pip install --quiet pymupdf pmtiles pillow numpy scipy
+          gh release download -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz' -O /tmp/pmtiles.tgz
+          mkdir -p /tmp/pmtiles
+          tar xzf /tmp/pmtiles.tgz -C /tmp/pmtiles
+          sudo install "$(find /tmp/pmtiles -type f -name pmtiles | head -1)" /usr/local/bin/pmtiles
+      - name: Build MY.pmtiles (OSM z13) and MY-terrain.pmtiles (Terrarium z10)
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/my-release"
+          BBOX=$(jq -r '.mapCoverage.bbox|join(",")' AirNavFlow/packs/MY/source.json)
+          MAXZOOM=$(jq -r '.mapCoverage.osmMaxZoom' AirNavFlow/packs/MY/source.json)
+          SRC=""
+          for i in $(seq 0 14); do
+            D=$(date -u -d "-$i day" +%Y%m%d)
+            if curl --max-time 15 -sfI "https://build.protomaps.com/$D.pmtiles" >/dev/null; then
+              SRC="https://build.protomaps.com/$D.pmtiles"; break
+            fi
+          done
+          test -n "$SRC"
+          pmtiles extract "$SRC" "$RUNNER_TEMP/my-release/MY.pmtiles" --bbox="$BBOX" --maxzoom="$MAXZOOM"
+          python3 tools/malaysia_terrain.py "$RUNNER_TEMP/my-release/MY-terrain.pmtiles"
+      - name: Build enroute.pmtiles (ENR 6-3 z5-z10) and database.review.json
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 90 \
+            https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf \
+            -o "$RUNNER_TEMP/288678.pdf"
+          python3 tools/malaysia_enroute.py "$RUNNER_TEMP/288678.pdf" "$RUNNER_TEMP/my-release/enroute.pmtiles"
+          node tools/malaysia_aip.mjs "$RUNNER_TEMP/my-review"
+          node tools/malaysia_boundaries.mjs "$RUNNER_TEMP/my-review"
+          node tools/build_database_my.mjs \
+            "$RUNNER_TEMP/my-review/source-review.json" \
+            "$RUNNER_TEMP/my-review/provinces.json" \
+            "$RUNNER_TEMP/my-release/database.review.json"
+      - name: Upload assets to anf-malaysia-maps release
+        run: |
+          set -euo pipefail
+          if ! gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target main --latest=false \
+              --title "ANF-Malaysia Pack Maps (OSM / Terrain / Enroute / Review DB)" \
+              --notes "ANF-Malaysia offline map assets staged for DataBase Pages (AirNavFlow/packs/MY/). Airport PDFs kept private."
+          fi
+          gh release upload "$TAG" \
+            "$RUNNER_TEMP/my-release/MY.pmtiles" \
+            "$RUNNER_TEMP/my-release/MY-terrain.pmtiles" \
+            "$RUNNER_TEMP/my-release/enroute.pmtiles" \
+            "$RUNNER_TEMP/my-release/database.review.json" \
+            -R "$GITHUB_REPOSITORY" --clobber
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | "\(.name): \(.size) bytes"' | tee -a "$GITHUB_STEP_SUMMARY"
