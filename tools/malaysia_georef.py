@@ -194,3 +194,118 @@ def my_page_geo(page, title='', arp=None, ocr=True):
     if geo is None and TEXT_PAGE_RE.search(text):
         return None, None
     return geo, nts
+
+
+def _georef_one_file(args):
+    import pymupdf
+    ref, icao, category, title, pdf_path, arp = args
+    try:
+        with pymupdf.open(pdf_path) as doc:
+            geo_list, nts_list = [], []
+            for pg in doc:
+                g, n = my_page_geo(pg, title=title, arp=arp)
+                geo_list.append(g)
+                nts_list.append(n)
+            return ref, {
+                'icao': icao,
+                'category': category,
+                'title': title,
+                'pages': len(doc),
+                'geo': geo_list,
+                'nts': nts_list,
+            }, None
+    except Exception as exc:
+        return ref, None, str(exc)
+
+
+def run_batch(work_dir, source_review=None, out_path=None, workers=4):
+    import concurrent.futures
+    import json
+    from collections import Counter
+    from urllib.parse import urlparse
+
+    work = Path(work_dir)
+    cat = json.loads((work / 'chart.catalogue.json').read_text(encoding='utf-8'))
+    arps = {}
+    if source_review and Path(source_review).is_file():
+        sr = json.loads(Path(source_review).read_text(encoding='utf-8'))
+        arps = {a['icao']: (a['latitude'], a['longitude']) for a in sr.get('airports', [])}
+
+    target = Path(out_path) if out_path else (work / 'charts-georef.review.json')
+    results = {}
+    if target.is_file():
+        try:
+            prev = json.loads(target.read_text(encoding='utf-8'))
+            results = dict(prev.get('charts', {}))
+        except Exception:
+            results = {}
+
+    tasks = []
+    raw_dir = work / 'source-pdf'
+    for c in cat.get('charts', []):
+        if not c.get('icao') or c['reference'] in results:
+            continue
+        fname = Path(urlparse(c['url']).path).name
+        pdf_path = raw_dir / fname
+        if pdf_path.is_file():
+            tasks.append((c['reference'], c['icao'], c['category'], c['title'], str(pdf_path), arps.get(c['icao'])))
+
+    def save_progress(errs):
+        by_cat, by_icao = {}, {}
+        for r in results.values():
+            g_ok = sum(x is not None for x in r['geo'])
+            n_ok = sum(x is not None for x in r['nts'])
+            for bucket, key in ((by_cat, r['category']), (by_icao, r['icao'])):
+                s = bucket.setdefault(key, {'charts': 0, 'pages': 0, 'geo': 0, 'nts': 0})
+                s['charts'] += 1
+                s['pages'] += r['pages']
+                s['geo'] += g_ok
+                s['nts'] += n_ok
+        summary = {
+            'code': 'MY',
+            'name': 'ANF-Malaysia',
+            'effectiveDate': cat.get('effectiveDate'),
+            'status': 'review-only',
+            'releaseReady': False,
+            'chartsProcessed': len(results),
+            'pagesTotal': sum(r['pages'] for r in results.values()),
+            'geoPages': sum(sum(x is not None for x in r['geo']) for r in results.values()),
+            'ntsPages': sum(sum(x is not None for x in r['nts']) for r in results.values()),
+            'errors': errs,
+            'byCategory': dict(sorted(by_cat.items())),
+            'byAirport': dict(sorted(by_icao.items())),
+        }
+        payload = {'summary': summary, 'charts': dict(sorted(results.items()))}
+        target.parent.mkdir(parents=True, exist_ok=True)
+        tmp = target.with_suffix('.tmp')
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        tmp.replace(target)
+        return payload
+
+    errors = []
+    if tasks:
+        with concurrent.futures.ProcessPoolExecutor(max_workers=workers) as pool:
+            for i, (ref, entry, err) in enumerate(pool.map(_georef_one_file, tasks, chunksize=4), 1):
+                if err:
+                    errors.append({'reference': ref, 'error': err})
+                elif entry:
+                    results[ref] = entry
+                if i % 50 == 0 or i == len(tasks):
+                    payload = save_progress(errors)
+                    s = payload['summary']
+                    print(f'Georef {len(results)}/{len(results)+len(tasks)-i} charts | pages={s["pagesTotal"]} geo={s["geoPages"]} nts={s["ntsPages"]} errors={len(errors)}', flush=True)
+    payload = save_progress(errors)
+    print(json.dumps(payload['summary']['byCategory'], indent=2), flush=True)
+    return payload
+
+
+if __name__ == '__main__':
+    import argparse
+    ap = argparse.ArgumentParser(description='Batch georeference Malaysia CAAM AD 2 charts')
+    ap.add_argument('work_dir', type=Path)
+    ap.add_argument('--source-review', type=Path)
+    ap.add_argument('--out', type=Path)
+    ap.add_argument('--workers', type=int, default=4)
+    a = ap.parse_args()
+    run_batch(a.work_dir, source_review=a.source_review, out_path=a.out, workers=a.workers)
+

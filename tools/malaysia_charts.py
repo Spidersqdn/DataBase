@@ -165,13 +165,13 @@ def page_match(a,b,exact=True):
  return True
 def compare(a,b,exact=True):
  return len(a)==len(b) and a.get_toc()==b.get_toc() and all(page_match(x,y,exact) for x,y in zip(a,b))
-def bundle(cat,results,out,compact,georef=False,arps=None):
+def bundle(cat,results,out,compact,georef=False,arps=None,georef_cache=None):
  import pymupdf
  if georef:
   sys.path.insert(0,str(Path(__file__).resolve().parent))
   from malaysia_georef import my_page_geo
  charts=out/'airport-charts';charts.mkdir(exist_ok=True)
- raw=out/'source-pdf';by=defaultdict(list);arps=arps or {}
+ raw=out/'source-pdf';by=defaultdict(list);arps=arps or {};georef_cache=georef_cache or {}
  for c in cat['charts']:
   if c['icao']:by[c['icao']].append(c)
  save=dict(garbage=4,deflate=True,deflate_images=True,deflate_fonts=True,use_objstms=1)
@@ -179,14 +179,14 @@ def bundle(cat,results,out,compact,georef=False,arps=None):
  def build_one(icao,group):
   if any(c['url'] not in results for c in group):
    raise ValueError('Incomplete source files')
-  labels=[];toc=[];used=set();path=charts/(icao+'.pdf')
+  labels=[];refs=[];toc=[];used=set();path=charts/(icao+'.pdf')
   def order(c):return [int(v) for v in re.findall(r'\d+',c['reference'])]
   with pymupdf.open() as d:
    for c in sorted(group,key=order):
     if c['url'] in used:continue
     used.add(c['url']);label=f"{c['title']} ({c['reference']})";source=raw/results[c['url']]['file']
     with pymupdf.open(source) as p:
-     toc.append([1,label,len(d)+1]);labels.extend([label]*len(p));d.insert_pdf(p)
+     toc.append([1,label,len(d)+1]);labels.extend([label]*len(p));refs.extend([(c['reference'],pi) for pi in range(len(p))]);d.insert_pdf(p)
    if not len(d):raise ValueError('No source pages')
    d.set_toc(toc);d.set_metadata({'title':icao,'subject':f'Malaysia eAIP {ISSUE}, review only'})
    base=d.tobytes(**save)
@@ -223,11 +223,16 @@ def bundle(cat,results,out,compact,georef=False,arps=None):
   geo=[None]*len(labels);nts=[None]*len(labels)
   with pymupdf.open(path) as d:
    assert len(d)==len(labels)
-   if georef:
+   if georef or georef_cache:
     arp=arps.get(icao)
     for i,pg in enumerate(d):
-     g,n=my_page_geo(pg,title=labels[i],arp=arp)
-     geo[i]=g;nts[i]=n
+     ref,pi=refs[i];cached_ref=georef_cache.get(ref)
+     if cached_ref and pi<len(cached_ref.get('geo',[])):
+      geo[i]=cached_ref['geo'][pi]
+      nts[i]=cached_ref['nts'][pi] if pi<len(cached_ref.get('nts',[])) else None
+     elif georef:
+      g,n=my_page_geo(pg,title=labels[i],arp=arp)
+      geo[i]=g;nts[i]=n
   geo_ok=sum(x is not None for x in geo);nts_ok=sum(x is not None for x in nts)
   meta={'f':path.name,'title':icao,'aip':True,'bytes':len(final),'pages':len(labels),'labels':labels,'geo':geo,'nts':nts,'reviewRequired':True}
   report.append({'icao':icao,'rawBytes':sum(results[c['url']]['bytes'] for c in group),'baselineBytes':len(base),'bytes':len(final),'pages':len(labels),'georefPages':geo_ok,'ntsPages':nts_ok,'mode':mode,'sha256':digest(final),'index':meta})
@@ -239,7 +244,7 @@ def bundle(cat,results,out,compact,georef=False,arps=None):
    print(f'{icao} held for review: {e}',flush=True)
   (out/'bundle.review.json').write_text(json.dumps({'bundles':report,'errors':errors},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  total_geo=sum(x['georefPages'] for x in report);total_nts=sum(x['ntsPages'] for x in report)
- summary={'releaseReady':False,'airportBundles':len(report),'pages':sum(x['pages'] for x in report),'georefPages':total_geo,'ntsPages':total_nts,'bytes':sum(x['bytes'] for x in report),'baselineBytes':sum(x['baselineBytes'] for x in report),'targetBytes':PACK_LIMIT,'errors':errors,'chartGeoreference':'graticule OCR/vector fit (review required)' if georef else 'not generated; view-only charts'}
+ summary={'releaseReady':False,'airportBundles':len(report),'pages':sum(x['pages'] for x in report),'georefPages':total_geo,'ntsPages':total_nts,'bytes':sum(x['bytes'] for x in report),'baselineBytes':sum(x['baselineBytes'] for x in report),'targetBytes':PACK_LIMIT,'errors':errors,'chartGeoreference':'graticule OCR/vector fit (review required)' if (georef or georef_cache) else 'not generated; view-only charts'}
  (charts/'index.json').write_text(json.dumps([b['index'] for b in report],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  (out/'bundle.summary.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(summary),flush=True)
@@ -247,21 +252,26 @@ def load_arps(source_review):
  if not source_review or not source_review.is_file():return {}
  data=json.loads(source_review.read_text(encoding='utf-8'))
  return {a['icao']:(a['latitude'],a['longitude']) for a in data.get('airports',[]) if 'icao' in a and 'latitude' in a and 'longitude' in a}
+def load_georef_cache(path):
+ if not path or not path.is_file():return {}
+ data=json.loads(path.read_text(encoding='utf-8'))
+ return data.get('charts',data) if isinstance(data,dict) else {}
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('out',type=Path);ap.add_argument('--download',action='store_true');ap.add_argument('--authorized-private-use',action='store_true');ap.add_argument('--compact',action='store_true');ap.add_argument('--georef',action='store_true');ap.add_argument('--source-review',type=Path,help='Optional source-review.json for ARP proximity validation during --georef');ap.add_argument('--reuse-catalogue',action='store_true');ap.add_argument('--download-only',action='store_true');ap.add_argument('--bundle-only',action='store_true',help='Use only previously verified local source PDFs; no HTTP requests');args=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('out',type=Path);ap.add_argument('--download',action='store_true');ap.add_argument('--authorized-private-use',action='store_true');ap.add_argument('--compact',action='store_true');ap.add_argument('--georef',action='store_true');ap.add_argument('--georef-cache',type=Path,help='Optional charts-georef.review.json to reuse precomputed geo/nts');ap.add_argument('--source-review',type=Path,help='Optional source-review.json for ARP proximity validation during --georef');ap.add_argument('--reuse-catalogue',action='store_true');ap.add_argument('--download-only',action='store_true');ap.add_argument('--bundle-only',action='store_true',help='Use only previously verified local source PDFs; no HTTP requests');args=ap.parse_args()
  if (args.download or args.bundle_only) and not args.authorized_private_use:ap.error('For private authorized use only; no public redistribution.')
  if args.download and args.bundle_only:ap.error('Choose either download or local-only bundling.')
  cat=json.loads((args.out/'chart.catalogue.json').read_text(encoding='utf-8')) if args.reuse_catalogue or args.bundle_only else run_catalog(args.out)
  arps=load_arps(args.source_review)
+ gcache=load_georef_cache(args.georef_cache)
  if args.bundle_only:
   cached=json.loads((args.out/'download.review.json').read_text(encoding='utf-8'))['files'];verified={}
   for url,record in cached.items():
    path=args.out/'source-pdf'/pdf_name(allowed(url))
    if path.is_file() and record['file']==path.name and digest(path.read_bytes())==record['sha256']:verified[url]=record
-  bundle(cat,verified,args.out,args.compact,georef=args.georef,arps=arps)
+  bundle(cat,verified,args.out,args.compact,georef=args.georef,arps=arps,georef_cache=gcache)
  if args.download:
   files,errors=download_all(cat,args.out)
-  if not args.download_only:bundle(cat,files,args.out,args.compact,georef=args.georef,arps=arps)
+  if not args.download_only:bundle(cat,files,args.out,args.compact,georef=args.georef,arps=arps,georef_cache=gcache)
 if __name__=='__main__':main()
 
 
