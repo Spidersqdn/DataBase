@@ -58,6 +58,8 @@ jobs:
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/chart-source" AirNavFlow/charts "$RUNNER_TEMP/chart-check"
 
       - name: Verify the effective eAIP chart catalogue
+        env:
+          ANF_TRIAL_COMPACT_CHARTS: '1'
         run: |
           sudo apt-get install -y -qq tesseract-ocr
           pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
