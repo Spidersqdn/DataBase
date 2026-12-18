@@ -33,7 +33,7 @@ def recover(page):
  h=[];v=[];mer=[];par=[];excluded=[]
  for dr in page.get_drawings():
   c=dr.get('color');w=dr.get('width') or 0
-  if c is None or max(c)>.025 or not 1.8<w<2.2:continue
+  if c is None or max(c)>.025 or not (1.8<w<2.2 or 0.40<w<0.55):continue
   for it in dr['items']:
    # Actual graticule parallels are long shallow Bezier curves, not tick endpoints.
    if it[0]=='c' and abs(it[-1].x-it[1].x)>200 and abs(it[-1].y-it[1].y)<40:

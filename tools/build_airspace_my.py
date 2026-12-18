@@ -72,7 +72,7 @@ def add(id,fn,method='Published vertices and WGS84 geodesic arcs'):
  except (ValueError,IndexError,KeyError) as err:x['reviewReason']=str(err)
 # AD 2.17: every distinct non-NIL aerodrome ATS airspace, plus source/limits/class.
 admap={'WBGB':('BINTULU CTR','CTR'),'WBGG':('KUCHING CTR','CTR'),'WBGJ':('LIMBANG CTR','CTR'),'WBGK':('MUKAH CTR','CTR'),'WBGM':('MARUDI FIZ','FIZ'),'WBGR':('MIRI CTR','CTR'),'WBGS':('SIBU CTR','CTR'),'WBGW':('LAWAS FIZ','FIZ'),'WBKD':('LAHAD DATU FIZ','FIZ'),'WBKK':('KOTA KINABALU CTR','CTR'),'WBKL':('LABUAN CTR','CTR'),'WBKS':('SANDAKAN CTR','CTR'),'WBKW':('TAWAU CTR','CTR'),'WMBT':('TIOMAN AFIS','AFIS'),'WMGK':('GONG KEDAK CTR','CTR'),'WMKA':('ALOR STAR CTR','CTR'),'WMKB':('BUTTERWORTH CTR','CTR'),'WMKC':('KOTA BHARU CTR','CTR'),'WMKD':('KUANTAN CTR','CTR'),'WMKE':('KERTEH CTR','CTR'),'WMKI':('IPOH CTR','CTR'),'WMKJ':('JOHOR BAHRU CTR','CTR'),'WMKK':('KUALA LUMPUR CTR','CTR'),'WMKL':('LANGKAWI CTR','CTR'),'WMKM':('MALACCA CTR','CTR'),'WMKN':('KUALA TERENGGANU CTR','CTR'),'WMSA':('SUBANG CTR','CTR')}
-circs={'WBGB':('030914.3N 1130047.5E',25),'WBGK':('025334.33N 1120210.00E',13),'WBGS':('021448N 1120012E',20),'WBKD':('050146N 1181945E',5),'WBKK':('055357.3N 1160202.3E',20),'WBKS':('055413.62N 1180429.55E',25),'WMKD':('034611N 1031234E',20),'WMKI':('043409N 1010535E',27)}
+circs={'WBGB':('030914.3N 1130047.5E',25),'WBGK':('025334.33N 1120210.00E',13),'WBGM':('041044N 1141940E',5),'WBGS':('021448N 1120012E',20),'WBGW':('045047N 1152426E',5),'WBKD':('050146N 1181945E',5),'WBKK':('055357.3N 1160202.3E',20),'WBKS':('055413.62N 1180429.55E',25),'WMKD':('034611N 1031234E',20),'WMKI':('043409N 1010535E',27)}
 for code,(id,kind) in admap.items():
  sec=code+' AD 2.17'
  rows=sections[sec]['rows'];lat=rows[0][2]
@@ -133,6 +133,13 @@ def indexed(id,ops):
 specs={'WMR105':[0,1,(vkb,2,3,20),4,5],'WMR106':[0,1,2,3,(vkb,4,5,40),6],'WMR108':[(vkb,0,1,40),(vkb,2,3,60),4],'WMR225A':[0,(2,1,3,35),(5,4,6,20)],'WMR225B':[0,1,2,3,(5,4,6,6)],'WMR226':[(0,1,2,20),(3,5,4,6)],'WBR508':[0,(2,1,3,25),(5,4,6,15)],'WBR509':[0,(2,1,3,25),(5,4,6,15)],'WBR510':[0,(2,1,3,25),(5,4,6,15)],'WBR511':[0,(2,1,3,25),(5,4,6,15)],'WBR523':[(0,1,2,40),(3,5,4,20)],'WBR603':[0,(vkg,1,2,50,'cw'),(vkg,3,4,25,'ccw')],'WBR604':[0,1,2,(vkg,3,4,20,'ccw')],'WMD222':[(1,0,2,10,'cw'),3,4]}
 for id,ops in specs.items():add(id,lambda id=id,ops=ops:indexed(id,ops))
 add('WMR102B',lambda:poly(A('WMR102B')).difference(getgeom('KERTEH CTR')),'Approximate preview: published outer boundary minus candidate Kerteh CTR')
+add('WMR415',lambda:A('WMR415'),'Published closed polygon vertices')
+add('WMR107',lambda:arc(vkb,'052958N 1022349E','053940N 1024528E',40,'ccw')+[p('053234N 1025426E')]+arc(vkb,'051556N 1024533E','051049N 1023100E',60,'cw'),'Published VKB 40/60 NM arcs and Kuala Terengganu CTR west edge')
+vbt='052836N 1002342E';vlb_arp='051747N 1151508E'
+add('WMD412A',lambda:[p('054846N 0990000E')]+arc(vbt,'054846N 0994912E','051238N 0994700E',40,'ccw')+[p(s) for s in ['050043N 0994700E','050043N 0991140E','051044N 0990000E']],'Published vertices and Butterworth TMA 40 NM VBT arc')
+add('WMD420',lambda:[p(s) for s in ['064824N 0980000E','061800N 0990630E','061620N 0991930E','061800N 0992730E','061320N 0993735E']]+arc(vbt,'054846N 0994912E','050515N 0995100E',40,'ccw')+[p(s) for s in ['044351N 0993115E','060226N 0980000E']],'Published vertices and Butterworth TMA 40 NM VBT arc')
+add('WBR519',lambda:[p('063259N 1140449E'),p('073158N 1152218E')]+arc(vlb_arp,'062029N 1145618E','060359N 1142849E',65,'ccw')+[p('061259N 1141949E')],'Published FIR segment, vertices and 65 NM Labuan ARP arc')
+add('WBR520',lambda:[p('073158N 1152218E'),p('080258N 1160218E'),p('070258N 1160218E')]+arc(vlb_arp,'062259N 1151718E','062029N 1145618E',65,'ccw'),'Published FIR segment, vertices and 65 NM Labuan ARP arc')
 for id in ['LINK ROUTE ECHO 1','LINK ROUTE ECHO 2']:
  if len(A(id))==4:add(id,lambda id=id:[A(id)[i] for i in (0,1,3,2)],'Two paired corridor edges; closing order candidate')
 # ENR 2.1: FIR/TMA/CTR and delegated areas (including holding/route records).

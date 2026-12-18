@@ -21,6 +21,11 @@ source page dates before completing the database.
 - `tools/malaysia_aip.mjs` fetches pinned AD 1.3 and AD 2/ENR.
   Records source hashes, candidate PDF URLs and explicit errors. AD 4,
   runway/frequency/navigation details and completeness still need review.
+- `AirNavFlow/packs/MY/review/` holds review-only outputs (`airspace.inventory.json`,
+  `airspace.candidate.geojson`, `airspace.partial-fir.geojson`, `chart.catalogue.json`,
+  `enroute-georef.review.json`). `tools/build_database_my.mjs` assembles a
+  review-only `database.review.json` in AirNavFlow Pack schema (still retaining
+  `reviewRequired: true` so `malaysia_pack.mjs` blocks release until human QA).
 - The Malaysia AIP source review workflow runs source extraction and creates a
   review artifact, plus separate optional OSM and Terrarium assets (public
   geographic data only; **no CAAM chart PDFs**). It uses the same Protomaps

@@ -5,6 +5,7 @@ on:
     paths:
       - 'tools/malaysia_*.mjs'
       - 'tools/malaysia_*.py'
+      - 'tools/build_database_my.mjs'
       - 'tools/test_malaysia_*.mjs'
       - 'AirNavFlow/packs/MY/**'
       - '.github/workflows/malaysia-aip-review.yml'
@@ -22,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tools/test_malaysia_aip.mjs tools/test_malaysia_airspace.mjs tools/test_malaysia_pack.mjs
+      - run: node --test tools/test_malaysia_aip.mjs tools/test_malaysia_airspace.mjs tools/test_malaysia_pack.mjs tools/test_malaysia_database.mjs
       - name: Fetch pinned CAAM issue into review-only files
         if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
         timeout-minutes: 15
@@ -37,6 +38,13 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
         continue-on-error: true
         run: node tools/malaysia_boundaries.mjs malaysia-review
+      - name: Assemble review-only database.review.json
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        continue-on-error: true
+        run: |
+          if [ -f malaysia-review/source-review.json ] && [ -f malaysia-review/provinces.json ]; then
+            node tools/build_database_my.mjs malaysia-review/source-review.json malaysia-review/provinces.json malaysia-review/database.review.json
+          fi
       - name: Preserve partial results and errors
         if: always()
         uses: actions/upload-artifact@v4
