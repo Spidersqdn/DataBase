@@ -94,7 +94,7 @@ class ChartsPublishTest(unittest.TestCase):
 
 from concurrent.futures import ThreadPoolExecutor
 
-from charts_aip import _extract_grid_labels, aip_page_geo, publish_airport
+from charts_aip import _extract_grid_labels, aip_page_geo, publish_airport, write_chart_bundle
 
 
 class AipGeorefTest(unittest.TestCase):
@@ -170,6 +170,24 @@ class AipGeorefTest(unittest.TestCase):
             geo, nts = aip_page_geo(doc[0], 'SID Tabular description')
         self.assertIsNone(geo)
         self.assertIsNone(nts)
+
+    def test_subsetting_keeps_rendered_chart_and_shrinks_embedded_font(self):
+        with pymupdf.open() as original, TemporaryDirectory() as tmp:
+            page = original.new_page()
+            page.insert_font(fontname='chartfont', fontbuffer=pymupdf.Font('helv').buffer)
+            page.insert_text((72, 72), 'RWY 01 / 19   2400 FT', fontname='chartfont')
+            path = Path(tmp) / 'chart.pdf'
+            original_size = len(original.tobytes(
+                garbage=4, deflate=True, deflate_images=True, deflate_fonts=True, use_objstms=1
+            ))
+            write_chart_bundle(original, path)
+            self.assertLess(path.stat().st_size, original_size)
+            with pymupdf.open(path) as optimized:
+                self.assertEqual(optimized[0].get_text(), original[0].get_text())
+                self.assertEqual(
+                    optimized[0].get_pixmap(dpi=150).samples,
+                    original[0].get_pixmap(dpi=150).samples,
+                )
 
     def test_publish_airport_writes_geo_nts_and_stable_key(self):
         grid_pdf = self._grid_pdf(

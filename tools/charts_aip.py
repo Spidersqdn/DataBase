@@ -327,6 +327,98 @@ def _page_job(job):
         return geo, nts
 
 
+def write_chart_bundle(bundle, path):
+    """Subset embedded fonts only when the resulting chart is smaller and equivalent."""
+    save_options = dict(garbage=4, deflate=True, deflate_images=True, deflate_fonts=True, use_objstms=1)
+    original = bundle.tobytes(**save_options)
+    final = original
+    try:
+        with pymupdf.open(stream=original, filetype='pdf') as working:
+            working.subset_fonts()
+            candidate = working.tobytes(**save_options)
+        if len(candidate) < len(original):
+            with pymupdf.open(stream=original, filetype='pdf') as reference, \
+                    pymupdf.open(stream=candidate, filetype='pdf') as compressed:
+                if charts_match(reference, compressed):
+                    final = candidate
+                else:
+                    print(f'{path.name}: font subset changed chart output, keeping original', flush=True)
+    except Exception as err:
+        print(f'{path.name}: font subset skipped ({type(err).__name__}), keeping original', flush=True)
+
+    print(f'{path.name} chart bytes: {len(original)} -> {len(final)}', flush=True)
+    if os.environ.get('ANF_COMPACT_CHARTS') == '1':
+        compact, candidate_bytes, outcome = trial_compact_chart(final, save_options, path.name)
+        print(f'{path.name} compact chart: baseline={len(final)} candidate={candidate_bytes} '
+              f'published={len(compact)} result={outcome}', flush=True)
+        final = compact
+    path.write_bytes(final)
+
+
+def compact_chart_matches(reference, candidate):
+    """Reject changes to chart text and concentrated differences in rendered details."""
+    import numpy as np
+
+    if len(reference) != len(candidate) or reference.get_toc() != candidate.get_toc():
+        return False
+    for original, revised in zip(reference, candidate):
+        if original.rect != revised.rect or original.get_text('words') != revised.get_text('words'):
+            return False
+        # Avoid unbounded allocations for large-format pages.
+        dpi = 200
+        if original.rect.get_area() * (dpi / 72) ** 2 > 24_000_000:
+            return False
+        before = original.get_pixmap(dpi=dpi, colorspace=pymupdf.csRGB)
+        after = revised.get_pixmap(dpi=dpi, colorspace=pymupdf.csRGB)
+        if (before.width, before.height) != (after.width, after.height):
+            return False
+        if before.samples_mv == after.samples_mv:
+            continue
+        shape = (before.height, before.width, 3)
+        a = np.frombuffer(before.samples_mv, dtype=np.uint8).reshape(shape)
+        b = np.frombuffer(after.samples_mv, dtype=np.uint8).reshape(shape)
+        for y in range(0, before.height, 64):
+            # Evaluate small areas so a changed label cannot hide in the blank parts of a chart.
+            delta = np.max(np.abs(a[y:y+64].astype(np.int16) - b[y:y+64]), axis=2)
+            for x in range(0, before.width, 64):
+                tile = delta[:, x:x+64]
+                if np.mean(tile) > 3 or np.mean(tile > 24) > 0.03:
+                    return False
+    return True
+
+
+def trial_compact_chart(original, save_options, name):
+    try:
+        with pymupdf.open(stream=original, filetype='pdf') as working:
+            working.rewrite_images(dpi_threshold=260, dpi_target=220, quality=90, bitonal=False)
+            candidate = working.tobytes(**save_options)
+        if len(candidate) >= len(original):
+            return original, len(candidate), 'no_saving'
+        with (
+            pymupdf.open(stream=original, filetype='pdf') as reference,
+            pymupdf.open(stream=candidate, filetype='pdf') as revised,
+        ):
+            if compact_chart_matches(reference, revised):
+                return candidate, len(candidate), 'accepted'
+        return original, len(candidate), 'visual_fallback'
+    except Exception as err:
+        print(f'{name}: compact chart skipped ({type(err).__name__})', flush=True)
+        return original, len(original), 'error_fallback'
+
+
+def charts_match(reference, candidate):
+    if len(reference) != len(candidate) or reference.get_toc() != candidate.get_toc():
+        return False
+    for original_page, optimized_page in zip(reference, candidate):
+        if original_page.rect != optimized_page.rect or original_page.get_text() != optimized_page.get_text():
+            return False
+        original_pixels = original_page.get_pixmap(dpi=150)
+        optimized_pixels = optimized_page.get_pixmap(dpi=150)
+        if original_pixels.samples_mv != optimized_pixels.samples_mv:
+            return False
+    return True
+
+
 def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
     icao = group[0][0]
     filename = f'eAIP/{cycle}/{icao}.pdf'
@@ -356,7 +448,7 @@ def publish_airport(group, root, cycle, pool, fetch_pdf, procs=None):
                     bundle.insert_pdf(source)
         bundle.set_toc(toc)
         bundle.set_metadata({'title': icao, 'subject': f'Thailand eAIP AIRAC {cycle}'})
-        bundle.save(path, garbage=4, deflate=True, deflate_images=True, deflate_fonts=True, use_objstms=1)
+        write_chart_bundle(bundle, path)
     entry = dict(f=filename, k=f'eAIP/{icao}.pdf', title=icao, aip=True,
                  bytes=path.stat().st_size, pages=len(labels), labels=labels, geo=geo)
     if any(nts):
