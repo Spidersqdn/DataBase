@@ -17,7 +17,7 @@ except ImportError:  # pragma: no cover
 
 DPI = 300
 S = DPI / 72.0
-FULL_TOKEN = re.compile(r"^[^\d]{0,2}(\d{1,3})\s*[°º*]\s*(\d{2})\s*['’´′‘]?\s*[NEne]?\W{0,2}$")
+FULL_TOKEN = re.compile(r"^[^\d]{0,2}(\d{1,3})\s*[°º*]\s*(\d{2})\s*['’´′‘\"°]?\s*[NEne]?\W{0,2}$")
 DEG_TOKEN = re.compile(r"^[^\d]{0,2}(\d{1,3})\s*[°º*]\W{0,2}$")
 
 
@@ -104,7 +104,8 @@ def ocr_grid_labels(page, lat_range=(4, 22), lon_range=(95, 108)):
     words = _words(img)
     degs, full = [], {}
     for w in words:
-        m = FULL_TOKEN.match(w[4])
+        tok = _digits(w[4])
+        m = FULL_TOKEN.match(tok)
         if m and int(m.group(2)) < 60:           # "098°30'E" in one piece
             full[id(w)] = int(m.group(2))
             degs.append((w, int(m.group(1))))
@@ -150,7 +151,55 @@ def ocr_grid_labels(page, lat_range=(4, 22), lon_range=(95, 108)):
         raw_lat = []
         for items in _strip_lat_items(img, width, lat_range=lat_range):
             raw_lat += _resolve(items, True, True, img, width, height)
+    if len(raw_lon) < 2:        # small horizontal lon labels in top/bottom map borders
+        raw_lon = []
+        for items in _strip_lon_items(img, width, height, lon_range=lon_range):
+            raw_lon += _resolve(items, False, True, img, width, height)
     return raw_lat, raw_lon
+
+
+def _strip_lon_items(img, width, height, lon_range=(95, 108)):
+    """Longitude label rows in top / lower-map bands, zoomed 2x for small outlined text."""
+    lon_lo, lon_hi = lon_range
+    res = []
+    for y0, y1 in ((0.08 * height, 0.28 * height), (0.48 * height, 0.90 * height)):
+        crop = img.crop((0, int(y0 * S), img.width, int(y1 * S)))
+        crop = crop.resize((crop.width * 2, crop.height * 2))
+        d = pytesseract.image_to_data(crop, config='--psm 6', output_type=pytesseract.Output.DICT)
+        lines = {}
+        for i, t in enumerate(d['text']):
+            if t.strip() and float(d['conf'][i]) >= 10:
+                lines.setdefault((d['block_num'][i], d['par_num'][i], d['line_num'][i]), []).append(i)
+        for idx in lines.values():
+            idx.sort(key=lambda i: d['left'][i])
+            items = []
+            k = 0
+            while k < len(idx):
+                i = idx[k]
+                tok = _digits(d['text'][i].strip())
+                x0 = d['left'][i] / (2 * S)
+                x1 = (d['left'][i] + d['width'][i]) / (2 * S)
+                yt = y0 + d['top'][i] / (2 * S)
+                yb = y0 + (d['top'][i] + d['height'][i]) / (2 * S)
+                m = FULL_TOKEN.match(tok)
+                if m and lon_lo <= int(m.group(1)) <= lon_hi and int(m.group(2)) < 60:
+                    items.append(((x0, yt, x1, yb), int(m.group(1)), int(m.group(2))))
+                    k += 1
+                    continue
+                md = DEG_TOKEN.match(tok)
+                if md and lon_lo <= int(md.group(1)) <= lon_hi and k + 1 < len(idx):
+                    nxt = _digits(d['text'][idx[k + 1]].strip())
+                    mm = re.match(r"^\D{0,2}(\d{2})\s*['’´′‘\"°)]?\s*[Ee]?\W*$", nxt)
+                    if mm and int(mm.group(1)) < 60:
+                        nx1 = (d['left'][idx[k + 1]] + d['width'][idx[k + 1]]) / (2 * S)
+                        if nx1 - x0 <= 70:
+                            items.append(((x0, yt, x1, yb), int(md.group(1)), int(mm.group(1))))
+                            k += 2
+                            continue
+                k += 1
+            if len(items) >= 2:
+                res.append(items)
+    return res
 
 
 def _strip_lat_items(img, width, lat_range=(4, 22)):

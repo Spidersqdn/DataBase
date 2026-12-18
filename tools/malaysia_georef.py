@@ -218,10 +218,9 @@ def _georef_one_file(args):
         return ref, None, str(exc)
 
 
-def run_batch(work_dir, source_review=None, out_path=None, workers=4):
+def run_batch(work_dir, source_review=None, out_path=None, workers=4, retry_missed=False):
     import concurrent.futures
     import json
-    from collections import Counter
     from urllib.parse import urlparse
 
     work = Path(work_dir)
@@ -243,12 +242,23 @@ def run_batch(work_dir, source_review=None, out_path=None, workers=4):
     tasks = []
     raw_dir = work / 'source-pdf'
     for c in cat.get('charts', []):
-        if not c.get('icao') or c['reference'] in results:
+        if not c.get('icao'):
             continue
+        ref = c['reference']
+        if ref in results:
+            if not retry_missed:
+                continue
+            prev_geo = results[ref].get('geo', [])
+            if any(x is not None for x in prev_geo):
+                continue
+            if c.get('category') not in ('APPROACH', 'SID', 'STAR', 'OTHER'):
+                continue
+            if re.search(r'-\d+$', ref) and int(ref.split('-')[-1]) % 2 == 0:
+                continue
         fname = Path(urlparse(c['url']).path).name
         pdf_path = raw_dir / fname
         if pdf_path.is_file():
-            tasks.append((c['reference'], c['icao'], c['category'], c['title'], str(pdf_path), arps.get(c['icao'])))
+            tasks.append((ref, c['icao'], c['category'], c['title'], str(pdf_path), arps.get(c['icao'])))
 
     def save_progress(errs):
         by_cat, by_icao = {}, {}
@@ -293,7 +303,7 @@ def run_batch(work_dir, source_review=None, out_path=None, workers=4):
                 if i % 50 == 0 or i == len(tasks):
                     payload = save_progress(errors)
                     s = payload['summary']
-                    print(f'Georef {len(results)}/{len(results)+len(tasks)-i} charts | pages={s["pagesTotal"]} geo={s["geoPages"]} nts={s["ntsPages"]} errors={len(errors)}', flush=True)
+                    print(f'Georef {i}/{len(tasks)} tasks (total={len(results)}) | pages={s["pagesTotal"]} geo={s["geoPages"]} nts={s["ntsPages"]} errors={len(errors)}', flush=True)
     payload = save_progress(errors)
     print(json.dumps(payload['summary']['byCategory'], indent=2), flush=True)
     return payload
@@ -306,6 +316,7 @@ if __name__ == '__main__':
     ap.add_argument('--source-review', type=Path)
     ap.add_argument('--out', type=Path)
     ap.add_argument('--workers', type=int, default=4)
+    ap.add_argument('--retry-missed', action='store_true')
     a = ap.parse_args()
-    run_batch(a.work_dir, source_review=a.source_review, out_path=a.out, workers=a.workers)
+    run_batch(a.work_dir, source_review=a.source_review, out_path=a.out, workers=a.workers, retry_missed=a.retry_missed)
 
