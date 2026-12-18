@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - tools/airspace_my_tables.mjs
+      - tools/build_airspace_my.py
       - .github/workflows/malaysia-airspace-detail.yml
 permissions:
   contents: read
@@ -18,8 +19,16 @@ jobs:
         with:
           node-version: '22'
       - run: node tools/airspace_my_tables.mjs airspace-source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyproj==3.7.1 shapely==2.1.2
+      - run: python tools/build_airspace_my.py airspace-source/source-tables.json airspace-detail-review
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: ANF-Malaysia-airspace-detail
-          path: airspace-source/source-tables.json
+          path: |
+            airspace-source/source-tables.json
+            airspace-detail-review/
           retention-days: 7
