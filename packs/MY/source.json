@@ -1,0 +1,66 @@
+{
+  "name": "ANF-Malaysia",
+  "code": "MY",
+  "status": "draft",
+  "issuer": "Civil Aviation Authority of Malaysia (CAAM)",
+  "portal": "https://aip.caam.gov.my/",
+  "effectiveDate": "2026-11-03",
+  "amendment": "AIP AMDT 04/26",
+  "checkedAt": "2026-12-18",
+  "firCoverage": [
+    "Kuala Lumpur FIR",
+    "Kota Kinabalu FIR"
+  ],
+  "editionBase": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/",
+  "candidates": {
+    "basis": "AD 1.5 certification list in AMDT 04/26, not a complete AD/heliport directory and not confirmation of present validity",
+    "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/pdf/WM-amdt-en-MS.pdf#page=177",
+    "icaos": [
+      "WMKK",
+      "WBKK",
+      "WMKP",
+      "WBGG",
+      "WMKL",
+      "WMKJ",
+      "WBGR",
+      "WMKI",
+      "WMKA",
+      "WMKC",
+      "WMKN",
+      "WBKW",
+      "WBKS",
+      "WBGB",
+      "WBGS",
+      "WMKM",
+      "WBGJ",
+      "WMSA",
+      "WMKE",
+      "WBTM",
+      "WMKD",
+      "WMPR",
+      "WBKL"
+    ]
+  },
+  "sections": {
+    "AD 1.3": "WM-AD-1.3-en-MS.html",
+    "AD 4": "WM-AD-4-en-MS.html",
+    "ENR 2.1": "WM-ENR-2.1-en-MS.html",
+    "ENR 3.1": "WM-ENR-3.1-en-MS.html",
+    "ENR 3.2": "WM-ENR-3.2-en-MS.html",
+    "ENR 4.1": "WM-ENR-4.1-en-MS.html",
+    "ENR 5.1": "WM-ENR-5.1-en-MS.html",
+    "ENR 6": "WM-ENR-6-en-MS.html"
+  },
+  "enrouteReference": {
+    "section": "ENR 6-3",
+    "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/pdf/WM-amdt-en-MS.pdf#page=162"
+  },
+  "components": {
+    "database": "draft airports only; administrative boundaries need separate geodata source; ENR airspace and AD runway/frequency need parsing and independent review",
+    "osm": "pending separate geodata source",
+    "terrain": "pending separate elevation source",
+    "enroute": "pending authorised source chart and georeference QA",
+    "chart": "pending AD 2.24 inventory, rights, legibility and georeference QA"
+  },
+  "releaseReady": false
+}
