@@ -346,12 +346,13 @@ def write_chart_bundle(bundle, path):
     except Exception as err:
         print(f'{path.name}: font subset skipped ({type(err).__name__}), keeping original', flush=True)
 
-    path.write_bytes(final)
     print(f'{path.name} chart bytes: {len(original)} -> {len(final)}', flush=True)
-    if os.environ.get('ANF_TRIAL_COMPACT_CHARTS') == '1':
+    if os.environ.get('ANF_COMPACT_CHARTS') == '1':
         compact, candidate_bytes, outcome = trial_compact_chart(final, save_options, path.name)
-        print(f'{path.name} compact trial: baseline={len(final)} candidate={candidate_bytes} '
-              f'accepted={len(compact)} result={outcome}', flush=True)
+        print(f'{path.name} compact chart: baseline={len(final)} candidate={candidate_bytes} '
+              f'published={len(compact)} result={outcome}', flush=True)
+        final = compact
+    path.write_bytes(final)
 
 
 def compact_chart_matches(reference, candidate):
