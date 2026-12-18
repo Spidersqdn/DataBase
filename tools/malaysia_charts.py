@@ -175,8 +175,19 @@ def bundle(cat,results,out,compact,georef=False,arps=None,georef_cache=None):
  for c in cat['charts']:
   if c['icao']:by[c['icao']].append(c)
  save=dict(garbage=4,deflate=True,deflate_images=True,deflate_fonts=True,use_objstms=1)
- report=[];errors=[]
+ report=[];errors=[];done_by_icao={}
+ rev_path=out/'bundle.review.json'
+ if rev_path.is_file():
+  try:
+   for b in json.loads(rev_path.read_text(encoding='utf-8')).get('bundles',[]):
+    p=charts/(b['icao']+'.pdf')
+    if p.is_file() and digest(p.read_bytes())==b.get('sha256'):done_by_icao[b['icao']]=b
+  except Exception:pass
  def build_one(icao,group):
+  if icao in done_by_icao:
+   report.append(done_by_icao[icao])
+   print(f'{icao} resumed ({done_by_icao[icao]["pages"]} pages, {done_by_icao[icao]["bytes"]} bytes)',flush=True)
+   return
   if any(c['url'] not in results for c in group):
    raise ValueError('Incomplete source files')
   labels=[];refs=[];toc=[];used=set();path=charts/(icao+'.pdf')
