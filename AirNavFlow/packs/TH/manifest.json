@@ -1,0 +1,25 @@
+{
+  "name": "ANF-Thailand",
+  "code": "TH",
+  "status": "migration-staging",
+  "releaseReady": false,
+  "schemaVersion": 1,
+  "sources": {
+    "airports": {
+      "file": "airports.json",
+      "upstream": "Spidersqdn/AirNavFlow/data/packs/TH/airports.json",
+      "gitBlob": "32f078a4cf990dc9ae147372a5b11247156563f8"
+    },
+    "airspace": {
+      "file": "airspace.json",
+      "upstream": "Spidersqdn/AirNavFlow/data/packs/TH/airspace.json",
+      "gitBlob": "1115380a1ba22ab0fc5cebc80eb473ae62ea884e"
+    },
+    "provinces": {
+      "upstream": "https://raw.githubusercontent.com/chingchai/OpenGISData-Thailand/master/provinces.geojson"
+    },
+    "ad": "CoWork/AD.txt",
+    "rwy": "CoWork/RWY.txt"
+  },
+  "notice": "Migration preparation only. The existing production URLs and client source are unchanged pending validated publishing/storage and client migration."
+}

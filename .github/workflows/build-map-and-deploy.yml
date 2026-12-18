@@ -289,7 +289,7 @@ jobs:
           mkdir -p site
           for d in FalCon2CP CoWork RPP1; do cp -r "$d" site/; done
           mkdir -p site/AirNavFlow
-          rsync -a --exclude=/charts/ AirNavFlow/ site/AirNavFlow/
+          rsync -a --exclude=/charts/ --exclude=/packs/ AirNavFlow/ site/AirNavFlow/  # Pack source/review files are not public release assets
           if [ -d "$RUNNER_TEMP/site-charts" ]; then
             cp -r "$RUNNER_TEMP/site-charts" site/AirNavFlow/charts
           fi
