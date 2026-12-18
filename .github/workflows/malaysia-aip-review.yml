@@ -1,0 +1,117 @@
+name: Malaysia AIP source review
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'tools/malaysia_*.mjs'
+      - 'tools/malaysia_*.py'
+      - 'tools/build_database_my.mjs'
+      - 'tools/test_malaysia_*.mjs'
+      - 'AirNavFlow/packs/MY/**'
+      - '.github/workflows/malaysia-aip-review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: malaysia-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  source-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tools/test_malaysia_aip.mjs tools/test_malaysia_airspace.mjs tools/test_malaysia_pack.mjs tools/test_malaysia_database.mjs
+      - name: Fetch pinned CAAM issue into review-only files
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        timeout-minutes: 15
+        continue-on-error: true
+        run: node tools/malaysia_aip.mjs malaysia-review
+      - name: Include verified seed data and source manifests
+        if: always()
+        run: |
+          mkdir -p malaysia-review
+          cp AirNavFlow/packs/MY/{source,boundaries-source,airports.seed,airspace.seed}.json malaysia-review/
+      - name: Fetch state boundaries
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        continue-on-error: true
+        run: node tools/malaysia_boundaries.mjs malaysia-review
+      - name: Assemble review-only database.review.json
+        if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+        continue-on-error: true
+        run: |
+          if [ -f malaysia-review/source-review.json ] && [ -f malaysia-review/provinces.json ]; then
+            node tools/build_database_my.mjs malaysia-review/source-review.json malaysia-review/provinces.json malaysia-review/database.review.json
+          fi
+      - name: Preserve partial results and errors
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ANF-Malaysia-source-review
+          path: malaysia-review/
+          retention-days: 7
+          if-no-files-found: warn
+  map-assets:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [osm, terrain]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read fixed Malaysia map coverage
+        id: coverage
+        run: |
+          echo "bbox=$(jq -r '.mapCoverage.bbox|join(",")' AirNavFlow/packs/MY/source.json)" >> "$GITHUB_OUTPUT"
+          echo "maxzoom=$(jq -r '.mapCoverage.osmMaxZoom' AirNavFlow/packs/MY/source.json)" >> "$GITHUB_OUTPUT"
+          mkdir -p malaysia-assets
+      - name: Install PMTiles CLI
+        if: matrix.kind == 'osm'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz' -O pmtiles.tgz
+          mkdir -p /tmp/pmtiles
+          tar xzf pmtiles.tgz -C /tmp/pmtiles
+          sudo install "$(find /tmp/pmtiles -type f -name pmtiles | head -1)" /usr/local/bin/pmtiles
+      - name: Build OSM Malaysia map
+        if: matrix.kind == 'osm'
+        env:
+          BBOX: ${{ steps.coverage.outputs.bbox }}
+          MAXZOOM: ${{ steps.coverage.outputs.maxzoom }}
+        run: |
+          set -euo pipefail
+          SRC=""
+          for i in $(seq 0 14); do
+            D=$(date -u -d "-$i day" +%Y%m%d)
+            if curl --max-time 15 -sfI "https://build.protomaps.com/$D.pmtiles" >/dev/null; then
+              SRC="https://build.protomaps.com/$D.pmtiles"; break
+            fi
+          done
+          test -n "$SRC"
+          pmtiles extract "$SRC" malaysia-assets/MY.pmtiles --bbox="$BBOX" --maxzoom="$MAXZOOM"
+          pmtiles show malaysia-assets/MY.pmtiles
+          printf 'Source: %s\n© OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright)\n' "$SRC" > malaysia-assets/OSM-source.txt
+      - name: Build Terrarium terrain tiles
+        if: matrix.kind == 'terrain'
+        run: |
+          python3 -m pip install --quiet pmtiles
+          python3 tools/malaysia_terrain.py malaysia-assets/MY-terrain.pmtiles --dry-run
+          python3 tools/malaysia_terrain.py malaysia-assets/MY-terrain.pmtiles
+          printf 'Mapzen / AWS Terrain Tiles (Terrarium)\nhttps://registry.opendata.aws/terrain-tiles/\n' > malaysia-assets/Terrain-source.txt
+      - name: Report asset sizes
+        run: |
+          ls -lh malaysia-assets/
+          du -h malaysia-assets/* >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload map-only review artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ANF-Malaysia-${{ matrix.kind }}-review
+          path: malaysia-assets/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: error

@@ -1,0 +1,2025 @@
+{
+  "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf",
+  "effectiveDate": "2026-11-03",
+  "chartDate": "2025-09-09",
+  "sourceSha256": "0fc04f3e0ef85e380aaf1d273b1d4153ce7f53f1aa5c61625cbc14dc27a73e62",
+  "status": "review-only",
+  "releaseReady": false,
+  "controlPoints": [
+    {
+      "lon": 93.5,
+      "lat": 0.0,
+      "pdfX": 663.2930908203125,
+      "pdfY": 1329.118896484375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 93.5,
+      "lat": 5.0,
+      "pdfX": 671.7550659179688,
+      "pdfY": 832.90234375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 94.0,
+      "lat": 0.0,
+      "pdfX": 713.348876953125,
+      "pdfY": 1329.9429931640625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 94.0,
+      "lat": 5.0,
+      "pdfX": 721.4599609375,
+      "pdfY": 833.7216796875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 94.5,
+      "lat": 0.0,
+      "pdfX": 763.406982421875,
+      "pdfY": 1330.76708984375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": -3.0,
+      "pdfX": 809.116455078125,
+      "pdfY": 1630.51904296875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": -2.5,
+      "pdfX": 809.8204345703125,
+      "pdfY": 1580.57763671875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": -2.0,
+      "pdfX": 810.5267944335938,
+      "pdfY": 1530.7596435546875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": -1.5,
+      "pdfX": 811.3484497070312,
+      "pdfY": 1480.8192138671875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": -1.0,
+      "pdfX": 812.0548095703125,
+      "pdfY": 1430.9964599609375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": -0.5,
+      "pdfX": 812.7587890625,
+      "pdfY": 1381.29150390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 0.0,
+      "pdfX": 813.4627685546875,
+      "pdfY": 1331.46875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 0.5,
+      "pdfX": 814.2868041992188,
+      "pdfY": 1281.76611328125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 1.0,
+      "pdfX": 814.9907836914062,
+      "pdfY": 1232.18115234375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 1.5,
+      "pdfX": 815.6971435546875,
+      "pdfY": 1182.47607421875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 2.0,
+      "pdfX": 816.5188598632812,
+      "pdfY": 1132.888916015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 2.5,
+      "pdfX": 817.2228393554688,
+      "pdfY": 1083.1861572265625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 3.0,
+      "pdfX": 817.92919921875,
+      "pdfY": 1033.5965576171875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 3.5,
+      "pdfX": 818.6331787109375,
+      "pdfY": 984.0115966796875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 4.0,
+      "pdfX": 819.454833984375,
+      "pdfY": 934.4219970703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 4.5,
+      "pdfX": 820.1611938476562,
+      "pdfY": 884.8394165039062,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 5.0,
+      "pdfX": 820.8675537109375,
+      "pdfY": 835.2520751953125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 7.0,
+      "pdfX": 824.5098876953125,
+      "pdfY": 636.7877197265625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 7.5,
+      "pdfX": 824.6275634765625,
+      "pdfY": 587.08251953125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 8.5,
+      "pdfX": 826.0355224609375,
+      "pdfY": 487.672607421875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 9.0,
+      "pdfX": 826.7418823242188,
+      "pdfY": 437.969970703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 9.5,
+      "pdfX": 827.5635986328125,
+      "pdfY": 388.147216796875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 10.0,
+      "pdfX": 828.2699584960938,
+      "pdfY": 338.324462890625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.0,
+      "lat": 10.5,
+      "pdfX": 829.0916748046875,
+      "pdfY": 288.504150390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 95.5,
+      "lat": 0.0,
+      "pdfX": 863.5209350585938,
+      "pdfY": 1332.292724609375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 95.5,
+      "lat": 5.0,
+      "pdfX": 870.6878662109375,
+      "pdfY": 835.9561157226562,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 96.0,
+      "lat": 0.0,
+      "pdfX": 913.57666015625,
+      "pdfY": 1332.9990234375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 96.0,
+      "lat": 5.0,
+      "pdfX": 920.3904418945312,
+      "pdfY": 836.6600341796875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 96.5,
+      "lat": 0.0,
+      "pdfX": 963.7501831054688,
+      "pdfY": 1333.587646484375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 96.5,
+      "lat": 5.0,
+      "pdfX": 970.0953979492188,
+      "pdfY": 837.3663940429688,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 97.0,
+      "lat": 0.0,
+      "pdfX": 1013.5728759765625,
+      "pdfY": 1334.0562744140625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 97.0,
+      "lat": 5.0,
+      "pdfX": 1019.8003540039062,
+      "pdfY": 837.9550170898438,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 97.5,
+      "lat": 0.0,
+      "pdfX": 1063.864013671875,
+      "pdfY": 1334.88037109375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 97.5,
+      "lat": 5.0,
+      "pdfX": 1069.6231689453125,
+      "pdfY": 838.5413208007812,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 98.0,
+      "lat": 0.0,
+      "pdfX": 1113.9197998046875,
+      "pdfY": 1335.3465576171875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 98.5,
+      "lat": 0.0,
+      "pdfX": 1163.97802734375,
+      "pdfY": 1335.9351806640625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 98.5,
+      "lat": 5.0,
+      "pdfX": 1169.0306396484375,
+      "pdfY": 839.598388671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 99.0,
+      "lat": 0.0,
+      "pdfX": 1214.03369140625,
+      "pdfY": 1336.406005859375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 99.0,
+      "lat": 5.0,
+      "pdfX": 1218.850830078125,
+      "pdfY": 840.1847534179688,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 99.5,
+      "lat": 0.0,
+      "pdfX": 1264.0919189453125,
+      "pdfY": 1336.876953125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 99.5,
+      "lat": 5.0,
+      "pdfX": 1268.555908203125,
+      "pdfY": 840.6556396484375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": -3.0,
+      "pdfX": 1311.56005859375,
+      "pdfY": 1636.3941650390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": -2.5,
+      "pdfX": 1312.031005859375,
+      "pdfY": 1586.454345703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": -2.0,
+      "pdfX": 1312.5018310546875,
+      "pdfY": 1536.516357421875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": -1.5,
+      "pdfX": 1312.85498046875,
+      "pdfY": 1486.693603515625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": -1.0,
+      "pdfX": 1313.325927734375,
+      "pdfY": 1436.870849609375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": -0.5,
+      "pdfX": 1313.6790771484375,
+      "pdfY": 1387.0504150390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 0.0,
+      "pdfX": 1314.1475830078125,
+      "pdfY": 1337.347900390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 0.5,
+      "pdfX": 1314.500732421875,
+      "pdfY": 1287.642822265625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 1.0,
+      "pdfX": 1314.9716796875,
+      "pdfY": 1237.937744140625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 1.5,
+      "pdfX": 1315.3248291015625,
+      "pdfY": 1188.2327880859375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 2.0,
+      "pdfX": 1315.791015625,
+      "pdfY": 1138.6455078125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 2.5,
+      "pdfX": 1316.2618408203125,
+      "pdfY": 1089.060546875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 3.0,
+      "pdfX": 1316.614990234375,
+      "pdfY": 1039.4732666015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 3.5,
+      "pdfX": 1317.0859375,
+      "pdfY": 989.8860473632812,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 4.0,
+      "pdfX": 1317.4390869140625,
+      "pdfY": 940.1809692382812,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 4.5,
+      "pdfX": 1317.9100341796875,
+      "pdfY": 890.598388671875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 5.0,
+      "pdfX": 1318.258544921875,
+      "pdfY": 841.0087890625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 8.0,
+      "pdfX": 1320.72607421875,
+      "pdfY": 543.2520751953125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 9.0,
+      "pdfX": 1321.6678466796875,
+      "pdfY": 443.72900390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 9.5,
+      "pdfX": 1322.02099609375,
+      "pdfY": 393.90380859375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 10.0,
+      "pdfX": 1322.4918212890625,
+      "pdfY": 344.0858154296875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.0,
+      "lat": 10.5,
+      "pdfX": 1322.8450927734375,
+      "pdfY": 294.26318359375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 100.5,
+      "lat": 0.0,
+      "pdfX": 1364.203369140625,
+      "pdfY": 1337.700927734375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 100.5,
+      "lat": 10.0,
+      "pdfX": 1371.8411865234375,
+      "pdfY": 344.5567626953125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 101.0,
+      "lat": 0.0,
+      "pdfX": 1414.2615966796875,
+      "pdfY": 1338.167236328125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 101.0,
+      "lat": 10.0,
+      "pdfX": 1421.310791015625,
+      "pdfY": 344.9051513671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 101.5,
+      "lat": 0.0,
+      "pdfX": 1464.3197021484375,
+      "pdfY": 1338.402587890625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 101.5,
+      "lat": 10.0,
+      "pdfX": 1470.7802734375,
+      "pdfY": 345.2584228515625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 102.0,
+      "lat": 0.0,
+      "pdfX": 1514.373046875,
+      "pdfY": 1338.755859375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 102.0,
+      "lat": 10.0,
+      "pdfX": 1520.132080078125,
+      "pdfY": 345.4937744140625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 102.5,
+      "lat": 0.0,
+      "pdfX": 1564.43115234375,
+      "pdfY": 1339.10888671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 102.5,
+      "lat": 10.0,
+      "pdfX": 1569.6015625,
+      "pdfY": 345.7269287109375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 103.0,
+      "lat": 0.0,
+      "pdfX": 1614.4869384765625,
+      "pdfY": 1339.344482421875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 103.0,
+      "lat": 5.0,
+      "pdfX": 1616.718994140625,
+      "pdfY": 843.00537109375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 103.0,
+      "lat": 10.0,
+      "pdfX": 1618.953369140625,
+      "pdfY": 345.9647216796875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 103.5,
+      "lat": 0.0,
+      "pdfX": 1664.5450439453125,
+      "pdfY": 1339.462158203125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 103.5,
+      "lat": 5.0,
+      "pdfX": 1666.541748046875,
+      "pdfY": 843.2408447265625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 104.0,
+      "lat": 0.0,
+      "pdfX": 1714.603271484375,
+      "pdfY": 1339.697509765625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 104.0,
+      "lat": 5.0,
+      "pdfX": 1716.24658203125,
+      "pdfY": 843.3585205078125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 104.5,
+      "lat": 0.0,
+      "pdfX": 1764.6566162109375,
+      "pdfY": 1339.8153076171875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 104.5,
+      "lat": 5.0,
+      "pdfX": 1765.94921875,
+      "pdfY": 843.4762573242188,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": -3.0,
+      "pdfX": 1814.1260986328125,
+      "pdfY": 1638.9796142578125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": -2.5,
+      "pdfX": 1814.2437744140625,
+      "pdfY": 1589.03955078125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": -2.0,
+      "pdfX": 1814.361572265625,
+      "pdfY": 1539.1015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": -1.0,
+      "pdfX": 1814.596923828125,
+      "pdfY": 1439.4560546875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": -0.5,
+      "pdfX": 1814.596923828125,
+      "pdfY": 1389.75341796875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 0.0,
+      "pdfX": 1814.7147216796875,
+      "pdfY": 1339.9329833984375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 0.5,
+      "pdfX": 1814.8323974609375,
+      "pdfY": 1290.22802734375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 1.0,
+      "pdfX": 1814.9501953125,
+      "pdfY": 1240.52294921875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 1.5,
+      "pdfX": 1815.0655517578125,
+      "pdfY": 1190.935791015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 2.0,
+      "pdfX": 1815.0655517578125,
+      "pdfY": 1141.230712890625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 2.5,
+      "pdfX": 1815.1832275390625,
+      "pdfY": 1091.645751953125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 3.0,
+      "pdfX": 1815.301025390625,
+      "pdfY": 1042.0584716796875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 3.5,
+      "pdfX": 1815.418701171875,
+      "pdfY": 992.4712524414062,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 4.0,
+      "pdfX": 1815.5364990234375,
+      "pdfY": 942.7661743164062,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 4.5,
+      "pdfX": 1815.5364990234375,
+      "pdfY": 893.1812133789062,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 5.0,
+      "pdfX": 1815.6541748046875,
+      "pdfY": 843.593994140625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 5.5,
+      "pdfX": 1815.7718505859375,
+      "pdfY": 794.0067138671875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 6.5,
+      "pdfX": 1816.00732421875,
+      "pdfY": 694.8345947265625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 7.0,
+      "pdfX": 1816.1251220703125,
+      "pdfY": 645.1318359375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 7.5,
+      "pdfX": 1816.1251220703125,
+      "pdfY": 595.4268798828125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 8.0,
+      "pdfX": 1816.2427978515625,
+      "pdfY": 545.719482421875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 8.5,
+      "pdfX": 1816.3604736328125,
+      "pdfY": 496.016845703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 9.0,
+      "pdfX": 1816.478271484375,
+      "pdfY": 446.3118896484375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 9.5,
+      "pdfX": 1816.593505859375,
+      "pdfY": 396.491455078125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 10.0,
+      "pdfX": 1816.7113037109375,
+      "pdfY": 346.668701171875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.0,
+      "lat": 10.5,
+      "pdfX": 1816.7113037109375,
+      "pdfY": 296.848388671875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 105.5,
+      "lat": 5.0,
+      "pdfX": 1865.476806640625,
+      "pdfY": 843.7117309570312,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 106.0,
+      "lat": 5.0,
+      "pdfX": 1915.179443359375,
+      "pdfY": 843.7117309570312,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 106.5,
+      "lat": 0.0,
+      "pdfX": 1964.8843994140625,
+      "pdfY": 1340.05078125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 106.5,
+      "lat": 5.0,
+      "pdfX": 1964.8843994140625,
+      "pdfY": 843.7117309570312,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 107.0,
+      "lat": 0.0,
+      "pdfX": 2014.942626953125,
+      "pdfY": 1340.05078125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 107.5,
+      "lat": 0.0,
+      "pdfX": 2064.998291015625,
+      "pdfY": 1340.05078125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 107.5,
+      "lat": 5.0,
+      "pdfX": 2064.411865234375,
+      "pdfY": 843.7117309570312,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 108.0,
+      "lat": 0.0,
+      "pdfX": 2115.16943359375,
+      "pdfY": 1339.9329833984375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 108.0,
+      "lat": 5.0,
+      "pdfX": 2114.11474609375,
+      "pdfY": 843.593994140625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 108.0,
+      "lat": 10.0,
+      "pdfX": 2113.1728515625,
+      "pdfY": 346.668701171875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 108.5,
+      "lat": 0.0,
+      "pdfX": 2165.2275390625,
+      "pdfY": 1339.8153076171875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 108.5,
+      "lat": 5.0,
+      "pdfX": 2163.934814453125,
+      "pdfY": 843.4762573242188,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 108.5,
+      "lat": 10.0,
+      "pdfX": 2162.642333984375,
+      "pdfY": 346.548583984375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 109.0,
+      "lat": 0.0,
+      "pdfX": 2215.16796875,
+      "pdfY": 1340.05078125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 109.0,
+      "lat": 5.0,
+      "pdfX": 2213.639892578125,
+      "pdfY": 843.3585205078125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 109.0,
+      "lat": 10.0,
+      "pdfX": 2211.994140625,
+      "pdfY": 346.430908203125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 109.5,
+      "lat": 5.0,
+      "pdfX": 2263.3447265625,
+      "pdfY": 843.2408447265625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": -3.0,
+      "pdfX": 2316.692138671875,
+      "pdfY": 1638.3916015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": -2.5,
+      "pdfX": 2316.45654296875,
+      "pdfY": 1588.450927734375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": -2.0,
+      "pdfX": 2316.22119140625,
+      "pdfY": 1538.512939453125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": -1.5,
+      "pdfX": 2315.98828125,
+      "pdfY": 1488.57470703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": -1.0,
+      "pdfX": 2315.7529296875,
+      "pdfY": 1438.7520751953125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": -0.5,
+      "pdfX": 2315.517333984375,
+      "pdfY": 1389.0469970703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 0.0,
+      "pdfX": 2315.399658203125,
+      "pdfY": 1339.344482421875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 0.5,
+      "pdfX": 2315.164306640625,
+      "pdfY": 1289.639404296875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 1.0,
+      "pdfX": 2314.9287109375,
+      "pdfY": 1239.934326171875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 1.5,
+      "pdfX": 2314.693359375,
+      "pdfY": 1190.2293701171875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 2.0,
+      "pdfX": 2314.460205078125,
+      "pdfY": 1140.646728515625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 2.5,
+      "pdfX": 2314.224609375,
+      "pdfY": 1090.9417724609375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 3.0,
+      "pdfX": 2313.9892578125,
+      "pdfY": 1041.3544921875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 3.5,
+      "pdfX": 2313.75390625,
+      "pdfY": 991.7672119140625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 4.0,
+      "pdfX": 2313.520751953125,
+      "pdfY": 942.1823120117188,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 4.5,
+      "pdfX": 2313.28515625,
+      "pdfY": 892.5926513671875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 5.0,
+      "pdfX": 2313.0498046875,
+      "pdfY": 843.00537109375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 5.5,
+      "pdfX": 2312.814453125,
+      "pdfY": 793.42041015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 6.0,
+      "pdfX": 2312.696533203125,
+      "pdfY": 743.7154541015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 6.5,
+      "pdfX": 2312.461181640625,
+      "pdfY": 694.1304931640625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 7.5,
+      "pdfX": 2311.990234375,
+      "pdfY": 594.8358154296875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 8.0,
+      "pdfX": 2311.7548828125,
+      "pdfY": 545.1331787109375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 8.5,
+      "pdfX": 2311.519287109375,
+      "pdfY": 495.4305419921875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 9.0,
+      "pdfX": 2311.283935546875,
+      "pdfY": 445.6077880859375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 9.5,
+      "pdfX": 2311.05322265625,
+      "pdfY": 395.90283203125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 10.0,
+      "pdfX": 2310.81787109375,
+      "pdfY": 345.9647216796875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.0,
+      "lat": 10.5,
+      "pdfX": 2310.58251953125,
+      "pdfY": 296.1419677734375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 110.5,
+      "lat": 0.0,
+      "pdfX": 2365.453125,
+      "pdfY": 1339.10888671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 110.5,
+      "lat": 5.0,
+      "pdfX": 2362.863037109375,
+      "pdfY": 842.772216796875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 110.5,
+      "lat": 10.0,
+      "pdfX": 2360.296630859375,
+      "pdfY": 345.7269287109375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 111.0,
+      "lat": 0.0,
+      "pdfX": 2415.532470703125,
+      "pdfY": 1338.755859375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 111.0,
+      "lat": 5.0,
+      "pdfX": 2412.58935546875,
+      "pdfY": 842.4190673828125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 111.5,
+      "lat": 0.0,
+      "pdfX": 2465.564697265625,
+      "pdfY": 1338.402587890625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 111.5,
+      "lat": 5.0,
+      "pdfX": 2462.40966796875,
+      "pdfY": 842.18603515625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 112.0,
+      "lat": 0.0,
+      "pdfX": 2515.620361328125,
+      "pdfY": 1338.167236328125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 112.0,
+      "lat": 5.0,
+      "pdfX": 2512.112060546875,
+      "pdfY": 841.8328857421875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 112.0,
+      "lat": 10.0,
+      "pdfX": 2508.580322265625,
+      "pdfY": 344.9051513671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 112.5,
+      "lat": 0.0,
+      "pdfX": 2565.69970703125,
+      "pdfY": 1337.700927734375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 112.5,
+      "lat": 5.0,
+      "pdfX": 2561.814697265625,
+      "pdfY": 841.4796752929688,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 112.5,
+      "lat": 10.0,
+      "pdfX": 2557.929931640625,
+      "pdfY": 344.5567626953125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 113.0,
+      "lat": 0.0,
+      "pdfX": 2615.75537109375,
+      "pdfY": 1337.347900390625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 113.0,
+      "lat": 5.0,
+      "pdfX": 2611.635009765625,
+      "pdfY": 841.0087890625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 113.0,
+      "lat": 10.0,
+      "pdfX": 2607.39697265625,
+      "pdfY": 344.0858154296875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 113.5,
+      "lat": 0.0,
+      "pdfX": 2665.78759765625,
+      "pdfY": 1336.876953125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 113.5,
+      "lat": 5.0,
+      "pdfX": 2661.337890625,
+      "pdfY": 841.0087890625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 113.5,
+      "lat": 10.0,
+      "pdfX": 2656.74658203125,
+      "pdfY": 343.732666015625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 114.0,
+      "lat": 0.0,
+      "pdfX": 2715.866943359375,
+      "pdfY": 1336.406005859375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 114.0,
+      "lat": 10.0,
+      "pdfX": 2706.213623046875,
+      "pdfY": 343.14404296875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 114.5,
+      "lat": 0.0,
+      "pdfX": 2765.922607421875,
+      "pdfY": 1335.9351806640625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 114.5,
+      "lat": 5.0,
+      "pdfX": 2760.742919921875,
+      "pdfY": 839.598388671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 114.5,
+      "lat": 10.0,
+      "pdfX": 2755.704345703125,
+      "pdfY": 342.6732177734375,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 2.5,
+      "pdfX": 2813.27099609375,
+      "pdfY": 1087.06396484375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 3.0,
+      "pdfX": 2812.682373046875,
+      "pdfY": 1037.474365234375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 3.5,
+      "pdfX": 2812.21142578125,
+      "pdfY": 987.889404296875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 4.0,
+      "pdfX": 2811.622802734375,
+      "pdfY": 938.3021240234375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 4.5,
+      "pdfX": 2811.0341796875,
+      "pdfY": 888.7171630859375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 5.0,
+      "pdfX": 2810.563232421875,
+      "pdfY": 839.1275024414062,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 5.5,
+      "pdfX": 2809.974609375,
+      "pdfY": 789.542724609375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 6.0,
+      "pdfX": 2809.409423828125,
+      "pdfY": 739.9530029296875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 6.5,
+      "pdfX": 2808.9150390625,
+      "pdfY": 690.2528076171875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 7.0,
+      "pdfX": 2808.35009765625,
+      "pdfY": 640.6630859375,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 7.5,
+      "pdfX": 2807.761474609375,
+      "pdfY": 590.96044921875,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 8.0,
+      "pdfX": 2807.29052734375,
+      "pdfY": 541.2530517578125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 8.5,
+      "pdfX": 2806.701904296875,
+      "pdfY": 491.5504150390625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 9.0,
+      "pdfX": 2806.11328125,
+      "pdfY": 441.8477783203125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 9.5,
+      "pdfX": 2805.642333984375,
+      "pdfY": 392.0250244140625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 10.0,
+      "pdfX": 2805.0537109375,
+      "pdfY": 342.20703125,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.0,
+      "lat": 10.5,
+      "pdfX": 2804.441650390625,
+      "pdfY": 292.2666015625,
+      "source": "latitude tick"
+    },
+    {
+      "lon": 115.5,
+      "lat": 5.0,
+      "pdfX": 2860.28955078125,
+      "pdfY": 838.5413208007812,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 115.5,
+      "lat": 10.0,
+      "pdfX": 2854.52099609375,
+      "pdfY": 341.618408203125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 116.0,
+      "lat": 10.0,
+      "pdfX": 2903.870361328125,
+      "pdfY": 341.02978515625,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 116.5,
+      "lat": 10.0,
+      "pdfX": 2953.10205078125,
+      "pdfY": 340.323486328125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 117.0,
+      "lat": 10.0,
+      "pdfX": 3002.68701171875,
+      "pdfY": 339.737060546875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 117.5,
+      "lat": 5.0,
+      "pdfX": 3059.217529296875,
+      "pdfY": 835.9561157226562,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 118.0,
+      "lat": 5.0,
+      "pdfX": 3108.896484375,
+      "pdfY": 835.2520751953125,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 118.0,
+      "lat": 10.0,
+      "pdfX": 3100.79736328125,
+      "pdfY": 338.442138671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 118.5,
+      "lat": 5.0,
+      "pdfX": 3158.717041015625,
+      "pdfY": 834.5457763671875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 119.0,
+      "lat": 5.0,
+      "pdfX": 3208.41943359375,
+      "pdfY": 833.7216796875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 119.0,
+      "lat": 10.0,
+      "pdfX": 3200.437744140625,
+      "pdfY": 336.7987060546875,
+      "source": "longitude tick"
+    },
+    {
+      "lon": 119.5,
+      "lat": 5.0,
+      "pdfX": 3258.145751953125,
+      "pdfY": 832.90234375,
+      "source": "longitude tick"
+    }
+  ],
+  "polynomialDegree": 3,
+  "coefficients": [
+    [
+      1815.7108531799233,
+      843.6249637813389
+    ],
+    [
+      0.9783422336795553,
+      -496.01106236901745
+    ],
+    [
+      -0.020046055247206596,
+      -0.3231441066519096
+    ],
+    [
+      -0.013416387623234272,
+      -0.6319825819615232
+    ],
+    [
+      994.8399356735773,
+      1.9536622667577745
+    ],
+    [
+      -6.450087801911638,
+      -0.01873049638129487
+    ],
+    [
+      -0.017054742093055575,
+      -0.009579318353862831
+    ],
+    [
+      0.013332733572795519,
+      -6.437057000402035
+    ],
+    [
+      -0.0076059072970344754,
+      0.04939417352107256
+    ],
+    [
+      -0.04233024222553983,
+      -0.011568704980021494
+    ]
+  ],
+  "normalization": {
+    "lonOffset": 105,
+    "lonScale": 10,
+    "latOffset": 5,
+    "latScale": 5
+  },
+  "fitValidation": {
+    "holdoutRmsNM": 0.08056069615344662,
+    "holdoutMaxNM": 0.45257426365441955,
+    "fullRmsNM": 0.05589327930604769,
+    "fullMaxNM": 0.3990687255726259,
+    "modelTrials": [
+      {
+        "degree": 2,
+        "rmsNM": 0.17577650487663374,
+        "maxNM": 0.5272271901570021
+      },
+      {
+        "degree": 3,
+        "rmsNM": 0.08056069615344662,
+        "maxNM": 0.45257426365441955
+      }
+    ]
+  },
+  "chartFramePdfPoints": [
+    607.5,
+    230.5,
+    3324.5,
+    1679.5
+  ],
+  "maskedTablePdfPoints": [
+    2811.0,
+    1096.0,
+    3310.0,
+    1674.5
+  ],
+  "limitations": "Graticule validation only; independent real-world control points and visual review still required; not for navigation.",
+  "rejectedDetachedTicks": [
+    {
+      "lon": 101.0,
+      "lat": 5.0,
+      "pdfX": 1417.7861328125,
+      "pdfY": 841.8328857421875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.2926351359497
+    },
+    {
+      "lon": 101.5,
+      "lat": 5.0,
+      "pdfX": 1467.4910888671875,
+      "pdfY": 842.18603515625,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.2785197498488
+    },
+    {
+      "lon": 116.5,
+      "lat": 5.0,
+      "pdfX": 2959.788818359375,
+      "pdfY": 837.3663940429688,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.33443203767706
+    },
+    {
+      "lon": 93.5,
+      "lat": 10.0,
+      "pdfX": 680.0968627929688,
+      "pdfY": 335.9747314453125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.04314873713747
+    },
+    {
+      "lon": 94.0,
+      "lat": 10.0,
+      "pdfX": 729.4486083984375,
+      "pdfY": 336.7987060546875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.0250526537276
+    },
+    {
+      "lon": 94.5,
+      "lat": 10.0,
+      "pdfX": 778.9158325195312,
+      "pdfY": 337.622802734375,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.9794905648679
+    },
+    {
+      "lon": 95.0,
+      "lat": 10.0,
+      "pdfX": 828.2699584960938,
+      "pdfY": 338.324462890625,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.0247604562379
+    },
+    {
+      "lon": 95.5,
+      "lat": 10.0,
+      "pdfX": 877.7394409179688,
+      "pdfY": 339.0284423828125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.03891184121517
+    },
+    {
+      "lon": 96.0,
+      "lat": 10.0,
+      "pdfX": 927.0889282226562,
+      "pdfY": 339.737060546875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.01557890201286
+    },
+    {
+      "lon": 96.5,
+      "lat": 10.0,
+      "pdfX": 976.5584716796875,
+      "pdfY": 340.441162109375,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.96662881115674
+    },
+    {
+      "lon": 97.0,
+      "lat": 10.0,
+      "pdfX": 1026.0279541015625,
+      "pdfY": 341.02978515625,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.00071008916075
+    },
+    {
+      "lon": 97.5,
+      "lat": 10.0,
+      "pdfX": 1075.379638671875,
+      "pdfY": 341.618408203125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.00038952775685
+    },
+    {
+      "lon": 98.0,
+      "lat": 10.0,
+      "pdfX": 1124.7291259765625,
+      "pdfY": 342.20703125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.9665947891449
+    },
+    {
+      "lon": 103.5,
+      "lat": 10.0,
+      "pdfX": 1668.4228515625,
+      "pdfY": 346.668701171875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.52413544430146
+    },
+    {
+      "lon": 104.0,
+      "lat": 10.0,
+      "pdfX": 1717.774658203125,
+      "pdfY": 346.430908203125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.93407247318873
+    },
+    {
+      "lon": 104.5,
+      "lat": 10.0,
+      "pdfX": 1767.2418212890625,
+      "pdfY": 345.9647216796875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.54128954716555
+    },
+    {
+      "lon": 105.5,
+      "lat": 10.0,
+      "pdfX": 1866.0654296875,
+      "pdfY": 346.1978759765625,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 497.49542070578946
+    },
+    {
+      "lon": 106.5,
+      "lat": 10.0,
+      "pdfX": 1964.8843994140625,
+      "pdfY": 346.7840576171875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.97065581166567
+    },
+    {
+      "lon": 107.0,
+      "lat": 10.0,
+      "pdfX": 2014.35400390625,
+      "pdfY": 346.7840576171875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.9541379565994
+    },
+    {
+      "lon": 107.5,
+      "lat": 10.0,
+      "pdfX": 2063.8232421875,
+      "pdfY": 346.7840576171875,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 496.90609001621135
+    },
+    {
+      "lon": 118.5,
+      "lat": 10.0,
+      "pdfX": 3150.947265625,
+      "pdfY": 336.210205078125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 1.3725410617097964
+    },
+    {
+      "lon": 120.0,
+      "lat": 10.0,
+      "pdfX": 3297.017578125,
+      "pdfY": 333.74267578125,
+      "reason": "Tick endpoint does not meet source parallel within 0.8 PDF pt",
+      "nearestParallelDistancePt": 1.404601050507381
+    }
+  ],
+  "bounds": [
+    92.74667359895976,
+    -3.522911993751705,
+    120.27631577911393,
+    11.165112893806025
+  ],
+  "frameLonLat": [
+    [
+      92.74667359895976,
+      11.044554929762224
+    ],
+    [
+      94.46699816047514,
+      11.072803720811317
+    ],
+    [
+      96.18741779634205,
+      11.097292862518517
+    ],
+    [
+      97.90792022780757,
+      11.11801959675879
+    ],
+    [
+      99.62849313278261,
+      11.134981055943586
+    ],
+    [
+      101.34912414478593,
+      11.14817426173474
+    ],
+    [
+      103.06980085186487,
+      11.15759612399712
+    ],
+    [
+      104.79051079549701,
+      11.163243439991103
+    ],
+    [
+      106.51124146947653,
+      11.165112893806025
+    ],
+    [
+      108.23198031878943,
+      11.163201056035907
+    ],
+    [
+      109.95271473848118,
+      11.157504383698985
+    ],
+    [
+      111.67343207252122,
+      11.14801922040266
+    ],
+    [
+      113.39411961266818,
+      11.134741796755483
+    ],
+    [
+      115.11476459733971,
+      11.117668231028086
+    ],
+    [
+      116.83535421049127,
+      11.096794530065045
+    ],
+    [
+      118.555875580508,
+      11.072116590449832
+    ],
+    [
+      120.27631577911393,
+      11.043630199925092
+    ],
+    [
+      120.27631577911393,
+      11.043630199925092
+    ],
+    [
+      120.25970428736942,
+      10.136583793620309
+    ],
+    [
+      120.24316319350362,
+      9.228025687579137
+    ],
+    [
+      120.22669169367886,
+      8.318177713471513
+    ],
+    [
+      120.21028893238667,
+      7.407264909659862
+    ],
+    [
+      120.19395400397926,
+      6.495514982308067
+    ],
+    [
+      120.1776859544286,
+      5.583157747949342
+    ],
+    [
+      120.16148378330355,
+      4.670424561247825
+    ],
+    [
+      120.14534644595304,
+      3.7575477318915187
+    ],
+    [
+      120.12927285588147,
+      2.844759934704295
+    ],
+    [
+      120.11326188730013,
+      1.9322936171589982
+    ],
+    [
+      120.0973123778371,
+      1.020380408509988
+    ],
+    [
+      120.08142313138626,
+      0.10925053474084619
+    ],
+    [
+      120.06559292107477,
+      -0.800867756558153
+    ],
+    [
+      120.0498204923275,
+      -1.709748757405405
+    ],
+    [
+      120.03410456600652,
+      -2.617169842949688
+    ],
+    [
+      120.01844384160272,
+      -3.522911993751705
+    ],
+    [
+      120.01844384160272,
+      -3.522911993751705
+    ],
+    [
+      118.33020599327635,
+      -3.4949056210020624
+    ],
+    [
+      116.64188007990928,
+      -3.470640501581487
+    ],
+    [
+      114.95347820867022,
+      -3.4501137166016873
+    ],
+    [
+      113.26501244254298,
+      -3.433322266073977
+    ],
+    [
+      111.57649479931806,
+      -3.4202630707897206
+    ],
+    [
+      109.88793725051373,
+      -3.410932973991638
+    ],
+    [
+      108.1993517205411,
+      -3.4053287427683814
+    ],
+    [
+      106.51075008561025,
+      -3.4034470692668792
+    ],
+    [
+      104.82214417283112,
+      -3.4052845716540943
+    ],
+    [
+      103.13354575926347,
+      -3.4108377948555493
+    ],
+    [
+      101.44496657097577,
+      -3.4201032109867358
+    ],
+    [
+      99.7564182821497,
+      -3.4330772198610866
+    ],
+    [
+      98.06791251409834,
+      -3.4497561487909194
+    ],
+    [
+      96.37946083435976,
+      -3.4701362525730057
+    ],
+    [
+      94.69107475574862,
+      -3.4942137130798008
+    ],
+    [
+      93.00276573540421,
+      -3.5219846386640463
+    ],
+    [
+      93.00276573540421,
+      -3.5219846386640463
+    ],
+    [
+      92.98725812036768,
+      -2.616368561027236
+    ],
+    [
+      92.97164516882835,
+      -1.7090585226627442
+    ],
+    [
+      92.95593473413538,
+      -0.8002730465288852
+    ],
+    [
+      92.94013486591156,
+      0.10976570784891604
+    ],
+    [
+      92.92425379220437,
+      1.020832463974454
+    ],
+    [
+      92.90829990057284,
+      1.932699369408239
+    ],
+    [
+      92.89228171822823,
+      2.845136554709146
+    ],
+    [
+      92.8762078913572,
+      3.7579127065307483
+    ],
+    [
+      92.86008716376773,
+      4.670795650919043
+    ],
+    [
+      92.84392835500486,
+      5.583552942717066
+    ],
+    [
+      92.82774033809034,
+      6.495952456897405
+    ],
+    [
+      92.81153201704429,
+      7.407762977616353
+    ],
+    [
+      92.79531230434895,
+      8.318754780815459
+    ],
+    [
+      92.77909009851408,
+      9.228700206285787
+    ],
+    [
+      92.76287426190126,
+      10.137374215255846
+    ],
+    [
+      92.74667359895976,
+      11.044554929762224
+    ]
+  ],
+  "pmtiles": {
+    "bytes": 52470177,
+    "tileCount": 4182,
+    "minZoom": 5,
+    "maxZoom": 10,
+    "sha256": "6c53f751f667340b7ce36daada619f291952fb99b05ab4e1cfb34fa69e5d2889"
+  }
+}

@@ -1,0 +1,1800 @@
+{
+  "name": "ANF-Malaysia",
+  "code": "MY",
+  "status": "preview-only",
+  "releaseReady": false,
+  "effectiveDate": "2026-11-03",
+  "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+  "notes": "47 preliminary ENR 5.1 geometries for UI visualization only. Missing 64 geometries; all limits, activity, current publication and coverage require independent review. Do not load as operational database.",
+  "airspace": [
+    {
+      "id": "WMP220",
+      "type": "P",
+      "color": "#ff1a1a",
+      "shape": "circle",
+      "lat": 2.91638889,
+      "lng": 101.79861111,
+      "radiusNM": 0.86393089,
+      "limits": "2000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 48
+    },
+    {
+      "id": "WMP242",
+      "type": "P",
+      "color": "#ff1a1a",
+      "shape": "circle",
+      "lat": 3.16147222,
+      "lng": 101.6635,
+      "radiusNM": 1.5,
+      "limits": "2000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 51
+    },
+    {
+      "id": "WBP506",
+      "type": "P",
+      "color": "#ff1a1a",
+      "shape": "circle",
+      "lat": 4.93166667,
+      "lng": 114.82361111,
+      "radiusNM": 0.5,
+      "limits": "3000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 54
+    },
+    {
+      "id": "WMR101A",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "circle",
+      "lat": 3.54972222,
+      "lng": 101.88194444,
+      "radiusNM": 3,
+      "limits": "3000 FT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 58
+    },
+    {
+      "id": "WMR101B",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "circle",
+      "lat": 3.46638889,
+      "lng": 102.38166667,
+      "radiusNM": 3,
+      "limits": "3000 FT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 60
+    },
+    {
+      "id": "WMR104",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.48305556,
+          103.04833333
+        ],
+        [
+          2.66638889,
+          102.58166667
+        ],
+        [
+          2.38333333,
+          102.99833333
+        ],
+        [
+          2.38333333,
+          103.765
+        ],
+        [
+          3.34972222,
+          103.34833333
+        ],
+        [
+          3.31638889,
+          103.265
+        ],
+        [
+          3.43305556,
+          103.215
+        ]
+      ],
+      "limits": "10000 FT ALT / 3000 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 79
+    },
+    {
+      "id": "WMR109",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          5.37138889,
+          101.06305556
+        ],
+        [
+          5.56722222,
+          102.00944444
+        ],
+        [
+          5.55222222,
+          102.04222222
+        ],
+        [
+          4.04472222,
+          101.78916667
+        ],
+        [
+          4.65861111,
+          101.24222222
+        ],
+        [
+          5.30777778,
+          101.04888889
+        ]
+      ],
+      "limits": "FL 500 / 8000 FT within IPOH CTR : FL 500 / 11000 FT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 98
+    },
+    {
+      "id": "WMR223",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "circle",
+      "lat": 2.25,
+      "lng": 103.565,
+      "radiusNM": 5,
+      "limits": "10000 FT / SFC",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 101
+    },
+    {
+      "id": "WMR229",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "circle",
+      "lat": 1.625,
+      "lng": 103.83111111,
+      "radiusNM": 1,
+      "limits": "1500 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 115
+    },
+    {
+      "id": "WMR236",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.10972222,
+          101.77861111
+        ],
+        [
+          3.16638889,
+          101.84861111
+        ],
+        [
+          3.16638889,
+          102.09861111
+        ],
+        [
+          2.93305556,
+          102.08194444
+        ],
+        [
+          2.94972222,
+          101.84472222
+        ],
+        [
+          3.07138889,
+          101.77194444
+        ],
+        [
+          3.11,
+          101.78
+        ]
+      ],
+      "limits": "2000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 116
+    },
+    {
+      "id": "WMR237",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          2.61638889,
+          102.05694444
+        ],
+        [
+          2.46666667,
+          102.23194444
+        ],
+        [
+          2.245,
+          101.94027778
+        ],
+        [
+          2.425,
+          101.73194444
+        ]
+      ],
+      "limits": "1500 FT ALT / GND/SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 117
+    },
+    {
+      "id": "WMR238",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.05194444,
+          101.68805556
+        ],
+        [
+          3.05194444,
+          101.71027778
+        ],
+        [
+          3.04111111,
+          101.71027778
+        ],
+        [
+          3.04111111,
+          101.68805556
+        ]
+      ],
+      "limits": "3000 FT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 118
+    },
+    {
+      "id": "WMR302A",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.08305556,
+          100.69416667
+        ],
+        [
+          2.73472222,
+          101.47972222
+        ],
+        [
+          2.36833333,
+          101.47611111
+        ]
+      ],
+      "limits": "FL 460 / 6500 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 127
+    },
+    {
+      "id": "WMR302B",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.08305556,
+          100.69416667
+        ],
+        [
+          2.73472222,
+          101.47972222
+        ],
+        [
+          2.80305556,
+          101.48055556
+        ],
+        [
+          3.25944444,
+          100.90194444
+        ],
+        [
+          3.28722222,
+          100.47083333
+        ]
+      ],
+      "limits": "FL 460 / 6500 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 129
+    },
+    {
+      "id": "WMR409",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "circle",
+      "lat": 5.82638889,
+      "lng": 100.59194444,
+      "radiusNM": 1.5,
+      "limits": "3000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 143
+    },
+    {
+      "id": "WMR416",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "circle",
+      "lat": 4.2325,
+      "lng": 100.61583333,
+      "radiusNM": 3,
+      "limits": "3000 FT ALT / GND / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 146
+    },
+    {
+      "id": "WMR417",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.74972222,
+          100.74861111
+        ],
+        [
+          3.78305556,
+          100.81527778
+        ],
+        [
+          3.78472222,
+          101.22527778
+        ],
+        [
+          3.40805556,
+          101.33527778
+        ],
+        [
+          3.33305556,
+          101.24861111
+        ],
+        [
+          3.33305556,
+          100.99861111
+        ]
+      ],
+      "limits": "5000 FT ALT / GND / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 156
+    },
+    {
+      "id": "WMR418",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.78472222,
+          101.22527778
+        ],
+        [
+          3.57694444,
+          101.47361111
+        ],
+        [
+          3.36638889,
+          101.60361111
+        ],
+        [
+          3.41638889,
+          101.43861111
+        ],
+        [
+          3.40805556,
+          101.33527778
+        ],
+        [
+          3.785,
+          101.22666667
+        ]
+      ],
+      "limits": "2000 FT ALT / GND / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 157
+    },
+    {
+      "id": "WBR501",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          5.24972222,
+          115.31333333
+        ],
+        [
+          5.52416667,
+          115.67777778
+        ],
+        [
+          5.79138889,
+          115.67166667
+        ],
+        [
+          5.43305556,
+          115.31333333
+        ]
+      ],
+      "limits": "2000 FT ALT / GND / WATER",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 162
+    },
+    {
+      "id": "WBR517",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          5.71638889,
+          112.99694444
+        ],
+        [
+          6.54972222,
+          114.08027778
+        ],
+        [
+          6.21638889,
+          114.33027778
+        ],
+        [
+          5.88305556,
+          114.03027778
+        ]
+      ],
+      "limits": "FL 400 / 5000 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 167
+    },
+    {
+      "id": "WBR522",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          5.46361111,
+          118.46194444
+        ],
+        [
+          5.91666667,
+          118.91666667
+        ],
+        [
+          5.25,
+          119.58333333
+        ],
+        [
+          4.5,
+          118.8
+        ]
+      ],
+      "limits": "FL 550 / GND / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 182
+    },
+    {
+      "id": "WBR601",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          1.75,
+          110.01416667
+        ],
+        [
+          1.75,
+          110.18083333
+        ],
+        [
+          1.58333333,
+          110.18083333
+        ],
+        [
+          1.58333333,
+          110.01666667
+        ],
+        [
+          1.75,
+          110.01666667
+        ]
+      ],
+      "limits": "2000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 191
+    },
+    {
+      "id": "WBR605",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          1.11555556,
+          110.58305556
+        ],
+        [
+          1.24472222,
+          110.69
+        ],
+        [
+          1.24472222,
+          110.96666667
+        ],
+        [
+          1.09083333,
+          110.99944444
+        ],
+        [
+          1.05361111,
+          110.77166667
+        ]
+      ],
+      "limits": "2500 FT ALT / SFC",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 196
+    },
+    {
+      "id": "WBR606",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.16666667,
+          109.83333333
+        ],
+        [
+          4.04694444,
+          110.98
+        ],
+        [
+          3.33333333,
+          111.58333333
+        ],
+        [
+          2.95,
+          110.06666667
+        ]
+      ],
+      "limits": "12000 FT ALT / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 198
+    },
+    {
+      "id": "WBR607",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          2.93333333,
+          112.21666667
+        ],
+        [
+          3.03333333,
+          112.58333333
+        ],
+        [
+          2.93333333,
+          112.53333333
+        ],
+        [
+          2.78333333,
+          112.2
+        ]
+      ],
+      "limits": "5000 FT ALT / 1500 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 200
+    },
+    {
+      "id": "WBR608",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          2.75,
+          111.45
+        ],
+        [
+          2.91666667,
+          111.86666667
+        ],
+        [
+          2.88333333,
+          111.86666667
+        ],
+        [
+          2.71666667,
+          111.46666667
+        ]
+      ],
+      "limits": "5000 FT ALT / 1500 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 202
+    },
+    {
+      "id": "WBR609",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          2.8,
+          111.28333333
+        ],
+        [
+          2.8,
+          111.45
+        ],
+        [
+          2.45,
+          111.38333333
+        ],
+        [
+          2.45,
+          111.28333333
+        ]
+      ],
+      "limits": "6000 FT ALT / 1500 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 204
+    },
+    {
+      "id": "WBR610",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          2.45,
+          111.18333333
+        ],
+        [
+          2.45,
+          111.26666667
+        ],
+        [
+          2.23333333,
+          111.26666667
+        ],
+        [
+          2.23333333,
+          111.18333333
+        ]
+      ],
+      "limits": "6000 FT ALT / 1500 FT ALT",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 206
+    },
+    {
+      "id": "WBR611",
+      "type": "R",
+      "color": "#ff944d",
+      "shape": "polygon",
+      "points": [
+        [
+          3.1,
+          112.81666667
+        ],
+        [
+          3,
+          112.93333333
+        ],
+        [
+          2.75,
+          112.66666667
+        ],
+        [
+          2.9,
+          112.5
+        ]
+      ],
+      "limits": "A025 / Ground",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 208
+    },
+    {
+      "id": "WMD221",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          2.525,
+          102.69166667
+        ],
+        [
+          2.50833333,
+          102.69166667
+        ],
+        [
+          2.41666667,
+          102.59166667
+        ],
+        [
+          2.41666667,
+          102.51666667
+        ],
+        [
+          2.50833333,
+          102.51666667
+        ]
+      ],
+      "limits": "10000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 214
+    },
+    {
+      "id": "WMD227",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          2.31666667,
+          104.22333333
+        ],
+        [
+          2,
+          104.22333333
+        ],
+        [
+          2,
+          104.28333333
+        ],
+        [
+          2.31666667,
+          104.28333333
+        ]
+      ],
+      "limits": "10000 FT ALT / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 217
+    },
+    {
+      "id": "WMD230",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          1.62222222,
+          103.89
+        ],
+        [
+          1.64444444,
+          103.85972222
+        ],
+        [
+          1.61777778,
+          103.83166667
+        ],
+        [
+          1.59166667,
+          103.86111111
+        ]
+      ],
+      "limits": "*2000 FT ALT / SFC",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 218
+    },
+    {
+      "id": "WMD231",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          1.6375,
+          103.83055556
+        ],
+        [
+          1.6575,
+          103.84111111
+        ],
+        [
+          1.71055556,
+          103.82472222
+        ],
+        [
+          1.71083333,
+          103.80611111
+        ],
+        [
+          1.6925,
+          103.77416667
+        ],
+        [
+          1.64444444,
+          103.77416667
+        ],
+        [
+          1.64944444,
+          103.81111111
+        ]
+      ],
+      "limits": "*2000 FT ALT / SFC",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 219
+    },
+    {
+      "id": "WMD414",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          5.81861111,
+          100.28333333
+        ],
+        [
+          5.82166667,
+          100.30416667
+        ],
+        [
+          5.8025,
+          100.32777778
+        ],
+        [
+          5.78083333,
+          100.35138889
+        ],
+        [
+          5.76083333,
+          100.32222222
+        ],
+        [
+          5.75666667,
+          100.29083333
+        ],
+        [
+          5.78444444,
+          100.28472222
+        ]
+      ],
+      "limits": "5500FT ALT / GND / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 223
+    },
+    {
+      "id": "WBD505",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "circle",
+      "lat": 7.30722222,
+      "lng": 116.98944444,
+      "radiusNM": 12,
+      "limits": "FL 150 / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 242
+    },
+    {
+      "id": "WBD507",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "circle",
+      "lat": 4.94555556,
+      "lng": 114.97055556,
+      "radiusNM": 0.23758099,
+      "limits": "1000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 245
+    },
+    {
+      "id": "WBD508",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "circle",
+      "lat": 4.71166667,
+      "lng": 115.08194444,
+      "radiusNM": 0.1187905,
+      "limits": "500 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 246
+    },
+    {
+      "id": "WBD509",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          4.91361111,
+          114.78444444
+        ],
+        [
+          4.90472222,
+          114.79444444
+        ],
+        [
+          4.84472222,
+          114.76722222
+        ],
+        [
+          4.83333333,
+          114.73083333
+        ],
+        [
+          4.88638889,
+          114.67555556
+        ],
+        [
+          4.93416667,
+          114.75305556
+        ],
+        [
+          4.91444444,
+          114.78166667
+        ]
+      ],
+      "limits": "1000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 247
+    },
+    {
+      "id": "WBD510",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          4.64916667,
+          114.45277778
+        ],
+        [
+          4.66444444,
+          114.60277778
+        ],
+        [
+          4.61444444,
+          114.50277778
+        ],
+        [
+          4.61444444,
+          114.43888889
+        ],
+        [
+          4.65,
+          114.45
+        ]
+      ],
+      "limits": "1000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 250
+    },
+    {
+      "id": "WBD511",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          5.00916667,
+          114.95861111
+        ],
+        [
+          5.01777778,
+          114.98638889
+        ],
+        [
+          5.00583333,
+          114.98805556
+        ],
+        [
+          5.00694444,
+          114.98444444
+        ],
+        [
+          5.0025,
+          114.96305556
+        ],
+        [
+          5.005,
+          114.95861111
+        ],
+        [
+          5.01,
+          114.95583333
+        ]
+      ],
+      "limits": "1000 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 251
+    },
+    {
+      "id": "WBD512",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          5.005,
+          114.95861111
+        ],
+        [
+          5.0025,
+          114.96305556
+        ],
+        [
+          5.00694444,
+          114.98444444
+        ],
+        [
+          4.99722222,
+          114.97611111
+        ],
+        [
+          4.99555556,
+          114.95861111
+        ],
+        [
+          5.00583333,
+          114.95583333
+        ]
+      ],
+      "limits": "a) 750 FT ALT / GND b) 1250 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 252
+    },
+    {
+      "id": "WBD513",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          4.79083333,
+          114.61944444
+        ],
+        [
+          4.79083333,
+          114.64444444
+        ],
+        [
+          4.77416667,
+          114.61944444
+        ],
+        [
+          4.77416667,
+          114.64444444
+        ],
+        [
+          4.79166667,
+          114.61666667
+        ]
+      ],
+      "limits": "500 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 254
+    },
+    {
+      "id": "WBD514",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "circle",
+      "lat": 4.53527778,
+      "lng": 115.14722222,
+      "radiusNM": 0.10799136,
+      "limits": "500 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 255
+    },
+    {
+      "id": "WBD515",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          4.59583333,
+          114.30194444
+        ],
+        [
+          4.60333333,
+          114.32277778
+        ],
+        [
+          4.57972222,
+          114.3325
+        ],
+        [
+          4.57694444,
+          114.31166667
+        ]
+      ],
+      "limits": "500 FT ALT / GND",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 256
+    },
+    {
+      "id": "WBD521",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          6.7,
+          114.28333333
+        ],
+        [
+          6.33333333,
+          114.78333333
+        ],
+        [
+          7,
+          115.3
+        ],
+        [
+          7.73333333,
+          115.6
+        ]
+      ],
+      "limits": "FL 400 / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 257
+    },
+    {
+      "id": "WBD526",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          6.46666667,
+          116.41666667
+        ],
+        [
+          6.46666667,
+          116.66666667
+        ],
+        [
+          6.28333333,
+          116.66666667
+        ],
+        [
+          6.28333333,
+          116.41666667
+        ]
+      ],
+      "limits": "10000FT ALT / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 258
+    },
+    {
+      "id": "WBD527",
+      "type": "D",
+      "color": "#ffcc00",
+      "shape": "polygon",
+      "points": [
+        [
+          4.43333333,
+          118.875
+        ],
+        [
+          4.43333333,
+          118.95833333
+        ],
+        [
+          4.36666667,
+          118.95833333
+        ],
+        [
+          4.36666667,
+          118.875
+        ]
+      ],
+      "limits": "2000 FT ALT / SEA",
+      "activity": "NOT REVIEWED",
+      "reviewRequired": true,
+      "geometryStatus": "candidate",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "sourceLine": 259
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "WMP228",
+      "type": "P",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 49
+    },
+    {
+      "id": "WBP503",
+      "type": "P",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 52
+    },
+    {
+      "id": "WBP504",
+      "type": "P",
+      "reason": "Radius not singular; check units",
+      "reviewRequired": true,
+      "sourceLine": 53
+    },
+    {
+      "id": "WBP602",
+      "type": "P",
+      "reason": "Lateral limits need independent transcription",
+      "reviewRequired": true,
+      "sourceLine": 55
+    },
+    {
+      "id": "WMR102B",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 61
+    },
+    {
+      "id": "WMR103B",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 71
+    },
+    {
+      "id": "WMR105",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 88
+    },
+    {
+      "id": "WMR106",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 90
+    },
+    {
+      "id": "WMR107",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 94
+    },
+    {
+      "id": "WMR108",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 96
+    },
+    {
+      "id": "WMR225",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 103
+    },
+    {
+      "id": "WMR225A",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 108
+    },
+    {
+      "id": "WMR225B",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 111
+    },
+    {
+      "id": "WMR226",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 113
+    },
+    {
+      "id": "WMR239A",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 119
+    },
+    {
+      "id": "WMR239B",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 121
+    },
+    {
+      "id": "WMR240A",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 123
+    },
+    {
+      "id": "WMR240B",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 125
+    },
+    {
+      "id": "WMR403",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 131
+    },
+    {
+      "id": "WMR404",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 133
+    },
+    {
+      "id": "WMR405",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 135
+    },
+    {
+      "id": "WMR406",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 137
+    },
+    {
+      "id": "WMR407",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 139
+    },
+    {
+      "id": "WMR408",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 141
+    },
+    {
+      "id": "WMR415",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 145
+    },
+    {
+      "id": "WMR416A",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 147
+    },
+    {
+      "id": "WMR416B",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 152
+    },
+    {
+      "id": "WMR416C",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 154
+    },
+    {
+      "id": "WMR419",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 158
+    },
+    {
+      "id": "WSR2",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 160
+    },
+    {
+      "id": "WBR508",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 163
+    },
+    {
+      "id": "WBR509",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 164
+    },
+    {
+      "id": "WBR510",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 165
+    },
+    {
+      "id": "WBR511",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 166
+    },
+    {
+      "id": "WBR518",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 170
+    },
+    {
+      "id": "WBR519",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 175
+    },
+    {
+      "id": "WBR520",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 180
+    },
+    {
+      "id": "WBR523",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 183
+    },
+    {
+      "id": "WBR524",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 185
+    },
+    {
+      "id": "WBR525",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 187
+    },
+    {
+      "id": "WBR560/520",
+      "type": "R",
+      "reason": "Compound identifier; reconcile source record",
+      "reviewRequired": true,
+      "sourceLine": 189
+    },
+    {
+      "id": "WBR603",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 192
+    },
+    {
+      "id": "WBR604",
+      "type": "R",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 194
+    },
+    {
+      "id": "WMD8",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 210
+    },
+    {
+      "id": "WMD12",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 211
+    },
+    {
+      "id": "WMD21",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 212
+    },
+    {
+      "id": "WMD105",
+      "type": "D",
+      "reason": "No unambiguous closure stated",
+      "reviewRequired": true,
+      "sourceLine": 213
+    },
+    {
+      "id": "WMD222",
+      "type": "D",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 215
+    },
+    {
+      "id": "WMD224",
+      "type": "D",
+      "reason": "No unambiguous closure stated",
+      "reviewRequired": true,
+      "sourceLine": 216
+    },
+    {
+      "id": "WMD411",
+      "type": "D",
+      "reason": "No unambiguous closure stated",
+      "reviewRequired": true,
+      "sourceLine": 220
+    },
+    {
+      "id": "WMD412A",
+      "type": "D",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 221
+    },
+    {
+      "id": "WMD419",
+      "type": "D",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 224
+    },
+    {
+      "id": "WMD420",
+      "type": "D",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 226
+    },
+    {
+      "id": "WMD421",
+      "type": "D",
+      "reason": "No unambiguous closure stated",
+      "reviewRequired": true,
+      "sourceLine": 234
+    },
+    {
+      "id": "WSD11",
+      "type": "D",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "reviewRequired": true,
+      "sourceLine": 235
+    },
+    {
+      "id": "WSD13",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 236
+    },
+    {
+      "id": "WSD14",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 237
+    },
+    {
+      "id": "WSD15",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 238
+    },
+    {
+      "id": "WSD20",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 239
+    },
+    {
+      "id": "WSD44",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 240
+    },
+    {
+      "id": "WSD45",
+      "type": "D",
+      "reason": "Unpaired or separately stated coordinates",
+      "reviewRequired": true,
+      "sourceLine": 241
+    },
+    {
+      "id": "LINK ROUTE ECHO 1",
+      "type": null,
+      "reason": "Transit corridor is not standalone P/R/D shape",
+      "reviewRequired": true,
+      "sourceLine": 243
+    },
+    {
+      "id": "LINK ROUTE ECHO 2",
+      "type": null,
+      "reason": "Transit corridor is not standalone P/R/D shape",
+      "reviewRequired": true,
+      "sourceLine": 244
+    },
+    {
+      "id": "WBD509A",
+      "type": "D",
+      "reason": "Named closing coordinate differs from start",
+      "reviewRequired": true,
+      "sourceLine": 249
+    }
+  ]
+}

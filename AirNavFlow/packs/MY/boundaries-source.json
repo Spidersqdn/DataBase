@@ -1,0 +1,13 @@
+{
+  "boundaryID": "MYS-ADM1-15666254",
+  "boundaryISO": "MYS",
+  "boundaryType": "ADM1",
+  "admUnitCount": 16,
+  "boundaryYearRepresented": "2017",
+  "buildDate": "2026-11-02",
+  "source": "OpenStreetMap, Wambacher via geoBoundaries",
+  "license": "ODbL 1.0",
+  "licenseSource": "https://www.openstreetmap.org/copyright",
+  "metadata": "https://www.geoboundaries.org/api/current/gbOpen/MYS/ADM1/",
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MYS/ADM1/geoBoundaries-MYS-ADM1_simplified.geojson"
+}

@@ -1,0 +1,34 @@
+name: Malaysia airspace detail review
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - tools/airspace_my_tables.mjs
+      - tools/build_airspace_my.py
+      - .github/workflows/malaysia-airspace-detail.yml
+permissions:
+  contents: read
+jobs:
+  collect:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/airspace_my_tables.mjs airspace-source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyproj==3.7.1 shapely==2.1.2
+      - run: python tools/build_airspace_my.py airspace-source/source-tables.json airspace-detail-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ANF-Malaysia-airspace-detail
+          path: |
+            airspace-source/source-tables.json
+            airspace-detail-review/
+          retention-days: 7

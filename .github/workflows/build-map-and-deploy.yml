@@ -311,7 +311,7 @@ jobs:
           # Never publish old mirrored FalCon2CP or AirNavFlow Thailand map assets after verified cutovers.
           rm -f site/FalCon2CP/map250k.pmtiles site/FalCon2CP/map500k.pmtiles
           mkdir -p site/AirNavFlow
-          rsync -a --exclude=/charts/ AirNavFlow/ site/AirNavFlow/
+          rsync -a --exclude=/charts/ --exclude=/packs/ AirNavFlow/ site/AirNavFlow/  # Pack source/review files are not public release assets
           if [ -d "$RUNNER_TEMP/site-charts" ]; then
             cp -r "$RUNNER_TEMP/site-charts" site/AirNavFlow/charts
           fi
