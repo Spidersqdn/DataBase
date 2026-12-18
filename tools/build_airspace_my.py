@@ -8,7 +8,7 @@ G=Geod(ellps="WGS84"); NM=1852
 source=Path(sys.argv[1] if len(sys.argv)>1 else 'airspace-source/source-tables.json')
 out=Path(sys.argv[2] if len(sys.argv)>2 else 'airspace-detail-review')
 sections=json.loads(source.read_text())['sections']
-seed=json.loads(Path('packs/MY/airspace.seed.json').read_text())
+seed=json.loads(Path('AirNavFlow/packs/MY/airspace.seed.json').read_text())
 records={}; features=[]; partial=[]; arc_audit=[]
 colors={'P':'#ff1a1a','R':'#ff944d','D':'#ffcc00','CTR':'#38bdf8','TMA':'#a78bfa','FIR':'#60a5fa','FIZ':'#22c55e','AFIS':'#22c55e','CORRIDOR':'#94a3b8','ATS':'#94a3b8'}
 def dec(s):

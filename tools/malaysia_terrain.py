@@ -8,7 +8,7 @@ import time
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CONFIG = json.loads((ROOT / "packs/MY/source.json").read_text(encoding="utf-8"))["mapCoverage"]
+CONFIG = json.loads((ROOT / "AirNavFlow/packs/MY/source.json").read_text(encoding="utf-8"))["mapCoverage"]
 
 def tile_xy(lon, lat, z):
     n = 2 ** z

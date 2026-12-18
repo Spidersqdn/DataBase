@@ -24,8 +24,8 @@ async function get(name,path,sectionFilter){
     console.log(name, data.sections[name].rows.length);
   } catch(e){data.errors.push({section:name,error:e.message});console.log(name,e.message);}
 }
-const input=JSON.parse(await readFile('packs/MY/source.json','utf8'));
-const seed=JSON.parse(await readFile('packs/MY/airports.seed.json','utf8'));
+const input=JSON.parse(await readFile('AirNavFlow/packs/MY/source.json','utf8'));
+const seed=JSON.parse(await readFile('AirNavFlow/packs/MY/airports.seed.json','utf8'));
 const index=await fetch(base+'WM-AD-1.3-en-MS.html',{signal:AbortSignal.timeout(18000)}).then(r=>r.text());
 const codes=new Set(input.candidates.icaos);
 for(const row of rows(index))for(const m of row.join(' ').matchAll(/AD\s*2[\s-]+((?:WM|WB)[A-Z]{2})\b/gi))codes.add(m[1].toUpperCase());

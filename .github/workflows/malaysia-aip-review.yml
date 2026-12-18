@@ -6,7 +6,7 @@ on:
       - 'tools/malaysia_*.mjs'
       - 'tools/malaysia_*.py'
       - 'tools/test_malaysia_*.mjs'
-      - 'packs/MY/**'
+      - 'AirNavFlow/packs/MY/**'
       - '.github/workflows/malaysia-aip-review.yml'
 permissions:
   contents: read
@@ -32,7 +32,7 @@ jobs:
         if: always()
         run: |
           mkdir -p malaysia-review
-          cp packs/MY/{source,boundaries-source,airports.seed,airspace.seed}.json malaysia-review/
+          cp AirNavFlow/packs/MY/{source,boundaries-source,airports.seed,airspace.seed}.json malaysia-review/
       - name: Fetch state boundaries
         if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
         continue-on-error: true
@@ -58,8 +58,8 @@ jobs:
       - name: Read fixed Malaysia map coverage
         id: coverage
         run: |
-          echo "bbox=$(jq -r '.mapCoverage.bbox|join(",")' packs/MY/source.json)" >> "$GITHUB_OUTPUT"
-          echo "maxzoom=$(jq -r '.mapCoverage.osmMaxZoom' packs/MY/source.json)" >> "$GITHUB_OUTPUT"
+          echo "bbox=$(jq -r '.mapCoverage.bbox|join(",")' AirNavFlow/packs/MY/source.json)" >> "$GITHUB_OUTPUT"
+          echo "maxzoom=$(jq -r '.mapCoverage.osmMaxZoom' AirNavFlow/packs/MY/source.json)" >> "$GITHUB_OUTPUT"
           mkdir -p malaysia-assets
       - name: Install PMTiles CLI
         if: matrix.kind == 'osm'

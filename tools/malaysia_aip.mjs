@@ -88,7 +88,7 @@ async function fetchHtml(url,editionBase){
 }
 
 async function main(){
-  const manifest=JSON.parse(await readFile(resolve(ROOT,'packs/MY/source.json'),'utf8'));
+  const manifest=JSON.parse(await readFile(resolve(ROOT,'AirNavFlow/packs/MY/source.json'),'utf8'));
   const output=resolve(process.argv[2]||'malaysia-review');
   const review={name:manifest.name,code:'MY',status:'draft-incomplete',releaseReady:false,
     effectiveDate:manifest.effectiveDate,amendment:manifest.amendment,source:manifest.portal,

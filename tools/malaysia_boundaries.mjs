@@ -3,7 +3,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
-const source=JSON.parse(await readFile(resolve(root,'packs/MY/boundaries-source.json'),'utf8'));
+const source=JSON.parse(await readFile(resolve(root,'AirNavFlow/packs/MY/boundaries-source.json'),'utf8'));
 const output=resolve(process.argv[2]||'malaysia-assets');
 const url=new URL(source.url);
 if(url.protocol!=='https:'||url.hostname!=='www.geoboundaries.org'||!url.pathname.includes('/gbOpen/MYS/ADM1/'))throw Error('Unexpected boundary source');
