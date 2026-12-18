@@ -167,9 +167,9 @@ def bundle(cat,results,out,compact):
   if c['icao']:by[c['icao']].append(c)
  save=dict(garbage=4,deflate=True,deflate_images=True,deflate_fonts=True,use_objstms=1)
  report=[];errors=[]
- for icao,group in sorted(by.items()):
+ def build_one(icao,group):
   if any(c['url'] not in results for c in group):
-   errors.append({'icao':icao,'error':'Incomplete source files'});continue
+   raise ValueError('Incomplete source files')
   labels=[];toc=[];used=set();path=charts/(icao+'.pdf')
   def order(c):return [int(v) for v in re.findall(r'\d+',c['reference'])]
   with pymupdf.open() as d:
@@ -178,7 +178,7 @@ def bundle(cat,results,out,compact):
     used.add(c['url']);label=f"{c['title']} ({c['reference']})";source=raw/results[c['url']]['file']
     with pymupdf.open(source) as p:
      toc.append([1,label,len(d)+1]);labels.extend([label]*len(p));d.insert_pdf(p)
-   if not len(d):continue
+   if not len(d):raise ValueError('No source pages')
    d.set_toc(toc);d.set_metadata({'title':icao,'subject':f'Malaysia eAIP {ISSUE}, review only'})
    base=d.tobytes(**save)
   final=base;mode='lossless'
@@ -215,16 +215,30 @@ def bundle(cat,results,out,compact):
   meta={'f':path.name,'title':icao,'aip':True,'bytes':len(final),'pages':len(labels),'labels':labels,'geo':[None]*len(labels),'reviewRequired':True}
   report.append({'icao':icao,'rawBytes':sum(results[c['url']]['bytes'] for c in group),'baselineBytes':len(base),'bytes':len(final),'pages':len(labels),'mode':mode,'sha256':digest(final),'index':meta})
   print(f'{icao} bundle {len(labels)} pages, {len(base)} -> {len(final)} {mode}',flush=True)
+ for icao,group in sorted(by.items()):
+  try:build_one(icao,group)
+  except Exception as e:
+   errors.append({'icao':icao,'error':str(e)})
+   print(f'{icao} held for review: {e}',flush=True)
   (out/'bundle.review.json').write_text(json.dumps({'bundles':report,'errors':errors},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  summary={'releaseReady':False,'airportBundles':len(report),'pages':sum(x['pages'] for x in report),'bytes':sum(x['bytes'] for x in report),'baselineBytes':sum(x['baselineBytes'] for x in report),'targetBytes':PACK_LIMIT,'errors':errors,'chartGeoreference':'not generated; view-only charts'}
  (charts/'index.json').write_text(json.dumps([b['index'] for b in report],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  (out/'bundle.summary.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(summary),flush=True)
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('out',type=Path);ap.add_argument('--download',action='store_true');ap.add_argument('--authorized-private-use',action='store_true');ap.add_argument('--compact',action='store_true');ap.add_argument('--reuse-catalogue',action='store_true');ap.add_argument('--download-only',action='store_true');args=ap.parse_args()
- if args.download and not args.authorized_private_use:ap.error('For private authorized use only; no public redistribution.')
- cat=json.loads((args.out/'chart.catalogue.json').read_text(encoding='utf-8')) if args.reuse_catalogue else run_catalog(args.out)
+ ap=argparse.ArgumentParser();ap.add_argument('out',type=Path);ap.add_argument('--download',action='store_true');ap.add_argument('--authorized-private-use',action='store_true');ap.add_argument('--compact',action='store_true');ap.add_argument('--reuse-catalogue',action='store_true');ap.add_argument('--download-only',action='store_true');ap.add_argument('--bundle-only',action='store_true',help='Use only previously verified local source PDFs; no HTTP requests');args=ap.parse_args()
+ if (args.download or args.bundle_only) and not args.authorized_private_use:ap.error('For private authorized use only; no public redistribution.')
+ if args.download and args.bundle_only:ap.error('Choose either download or local-only bundling.')
+ cat=json.loads((args.out/'chart.catalogue.json').read_text(encoding='utf-8')) if args.reuse_catalogue or args.bundle_only else run_catalog(args.out)
+ if args.bundle_only:
+  cached=json.loads((args.out/'download.review.json').read_text(encoding='utf-8'))['files'];verified={}
+  for url,record in cached.items():
+   path=args.out/'source-pdf'/pdf_name(allowed(url))
+   if path.is_file() and record['file']==path.name and digest(path.read_bytes())==record['sha256']:verified[url]=record
+  bundle(cat,verified,args.out,args.compact)
  if args.download:
   files,errors=download_all(cat,args.out)
   if not args.download_only:bundle(cat,files,args.out,args.compact)
 if __name__=='__main__':main()
+
+
