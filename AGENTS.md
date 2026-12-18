@@ -13,6 +13,6 @@ Reply to the owner (SPD) in Thai, keep answers short, and open small PRs.
   - `สนามบิน ทบ.txt`: `type (สนามบิน/หน่วยบิน/ค่ายทหาร) | name | MGRS_or_lat,lon | unit`
 - **Folders & tools:**
   - `AirNavFlow/`: `ENROUTE.pdf` → `enroute.pmtiles` (`tools/enroute_tiles.py`); `charts/*.pdf.enc` + `enc.json` (`tools/charts_crypt.py`, `charts_index.py`, `chart_georef.py`, `charts_geo_manual.json`, encrypted with secret `CHART_KEY`); `poc/*.txt.enc` (มทบ./CSAR/ผบ.ฝูง, encrypted with the same `CHART_KEY` + `charts/enc.json`); `thailand.pmtiles` & `elevation.pmtiles` built by workflow.
-  - `FalCon2CP/`: `map250k.pmtiles` & `map500k.pmtiles` copied from Release tag `falcon2cp-maps` at deploy.
+  - `FalCon2CP/`: legacy project pointer only. JOG/TPC PMTiles are published by the FalCon2CP repository from its own `falcon2cp-maps` Release; keep CoWork and AirNavFlow elevation shared.
   - `CoWork/places.json`: built at deploy by `tools/places_index.py` from `thailand.pmtiles`.
 - **Workflows:** `.github/workflows/build-map-and-deploy.yml` (builds & deploys Pages), `.github/workflows/aip-watch.yml` (`.github/scripts/aip_diff.py`, checks new AIRAC Mondays).
