@@ -63,15 +63,30 @@ export async function assemble(directory,output){
     await add({kind},core[kind]);
     validateTiles(await prefix(files.at(-1),127),kind);
   }
-  const charts=(await readdir(resolve(directory,'charts'),{withFileTypes:true})).filter(x=>x.isFile()).map(x=>x.name).sort();
+  const chartFiles=(await readdir(resolve(directory,'charts'),{withFileTypes:true})).filter(x=>x.isFile()).map(x=>x.name).sort();
+  const hasIndex=chartFiles.includes('index.json');
+  const indexByName=new Map();
+  if(hasIndex){
+    const rawIndex=JSON.parse(await readFile(resolve(directory,'charts/index.json'),'utf8'));
+    const list=Array.isArray(rawIndex)?rawIndex:Array.isArray(rawIndex?.charts)?rawIndex.charts:[];
+    for(const item of list){if(item?.f)indexByName.set(item.f,item);}
+  }
+  const charts=chartFiles.filter(n=>n!=='index.json');
   check(charts.length>0&&charts.length<=2044,'Expected 1–2044 authorized airport PDF charts');
+  const validPt=p=>Array.isArray(p)&&p.length===4&&p.every(Number.isFinite);
   const normalized=new Set();
   for(const name of charts){
     check(/^[^/\\\u0000-\u001f]+\.pdf$/i.test(name)&&name.length<=200&&!normalized.has(name.toLowerCase()),'Invalid or duplicate chart file name');
     normalized.add(name.toLowerCase());
     const relative='charts/'+name;
     check((await prefix(resolve(directory,relative),5)).toString()==='%PDF-','Invalid PDF: '+relative);
-    await add({kind:'chart',name,meta:{title:name.replace(/\.pdf$/i,''),sourceFile:name,aip:true}},relative);
+    const idx=indexByName.get(name);
+    const meta={title:idx?.title||name.replace(/\.pdf$/i,''),sourceFile:name,aip:true};
+    if(Number.isSafeInteger(idx?.pages)&&idx.pages>0)meta.pages=idx.pages;
+    if(Array.isArray(idx?.labels))meta.labels=idx.labels.slice(0,meta.pages).map(s=>String(s??''));
+    if(Array.isArray(idx?.geo))meta.geo=idx.geo.slice(0,meta.pages).map(pg=>Array.isArray(pg)&&pg.length<=100&&pg.every(validPt)?pg:null);
+    if(Array.isArray(idx?.nts))meta.nts=idx.nts.slice(0,meta.pages).map(pt=>validPt(pt)?pt:null);
+    await add({kind:'chart',name,meta},relative);
   }
   const manifest=Buffer.from(JSON.stringify({format:FORMAT,version:1,code:'MY',name:'ANF-Malaysia',entries})+'\n');
   check(manifest.length<=4*1024*1024,'Manifest exceeds app limit');

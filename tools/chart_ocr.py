@@ -95,7 +95,7 @@ def _group(tokens, key, tol=5.0):
     return [c for c in clusters if len(c) >= 2]
 
 
-def ocr_grid_labels(page):
+def ocr_grid_labels(page, lat_range=(4, 22), lon_range=(95, 108)):
     """Return (raw_lat, raw_lon) like charts_aip._extract_grid_labels, found by OCR."""
     if pytesseract is None:
         return [], []
@@ -112,9 +112,11 @@ def ocr_grid_labels(page):
         m = DEG_TOKEN.match(w[4])
         if m:
             degs.append((w, int(m.group(1))))
-    # latitude: degrees 4..22, stacked in a column near the left/right edge
-    lat_tok = [(w, d) for w, d in degs if 4 <= d <= 22]
-    lon_tok = [(w, d) for w, d in degs if 95 <= d <= 108]
+    # latitude: stacked in a column near the left/right edge
+    lat_lo, lat_hi = lat_range
+    lon_lo, lon_hi = lon_range
+    lat_tok = [(w, d) for w, d in degs if lat_lo <= d <= lat_hi]
+    lon_tok = [(w, d) for w, d in degs if lon_lo <= d <= lon_hi]
     raw_lat, raw_lon = [], []
     for col in _group(lat_tok, key=lambda t: (t[0][0] + t[0][2]) / 2, tol=6.0):
         items = []
@@ -146,14 +148,15 @@ def ocr_grid_labels(page):
         raw_lon += _resolve(items, False, cy < 0.2 * height or cy > 0.8 * height, img, width, height)
     if len(raw_lat) < 2:        # small stacked labels ("08°" / "20'" / "N"): read each edge strip line by line
         raw_lat = []
-        for items in _strip_lat_items(img, width):
+        for items in _strip_lat_items(img, width, lat_range=lat_range):
             raw_lat += _resolve(items, True, True, img, width, height)
     return raw_lat, raw_lon
 
 
-def _strip_lat_items(img, width):
+def _strip_lat_items(img, width, lat_range=(4, 22)):
     """Latitude label stacks in the left / right page margin, found from the closing "N" line:
     the two lines above it are degrees and minutes; the minutes line sits on the tick."""
+    lat_lo, lat_hi = lat_range
     res = []
     for x0, x1 in ((0.0, 0.16 * width), (0.84 * width, width)):
         crop = img.crop((int(x0 * S), 0, int(x1 * S), img.height))
@@ -171,15 +174,23 @@ def _strip_lat_items(img, width):
             rows.append(((top + bot) / 2 / (2 * S), _digits(txt)))
         rows.sort()
         items = []
-        for k in range(2, len(rows)):
-            if not re.fullmatch(r"[^\w]*[NnMH][^\w]*", rows[k][1]):
-                continue
-            dm = re.fullmatch(r"\D{0,2}(\d{1,2})\s*[°º*'’´′‘]?\W*", rows[k - 2][1])
-            mm = re.fullmatch(r"\D{0,2}(\d{2})\s*[°º*'’´′‘]?\W*", rows[k - 1][1])
-            if not dm or not mm or not 4 <= int(dm.group(1)) <= 22 or int(mm.group(1)) >= 60:
-                continue
-            y = rows[k - 1][0]
-            items.append(((x0, y - 12.3, x0 + 20, y - 4.3), int(dm.group(1)), int(mm.group(1))))
+        used = set()
+        for k in range(1, len(rows)):
+            dm = re.fullmatch(r"\D{0,2}(\d{1,2})\s*[°º*]\W*", rows[k - 1][1])
+            mm = re.match(r"^\D{0,2}(\d{2})\s*['’´′‘\"°]", rows[k][1])
+            if dm and mm and lat_lo <= int(dm.group(1)) <= lat_hi and int(mm.group(1)) < 60:
+                if abs(rows[k][0] - rows[k - 1][0]) <= 22:
+                    y = rows[k][0]
+                    items.append(((x0, y - 12.3, x0 + 20, y - 4.3), int(dm.group(1)), int(mm.group(1))))
+                    used.add(k)
+                    continue
+            if k >= 2 and k - 1 not in used and re.fullmatch(r"[^\w]*[NnMH][^\w]*", rows[k][1]):
+                dm = re.fullmatch(r"\D{0,2}(\d{1,2})\s*[°º*'’´′‘]?\W*", rows[k - 2][1])
+                mm = re.fullmatch(r"\D{0,2}(\d{2})\s*[°º*'’´′‘]?\W*", rows[k - 1][1])
+                if not dm or not mm or not lat_lo <= int(dm.group(1)) <= lat_hi or int(mm.group(1)) >= 60:
+                    continue
+                y = rows[k - 1][0]
+                items.append(((x0, y - 12.3, x0 + 20, y - 4.3), int(dm.group(1)), int(mm.group(1))))
         if items:
             res.append(items)
     return res

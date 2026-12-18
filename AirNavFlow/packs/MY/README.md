@@ -47,11 +47,13 @@ reviewed-my/
   MY-terrain.pmtiles # Terrarium PNG
   enroute.pmtiles    # authorized, independently checked ENR 6 raster
   charts/WMKK.pdf    # authorized, readable AD 2.24 airport PDF(s)
+  charts/index.json  # optional per-page labels, geo, nts from tools/malaysia_charts.py --georef
   review.json        # review-template.json filled by human reviewer + input SHA256 hashes
 ```
 Run `node tools/malaysia_pack.mjs reviewed-my ANF-Malaysia.airnavpack`.
 The builder checks explicit review approval, hashes, file headers and basic
-database structure, then streams the same v1 archive manifest + bytes as
+database structure, attaches `pages`/`labels`/`geo`/`nts` from `charts/index.json`
+when present, then streams the same v1 archive manifest + bytes as
 AirNavFlow Export Pack. It never writes chart files into the public repository.
 A file >200 MB for charts is warned about, not forcibly degraded.
 The structural checks do not prove aviation data correctness. Final human QA
