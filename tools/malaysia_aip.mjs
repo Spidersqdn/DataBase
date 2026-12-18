@@ -3,6 +3,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createHash } from 'node:crypto';
+import { readAirspaceReview } from './malaysia_airspace.mjs';
 
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const HOST='aip.caam.gov.my';
@@ -76,7 +77,7 @@ async function fetchHtml(url,editionBase){
   const requested=sourceUrl(url,editionBase);
   if(!requested.pathname.startsWith(new URL(editionBase).pathname.split('/').slice(0,4).join('/')+'/'))
     fail('Source outside pinned issue');
-  const response=await fetch(requested,{redirect:'error',signal:AbortSignal.timeout(30000),
+  const response=await fetch(requested,{redirect:'error',signal:AbortSignal.timeout(18000),
     headers:{'User-Agent':'AirNavFlow CAAM source-review inventory (planning-only)'}});
   if(!response.ok)fail('HTTP '+response.status);
   const size=Number(response.headers.get('content-length')||0);
@@ -91,11 +92,31 @@ async function main(){
   const output=resolve(process.argv[2]||'malaysia-review');
   const review={name:manifest.name,code:'MY',status:'draft-incomplete',releaseReady:false,
     effectiveDate:manifest.effectiveDate,amendment:manifest.amendment,source:manifest.portal,
-    fetchedAt:new Date().toISOString(),airports:[],sections:[],errors:[]};
+    fetchedAt:new Date().toISOString(),airports:[],sections:[],airspaceReview:[],index:{ad2:[],ad4:[]},errors:[]};
   const base=manifest.editionBase;
   const digest=(html)=>createHash('sha256').update(html).digest('hex');
   const pause=()=>new Promise(r=>setTimeout(r,350));
-  for(const icao of manifest.candidates.icaos){
+  const candidates=new Set(manifest.candidates.icaos);
+  // Expand the starting AD 1.5 list only from the pinned, official AD 1.3 index.
+  try {
+    const url=base+manifest.sections['AD 1.3'];
+    const html=await fetchHtml(url,base);
+    for(const row of html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)){
+      const text=clean(row[1]);
+      for(const match of text.matchAll(/AD\s*2[\s-]+((?:WM|WB)[A-Z]{2})\b/gi)){
+        const icao=match[1].toUpperCase();
+        candidates.add(icao);review.index.ad2.push(icao);
+      }
+      if(/\bAD\s*4\b/i.test(text)){
+        const codes=text.match(/\b(?:WM|WB)[A-Z]{2}\b/g)||[];
+        review.index.ad4.push(...codes);
+      }
+    }
+    review.index.ad2=unique(review.index.ad2).sort();
+    review.index.ad4=unique(review.index.ad4).sort();
+    if(!review.index.ad2.length)fail('AD 1.3 index layout needs review');
+  }catch(error){review.errors.push({section:'AD 1.3 discovery',error:error.message});}
+  for(const icao of [...candidates].sort()){
     const url=base+'WM-AD-2.'+icao+'-en-MS.html';
     try{
       const html=await fetchHtml(url,base);
@@ -111,13 +132,18 @@ async function main(){
       const headings=[...html.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi)].map(m=>clean(m[1]));
       if(!headings.some(h=>h.includes(section)))fail('Expected section heading not found');
       review.sections.push({section,url,sha256:digest(html),pdfLinkCandidates:pdfCandidates(html,url)});
+      if(section==='ENR 5.1'){
+        review.airspaceReview=readAirspaceReview(html,url,clean);
+        if(!review.airspaceReview.length)fail('ENR 5.1 table layout needs manual review');
+      }
     }catch(error){review.errors.push({section,url,error:error.message});}
     await pause();
   }
   await mkdir(output,{recursive:true});
   await writeFile(resolve(output,'source-review.json'),JSON.stringify(review,null,2)+'\n');
+  const candidatesCount=review.airspaceReview.filter(r=>r.geometryStatus==='candidate').length;
   console.log('Draft: '+review.airports.length+' airports, '+review.sections.length+
-    ' sections, '+review.errors.length+' errors. No operational Pack created.');
+    ' sections, '+review.airspaceReview.length+' ENR rows ('+candidatesCount+' candidate geometries), '+review.errors.length+' errors. No operational Pack created.');
   if(review.errors.length)process.exitCode=1;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)

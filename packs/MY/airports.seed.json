@@ -9,78 +9,6 @@
   "note": "Source-transcribed airport reference points only, not an operational database. No runway, frequency, airspace, routes or chart data yet. Check current AIP/SUP/NOTAM.",
   "airports": [
     {
-      "icao": "WMKK",
-      "name": "KL International / Sepang",
-      "arpDms": [
-        "024436N",
-        "1014153E"
-      ],
-      "latitude": 2.74333333,
-      "longitude": 101.69805556,
-      "elevationFt": 69,
-      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKK-en-MS.html"
-    },
-    {
-      "icao": "WMKP",
-      "name": "Penang International",
-      "arpDms": [
-        "051744N",
-        "1001620E"
-      ],
-      "latitude": 5.29555556,
-      "longitude": 100.27222222,
-      "elevationFt": 10,
-      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKP-en-MS.html"
-    },
-    {
-      "icao": "WMKL",
-      "name": "Langkawi International",
-      "arpDms": [
-        "062022N",
-        "0994401E"
-      ],
-      "latitude": 6.33944444,
-      "longitude": 99.73361111,
-      "elevationFt": 23,
-      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKL-en-MS.html"
-    },
-    {
-      "icao": "WMKJ",
-      "name": "Johor Bahru / Senai International",
-      "arpDms": [
-        "013826N",
-        "1034013E"
-      ],
-      "latitude": 1.64055556,
-      "longitude": 103.67027778,
-      "elevationFt": 135,
-      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKJ-en-MS.html"
-    },
-    {
-      "icao": "WMKD",
-      "name": "Kuantan Airport",
-      "arpDms": [
-        "034611N",
-        "1031234E"
-      ],
-      "latitude": 3.76972222,
-      "longitude": 103.20944444,
-      "elevationFt": 55,
-      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKD-en-MS.html"
-    },
-    {
-      "icao": "WBKK",
-      "name": "Kota Kinabalu International",
-      "arpDms": [
-        "055555N",
-        "1160301E"
-      ],
-      "latitude": 5.93194444,
-      "longitude": 116.05027778,
-      "elevationFt": 14,
-      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WBKK-en-MS.html"
-    },
-    {
       "icao": "WBGG",
       "name": "Kuching International",
       "arpDms": [
@@ -105,6 +33,18 @@
       "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WBGR-en-MS.html"
     },
     {
+      "icao": "WBKK",
+      "name": "Kota Kinabalu International",
+      "arpDms": [
+        "055555N",
+        "1160301E"
+      ],
+      "latitude": 5.93194444,
+      "longitude": 116.05027778,
+      "elevationFt": 14,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WBKK-en-MS.html"
+    },
+    {
       "icao": "WBKL",
       "name": "Labuan",
       "arpDms": [
@@ -115,6 +55,90 @@
       "longitude": 115.25222222,
       "elevationFt": 100,
       "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WBKL-en-MS.html"
+    },
+    {
+      "icao": "WMKA",
+      "name": "Alor Setar / Sultan Abdul Halim",
+      "arpDms": [
+        "061140N",
+        "1002403E"
+      ],
+      "latitude": 6.19444444,
+      "longitude": 100.40083333,
+      "elevationFt": 14,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/pdf/WM-amdt-en-MS.pdf#page=179"
+    },
+    {
+      "icao": "WMKC",
+      "name": "Kota Bharu / Sultan Ismail Petra",
+      "arpDms": [
+        "061004N",
+        "1021727E"
+      ],
+      "latitude": 6.16777778,
+      "longitude": 102.29083333,
+      "elevationFt": 16,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/pdf/WM-amdt-en-MS.pdf#page=197"
+    },
+    {
+      "icao": "WMKD",
+      "name": "Kuantan Airport",
+      "arpDms": [
+        "034611N",
+        "1031234E"
+      ],
+      "latitude": 3.76972222,
+      "longitude": 103.20944444,
+      "elevationFt": 55,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKD-en-MS.html"
+    },
+    {
+      "icao": "WMKJ",
+      "name": "Johor Bahru / Senai International",
+      "arpDms": [
+        "013826N",
+        "1034013E"
+      ],
+      "latitude": 1.64055556,
+      "longitude": 103.67027778,
+      "elevationFt": 135,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKJ-en-MS.html"
+    },
+    {
+      "icao": "WMKK",
+      "name": "KL International / Sepang",
+      "arpDms": [
+        "024436N",
+        "1014153E"
+      ],
+      "latitude": 2.74333333,
+      "longitude": 101.69805556,
+      "elevationFt": 69,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKK-en-MS.html"
+    },
+    {
+      "icao": "WMKL",
+      "name": "Langkawi International",
+      "arpDms": [
+        "062022N",
+        "0994401E"
+      ],
+      "latitude": 6.33944444,
+      "longitude": 99.73361111,
+      "elevationFt": 23,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKL-en-MS.html"
+    },
+    {
+      "icao": "WMKP",
+      "name": "Penang International",
+      "arpDms": [
+        "051744N",
+        "1001620E"
+      ],
+      "latitude": 5.29555556,
+      "longitude": 100.27222222,
+      "elevationFt": 10,
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-AD-2.WMKP-en-MS.html"
     }
   ]
 }

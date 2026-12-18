@@ -49,18 +49,33 @@
     "ENR 3.2": "WM-ENR-3.2-en-MS.html",
     "ENR 4.1": "WM-ENR-4.1-en-MS.html",
     "ENR 5.1": "WM-ENR-5.1-en-MS.html",
-    "ENR 6": "WM-ENR-6-en-MS.html"
+    "ENR 6": "WM-ENR-6-en-MS.html",
+    "GEN 0.4": "WM-GEN-0.4-en-MS.html",
+    "ENR 3.3": "WM-ENR-3.3-en-MS.html",
+    "ENR 4.4": "WM-ENR-4.4-en-MS.html",
+    "GEN 3.2": "WM-GEN-3.2-en-MS.html"
   },
   "enrouteReference": {
     "section": "ENR 6-3",
     "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/pdf/WM-amdt-en-MS.pdf#page=162"
   },
   "components": {
-    "database": "draft airports only; administrative boundaries need separate geodata source; ENR airspace and AD runway/frequency need parsing and independent review",
-    "osm": "pending separate geodata source",
-    "terrain": "pending separate elevation source",
-    "enroute": "pending authorised source chart and georeference QA",
-    "chart": "pending AD 2.24 inventory, rights, legibility and georeference QA"
+    "database": "11 source-checked airport seeds; 111 ENR 5.1 review records (47 geometry candidates); pinned ADM1 boundary source; remaining AD, airspace, SUP/NOTAM review required",
+    "osm": "build Protomaps MVT z13 (Malaysia plus border and sea corridor)",
+    "terrain": "build AWS Terrarium PNG z10",
+    "enroute": "ENR 6 chart retention and georeferencing pending permission and review",
+    "chart": "AD 2.24 source link candidates only; redistribution permission and legibility QA pending"
   },
-  "releaseReady": false
+  "releaseReady": false,
+  "mapCoverage": {
+    "bbox": [
+      98,
+      0,
+      120,
+      8.5
+    ],
+    "osmMaxZoom": 13,
+    "terrainMaxZoom": 10,
+    "note": "Land coverage of both Malaysian regions and connecting sea corridor; bbox also includes neighbouring territory. Not full Malaysia FIR coverage."
+  }
 }

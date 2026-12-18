@@ -1,0 +1,15 @@
+{
+  "code": "MY",
+  "status": "NOT_APPROVED",
+  "reviewedBy": "",
+  "effectiveDate": "2026-11-03",
+  "checks": {
+    "airportCoverage": false,
+    "airspaceGeometryLimitsActivity": false,
+    "currentAipSupNotam": false,
+    "mapTerrainCoverage": false,
+    "enrouteGeoreference": false,
+    "chartLegibilityAndRights": false
+  },
+  "sha256": {}
+}

@@ -1,0 +1,4364 @@
+{
+  "name": "ANF-Malaysia",
+  "code": "MY",
+  "status": "draft-review",
+  "releaseReady": false,
+  "effectiveDate": "2026-11-03",
+  "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+  "notes": "Source-derived lateral geometry candidates only. All vertical limits, activation times, geometry and current AIP/SUP/NOTAM need review; never use missing or candidate areas as operational coverage.",
+  "records": [
+    {
+      "id": "WMP220",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "025459N",
+          "1014755E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 2.91638889,
+        "lng": 101.79861111,
+        "radiusNM": 0.86393089
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 48
+    },
+    {
+      "id": "WMP228",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "012845N",
+          "1034433E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 49
+    },
+    {
+      "id": "WMP242",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "030941.30N",
+          "1013948.60E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 3.16147222,
+        "lng": 101.6635,
+        "radiusNM": 1.5
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 51
+    },
+    {
+      "id": "WBP503",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "045242N",
+          "1145528E"
+        ],
+        [
+          "045219N",
+          "1145526E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 52
+    },
+    {
+      "id": "WBP504",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "045320N",
+          "1145003E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Radius not singular; check units",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 53
+    },
+    {
+      "id": "WBP506",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "045554N",
+          "1144925E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 4.93166667,
+        "lng": 114.82361111,
+        "radiusNM": 0.5
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 54
+    },
+    {
+      "id": "WBP602",
+      "type": "P",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "013105N",
+          "1102125E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Lateral limits need independent transcription",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 55
+    },
+    {
+      "id": "WMR101A",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT / GND",
+      "coordinatePairsDms": [
+        [
+          "033259N",
+          "1015255E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 3.54972222,
+        "lng": 101.88194444,
+        "radiusNM": 3
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 58
+    },
+    {
+      "id": "WMR101B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT / GND",
+      "coordinatePairsDms": [
+        [
+          "032759N",
+          "1022254E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 3.46638889,
+        "lng": 102.38166667,
+        "radiusNM": 3
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 60
+    },
+    {
+      "id": "WMR102B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 370 / SFC",
+      "coordinatePairsDms": [
+        [
+          "044506N",
+          "1030342E"
+        ],
+        [
+          "052507N",
+          "1032421E"
+        ],
+        [
+          "045000N",
+          "1034400E"
+        ],
+        [
+          "041346N",
+          "1034204E"
+        ],
+        [
+          "040000N",
+          "1033425E"
+        ],
+        [
+          "040000N",
+          "1032133E"
+        ],
+        [
+          "044506N",
+          "1030342E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 61
+    },
+    {
+      "id": "WMR103B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 230 / SFC",
+      "coordinatePairsDms": [
+        [
+          "032620N",
+          "1033846E"
+        ],
+        [
+          "033718N",
+          "1033023E"
+        ],
+        [
+          "040000N",
+          "1032804E"
+        ],
+        [
+          "040000N",
+          "1033425E"
+        ],
+        [
+          "041346N",
+          "1034204E"
+        ],
+        [
+          "034000N",
+          "1034000E"
+        ],
+        [
+          "032620N",
+          "1035335E"
+        ],
+        [
+          "032620N",
+          "1033846E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 71
+    },
+    {
+      "id": "WMR104",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / 3000 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "032859N",
+          "1030254E"
+        ],
+        [
+          "023959N",
+          "1023454E"
+        ],
+        [
+          "022300N",
+          "1025954E"
+        ],
+        [
+          "022300N",
+          "1034554E"
+        ],
+        [
+          "032059N",
+          "1032054E"
+        ],
+        [
+          "031859N",
+          "1031554E"
+        ],
+        [
+          "032559N",
+          "1031254E"
+        ],
+        [
+          "032859N",
+          "1030254E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.48305556,
+            103.04833333
+          ],
+          [
+            2.66638889,
+            102.58166667
+          ],
+          [
+            2.38333333,
+            102.99833333
+          ],
+          [
+            2.38333333,
+            103.765
+          ],
+          [
+            3.34972222,
+            103.34833333
+          ],
+          [
+            3.31638889,
+            103.265
+          ],
+          [
+            3.43305556,
+            103.215
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 79
+    },
+    {
+      "id": "WMR105",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 235 / 6500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "061948N",
+          "1025340E"
+        ],
+        [
+          "061110N",
+          "1023956E"
+        ],
+        [
+          "061709N",
+          "1023732E"
+        ],
+        [
+          "062804N",
+          "1022721E"
+        ],
+        [
+          "064147N",
+          "1024147E"
+        ],
+        [
+          "061948N",
+          "1025340E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 88
+    },
+    {
+      "id": "WMR106",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / 6500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "061110N",
+          "1023956E"
+        ],
+        [
+          "061948N",
+          "1025340E"
+        ],
+        [
+          "055622N",
+          "1030620E"
+        ],
+        [
+          "053248N",
+          "1025400E"
+        ],
+        [
+          "053940N",
+          "1024528E"
+        ],
+        [
+          "054500N",
+          "1025025E"
+        ],
+        [
+          "061110N",
+          "1023956E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 90
+    },
+    {
+      "id": "WMR107",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "7000 FT ALT / SFC",
+      "coordinatePairsDms": [
+        [
+          "052958N",
+          "1022349E"
+        ],
+        [
+          "053940N",
+          "1024528E"
+        ],
+        [
+          "053234N",
+          "1025426E"
+        ],
+        [
+          "051556N",
+          "1024533E"
+        ],
+        [
+          "051049N",
+          "1023100E"
+        ],
+        [
+          "052958N",
+          "1022349E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 94
+    },
+    {
+      "id": "WMR108",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "7000 FT / SFC",
+      "coordinatePairsDms": [
+        [
+          "053308N",
+          "1020235E"
+        ],
+        [
+          "052956N",
+          "1022349E"
+        ],
+        [
+          "051048N",
+          "1023100E"
+        ],
+        [
+          "051254N",
+          "1015900E"
+        ],
+        [
+          "053308N",
+          "1020235E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 96
+    },
+    {
+      "id": "WMR109",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 500 / 8000 FT within IPOH CTR : FL 500 / 11000 FT",
+      "coordinatePairsDms": [
+        [
+          "052217N",
+          "1010347E"
+        ],
+        [
+          "053402N",
+          "1020034E"
+        ],
+        [
+          "053308N",
+          "1020232E"
+        ],
+        [
+          "040241N",
+          "1014721E"
+        ],
+        [
+          "043931N",
+          "1011432E"
+        ],
+        [
+          "051828N",
+          "1010256E"
+        ],
+        [
+          "052217N",
+          "1010347E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.37138889,
+            101.06305556
+          ],
+          [
+            5.56722222,
+            102.00944444
+          ],
+          [
+            5.55222222,
+            102.04222222
+          ],
+          [
+            4.04472222,
+            101.78916667
+          ],
+          [
+            4.65861111,
+            101.24222222
+          ],
+          [
+            5.30777778,
+            101.04888889
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 98
+    },
+    {
+      "id": "WMR223",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT / SFC",
+      "coordinatePairsDms": [
+        [
+          "021500N",
+          "1033354E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 2.25,
+        "lng": 103.565,
+        "radiusNM": 5
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 101
+    },
+    {
+      "id": "WMR225",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3500 FT ALT / SFC",
+      "coordinatePairsDms": [
+        [
+          "020230N",
+          "1031824E"
+        ],
+        [
+          "020000N",
+          "1025839E"
+        ],
+        [
+          "021830N",
+          "1032954E"
+        ],
+        [
+          "020230N",
+          "1031824E"
+        ],
+        [
+          "020200N",
+          "1032224E"
+        ],
+        [
+          "020730N",
+          "1032154E"
+        ],
+        [
+          "020000N",
+          "1025839E"
+        ],
+        [
+          "020200N",
+          "1031224E"
+        ],
+        [
+          "021830N",
+          "1032954E"
+        ],
+        [
+          "020730N",
+          "1032224E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 103
+    },
+    {
+      "id": "WMR225A",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT AMSL / SFC",
+      "coordinatePairsDms": [
+        [
+          "020000N",
+          "1025839E"
+        ],
+        [
+          "022637N",
+          "1025250E"
+        ],
+        [
+          "020238N",
+          "1031827E"
+        ],
+        [
+          "023000N",
+          "1034006E"
+        ],
+        [
+          "021830N",
+          "1032954E"
+        ],
+        [
+          "020238N",
+          "1031827E"
+        ],
+        [
+          "020000N",
+          "1025839E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 108
+    },
+    {
+      "id": "WMR225B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT MSL / SFC",
+      "coordinatePairsDms": [
+        [
+          "020730N",
+          "1032154E"
+        ],
+        [
+          "021830N",
+          "1032954E"
+        ],
+        [
+          "023000N",
+          "1034006E"
+        ],
+        [
+          "021255N",
+          "1034006E"
+        ],
+        [
+          "020327N",
+          "1032420E"
+        ],
+        [
+          "020238N",
+          "1031827E"
+        ],
+        [
+          "020730N",
+          "1032154E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 111
+    },
+    {
+      "id": "WMR226",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "020230N",
+          "1031824E"
+        ],
+        [
+          "020000N",
+          "1025839E"
+        ],
+        [
+          "014630N",
+          "1030554E"
+        ],
+        [
+          "020230N",
+          "1031824E"
+        ],
+        [
+          "020200N",
+          "1031224E"
+        ],
+        [
+          "015650N",
+          "1031709E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 113
+    },
+    {
+      "id": "WMR229",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "013730N",
+          "1034952E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 1.625,
+        "lng": 103.83111111,
+        "radiusNM": 1
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 115
+    },
+    {
+      "id": "WMR236",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "030635N",
+          "1014643E"
+        ],
+        [
+          "030959N",
+          "1015055E"
+        ],
+        [
+          "030959N",
+          "1020555E"
+        ],
+        [
+          "025559N",
+          "1020455E"
+        ],
+        [
+          "025659N",
+          "1015041E"
+        ],
+        [
+          "030417N",
+          "1014619E"
+        ],
+        [
+          "030636N",
+          "1014648E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.10972222,
+            101.77861111
+          ],
+          [
+            3.16638889,
+            101.84861111
+          ],
+          [
+            3.16638889,
+            102.09861111
+          ],
+          [
+            2.93305556,
+            102.08194444
+          ],
+          [
+            2.94972222,
+            101.84472222
+          ],
+          [
+            3.07138889,
+            101.77194444
+          ],
+          [
+            3.11,
+            101.78
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 116
+    },
+    {
+      "id": "WMR237",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1500 FT ALT / GND/SEA",
+      "coordinatePairsDms": [
+        [
+          "023659N",
+          "1020325E"
+        ],
+        [
+          "022800N",
+          "1021355E"
+        ],
+        [
+          "021442N",
+          "1015625E"
+        ],
+        [
+          "022530N",
+          "1014355E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.61638889,
+            102.05694444
+          ],
+          [
+            2.46666667,
+            102.23194444
+          ],
+          [
+            2.245,
+            101.94027778
+          ],
+          [
+            2.425,
+            101.73194444
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 117
+    },
+    {
+      "id": "WMR238",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT / GND",
+      "coordinatePairsDms": [
+        [
+          "030307N",
+          "1014117E"
+        ],
+        [
+          "030307N",
+          "1014237E"
+        ],
+        [
+          "030228N",
+          "1014237E"
+        ],
+        [
+          "030228N",
+          "1014117E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.05194444,
+            101.68805556
+          ],
+          [
+            3.05194444,
+            101.71027778
+          ],
+          [
+            3.04111111,
+            101.71027778
+          ],
+          [
+            3.04111111,
+            101.68805556
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 118
+    },
+    {
+      "id": "WMR239A",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "020900N",
+          "1022100E"
+        ],
+        [
+          "021715.30N",
+          "1022913.30E"
+        ],
+        [
+          "020900N",
+          "1024612E"
+        ],
+        [
+          "015500N",
+          "1023900E"
+        ],
+        [
+          "020900N",
+          "1022100E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 119
+    },
+    {
+      "id": "WMR239B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "020900N",
+          "1022100E"
+        ],
+        [
+          "015500N",
+          "1023900E"
+        ],
+        [
+          "014700N",
+          "1023500E"
+        ],
+        [
+          "020000N",
+          "1021700E"
+        ],
+        [
+          "020700N",
+          "1022000E"
+        ],
+        [
+          "020900N",
+          "1022100E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 121
+    },
+    {
+      "id": "WMR240A",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5500 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "014409N",
+          "1030026E"
+        ],
+        [
+          "013202N",
+          "1032147E"
+        ],
+        [
+          "011721N",
+          "1031628E"
+        ],
+        [
+          "012442N",
+          "1025342E"
+        ],
+        [
+          "014409N",
+          "1030026E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 123
+    },
+    {
+      "id": "WMR240B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "015514N",
+          "1023907E"
+        ],
+        [
+          "014409N",
+          "1030026E"
+        ],
+        [
+          "012442N",
+          "1025342E"
+        ],
+        [
+          "013309N",
+          "1022758E"
+        ],
+        [
+          "015514N",
+          "1023907E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 125
+    },
+    {
+      "id": "WMR302A",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 460 / 6500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "030459N",
+          "1004139E"
+        ],
+        [
+          "024405N",
+          "1012847E"
+        ],
+        [
+          "022206N",
+          "1012834E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.08305556,
+            100.69416667
+          ],
+          [
+            2.73472222,
+            101.47972222
+          ],
+          [
+            2.36833333,
+            101.47611111
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 127
+    },
+    {
+      "id": "WMR302B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 460 / 6500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "030459N",
+          "1004139E"
+        ],
+        [
+          "024405N",
+          "1012847E"
+        ],
+        [
+          "024811N",
+          "1012850E"
+        ],
+        [
+          "031534N",
+          "1005407E"
+        ],
+        [
+          "031714N",
+          "1002815E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.08305556,
+            100.69416667
+          ],
+          [
+            2.73472222,
+            101.47972222
+          ],
+          [
+            2.80305556,
+            101.48055556
+          ],
+          [
+            3.25944444,
+            100.90194444
+          ],
+          [
+            3.28722222,
+            100.47083333
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 129
+    },
+    {
+      "id": "WMR403",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "055759N",
+          "1002055E"
+        ],
+        [
+          "062358N",
+          "1000755E"
+        ],
+        [
+          "060959N",
+          "1000355E"
+        ],
+        [
+          "055759N",
+          "1001655E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 131
+    },
+    {
+      "id": "WMR404",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "062358N",
+          "1000755E"
+        ],
+        [
+          "063023N",
+          "1001155E"
+        ],
+        [
+          "062558N",
+          "1001555E"
+        ],
+        [
+          "061538N",
+          "1002125E"
+        ],
+        [
+          "061259N",
+          "1001425E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 133
+    },
+    {
+      "id": "WMR405",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "063023N",
+          "1001155E"
+        ],
+        [
+          "061558N",
+          "1003655E"
+        ],
+        [
+          "062638N",
+          "1003855E"
+        ],
+        [
+          "063143N",
+          "1002155E"
+        ],
+        [
+          "064008N",
+          "1001655E"
+        ],
+        [
+          "063023N",
+          "1001155E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 135
+    },
+    {
+      "id": "WMR406",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 200 / GND",
+      "coordinatePairsDms": [
+        [
+          "061558N",
+          "1003655E"
+        ],
+        [
+          "062638N",
+          "1003855E"
+        ],
+        [
+          "061538N",
+          "1005220E"
+        ],
+        [
+          "055759N",
+          "1010155E"
+        ],
+        [
+          "055759N",
+          "1004330E"
+        ],
+        [
+          "061558N",
+          "1003655E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 137
+    },
+    {
+      "id": "WMR407",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 200 / GND",
+      "coordinatePairsDms": [
+        [
+          "055759N",
+          "1010705E"
+        ],
+        [
+          "055759N",
+          "1010155E"
+        ],
+        [
+          "061538N",
+          "1005220E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 139
+    },
+    {
+      "id": "WMR408",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "060959N",
+          "1003105E"
+        ],
+        [
+          "060419N",
+          "1002745E"
+        ],
+        [
+          "055759N",
+          "1002830E"
+        ],
+        [
+          "055759N",
+          "1003845E"
+        ],
+        [
+          "060229N",
+          "1004205E"
+        ],
+        [
+          "060829N",
+          "1003945E"
+        ],
+        [
+          "060959N",
+          "1003105E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 141
+    },
+    {
+      "id": "WMR409",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "054935N",
+          "1003531E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 5.82638889,
+        "lng": 100.59194444,
+        "radiusNM": 1.5
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 143
+    },
+    {
+      "id": "WMR415",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "4000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "051625N",
+          "1001049E"
+        ],
+        [
+          "051853N",
+          "1001448E"
+        ],
+        [
+          "052244N",
+          "1001540E"
+        ],
+        [
+          "052836N",
+          "1001049E"
+        ],
+        [
+          "051625N",
+          "1001049E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 145
+    },
+    {
+      "id": "WMR416",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "041357N",
+          "1003657E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 4.2325,
+        "lng": 100.61583333,
+        "radiusNM": 3
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 146
+    },
+    {
+      "id": "WMR416A",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "041614N",
+          "1003900E"
+        ],
+        [
+          "041358N",
+          "1003704E"
+        ],
+        [
+          "042247N",
+          "1004543E"
+        ],
+        [
+          "042747N",
+          "1004325E"
+        ],
+        [
+          "042857N",
+          "1003715E"
+        ],
+        [
+          "041624N",
+          "1003523E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 147
+    },
+    {
+      "id": "WMR416B",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "041357N",
+          "1003357E"
+        ],
+        [
+          "041358N",
+          "1003704E"
+        ],
+        [
+          "041357N",
+          "1002157E"
+        ],
+        [
+          "042857N",
+          "1003715E"
+        ],
+        [
+          "041624N",
+          "1003524E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 152
+    },
+    {
+      "id": "WMR416C",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "041357N",
+          "1003357E"
+        ],
+        [
+          "041357N",
+          "1003657E"
+        ],
+        [
+          "040157N",
+          "1004455E"
+        ],
+        [
+          "041057N",
+          "1003653E"
+        ],
+        [
+          "041357N",
+          "1003357E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 154
+    },
+    {
+      "id": "WMR417",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "034459N",
+          "1004455E"
+        ],
+        [
+          "034659N",
+          "1004855E"
+        ],
+        [
+          "034705N",
+          "1011331E"
+        ],
+        [
+          "032429N",
+          "1012007E"
+        ],
+        [
+          "031959N",
+          "1011455E"
+        ],
+        [
+          "031959N",
+          "1005955E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.74972222,
+            100.74861111
+          ],
+          [
+            3.78305556,
+            100.81527778
+          ],
+          [
+            3.78472222,
+            101.22527778
+          ],
+          [
+            3.40805556,
+            101.33527778
+          ],
+          [
+            3.33305556,
+            101.24861111
+          ],
+          [
+            3.33305556,
+            100.99861111
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 156
+    },
+    {
+      "id": "WMR418",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "034705N",
+          "1011331E"
+        ],
+        [
+          "033437N",
+          "1012825E"
+        ],
+        [
+          "032159N",
+          "1013613E"
+        ],
+        [
+          "032459N",
+          "1012619E"
+        ],
+        [
+          "032429N",
+          "1012007E"
+        ],
+        [
+          "034706N",
+          "1011336E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.78472222,
+            101.22527778
+          ],
+          [
+            3.57694444,
+            101.47361111
+          ],
+          [
+            3.36638889,
+            101.60361111
+          ],
+          [
+            3.41638889,
+            101.43861111
+          ],
+          [
+            3.40805556,
+            101.33527778
+          ],
+          [
+            3.785,
+            101.22666667
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 157
+    },
+    {
+      "id": "WMR419",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "041103N",
+          "1002216E"
+        ],
+        [
+          "040135N",
+          "1004531E"
+        ],
+        [
+          "034840N",
+          "1004623E"
+        ],
+        [
+          "032400N",
+          "1001705E"
+        ],
+        [
+          "041705N",
+          "0992000E"
+        ],
+        [
+          "041103N",
+          "1002216E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 158
+    },
+    {
+      "id": "WSR2",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 300 / 3000 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "011000N",
+          "1033324E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 160
+    },
+    {
+      "id": "WBR501",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND / WATER",
+      "coordinatePairsDms": [
+        [
+          "051459N",
+          "1151848E"
+        ],
+        [
+          "053127N",
+          "1154040E"
+        ],
+        [
+          "054729N",
+          "1154018E"
+        ],
+        [
+          "052559N",
+          "1151848E"
+        ],
+        [
+          "051459N",
+          "1151848E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.24972222,
+            115.31333333
+          ],
+          [
+            5.52416667,
+            115.67777778
+          ],
+          [
+            5.79138889,
+            115.67166667
+          ],
+          [
+            5.43305556,
+            115.31333333
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 162
+    },
+    {
+      "id": "WBR508",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000FT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "055152N",
+          "1181921E"
+        ],
+        [
+          "055017N",
+          "1182916E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "053255N",
+          "1181747E"
+        ],
+        [
+          "054127N",
+          "1181228E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "055152N",
+          "1181921E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 163
+    },
+    {
+      "id": "WBR509",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000FT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "054127N",
+          "1181228E"
+        ],
+        [
+          "053255N",
+          "1181747E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "053037N",
+          "1175555E"
+        ],
+        [
+          "054004N",
+          "1175921E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "054127N",
+          "1181228E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 164
+    },
+    {
+      "id": "WBR510",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000FT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "054004N",
+          "1175921E"
+        ],
+        [
+          "053037N",
+          "1175555E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "054139N",
+          "1174246E"
+        ],
+        [
+          "054641N",
+          "1175128E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "054004N",
+          "1175921E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 165
+    },
+    {
+      "id": "WBR511",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "3000FT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "055721N",
+          "1174946E"
+        ],
+        [
+          "055926N",
+          "1173957E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "061559N",
+          "1175156E"
+        ],
+        [
+          "060717N",
+          "1175658E"
+        ],
+        [
+          "055413.62N",
+          "1180429.55E"
+        ],
+        [
+          "055721N",
+          "1174946E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 166
+    },
+    {
+      "id": "WBR517",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 400 / 5000 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "054259N",
+          "1125949E"
+        ],
+        [
+          "063259N",
+          "1140449E"
+        ],
+        [
+          "061259N",
+          "1141949E"
+        ],
+        [
+          "055259N",
+          "1140149E"
+        ],
+        [
+          "054259N",
+          "1125949E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.71638889,
+            112.99694444
+          ],
+          [
+            6.54972222,
+            114.08027778
+          ],
+          [
+            6.21638889,
+            114.33027778
+          ],
+          [
+            5.88305556,
+            114.03027778
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 167
+    },
+    {
+      "id": "WBR518",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "12000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "055259N",
+          "1140149E"
+        ],
+        [
+          "061259N",
+          "1141949E"
+        ],
+        [
+          "060359N",
+          "1142849E"
+        ],
+        [
+          "062325.54N",
+          "1151512.49E"
+        ],
+        [
+          "054203.78N",
+          "1151023.65E"
+        ],
+        [
+          "052506.88N",
+          "1145115.82E"
+        ],
+        [
+          "052844.53N",
+          "1142205.78E"
+        ],
+        [
+          "055259N",
+          "1140149E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 170
+    },
+    {
+      "id": "WBR519",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "40000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "063259N",
+          "1140449E"
+        ],
+        [
+          "073158N",
+          "1152218E"
+        ],
+        [
+          "062029N",
+          "1145618E"
+        ],
+        [
+          "060359N",
+          "1142849E"
+        ],
+        [
+          "061259N",
+          "1141949E"
+        ],
+        [
+          "063259N",
+          "1140449E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 175
+    },
+    {
+      "id": "WBR520",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "12000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "073158N",
+          "1152218E"
+        ],
+        [
+          "080258N",
+          "1160218E"
+        ],
+        [
+          "070258N",
+          "1160218E"
+        ],
+        [
+          "062259N",
+          "1151718E"
+        ],
+        [
+          "062029N",
+          "1145618E"
+        ],
+        [
+          "073158N",
+          "1152218E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 180
+    },
+    {
+      "id": "WBR522",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "052749N",
+          "1182743E"
+        ],
+        [
+          "055500N",
+          "1185500E"
+        ],
+        [
+          "051500N",
+          "1193500E"
+        ],
+        [
+          "043000N",
+          "1184800E"
+        ],
+        [
+          "052749N",
+          "1182743E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.46361111,
+            118.46194444
+          ],
+          [
+            5.91666667,
+            118.91666667
+          ],
+          [
+            5.25,
+            119.58333333
+          ],
+          [
+            4.5,
+            118.8
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 182
+    },
+    {
+      "id": "WBR523",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "055400N",
+          "1160200E"
+        ],
+        [
+          "055400N",
+          "1152200E"
+        ],
+        [
+          "063400N",
+          "1160200E"
+        ],
+        [
+          "055400N",
+          "1160200E"
+        ],
+        [
+          "055400N",
+          "1154200E"
+        ],
+        [
+          "061400N",
+          "1160200E"
+        ],
+        [
+          "055400N",
+          "1154200E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 183
+    },
+    {
+      "id": "WBR524",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "055400N",
+          "1160200E"
+        ],
+        [
+          "063400N",
+          "1160200E"
+        ],
+        [
+          "062742N",
+          "1162524E"
+        ],
+        [
+          "055400N",
+          "1160200E"
+        ],
+        [
+          "061400N",
+          "1160200E"
+        ],
+        [
+          "061230N",
+          "1161030E"
+        ],
+        [
+          "061400N",
+          "1160200E"
+        ],
+        [
+          "063400N",
+          "1160200E"
+        ],
+        [
+          "061230N",
+          "1161030E"
+        ],
+        [
+          "062742N",
+          "1162524E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 185
+    },
+    {
+      "id": "WBR525",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "4000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "055400N",
+          "1160200E"
+        ],
+        [
+          "062742N",
+          "1162524E"
+        ],
+        [
+          "055400N",
+          "1164200E"
+        ],
+        [
+          "055400N",
+          "1160200E"
+        ],
+        [
+          "061230N",
+          "1161030E"
+        ],
+        [
+          "055402N",
+          "1162159E"
+        ],
+        [
+          "061230N",
+          "1161030E"
+        ],
+        [
+          "062742N",
+          "1162524E"
+        ],
+        [
+          "055400N",
+          "1163200E"
+        ],
+        [
+          "055400N",
+          "1164200E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 187
+    },
+    {
+      "id": "WBR560/520",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1500 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "043950N",
+          "1142743E"
+        ],
+        [
+          "044009N",
+          "1142820E"
+        ],
+        [
+          "044309N",
+          "1142648E"
+        ],
+        [
+          "044250N",
+          "1142620E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Compound identifier; reconcile source record",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 189
+    },
+    {
+      "id": "WBR601",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "014500N",
+          "1100051E"
+        ],
+        [
+          "014500N",
+          "1101051E"
+        ],
+        [
+          "013500N",
+          "1101051E"
+        ],
+        [
+          "013500N",
+          "1100100E"
+        ],
+        [
+          "014500N",
+          "1100100E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            1.75,
+            110.01416667
+          ],
+          [
+            1.75,
+            110.18083333
+          ],
+          [
+            1.58333333,
+            110.18083333
+          ],
+          [
+            1.58333333,
+            110.01666667
+          ],
+          [
+            1.75,
+            110.01666667
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 191
+    },
+    {
+      "id": "WBR603",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 150 / 6000 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "014739N",
+          "1100227E"
+        ],
+        [
+          "020653N",
+          "1094624E"
+        ],
+        [
+          "021753N",
+          "1102710E"
+        ],
+        [
+          "015309N",
+          "1102250E"
+        ],
+        [
+          "014739N",
+          "1100227E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 192
+    },
+    {
+      "id": "WBR604",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 150 / 6000 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "011821N",
+          "1103548E"
+        ],
+        [
+          "010848N",
+          "1105213E"
+        ],
+        [
+          "005901N",
+          "1103130E"
+        ],
+        [
+          "011002N",
+          "1102637E"
+        ],
+        [
+          "011821N",
+          "1103548E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 194
+    },
+    {
+      "id": "WBR605",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2500 FT ALT / SFC",
+      "coordinatePairsDms": [
+        [
+          "010656N",
+          "1103459E"
+        ],
+        [
+          "011441N",
+          "1104124E"
+        ],
+        [
+          "011441N",
+          "1105800E"
+        ],
+        [
+          "010527N",
+          "1105958E"
+        ],
+        [
+          "010313N",
+          "1104618E"
+        ],
+        [
+          "010656N",
+          "1103459E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            1.11555556,
+            110.58305556
+          ],
+          [
+            1.24472222,
+            110.69
+          ],
+          [
+            1.24472222,
+            110.96666667
+          ],
+          [
+            1.09083333,
+            110.99944444
+          ],
+          [
+            1.05361111,
+            110.77166667
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 196
+    },
+    {
+      "id": "WBR606",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "12000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "031000N",
+          "1095000E"
+        ],
+        [
+          "040249N",
+          "1105848E"
+        ],
+        [
+          "032000N",
+          "1113500E"
+        ],
+        [
+          "025700N",
+          "1100400E"
+        ],
+        [
+          "031000N",
+          "1095000E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.16666667,
+            109.83333333
+          ],
+          [
+            4.04694444,
+            110.98
+          ],
+          [
+            3.33333333,
+            111.58333333
+          ],
+          [
+            2.95,
+            110.06666667
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 198
+    },
+    {
+      "id": "WBR607",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / 1500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "025600N",
+          "1121300E"
+        ],
+        [
+          "030200N",
+          "1123500E"
+        ],
+        [
+          "025600N",
+          "1123200E"
+        ],
+        [
+          "024700N",
+          "1121200E"
+        ],
+        [
+          "025600N",
+          "1121300E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.93333333,
+            112.21666667
+          ],
+          [
+            3.03333333,
+            112.58333333
+          ],
+          [
+            2.93333333,
+            112.53333333
+          ],
+          [
+            2.78333333,
+            112.2
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 200
+    },
+    {
+      "id": "WBR608",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5000 FT ALT / 1500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "024500N",
+          "1112700E"
+        ],
+        [
+          "025500N",
+          "1115200E"
+        ],
+        [
+          "025300N",
+          "1115200E"
+        ],
+        [
+          "024300N",
+          "1112800E"
+        ],
+        [
+          "024500N",
+          "1112700E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.75,
+            111.45
+          ],
+          [
+            2.91666667,
+            111.86666667
+          ],
+          [
+            2.88333333,
+            111.86666667
+          ],
+          [
+            2.71666667,
+            111.46666667
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 202
+    },
+    {
+      "id": "WBR609",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "6000 FT ALT / 1500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "024800N",
+          "1111700E"
+        ],
+        [
+          "024800N",
+          "1112700E"
+        ],
+        [
+          "022700N",
+          "1112300E"
+        ],
+        [
+          "022700N",
+          "1111700E"
+        ],
+        [
+          "024800N",
+          "1111700E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.8,
+            111.28333333
+          ],
+          [
+            2.8,
+            111.45
+          ],
+          [
+            2.45,
+            111.38333333
+          ],
+          [
+            2.45,
+            111.28333333
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 204
+    },
+    {
+      "id": "WBR610",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "6000 FT ALT / 1500 FT ALT",
+      "coordinatePairsDms": [
+        [
+          "022700N",
+          "1111100E"
+        ],
+        [
+          "022700N",
+          "1111600E"
+        ],
+        [
+          "021400N",
+          "1111600E"
+        ],
+        [
+          "021400N",
+          "1111100E"
+        ],
+        [
+          "022700N",
+          "1111100E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.45,
+            111.18333333
+          ],
+          [
+            2.45,
+            111.26666667
+          ],
+          [
+            2.23333333,
+            111.26666667
+          ],
+          [
+            2.23333333,
+            111.18333333
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 206
+    },
+    {
+      "id": "WBR611",
+      "type": "R",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "A025 / Ground",
+      "coordinatePairsDms": [
+        [
+          "030600N",
+          "1124900E"
+        ],
+        [
+          "030000N",
+          "1125600E"
+        ],
+        [
+          "024500N",
+          "1124000E"
+        ],
+        [
+          "025400N",
+          "1123000E"
+        ],
+        [
+          "030600N",
+          "1124900E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            3.1,
+            112.81666667
+          ],
+          [
+            3,
+            112.93333333
+          ],
+          [
+            2.75,
+            112.66666667
+          ],
+          [
+            2.9,
+            112.5
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 208
+    },
+    {
+      "id": "WMD8",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 210
+    },
+    {
+      "id": "WMD12",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 211
+    },
+    {
+      "id": "WMD21",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 212
+    },
+    {
+      "id": "WMD105",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "034159N",
+          "1032254E"
+        ],
+        [
+          "033859N",
+          "1032554E"
+        ],
+        [
+          "033559N",
+          "1032124E"
+        ],
+        [
+          "033859N",
+          "1031854E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "No unambiguous closure stated",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 213
+    },
+    {
+      "id": "WMD221",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "023130N",
+          "1024130E"
+        ],
+        [
+          "023030N",
+          "1024130E"
+        ],
+        [
+          "022500N",
+          "1023530E"
+        ],
+        [
+          "022500N",
+          "1023100E"
+        ],
+        [
+          "023030N",
+          "1023100E"
+        ],
+        [
+          "023130N",
+          "1024130E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.525,
+            102.69166667
+          ],
+          [
+            2.50833333,
+            102.69166667
+          ],
+          [
+            2.41666667,
+            102.59166667
+          ],
+          [
+            2.41666667,
+            102.51666667
+          ],
+          [
+            2.50833333,
+            102.51666667
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 214
+    },
+    {
+      "id": "WMD222",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "11000 FT ALT / SFC",
+      "coordinatePairsDms": [
+        [
+          "023719.63N",
+          "1022641.96E"
+        ],
+        [
+          "022833.00N",
+          "1023146.00E"
+        ],
+        [
+          "021900.61N",
+          "1023438.10E"
+        ],
+        [
+          "022419.10N",
+          "1022841.24E"
+        ],
+        [
+          "023719.63N",
+          "1022641.96E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 215
+    },
+    {
+      "id": "WMD224",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "12000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "012500N",
+          "1025954E"
+        ],
+        [
+          "013000N",
+          "1025954E"
+        ],
+        [
+          "012700N",
+          "1030954E"
+        ],
+        [
+          "012200N",
+          "1030954E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "No unambiguous closure stated",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 216
+    },
+    {
+      "id": "WMD227",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "021900N",
+          "1041324E"
+        ],
+        [
+          "020000N",
+          "1041324E"
+        ],
+        [
+          "020000N",
+          "1041700E"
+        ],
+        [
+          "021900N",
+          "1041700E"
+        ],
+        [
+          "021900N",
+          "1041324E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            2.31666667,
+            104.22333333
+          ],
+          [
+            2,
+            104.22333333
+          ],
+          [
+            2,
+            104.28333333
+          ],
+          [
+            2.31666667,
+            104.28333333
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 217
+    },
+    {
+      "id": "WMD230",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "*2000 FT ALT / SFC",
+      "coordinatePairsDms": [
+        [
+          "013720N",
+          "1035324E"
+        ],
+        [
+          "013840N",
+          "1035135E"
+        ],
+        [
+          "013704N",
+          "1034954E"
+        ],
+        [
+          "013530N",
+          "1035140E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            1.62222222,
+            103.89
+          ],
+          [
+            1.64444444,
+            103.85972222
+          ],
+          [
+            1.61777778,
+            103.83166667
+          ],
+          [
+            1.59166667,
+            103.86111111
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 218
+    },
+    {
+      "id": "WMD231",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "*2000 FT ALT / SFC",
+      "coordinatePairsDms": [
+        [
+          "013815N",
+          "1034950E"
+        ],
+        [
+          "013927N",
+          "1035028E"
+        ],
+        [
+          "014238N",
+          "1034929E"
+        ],
+        [
+          "014239N",
+          "1034822E"
+        ],
+        [
+          "014133N",
+          "1034627E"
+        ],
+        [
+          "013840N",
+          "1034627E"
+        ],
+        [
+          "013858N",
+          "1034840E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            1.6375,
+            103.83055556
+          ],
+          [
+            1.6575,
+            103.84111111
+          ],
+          [
+            1.71055556,
+            103.82472222
+          ],
+          [
+            1.71083333,
+            103.80611111
+          ],
+          [
+            1.6925,
+            103.77416667
+          ],
+          [
+            1.64444444,
+            103.77416667
+          ],
+          [
+            1.64944444,
+            103.81111111
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 219
+    },
+    {
+      "id": "WMD411",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FT 6500 / SEA",
+      "coordinatePairsDms": [
+        [
+          "054259N",
+          "1001004E"
+        ],
+        [
+          "055659N",
+          "1000155E"
+        ],
+        [
+          "060159N",
+          "1000155E"
+        ],
+        [
+          "060359N",
+          "1000355E"
+        ],
+        [
+          "060359N",
+          "1000855E"
+        ],
+        [
+          "055259N",
+          "1002055E"
+        ],
+        [
+          "054259N",
+          "1001455E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "No unambiguous closure stated",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 220
+    },
+    {
+      "id": "WMD412A",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 500 / SEA",
+      "coordinatePairsDms": [
+        [
+          "054846N",
+          "0990000E"
+        ],
+        [
+          "054846N",
+          "0994912E"
+        ],
+        [
+          "051238N",
+          "0994700E"
+        ],
+        [
+          "050043N",
+          "0994700E"
+        ],
+        [
+          "050043N",
+          "0991140E"
+        ],
+        [
+          "051044N",
+          "0990000E"
+        ],
+        [
+          "054846N",
+          "0990000E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 221
+    },
+    {
+      "id": "WMD414",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "5500FT ALT / GND / SEA",
+      "coordinatePairsDms": [
+        [
+          "054907N",
+          "1001700E"
+        ],
+        [
+          "054918N",
+          "1001815E"
+        ],
+        [
+          "054809N",
+          "1001940E"
+        ],
+        [
+          "054651N",
+          "1002105E"
+        ],
+        [
+          "054539N",
+          "1001920E"
+        ],
+        [
+          "054524N",
+          "1001727E"
+        ],
+        [
+          "054704N",
+          "1001705E"
+        ],
+        [
+          "054907N",
+          "1001700E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.81861111,
+            100.28333333
+          ],
+          [
+            5.82166667,
+            100.30416667
+          ],
+          [
+            5.8025,
+            100.32777778
+          ],
+          [
+            5.78083333,
+            100.35138889
+          ],
+          [
+            5.76083333,
+            100.32222222
+          ],
+          [
+            5.75666667,
+            100.29083333
+          ],
+          [
+            5.78444444,
+            100.28472222
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 223
+    },
+    {
+      "id": "WMD419",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "055800N",
+          "1010659E"
+        ],
+        [
+          "055800N",
+          "1005700E"
+        ],
+        [
+          "054530N",
+          "1004820E"
+        ],
+        [
+          "053750N",
+          "1005100E"
+        ],
+        [
+          "052600N",
+          "1010730E"
+        ],
+        [
+          "052700N",
+          "1011240E"
+        ],
+        [
+          "053040N",
+          "1012030E"
+        ],
+        [
+          "053910N",
+          "1015254E"
+        ],
+        [
+          "054450N",
+          "1014729E"
+        ],
+        [
+          "055800N",
+          "1010659E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 224
+    },
+    {
+      "id": "WMD420",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "UNL / SEA Except for airspace above WMKL CTR Lower Limit is 10,500FT.",
+      "coordinatePairsDms": [
+        [
+          "064824N",
+          "0980000E"
+        ],
+        [
+          "061800N",
+          "0990630E"
+        ],
+        [
+          "061620N",
+          "0991930E"
+        ],
+        [
+          "061800N",
+          "0992730E"
+        ],
+        [
+          "061320N",
+          "0993735E"
+        ],
+        [
+          "054846N",
+          "0994912E"
+        ],
+        [
+          "050515N",
+          "0995100E"
+        ],
+        [
+          "044351N",
+          "0993115E"
+        ],
+        [
+          "060226N",
+          "0980000E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 226
+    },
+    {
+      "id": "WMD421",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "UNL / SEA",
+      "coordinatePairsDms": [
+        [
+          "045211.00N",
+          "1000622.00E"
+        ],
+        [
+          "042938.61N",
+          "0994510.12E"
+        ],
+        [
+          "041553.85N",
+          "1001716.29E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "No unambiguous closure stated",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 234
+    },
+    {
+      "id": "WSD11",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1300 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "012550N",
+          "1034024E"
+        ],
+        [
+          "012333N",
+          "1033904E"
+        ],
+        [
+          "012303N",
+          "1033909E"
+        ],
+        [
+          "012058N",
+          "1033759E"
+        ],
+        [
+          "011933N",
+          "1034009E"
+        ],
+        [
+          "012142N",
+          "1034104E"
+        ],
+        [
+          "012245N",
+          "1034104E"
+        ],
+        [
+          "012440N",
+          "1034124E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Geometry refers to an arc, external boundary, exclusion or another feature",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 235
+    },
+    {
+      "id": "WSD13",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 236
+    },
+    {
+      "id": "WSD14",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 237
+    },
+    {
+      "id": "WSD15",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 238
+    },
+    {
+      "id": "WSD20",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 239
+    },
+    {
+      "id": "WSD44",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 240
+    },
+    {
+      "id": "WSD45",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 550 / SEA",
+      "geometryStatus": "manual-review",
+      "reason": "Unpaired or separately stated coordinates",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 241
+    },
+    {
+      "id": "WBD505",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 150 / GND",
+      "coordinatePairsDms": [
+        [
+          "071826N",
+          "1165922E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 7.30722222,
+        "lng": 116.98944444,
+        "radiusNM": 12
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 242
+    },
+    {
+      "id": "LINK ROUTE ECHO 1",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "geometryStatus": "manual-review",
+      "reason": "Transit corridor is not standalone P/R/D shape",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 243
+    },
+    {
+      "id": "LINK ROUTE ECHO 2",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "geometryStatus": "manual-review",
+      "reason": "Transit corridor is not standalone P/R/D shape",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 244
+    },
+    {
+      "id": "WBD507",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "045644N",
+          "1145814E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 4.94555556,
+        "lng": 114.97055556,
+        "radiusNM": 0.23758099
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 245
+    },
+    {
+      "id": "WBD508",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "044242N",
+          "1150455E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 4.71166667,
+        "lng": 115.08194444,
+        "radiusNM": 0.1187905
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 246
+    },
+    {
+      "id": "WBD509",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "045449N",
+          "1144704E"
+        ],
+        [
+          "045417N",
+          "1144740E"
+        ],
+        [
+          "045041N",
+          "1144602E"
+        ],
+        [
+          "045000N",
+          "1144351E"
+        ],
+        [
+          "045311N",
+          "1144032E"
+        ],
+        [
+          "045603N",
+          "1144511E"
+        ],
+        [
+          "045452N",
+          "1144654E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            4.91361111,
+            114.78444444
+          ],
+          [
+            4.90472222,
+            114.79444444
+          ],
+          [
+            4.84472222,
+            114.76722222
+          ],
+          [
+            4.83333333,
+            114.73083333
+          ],
+          [
+            4.88638889,
+            114.67555556
+          ],
+          [
+            4.93416667,
+            114.75305556
+          ],
+          [
+            4.91444444,
+            114.78166667
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 247
+    },
+    {
+      "id": "WBD509A",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "045407N",
+          "1144730E"
+        ],
+        [
+          "045157N",
+          "1144230E"
+        ],
+        [
+          "045807N",
+          "1143810E"
+        ],
+        [
+          "050432N",
+          "1144700E"
+        ],
+        [
+          "045842N",
+          "1145055E"
+        ],
+        [
+          "045410N",
+          "1144720E"
+        ]
+      ],
+      "geometryStatus": "manual-review",
+      "reason": "Named closing coordinate differs from start",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 249
+    },
+    {
+      "id": "WBD510",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "043857N",
+          "1142710E"
+        ],
+        [
+          "043952N",
+          "1143610E"
+        ],
+        [
+          "043652N",
+          "1143010E"
+        ],
+        [
+          "043652N",
+          "1142620E"
+        ],
+        [
+          "043900N",
+          "1142700E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            4.64916667,
+            114.45277778
+          ],
+          [
+            4.66444444,
+            114.60277778
+          ],
+          [
+            4.61444444,
+            114.50277778
+          ],
+          [
+            4.61444444,
+            114.43888889
+          ],
+          [
+            4.65,
+            114.45
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 250
+    },
+    {
+      "id": "WBD511",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "1000 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "050033N",
+          "1145731E"
+        ],
+        [
+          "050104N",
+          "1145911E"
+        ],
+        [
+          "050021N",
+          "1145917E"
+        ],
+        [
+          "050025N",
+          "1145904E"
+        ],
+        [
+          "050009N",
+          "1145747E"
+        ],
+        [
+          "050018N",
+          "1145731E"
+        ],
+        [
+          "050036N",
+          "1145721E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.00916667,
+            114.95861111
+          ],
+          [
+            5.01777778,
+            114.98638889
+          ],
+          [
+            5.00583333,
+            114.98805556
+          ],
+          [
+            5.00694444,
+            114.98444444
+          ],
+          [
+            5.0025,
+            114.96305556
+          ],
+          [
+            5.005,
+            114.95861111
+          ],
+          [
+            5.01,
+            114.95583333
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 251
+    },
+    {
+      "id": "WBD512",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "a) 750 FT ALT / GND b) 1250 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "050018N",
+          "1145731E"
+        ],
+        [
+          "050009N",
+          "1145747E"
+        ],
+        [
+          "050025N",
+          "1145904E"
+        ],
+        [
+          "045950N",
+          "1145834E"
+        ],
+        [
+          "045944N",
+          "1145731E"
+        ],
+        [
+          "050021N",
+          "1145721E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            5.005,
+            114.95861111
+          ],
+          [
+            5.0025,
+            114.96305556
+          ],
+          [
+            5.00694444,
+            114.98444444
+          ],
+          [
+            4.99722222,
+            114.97611111
+          ],
+          [
+            4.99555556,
+            114.95861111
+          ],
+          [
+            5.00583333,
+            114.95583333
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 252
+    },
+    {
+      "id": "WBD513",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "044727N",
+          "1143710E"
+        ],
+        [
+          "044727N",
+          "1143840E"
+        ],
+        [
+          "044627N",
+          "1143710E"
+        ],
+        [
+          "044627N",
+          "1143840E"
+        ],
+        [
+          "044730N",
+          "1143700E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            4.79083333,
+            114.61944444
+          ],
+          [
+            4.79083333,
+            114.64444444
+          ],
+          [
+            4.77416667,
+            114.61944444
+          ],
+          [
+            4.77416667,
+            114.64444444
+          ],
+          [
+            4.79166667,
+            114.61666667
+          ]
+        ]
+      },
+      "reason": "Source describes a bounded or straight-line area; reviewer must verify the closing edge",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 254
+    },
+    {
+      "id": "WBD514",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "043207N",
+          "1150850E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "circle",
+        "lat": 4.53527778,
+        "lng": 115.14722222,
+        "radiusNM": 0.10799136
+      },
+      "reason": "One explicit center and radius; review limits, activity and source",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 255
+    },
+    {
+      "id": "WBD515",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "500 FT ALT / GND",
+      "coordinatePairsDms": [
+        [
+          "043545N",
+          "1141807E"
+        ],
+        [
+          "043612N",
+          "1141922E"
+        ],
+        [
+          "043447N",
+          "1141957E"
+        ],
+        [
+          "043437N",
+          "1141842E"
+        ],
+        [
+          "043545N",
+          "1141807E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            4.59583333,
+            114.30194444
+          ],
+          [
+            4.60333333,
+            114.32277778
+          ],
+          [
+            4.57972222,
+            114.3325
+          ],
+          [
+            4.57694444,
+            114.31166667
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 256
+    },
+    {
+      "id": "WBD521",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "FL 400 / SEA",
+      "coordinatePairsDms": [
+        [
+          "064200N",
+          "1141700E"
+        ],
+        [
+          "062000N",
+          "1144700E"
+        ],
+        [
+          "070000N",
+          "1151800E"
+        ],
+        [
+          "074400N",
+          "1153600E"
+        ],
+        [
+          "064200N",
+          "1141700E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            6.7,
+            114.28333333
+          ],
+          [
+            6.33333333,
+            114.78333333
+          ],
+          [
+            7,
+            115.3
+          ],
+          [
+            7.73333333,
+            115.6
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 257
+    },
+    {
+      "id": "WBD526",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "10000FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "062800N",
+          "1162500E"
+        ],
+        [
+          "062800N",
+          "1164000E"
+        ],
+        [
+          "061700N",
+          "1164000E"
+        ],
+        [
+          "061700N",
+          "1162500E"
+        ],
+        [
+          "062800N",
+          "1162500E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            6.46666667,
+            116.41666667
+          ],
+          [
+            6.46666667,
+            116.66666667
+          ],
+          [
+            6.28333333,
+            116.66666667
+          ],
+          [
+            6.28333333,
+            116.41666667
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 258
+    },
+    {
+      "id": "WBD527",
+      "type": "D",
+      "source": "https://aip.caam.gov.my/aip/eAIP/2026-11-03/html/eAIP/WM-ENR-5.1-en-MS.html",
+      "reviewRequired": true,
+      "verticalLimitCandidate": "2000 FT ALT / SEA",
+      "coordinatePairsDms": [
+        [
+          "042600N",
+          "1185230E"
+        ],
+        [
+          "042600N",
+          "1185730E"
+        ],
+        [
+          "042200N",
+          "1185730E"
+        ],
+        [
+          "042200N",
+          "1185230E"
+        ],
+        [
+          "042600N",
+          "1185230E"
+        ]
+      ],
+      "geometryStatus": "candidate",
+      "geometry": {
+        "shape": "polygon",
+        "points": [
+          [
+            4.43333333,
+            118.875
+          ],
+          [
+            4.43333333,
+            118.95833333
+          ],
+          [
+            4.36666667,
+            118.95833333
+          ],
+          [
+            4.36666667,
+            118.875
+          ]
+        ]
+      },
+      "reason": "Explicit closed coordinate sequence; review geometry and activity",
+      "sourceSection": "ENR 5.1",
+      "sourceLine": 259
+    }
+  ]
+}
