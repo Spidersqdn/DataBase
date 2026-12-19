@@ -7,7 +7,7 @@ import re
 import zipfile
 from pathlib import Path
 from urllib.parse import urlparse
-from urllib.request import Request, urlopen
+from urllib.request import Request, HTTPRedirectHandler, build_opener
 
 from country_review import valid_ring, write_json
 
@@ -21,15 +21,22 @@ UNZIP_LIMIT = 250 * 1024 * 1024
 def fetch(url):
     def check(u):
         p = urlparse(u)
-        if p.scheme != "https" or p.hostname not in HOSTS or p.username or p.password:
-            raise ValueError("Unexpected HDX download location")
+        host = p.hostname or ""
+        trusted = host in HOSTS or host.endswith(".humdata.org")
+        if p.scheme != "https" or not trusted or p.username or p.password:
+            raise ValueError(f"Unexpected HDX download host: {host}")
+    class CheckedRedirect(HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            check(newurl)
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
     check(url)
-    with urlopen(Request(url, headers={"User-Agent": "AirNavFlow boundary review"}), timeout=90) as res:
+    opener = build_opener(CheckedRedirect())
+    with opener.open(Request(url, headers={"User-Agent": "AirNavFlow boundary review"}), timeout=90) as res:
         check(res.geturl())
         data = res.read(LIMIT + 1)
         if len(data) > LIMIT:
             raise ValueError("HDX response exceeds 50 MiB")
-        return data, {"url": res.geturl(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+        return data, {"url": urlparse(res.geturl())._replace(query="", fragment="").geturl(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
 
 def resource_from(metadata):
     if metadata.get("id") != DATASET or metadata.get("private") is not False:
