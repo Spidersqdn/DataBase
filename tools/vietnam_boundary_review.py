@@ -53,7 +53,7 @@ def resource_from(metadata):
 
 def normalize_geojson(data):
     if data.get("type") != "FeatureCollection" or len(data.get("features", [])) != 34:
-        raise ValueError("Expected exactly 34 ADM1 units")
+        raise ValueError(f"Expected exactly 34 ADM1 units; got {len(data.get('features', []))} ({data.get('type')})")
     result, ids, names = [], set(), set()
     for f in data["features"]:
         p = {k.lower(): v for k, v in f.get("properties", {}).items()}
@@ -101,6 +101,7 @@ def build(output):
     try:
         resource = resource_from(metadata)
         raw, source = fetch(resource["url"])
+        report.update(source=source, resourceId=resource.get("id"))
         candidate = read_zip(raw)
     except Exception as exc:
         report.update(status="blocked", reason=str(exc))
