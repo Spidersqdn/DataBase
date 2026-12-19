@@ -1,0 +1,58 @@
+{
+  "name": "ANF-Cambodia",
+  "code": "KH",
+  "status": "draft",
+  "releaseReady": false,
+  "issuer": "Cambodia Air Traffic Services (CATS), under SSCA",
+  "portal": "https://aim.cats.com.kh/",
+  "eaipPortal": "https://aim.cats.com.kh/eaip.html",
+  "checkedAt": "2026-12-19",
+  "effectiveDate": null,
+  "amendment": null,
+  "editionBase": null,
+  "sourceAccess": {
+    "status": "pending",
+    "note": "Official eAIP page requires registration and terms of use; obtain authorised access and reuse permission.",
+    "redistributionPermission": "unverified"
+  },
+  "mapCoverage": {
+    "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
+    "osmMaxZoom": 13,
+    "terrainMaxZoom": 10
+  },
+  "maps": {
+    "osm": {
+      "url": "https://spidersqdn.github.io/MapData/KH.pmtiles",
+      "bytesAtCheck": 41750805,
+      "release": "mapdata-osm"
+    },
+    "terrain": {
+      "url": "https://spidersqdn.github.io/TerrainData/KH-terrain.pmtiles",
+      "bytesAtCheck": 17035493,
+      "release": "terraindata-z10"
+    },
+    "verifiedHTTP206At": "2026-12-19"
+  },
+  "sectionsToReview": [
+    "GEN 0.4",
+    "GEN 3.1",
+    "AD 1.3",
+    "AD 2",
+    "AD 3",
+    "ENR 2",
+    "ENR 3",
+    "ENR 4",
+    "ENR 5.1",
+    "ENR 6"
+  ],
+  "components": {
+    "database": "pending authorised source and human review",
+    "enroute": "pending source, redistribution permission and georeferencing QA",
+    "chart": "pending source, redistribution permission and QA",
+    "garmin": "pending reviewed database and pack schema validation"
+  },
+  "publication": {
+    "allowed": false,
+    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+  }
+}

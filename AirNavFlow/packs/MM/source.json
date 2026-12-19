@@ -1,0 +1,58 @@
+{
+  "name": "ANF-Myanmar",
+  "code": "MM",
+  "status": "draft",
+  "releaseReady": false,
+  "issuer": "Department of Civil Aviation (Myanmar) — AIS",
+  "portal": "https://ais.gov.mm/",
+  "eaipPortal": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+  "checkedAt": "2026-12-19",
+  "effectiveDate": null,
+  "amendment": null,
+  "editionBase": null,
+  "sourceAccess": {
+    "status": "pending",
+    "note": "Official AIS portal identified; DCA describes AIP subscription; edition and authorised reuse unverified.",
+    "redistributionPermission": "unverified"
+  },
+  "mapCoverage": {
+    "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
+    "osmMaxZoom": 13,
+    "terrainMaxZoom": 10
+  },
+  "maps": {
+    "osm": {
+      "url": "https://spidersqdn.github.io/MapData/MM.pmtiles",
+      "bytesAtCheck": 167891346,
+      "release": "mapdata-osm"
+    },
+    "terrain": {
+      "url": "https://spidersqdn.github.io/TerrainData/MM-terrain.pmtiles",
+      "bytesAtCheck": 90780664,
+      "release": "terraindata-z10"
+    },
+    "verifiedHTTP206At": "2026-12-19"
+  },
+  "sectionsToReview": [
+    "GEN 0.4",
+    "GEN 3.1",
+    "AD 1.3",
+    "AD 2",
+    "AD 3",
+    "ENR 2",
+    "ENR 3",
+    "ENR 4",
+    "ENR 5.1",
+    "ENR 6"
+  ],
+  "components": {
+    "database": "pending authorised source and human review",
+    "enroute": "pending source, redistribution permission and georeferencing QA",
+    "chart": "pending source, redistribution permission and QA",
+    "garmin": "pending reviewed database and pack schema validation"
+  },
+  "publication": {
+    "allowed": false,
+    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+  }
+}
