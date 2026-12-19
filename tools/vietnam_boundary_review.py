@@ -77,10 +77,10 @@ def read_zip(raw):
         files = [i for i in z.infolist() if not i.is_dir()]
         if len(files) > 30 or sum(i.file_size for i in files) > UNZIP_LIMIT:
             raise ValueError("ZIP exceeds safety limit")
-        members = [i for i in files if re.search(r"adm[_ -]?1(?![0-9])", i.filename.lower())
+        members = [i for i in files if re.search(r"adm(?:in)?[_ -]?1(?![0-9])", i.filename.lower())
                    and i.filename.lower().endswith((".geojson", ".json"))]
         if len(members) != 1:
-            raise ValueError("Expected one ADM1 GeoJSON ZIP member")
+            raise ValueError("Expected one ADM1 GeoJSON ZIP member; found: " + ", ".join(i.filename for i in files)[:1000])
         with z.open(members[0]) as f:
             return normalize_geojson(json.load(f))
 
