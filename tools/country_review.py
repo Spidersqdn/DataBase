@@ -6,6 +6,7 @@ import io
 import json
 import math
 import re
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -94,6 +95,9 @@ def provinces(data, iso):
 def review_warnings(code, boundary_meta, actual_count):
     flags = ["Independent AIP confirmation required", "No redistribution approval for official charts",
              "No topology/political boundary certification", "No runway/frequency/airspace/enroute data"]
+    expected = {"MM": 15, "LA": 18, "KH": 25}
+    if code in expected and actual_count != expected[code]:
+        flags.append(f"{code}: expected {expected[code]} first-level units, found {actual_count}; DO NOT promote")
     if code == "VN":
         if actual_count != 34:
             flags.append(f"Vietnam 2025 reform: expected 34 ADM1 units, found {actual_count}; DO NOT promote")
@@ -110,19 +114,35 @@ def build(code, output):
     iso = COUNTRIES[code]
     airport_data, airport_source = fetch(AIRPORTS_URL)
     seeds, excluded = airports(airport_data, code)
-    metadata_data, metadata_source = fetch(GEO_API.format(iso))
-    metadata = json.loads(metadata_data)
-    if metadata.get("boundaryISO") != iso or metadata.get("boundaryType") != "ADM1":
-        raise ValueError("Wrong boundary metadata")
-    # gbOpen carries source attribution and licence metadata. Never infer a right
-    # to republish or rely on the currentness of a boundary from a filename.
-    if not metadata.get("boundaryLicense") or not metadata.get("boundarySource"):
-        raise ValueError("Missing boundary source or licence")
-    url = metadata.get("simplifiedGeometryGeoJSON") or metadata.get("gjDownloadURL")
-    if not isinstance(url, str) or not url:
-        raise ValueError("No downloadable boundary GeoJSON")
-    geo_data, geo_source = fetch(url)
-    province_data = provinces(json.loads(geo_data), iso)
+    if code == "VN":
+        # The geoBoundaries ADM1 file predates the 2025 administrative reform.
+        # Validate the current HDX candidate; fail closed rather than falling back.
+        from vietnam_boundary_review import build as build_vietnam
+        with tempfile.TemporaryDirectory() as temp:
+            vn_dir = Path(temp) / "vn"
+            build_vietnam(vn_dir)
+            vn_report = json.loads((vn_dir / "review-report.json").read_text(encoding="utf-8"))
+            province_data = json.loads((vn_dir / "provinces.candidate.geojson").read_text(encoding="utf-8"))
+        if vn_report.get("provinceCandidates") != 34 or vn_report.get("status") != "draft":
+            raise ValueError("Vietnam boundary review did not pass")
+        metadata = {"boundaryYearRepresented": "2025", "boundaryLicense": vn_report["licenseTitle"],
+                    "boundarySource": vn_report["attribution"], "datasetUrl": vn_report["datasetUrl"],
+                    "licenseUrl": vn_report["licenseUrl"], "excludedNonProvinceFeatures": vn_report["excludedNonProvinceFeatures"]}
+        metadata_source, geo_source = vn_report["metadataSource"], vn_report["source"]
+    else:
+        metadata_data, metadata_source = fetch(GEO_API.format(iso))
+        metadata = json.loads(metadata_data)
+        if metadata.get("boundaryISO") != iso or metadata.get("boundaryType") != "ADM1":
+            raise ValueError("Wrong boundary metadata")
+        # gbOpen carries source attribution and licence metadata. Never infer a right
+        # to republish or rely on the currentness of a boundary from a filename.
+        if not metadata.get("boundaryLicense") or not metadata.get("boundarySource"):
+            raise ValueError("Missing boundary source or licence")
+        url = metadata.get("simplifiedGeometryGeoJSON") or metadata.get("gjDownloadURL")
+        if not isinstance(url, str) or not url:
+            raise ValueError("No downloadable boundary GeoJSON")
+        geo_data, geo_source = fetch(url)
+        province_data = provinces(json.loads(geo_data), iso)
     count = len(province_data["features"])
     output.mkdir(parents=True, exist_ok=False)
     write_json(output/"airports.candidate.json", {"code": code, "source": "OurAirports",
