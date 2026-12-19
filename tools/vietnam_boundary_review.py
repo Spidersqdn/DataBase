@@ -19,20 +19,20 @@ LIMIT = 50 * 1024 * 1024
 UNZIP_LIMIT = 250 * 1024 * 1024
 
 def fetch(url):
-    def check(u):
+    def check(u, redirect=False):
         p = urlparse(u)
         host = p.hostname or ""
-        trusted = host in HOSTS or host.endswith(".humdata.org")
+        trusted = host in HOSTS or host.endswith(".humdata.org") or (redirect and host == "s3.us-east-1.amazonaws.com")
         if p.scheme != "https" or not trusted or p.username or p.password:
             raise ValueError(f"Unexpected HDX download host: {host}")
     class CheckedRedirect(HTTPRedirectHandler):
         def redirect_request(self, req, fp, code, msg, headers, newurl):
-            check(newurl)
+            check(newurl, redirect=True)
             return super().redirect_request(req, fp, code, msg, headers, newurl)
     check(url)
     opener = build_opener(CheckedRedirect())
     with opener.open(Request(url, headers={"User-Agent": "AirNavFlow boundary review"}), timeout=90) as res:
-        check(res.geturl())
+        check(res.geturl(), redirect=True)
         data = res.read(LIMIT + 1)
         if len(data) > LIMIT:
             raise ValueError("HDX response exceeds 50 MiB")
