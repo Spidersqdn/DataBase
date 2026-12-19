@@ -1,0 +1,57 @@
+name: Publish ANF-Malaysia airport charts release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: malaysia-charts-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install --quiet pymupdf pillow numpy
+
+      - name: Build ANF-Malaysia airport chart bundles with cached georeference
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/my-charts"
+          mkdir -p "$OUT"
+          python3 tools/malaysia_charts.py "$OUT" \
+            --download \
+            --authorized-private-use \
+            --compact \
+            --georef-cache AirNavFlow/packs/MY/review/charts-georef.review.json
+          test -s "$OUT/airport-charts/index.json"
+          ls -lh "$OUT/airport-charts/index.json"
+          du -sh "$OUT/airport-charts" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Package malaysia-charts.tar and upload to Release anf-malaysia-charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/my-charts/airport-charts"
+          tar -cf "$RUNNER_TEMP/malaysia-charts.tar" -C "$OUT" .
+          ls -lh "$RUNNER_TEMP/malaysia-charts.tar"
+          TAG="anf-malaysia-charts"
+          if ! gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" \
+              --title "ANF-Malaysia Airport Charts" \
+              --notes "Compact georeferenced CAAM Malaysia airport chart bundles (index.json + W*.pdf) for DataBase Pages /AirNavFlow/packs/MY/charts/."
+          fi
+          gh release upload "$TAG" "$RUNNER_TEMP/malaysia-charts.tar" -R "$GITHUB_REPOSITORY" --clobber
+          gh workflow run build-map-and-deploy.yml -R "$GITHUB_REPOSITORY" --ref main

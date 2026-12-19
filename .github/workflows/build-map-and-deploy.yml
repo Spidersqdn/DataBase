@@ -297,9 +297,14 @@ jobs:
           python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/charts"
           python3 tools/charts_index.py "$RUNNER_TEMP/charts"
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/charts" AirNavFlow/charts "$RUNNER_TEMP/site-charts"
-          sudo apt-get install -y -qq tesseract-ocr
-          pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
-          ANF_COMPACT_CHARTS=1 python3 tools/charts_aip.py "$RUNNER_TEMP/site-charts"
+          if curl -sfL --max-time 20 "https://spidersqdn.github.io/AirNavFlow/charts/index.json" -o "$RUNNER_TEMP/anf-th-charts.json" \
+             && python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert len(d.get("charts") or [])>=30' "$RUNNER_TEMP/anf-th-charts.json"; then
+            echo "Thailand eAIP charts live on AirNavFlow Pages; keeping only encrypted charts on DataBase Pages." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            sudo apt-get install -y -qq tesseract-ocr
+            pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
+            ANF_COMPACT_CHARTS=1 python3 tools/charts_aip.py "$RUNNER_TEMP/site-charts"
+          fi
           rm -rf "$RUNNER_TEMP/charts"
 
       - name: Site folder (one folder per project)
@@ -320,6 +325,15 @@ jobs:
           if gh release view anf-malaysia-maps -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' 2>/dev/null | grep -vq '^0$'; then
             mkdir -p site/AirNavFlow/packs/MY
             gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
+          fi
+          # Stage ANF-Malaysia airport charts from Release "anf-malaysia-charts" into AirNavFlow/packs/MY/charts/ when present.
+          if gh release view anf-malaysia-charts -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx 'malaysia-charts.tar'; then
+            mkdir -p site/AirNavFlow/packs/MY/charts
+            gh release download anf-malaysia-charts -R "$GITHUB_REPOSITORY" -p malaysia-charts.tar -O "$RUNNER_TEMP/malaysia-charts.tar" --clobber
+            tar -xf "$RUNNER_TEMP/malaysia-charts.tar" -C site/AirNavFlow/packs/MY/charts
+            rm -f "$RUNNER_TEMP/malaysia-charts.tar"
+            test -s site/AirNavFlow/packs/MY/charts/index.json
+            du -sh site/AirNavFlow/packs/MY/charts | tee -a "$GITHUB_STEP_SUMMARY"
           fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
 
