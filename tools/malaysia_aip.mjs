@@ -35,6 +35,116 @@ function only(values,label) {
   return v[0];
 }
 
+function sectionRows(html,icao,secNum,nextSecNum){
+  const start=html.indexOf(`id="${icao}-AD-${secNum}"`);
+  if(start<0)return [];
+  const end=nextSecNum?html.indexOf(`id="${icao}-AD-${nextSecNum}"`,start+10):-1;
+  const slice=end>start?html.slice(start,end):html.slice(start,start+80000);
+  return [...slice.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(m=>
+    [...m[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(c=>clean(c[1])));
+}
+
+function readRunways(html,icao){
+  const rows=sectionRows(html,icao,'2.12','2.13');
+  const ends=[];
+  const seen=new Set();
+  for(const r of rows){
+    if(r.length<5)continue;
+    const id=r[0].replace(/^RWY\s*/i,'').trim().toUpperCase();
+    if(!/^\d{2}[LRC]?$/.test(id)||seen.has(id))continue;
+    const dimM=r[2].replace(/[\s,]+/g,'').match(/(\d{3,4})[x×](\d{2,3})/i);
+    if(!dimM)continue;
+    const brgM=r[1].match(/(\d{1,3}(?:\.\d+)?)/);
+    const brg=brgM?String(Math.round(Number(brgM[1]))).padStart(3,'0'):'';
+    const dim=`${dimM[1]}x${dimM[2]}`;
+    const lats=r[4].match(/\b\d{6}(?:\.\d+)?[NS]\b/g)||[];
+    const lons=r[4].match(/\b\d{7}(?:\.\d+)?[EW]\b/g)||[];
+    seen.add(id);
+    ends.push({id,brg,dim,thrLat:lats[0]||'',thrLon:lons[0]||''});
+  }
+  return ends;
+}
+
+function normCommKind(service,callsign){
+  const s=(service+' '+callsign).toUpperCase();
+  if(/\bATIS\b/.test(s))return 'ATIS';
+  if(/CLEARANCE|DELIVERY|\bDEL\b|\bCLR\b/.test(s))return 'DEL';
+  if(/SURFACE MOVEMENT|GROUND|\bSMC\b|\bGND\b/.test(s))return 'GND';
+  if(/AERODROME CONTROL|TOWER|\bTWR\b/.test(s))return 'TWR';
+  if(/DEPARTURE|\bDEP\b/.test(s))return 'DEP';
+  if(/APPROACH|RADAR|\bAPP\b/.test(s))return 'APP';
+  if(/\bAFIS\b|\bFIS\b|\bFIC\b|FLIGHT INFO|AERODROME FLIGHT/.test(s))return 'AFIS';
+  if(/\bACC\b|CONTROL CENTER|AREA CONTROL/.test(s))return 'ACC';
+  if(/EMERGENCY|DISTRESS/.test(s))return '';
+  return service.replace(/[^A-Za-z0-9/ ]/g,'').trim().slice(0,12).toUpperCase();
+}
+
+function readComms(html,icao){
+  const rows=sectionRows(html,icao,'2.18','2.19');
+  const byKind=new Map();
+  for(const r of rows){
+    if(r.length<3)continue;
+    if(/^(Service|1)$/i.test(r[0]))continue;
+    const kind=normCommKind(r[0],r[1]);
+    if(!kind)continue;
+    const freqs=[...r[2].matchAll(/\b((?:1[1-3]\d|2\d{2}|3\d{2})\.\d{1,3})\b/g)].map(m=>m[1].replace(/0+$/,'').replace(/\.$/,'.0'));
+    if(!freqs.length)continue;
+    const list=byKind.get(kind)||[];
+    for(const f of freqs){
+      if(f==='121.5')continue;
+      if(!list.includes(f))list.push(f);
+    }
+    if(list.length)byKind.set(kind,list);
+  }
+  const order=['ATIS','DEL','GND','TWR','APP','DEP','AFIS','ACC'];
+  const entries=[...byKind.entries()].sort((a,b)=>{
+    const ia=order.indexOf(a[0]),ib=order.indexOf(b[0]);
+    return (ia<0?99:ia)-(ib<0?99:ib)||a[0].localeCompare(b[0]);
+  });
+  return entries.map(([k,v])=>[k,v.join(' / ')]);
+}
+
+function normNavKind(raw){
+  const s=raw.toUpperCase();
+  if(/ILS/.test(s))return 'ILS';
+  if(/DVOR.*DME/.test(s))return 'DVOR/DME';
+  if(/VOR.*DME/.test(s))return 'VOR/DME';
+  if(/DVOR/.test(s))return 'DVOR';
+  if(/\bVOR\b/.test(s))return 'VOR';
+  if(/NDB.*DME/.test(s))return 'NDB/DME';
+  if(/\bNDB\b/.test(s))return 'NDB';
+  if(/\bTACAN\b/.test(s))return 'TACAN';
+  if(/\bLOC\b|LOCALIZER/.test(s))return 'LOC';
+  if(/\bDME\b/.test(s))return 'DME';
+  return '';
+}
+
+function readNavaids(html,icao){
+  const rows=sectionRows(html,icao,'2.19','2.20');
+  const out=[];
+  const seen=new Set();
+  for(const r of rows){
+    if(r.length<3)continue;
+    if(/^(Type of aid|1)$/i.test(r[0])||/^ID$/i.test(r[1])||/CAT of ILS/i.test(r[0]))continue;
+    const kind=normNavKind(r[0]);
+    if(!kind)continue;
+    const idM=r[1].match(/\b([A-Z0-9]{2,4})\b/);
+    const id=idM?idM[1]:'';
+    const freqM=r[2].match(/\b(\d{2,3}\.\d{1,3})\s*MHZ\b/i)||r[2].match(/\b(\d{3,4}(?:\.\d+)?)\s*KHZ\b/i);
+    const chM=r[2].match(/\bCH\s*(\d{1,3}[XY])\b/i);
+    const freq=freqM?freqM[1].replace(/(\.\d*?)0+$/,'$1').replace(/\.$/,''):(chM?'CH '+chM[1].toUpperCase():'');
+    if(!freq&&!id)continue;
+    const rwyCol=r[r.length-1]||'';
+    const rwyM=kind==='ILS'||kind==='LOC'?rwyCol.match(/\b(\d{2}[LRC]?)\b/):null;
+    const val=[freq,id?`[${id}]`:'',rwyM?`(RWY ${rwyM[1]})`:''].filter(Boolean).join(' ');
+    const key=kind+'|'+val;
+    if(seen.has(key))continue;
+    seen.add(key);
+    out.push([kind,val,id]);
+  }
+  return out;
+}
+
 export function readAirport(html,icao,url) {
   if(!/^(WM|WB)[A-Z]{2}$/.test(icao))fail('Unexpected ICAO');
   const heading=[...html.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]>/gi)]
@@ -55,7 +165,10 @@ export function readAirport(html,icao,url) {
   const latitude=dms(lat),longitude=dms(lon);
   // Reject obviously wrong hemisphere or geography; this is not a substitute for source review.
   if(latitude<0||latitude>8||longitude<98||longitude>120)fail('ARP outside Malaysia review envelope');
-  return {icao,name,arpDms:[lat,lon],latitude,longitude,elevationFt,source:url};
+  const runways=readRunways(html,icao);
+  const comms=readComms(html,icao);
+  const navaids=readNavaids(html,icao);
+  return {icao,name,arpDms:[lat,lon],latitude,longitude,elevationFt,runways,comms,navaids,source:url};
 }
 
 export function pdfCandidates(html,url) {
