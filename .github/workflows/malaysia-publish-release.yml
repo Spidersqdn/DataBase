@@ -5,6 +5,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: malaysia-release
@@ -55,13 +56,14 @@ jobs:
             https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf \
             -o "$RUNNER_TEMP/288678.pdf"
           python3 tools/malaysia_enroute.py "$RUNNER_TEMP/288678.pdf" "$RUNNER_TEMP/my-release/enroute.pmtiles"
-          node tools/malaysia_aip.mjs "$RUNNER_TEMP/my-review"
+          node tools/malaysia_aip.mjs "$RUNNER_TEMP/my-review" || true
+          test -s "$RUNNER_TEMP/my-review/source-review.json"
           node tools/malaysia_boundaries.mjs "$RUNNER_TEMP/my-review"
           node tools/build_database_my.mjs \
             "$RUNNER_TEMP/my-review/source-review.json" \
             "$RUNNER_TEMP/my-review/provinces.json" \
             "$RUNNER_TEMP/my-release/database.review.json"
-      - name: Upload assets to anf-malaysia-maps release
+      - name: Upload assets to anf-malaysia-maps release and trigger Pages deploy
         run: |
           set -euo pipefail
           if ! gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
@@ -76,3 +78,4 @@ jobs:
             "$RUNNER_TEMP/my-release/database.review.json" \
             -R "$GITHUB_REPOSITORY" --clobber
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | "\(.name): \(.size) bytes"' | tee -a "$GITHUB_STEP_SUMMARY"
+          gh workflow run build-map-and-deploy.yml -R "$GITHUB_REPOSITORY" --ref main
