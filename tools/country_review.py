@@ -95,6 +95,9 @@ def provinces(data, iso):
 def review_warnings(code, boundary_meta, actual_count):
     flags = ["Independent AIP confirmation required", "No redistribution approval for official charts",
              "No topology/political boundary certification", "No runway/frequency/airspace/enroute data"]
+    expected = {"MM": 15, "LA": 18, "KH": 25}
+    if code in expected and actual_count != expected[code]:
+        flags.append(f"{code}: expected {expected[code]} first-level units, found {actual_count}; DO NOT promote")
     if code == "VN":
         if actual_count != 34:
             flags.append(f"Vietnam 2025 reform: expected 34 ADM1 units, found {actual_count}; DO NOT promote")
