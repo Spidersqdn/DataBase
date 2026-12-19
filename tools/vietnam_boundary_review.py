@@ -15,8 +15,8 @@ DATASET = "3cb544a9-9d04-4f54-94e2-93230efd8ceb"
 API = "https://data.humdata.org/api/3/action/package_show?id=" + DATASET
 HOSTS = {"data.humdata.org"}
 OPEN_LICENSES = {"cc-by", "cc-by-igo", "cc-by-4.0", "hdx-odc-by", "odc-by", "cc-zero", "cc0"}
-LIMIT = 50 * 1024 * 1024
-UNZIP_LIMIT = 250 * 1024 * 1024
+LIMIT = 100 * 1024 * 1024
+UNZIP_LIMIT = 400 * 1024 * 1024
 
 def fetch(url):
     def check(u, redirect=False):
@@ -35,7 +35,7 @@ def fetch(url):
         check(res.geturl(), redirect=True)
         data = res.read(LIMIT + 1)
         if len(data) > LIMIT:
-            raise ValueError("HDX response exceeds 50 MiB")
+            raise ValueError("HDX response exceeds 100 MiB")
         return data, {"url": urlparse(res.geturl())._replace(query="", fragment="").geturl(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
 
 def resource_from(metadata):
