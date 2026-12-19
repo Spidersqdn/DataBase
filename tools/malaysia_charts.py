@@ -245,7 +245,7 @@ def bundle(cat,results,out,compact,georef=False,arps=None,georef_cache=None):
       g,n=my_page_geo(pg,title=labels[i],arp=arp)
       geo[i]=g;nts[i]=n
   geo_ok=sum(x is not None for x in geo);nts_ok=sum(x is not None for x in nts)
-  meta={'f':path.name,'title':icao,'aip':True,'bytes':len(final),'pages':len(labels),'labels':labels,'geo':geo,'nts':nts,'reviewRequired':True}
+  meta={'f':path.name,'k':'MY/'+path.name,'title':icao,'aip':True,'bytes':len(final),'pages':len(labels),'labels':labels,'geo':geo,'nts':nts,'reviewRequired':True}
   report.append({'icao':icao,'rawBytes':sum(results[c['url']]['bytes'] for c in group),'baselineBytes':len(base),'bytes':len(final),'pages':len(labels),'georefPages':geo_ok,'ntsPages':nts_ok,'mode':mode,'sha256':digest(final),'index':meta})
   print(f'{icao} bundle {len(labels)} pages (geo={geo_ok}, nts={nts_ok}), {len(base)} -> {len(final)} {mode}',flush=True)
  for icao,group in sorted(by.items()):
@@ -256,7 +256,7 @@ def bundle(cat,results,out,compact,georef=False,arps=None,georef_cache=None):
   (out/'bundle.review.json').write_text(json.dumps({'bundles':report,'errors':errors},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  total_geo=sum(x['georefPages'] for x in report);total_nts=sum(x['ntsPages'] for x in report)
  summary={'releaseReady':False,'airportBundles':len(report),'pages':sum(x['pages'] for x in report),'georefPages':total_geo,'ntsPages':total_nts,'bytes':sum(x['bytes'] for x in report),'baselineBytes':sum(x['baselineBytes'] for x in report),'targetBytes':PACK_LIMIT,'errors':errors,'chartGeoreference':'graticule OCR/vector fit (review required)' if (georef or georef_cache) else 'not generated; view-only charts'}
- (charts/'index.json').write_text(json.dumps([b['index'] for b in report],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ (charts/'index.json').write_text(json.dumps({'charts':[b['index'] for b in report]},ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
  (out/'bundle.summary.json').write_text(json.dumps(summary,indent=2)+'\n',encoding='utf-8')
  print(json.dumps(summary),flush=True)
 def load_arps(source_review):
