@@ -53,6 +53,11 @@ def resource_from(metadata):
 
 def normalize_geojson(data):
     if data.get("type") != "FeatureCollection" or len(data.get("features", [])) != 34:
+        identities = []
+        for feature in data.get("features", []):
+            p = {k.lower(): v for k, v in (feature.get("properties") or {}).items()}
+            identities.append({k: str(v)[:100] for k, v in p.items() if k.startswith("adm1") and ("name" in k or "code" in k or "pcod" in k or k.endswith(("_en", "_vi")))})
+        print("ADM1 mismatch identities (no geometry):", json.dumps(identities, ensure_ascii=False))
         raise ValueError(f"Expected exactly 34 ADM1 units; got {len(data.get('features', []))} ({data.get('type')})")
     result, ids, names = [], set(), set()
     for f in data["features"]:
