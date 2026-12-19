@@ -1,0 +1,32 @@
+name: Vietnam 2025 ADM1 review (no deployment)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_boundary_review.py'
+      - 'tools/test_vietnam_boundary_review.py'
+      - '.github/workflows/vietnam-boundary-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tools -p test_vietnam_boundary_review.py
+      - name: Validate licensed HDX source and 34 units
+        run: |
+          set -euo pipefail
+          python tools/vietnam_boundary_review.py "$RUNNER_TEMP/vn-adm1" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Retain review-only candidate and provenance
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: VN-ADM1-2025-review
+          path: ${{ runner.temp }}/vn-adm1/
+          retention-days: 14
+          if-no-files-found: ignore
