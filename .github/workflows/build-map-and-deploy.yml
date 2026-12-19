@@ -326,6 +326,19 @@ jobs:
             mkdir -p site/AirNavFlow/packs/MY
             gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
           fi
+          # Build compact garmin.json for any staged country pack (MY, and future VN/MM/LA/KH)
+          for pdir in site/AirNavFlow/packs/*; do
+            [ -d "$pdir" ] || continue
+            src=""
+            if [ -s "$pdir/database.json" ]; then
+              src="$pdir/database.json"
+            elif [ -s "$pdir/database.review.json" ]; then
+              src="$pdir/database.review.json"
+            fi
+            if [ -n "$src" ]; then
+              python3 tools/build_garmin_pack.py "$src" "$pdir/garmin.json"
+            fi
+          done
           # Stage ANF-Malaysia airport charts from Release "anf-malaysia-charts" into AirNavFlow/packs/MY/charts/ when present.
           if gh release view anf-malaysia-charts -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx 'malaysia-charts.tar'; then
             mkdir -p site/AirNavFlow/packs/MY/charts
