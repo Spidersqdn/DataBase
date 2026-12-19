@@ -5,6 +5,7 @@ import io
 import json
 import re
 import zipfile
+import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, HTTPRedirectHandler, build_opener
@@ -17,6 +18,9 @@ HOSTS = {"data.humdata.org"}
 OPEN_LICENSES = {"cc-by", "cc-by-igo", "cc-by-4.0", "hdx-odc-by", "odc-by", "cc-zero", "cc0"}
 LIMIT = 100 * 1024 * 1024
 UNZIP_LIMIT = 400 * 1024 * 1024
+# Official 34 localities, checked against the HDX source code/name pairs.
+EXPECTED = dict(enumerate(["Cao Bằng","Điện Biên","Hà Nội","Hà Tĩnh","Lai Châu","Lạng Sơn","Nghệ An","Quảng Ninh","Sơn La","Thanh Hóa","Huế","An Giang","Bắc Ninh","Cà Mau","Cần Thơ","Đà Nẵng","Đắk Lắk","Đồng Nai","Đồng Tháp","Gia Lai","Hải Phòng","Hưng Yên","Khánh Hòa","Lâm Đồng","Lào Cai","Ninh Bình","Phú Thọ","Quảng Ngãi","Quảng Trị","Tây Ninh","Thái Nguyên","TP. Hồ Chí Minh","Tuyên Quang","Vĩnh Long"], 1))
+EXTRA = {"XPI": "Paracel Islands", "XSI": "Spratly Islands"}
 
 def fetch(url):
     def check(u, redirect=False):
@@ -52,30 +56,35 @@ def resource_from(metadata):
     return choices[0]
 
 def normalize_geojson(data):
-    if data.get("type") != "FeatureCollection" or len(data.get("features", [])) != 34:
-        identities = []
-        for feature in data.get("features", []):
-            p = {k.lower(): v for k, v in (feature.get("properties") or {}).items()}
-            identities.append({k: str(v)[:100] for k, v in p.items() if k.startswith("adm1") and ("name" in k or "code" in k or "pcod" in k or k.endswith(("_en", "_vi")))})
-        print("ADM1 mismatch identities (no geometry):", json.dumps(identities, ensure_ascii=False))
-        raise ValueError(f"Expected exactly 34 ADM1 units; got {len(data.get('features', []))} ({data.get('type')})")
-    result, ids, names = [], set(), set()
+    if data.get("type") != "FeatureCollection" or not isinstance(data.get("features"), list):
+        raise ValueError("Expected ADM1 FeatureCollection")
+    result, ids, excluded = [], set(), {}
     for f in data["features"]:
-        p = {k.lower(): v for k, v in f.get("properties", {}).items()}
+        p = {k.lower(): v for k, v in (f.get("properties") or {}).items()}
         key = p.get("adm1_pcode") or p.get("adm1_pcod")
-        name = p.get("adm1_en") or p.get("adm1_name") or p.get("adm1_vi")
-        if (f.get("type") != "Feature" or not isinstance(key, str) or
-                not re.fullmatch(r"VN[A-Z0-9]+", key) or key in ids or
-                not isinstance(name, str) or not name.strip() or name in names):
-            raise ValueError("Missing/duplicate ADM1 P-code or name")
+        name = p.get("adm1_name") or p.get("adm1_en") or p.get("adm1_vi")
+        if not isinstance(key, str) or not isinstance(name, str) or f.get("type") != "Feature":
+            raise ValueError("Missing ADM1 identity")
+        name = unicodedata.normalize("NFC", name.strip())
+        if key in ids:
+            raise ValueError("Duplicate ADM1 identity")
+        ids.add(key)
+        # HDX supplies separate geographic features for these island groups.
+        # They are not additional provinces in the official count of 34.
+        # Record, never silently drop them, without expressing a sovereignty view.
+        if key in EXTRA and name == EXTRA[key]:
+            excluded[key] = name
+            continue
+        if not re.fullmatch(r"VNM\.\d{3}", key) or EXPECTED.get(int(key[4:])) != name:
+            raise ValueError(f"Unexpected ADM1 identity: {key} {name}")
         g = f.get("geometry") or {}
         poly = [g.get("coordinates")] if g.get("type") == "Polygon" else g.get("coordinates") if g.get("type") == "MultiPolygon" else None
         if not poly or not all(isinstance(rings, list) and rings and all(valid_ring(r) for r in rings) for rings in poly):
-            raise ValueError("Invalid ADM1 polygon")
-        ids.add(key)
-        names.add(name)
+            raise ValueError(f"Invalid ADM1 polygon: {key}")
         result.append({"type": "Feature", "geometry": g, "properties": {"name": name, "pcode": key}})
-    return {"type": "FeatureCollection", "features": result}
+    if len(result) != 34:
+        raise ValueError(f"Expected 34 recognised provincial units; got {len(result)}")
+    return {"type": "FeatureCollection", "features": result, "excludedNonProvinceFeatures": excluded}
 
 def read_zip(raw):
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
@@ -113,7 +122,7 @@ def build(output):
         write_json(output / "review-report.json", report)
         raise
     report.update(status="draft", provinceCandidates=len(candidate["features"]), source=source,
-                  resourceId=resource.get("id"), warning="Independent names, topology, licence and attribution review required")
+                  resourceId=resource.get("id"), excludedNonProvinceFeatures=candidate["excludedNonProvinceFeatures"], warning="Independent names, topology, licence and attribution review required")
     write_json(output / "provinces.candidate.geojson", candidate)
     write_json(output / "review-report.json", report)
     print(json.dumps(report, ensure_ascii=False))

@@ -2,13 +2,13 @@ import io
 import json
 import unittest
 import zipfile
-from vietnam_boundary_review import DATASET, resource_from, normalize_geojson, read_zip
+from vietnam_boundary_review import DATASET, EXPECTED, resource_from, normalize_geojson, read_zip
 
 def fixture():
     return {"type": "FeatureCollection", "features": [
-        {"type": "Feature", "properties": {"ADM1_PCODE": f"VN{i:02}", "ADM1_EN": f"Fixture {i}"},
+        {"type": "Feature", "properties": {"ADM1_PCODE": f"VNM.{i:03}", "ADM1_NAME": EXPECTED[i]},
          "geometry": {"type": "Polygon", "coordinates": [[[1,1],[2,1],[2,2],[1,1]]]}}
-        for i in range(34)]}
+        for i in range(1, 35)]}
 
 class VietnamReviewTests(unittest.TestCase):
     def test_license_gate(self):
@@ -29,6 +29,17 @@ class VietnamReviewTests(unittest.TestCase):
             normalize_geojson(data)
         data = fixture()
         data["features"][1]["properties"] = data["features"][0]["properties"]
+        with self.assertRaises(ValueError):
+            normalize_geojson(data)
+
+    def test_nonprovince_features_are_explicitly_reported(self):
+        data = fixture()
+        for code, name in [("XPI", "Paracel Islands"), ("XSI", "Spratly Islands")]:
+            data["features"].append({"type": "Feature", "properties": {"ADM1_PCODE": code, "ADM1_NAME": name}})
+        result = normalize_geojson(data)
+        self.assertEqual(len(result["features"]), 34)
+        self.assertEqual(set(result["excludedNonProvinceFeatures"]), {"XPI", "XSI"})
+        data["features"][-1]["properties"]["ADM1_NAME"] = "Unknown"
         with self.assertRaises(ValueError):
             normalize_geojson(data)
 
