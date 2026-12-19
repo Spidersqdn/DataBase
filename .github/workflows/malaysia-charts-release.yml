@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install Python dependencies
-        run: pip install --quiet pymupdf pillow numpy
+        run: pip install --quiet pymupdf pillow numpy beautifulsoup4
 
       - name: Build ANF-Malaysia airport chart bundles with cached georeference
         run: |
