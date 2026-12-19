@@ -1,0 +1,119 @@
+"""Check the post-2025 Vietnam ADM1 candidate from HDX; never deploy."""
+import argparse
+import hashlib
+import io
+import json
+import re
+import zipfile
+from pathlib import Path
+from urllib.parse import urlparse
+from urllib.request import Request, HTTPRedirectHandler, build_opener
+
+from country_review import valid_ring, write_json
+
+DATASET = "3cb544a9-9d04-4f54-94e2-93230efd8ceb"
+API = "https://data.humdata.org/api/3/action/package_show?id=" + DATASET
+HOSTS = {"data.humdata.org"}
+OPEN_LICENSES = {"cc-by", "cc-by-igo", "cc-by-4.0", "hdx-odc-by", "odc-by", "cc-zero", "cc0"}
+LIMIT = 100 * 1024 * 1024
+UNZIP_LIMIT = 400 * 1024 * 1024
+
+def fetch(url):
+    def check(u, redirect=False):
+        p = urlparse(u)
+        host = p.hostname or ""
+        trusted = host in HOSTS or host.endswith(".humdata.org") or (redirect and host == "s3.us-east-1.amazonaws.com")
+        if p.scheme != "https" or not trusted or p.username or p.password:
+            raise ValueError(f"Unexpected HDX download host: {host}")
+    class CheckedRedirect(HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            check(newurl, redirect=True)
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
+    check(url)
+    opener = build_opener(CheckedRedirect())
+    with opener.open(Request(url, headers={"User-Agent": "AirNavFlow boundary review"}), timeout=90) as res:
+        check(res.geturl(), redirect=True)
+        data = res.read(LIMIT + 1)
+        if len(data) > LIMIT:
+            raise ValueError("HDX response exceeds 100 MiB")
+        return data, {"url": urlparse(res.geturl())._replace(query="", fragment="").geturl(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+
+def resource_from(metadata):
+    if metadata.get("id") != DATASET or metadata.get("private") is not False:
+        raise ValueError("Unexpected or non-public HDX dataset")
+    if metadata.get("license_id", "").lower() not in OPEN_LICENSES:
+        raise ValueError("Explicit supported attribution/open licence required")
+    if not metadata.get("license_title"):
+        raise ValueError("Missing licence title")
+    choices = [r for r in metadata.get("resources", [])
+               if r.get("name", "").lower().endswith(".geojson.zip")]
+    if len(choices) != 1 or not choices[0].get("url"):
+        raise ValueError("Expected one GeoJSON ZIP resource")
+    return choices[0]
+
+def normalize_geojson(data):
+    if data.get("type") != "FeatureCollection" or len(data.get("features", [])) != 34:
+        raise ValueError(f"Expected exactly 34 ADM1 units; got {len(data.get('features', []))} ({data.get('type')})")
+    result, ids, names = [], set(), set()
+    for f in data["features"]:
+        p = {k.lower(): v for k, v in f.get("properties", {}).items()}
+        key = p.get("adm1_pcode") or p.get("adm1_pcod")
+        name = p.get("adm1_en") or p.get("adm1_name") or p.get("adm1_vi")
+        if (f.get("type") != "Feature" or not isinstance(key, str) or
+                not re.fullmatch(r"VN[A-Z0-9]+", key) or key in ids or
+                not isinstance(name, str) or not name.strip() or name in names):
+            raise ValueError("Missing/duplicate ADM1 P-code or name")
+        g = f.get("geometry") or {}
+        poly = [g.get("coordinates")] if g.get("type") == "Polygon" else g.get("coordinates") if g.get("type") == "MultiPolygon" else None
+        if not poly or not all(isinstance(rings, list) and rings and all(valid_ring(r) for r in rings) for rings in poly):
+            raise ValueError("Invalid ADM1 polygon")
+        ids.add(key)
+        names.add(name)
+        result.append({"type": "Feature", "geometry": g, "properties": {"name": name, "pcode": key}})
+    return {"type": "FeatureCollection", "features": result}
+
+def read_zip(raw):
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        files = [i for i in z.infolist() if not i.is_dir()]
+        if len(files) > 30 or sum(i.file_size for i in files) > UNZIP_LIMIT:
+            raise ValueError("ZIP exceeds safety limit")
+        members = [i for i in files if re.search(r"adm(?:in)?[_ -]?1(?![0-9])", i.filename.lower())
+                   and i.filename.lower().endswith((".geojson", ".json"))]
+        if len(members) != 1:
+            raise ValueError("Expected one ADM1 GeoJSON ZIP member; found: " + ", ".join(i.filename for i in files)[:1000])
+        with z.open(members[0]) as f:
+            return normalize_geojson(json.load(f))
+
+def build(output):
+    output.mkdir(parents=True, exist_ok=False)
+    raw, provenance = fetch(API)
+    response = json.loads(raw)
+    if response.get("success") is not True:
+        raise ValueError("HDX API did not succeed")
+    metadata = response["result"]
+    report = {"code": "VN", "releaseReady": False, "status": "licence-check",
+              "expectedADM1": 34, "metadataSource": provenance,
+              "licenseId": metadata.get("license_id"), "licenseTitle": metadata.get("license_title"),
+              "licenseUrl": metadata.get("license_url"), "datasetTitle": metadata.get("title"),
+              "datasetUrl": "https://data.humdata.org/dataset/" + DATASET,
+              "attribution": "General Statistics Office of Vietnam (GSO); UN OCHA / HDX"}
+    write_json(output / "review-report.json", report)
+    try:
+        resource = resource_from(metadata)
+        raw, source = fetch(resource["url"])
+        report.update(source=source, resourceId=resource.get("id"))
+        candidate = read_zip(raw)
+    except Exception as exc:
+        report.update(status="blocked", reason=str(exc))
+        write_json(output / "review-report.json", report)
+        raise
+    report.update(status="draft", provinceCandidates=len(candidate["features"]), source=source,
+                  resourceId=resource.get("id"), warning="Independent names, topology, licence and attribution review required")
+    write_json(output / "provinces.candidate.geojson", candidate)
+    write_json(output / "review-report.json", report)
+    print(json.dumps(report, ensure_ascii=False))
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("output", type=Path)
+    build(p.parse_args().output)
