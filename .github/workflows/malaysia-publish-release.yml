@@ -2,6 +2,12 @@ name: Publish ANF-Malaysia release assets
 
 on:
   workflow_dispatch:
+    inputs:
+      only_enroute_and_db:
+        description: "Only rebuild & upload enroute.pmtiles and database.review.json (keep existing MY.pmtiles / MY-terrain.pmtiles)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -29,11 +35,14 @@ jobs:
       - name: Install build dependencies
         run: |
           python3 -m pip install --quiet pymupdf pmtiles pillow numpy scipy
-          gh release download -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz' -O /tmp/pmtiles.tgz
-          mkdir -p /tmp/pmtiles
-          tar xzf /tmp/pmtiles.tgz -C /tmp/pmtiles
-          sudo install "$(find /tmp/pmtiles -type f -name pmtiles | head -1)" /usr/local/bin/pmtiles
+          if [ "${{ inputs.only_enroute_and_db }}" != "true" ]; then
+            gh release download -R protomaps/go-pmtiles -p '*Linux_x86_64.tar.gz' -O /tmp/pmtiles.tgz
+            mkdir -p /tmp/pmtiles
+            tar xzf /tmp/pmtiles.tgz -C /tmp/pmtiles
+            sudo install "$(find /tmp/pmtiles -type f -name pmtiles | head -1)" /usr/local/bin/pmtiles
+          fi
       - name: Build MY.pmtiles (OSM z13) and MY-terrain.pmtiles (Terrarium z10)
+        if: ${{ !inputs.only_enroute_and_db }}
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/my-release"
@@ -49,13 +58,14 @@ jobs:
           test -n "$SRC"
           pmtiles extract "$SRC" "$RUNNER_TEMP/my-release/MY.pmtiles" --bbox="$BBOX" --maxzoom="$MAXZOOM"
           python3 tools/malaysia_terrain.py "$RUNNER_TEMP/my-release/MY-terrain.pmtiles"
-      - name: Build enroute.pmtiles (ENR 6-3 z5-z10) and database.review.json
+      - name: Build enroute.pmtiles (ENR 6-3 z5-z11 400 DPI) and database.review.json
         run: |
           set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/my-release"
           curl -fsSL --retry 3 --max-time 90 \
             https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf \
             -o "$RUNNER_TEMP/288678.pdf"
-          python3 tools/malaysia_enroute.py "$RUNNER_TEMP/288678.pdf" "$RUNNER_TEMP/my-release/enroute.pmtiles"
+          python3 tools/malaysia_enroute.py "$RUNNER_TEMP/288678.pdf" "$RUNNER_TEMP/my-release/enroute.pmtiles" --zmax 11 --dpi 400
           node tools/malaysia_aip.mjs "$RUNNER_TEMP/my-review" || true
           test -s "$RUNNER_TEMP/my-review/source-review.json"
           node tools/malaysia_boundaries.mjs "$RUNNER_TEMP/my-review"
@@ -71,11 +81,10 @@ jobs:
               --title "ANF-Malaysia Pack Maps (OSM / Terrain / Enroute / Review DB)" \
               --notes "ANF-Malaysia offline map assets staged for DataBase Pages (AirNavFlow/packs/MY/). Airport PDFs kept private."
           fi
-          gh release upload "$TAG" \
-            "$RUNNER_TEMP/my-release/MY.pmtiles" \
-            "$RUNNER_TEMP/my-release/MY-terrain.pmtiles" \
-            "$RUNNER_TEMP/my-release/enroute.pmtiles" \
-            "$RUNNER_TEMP/my-release/database.review.json" \
-            -R "$GITHUB_REPOSITORY" --clobber
+          ASSETS=("$RUNNER_TEMP/my-release/enroute.pmtiles" "$RUNNER_TEMP/my-release/database.review.json")
+          if [ "${{ inputs.only_enroute_and_db }}" != "true" ]; then
+            ASSETS=("$RUNNER_TEMP/my-release/MY.pmtiles" "$RUNNER_TEMP/my-release/MY-terrain.pmtiles" "${ASSETS[@]}")
+          fi
+          gh release upload "$TAG" "${ASSETS[@]}" -R "$GITHUB_REPOSITORY" --clobber
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[] | "\(.name): \(.size) bytes"' | tee -a "$GITHUB_STEP_SUMMARY"
           gh workflow run build-map-and-deploy.yml -R "$GITHUB_REPOSITORY" --ref main

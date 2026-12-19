@@ -40,10 +40,10 @@ function ringToLatLon(ring) {
 export function buildDatabase({ sourceReview, provinces, airspaceInventory, airspaceCandidate }) {
   if (provinces?.type !== 'FeatureCollection' || provinces.features?.length !== 16)
     throw new Error('Expected 16-feature ADM1 provinces FeatureCollection');
-  const apRows = (sourceReview?.airports || [])
+  const sortedAirports = (sourceReview?.airports || [])
     .slice()
-    .sort((a, b) => a.icao.localeCompare(b.icao))
-    .map(a => [
+    .sort((a, b) => a.icao.localeCompare(b.icao));
+  const apRows = sortedAirports.map(a => [
       a.icao,
       '',
       a.name,
@@ -54,6 +54,24 @@ export function buildDatabase({ sourceReview, provinces, airspaceInventory, airs
       ''
     ]);
   if (!apRows.length) throw new Error('No airports in source review');
+
+  const adLines = [];
+  const rwyLines = [];
+  for (const a of sortedAirports) {
+    for (const [k, v] of a.comms || []) adLines.push(`${a.icao} | ${k} | ${v}`);
+    const navIds = [];
+    for (const [k, v, id] of a.navaids || []) {
+      adLines.push(`${a.icao} | ${k} | ${v}`);
+      if (id && !navIds.includes(id)) navIds.push(id);
+    }
+    if (navIds.length) adLines.push(`${a.icao} | MORSE | ${navIds.join(' ')}`);
+    const ends = a.runways || [];
+    for (let i = 0; i + 1 < ends.length; i += 2) {
+      for (const e of [ends[i], ends[i + 1]]) {
+        rwyLines.push(`${a.icao} | ${e.id} | ${e.brg || ''} | ${e.dim || ''} | ${e.thrLat || ''} | ${e.thrLon || ''}`);
+      }
+    }
+  }
 
   const invById = new Map((airspaceInventory?.inventory || []).map(r => [r.id, r]));
   const zones = [];
@@ -96,13 +114,15 @@ export function buildDatabase({ sourceReview, provinces, airspaceInventory, airs
       effectiveDate: sourceReview.effectiveDate || airspaceInventory?.effectiveDate || null,
       releaseReady: false,
       provinces,
-      airports: { airports: apRows },
+      airports: { airports: apRows, ad: adLines.join('\n'), rwy: rwyLines.join('\n') },
       airspace: { airspace: zones }
     },
     summary: {
       provinces: provinces.features.length,
       airports: apRows.length,
       airportsWithState: apRows.filter(r => r[3]).length,
+      adRows: adLines.length,
+      rwyEnds: rwyLines.length,
       airspacePolygons: zones.length,
       prdCandidate,
       prdTotal,

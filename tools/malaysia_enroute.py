@@ -124,10 +124,10 @@ def tile_latlon(z,tx,ty):
  return np.meshgrid(lon,lat)
 def tile_xy(lon,lat,z):
  n=2**z;return (lon+180)/360*n,(1-math.asinh(math.tan(math.radians(lat)))/math.pi)/2*n
-def render_tiles(page,coef,degree,out,report,zmin,zmax):
+def render_tiles(page,coef,degree,out,report,zmin,zmax,dpi=400):
  x0,y0,x1,y1=FRAME
  # Render chart main frame only; omit communication-frequency table inset from geospatial layer.
- sc=220/72
+ sc=dpi/72
  pix=page.get_pixmap(matrix=pymupdf.Matrix(sc,sc),clip=pymupdf.Rect(*FRAME),colorspace=pymupdf.csRGB,alpha=False)
  arr=np.array(Image.frombytes('RGB',(pix.width,pix.height),pix.samples))
  # Pixmap origin reflects rounded clip, so map PDF points using exact pixel origin.
@@ -152,7 +152,7 @@ def render_tiles(page,coef,degree,out,report,zmin,zmax):
     px=(X*sc-pixorigin[0])*sx;py=(Y*sc-pixorigin[1])*sy
     chans=[map_coordinates(a[...,c],[py,px],order=1,mode='constant',cval=255) for c in range(3)]
     rgba=np.dstack(chans+[good.astype(np.uint8)*255]);rgba[~good,:3]=255
-    buf=io.BytesIO();Image.fromarray(rgba,'RGBA').save(buf,'WEBP',lossless=True,method=3)
+    buf=io.BytesIO();Image.fromarray(rgba,'RGBA').save(buf,'WEBP',lossless=False,quality=90,method=4)
     alltiles.append((zxy_to_tileid(z,tx,ty),buf.getvalue()));count+=1
   print(f'z{z} {count} tiles',flush=True)
  alltiles.sort()
@@ -162,10 +162,10 @@ def render_tiles(page,coef,degree,out,report,zmin,zmax):
   for tid,tile in alltiles:writer.write_tile(tid,tile)
   writer.finalize(dict(tile_type=TileType.WEBP,tile_compression=Compression.NONE,min_zoom=zmin,max_zoom=zmax,min_lon_e7=int(w*1e7),min_lat_e7=int(s*1e7),max_lon_e7=int(e*1e7),max_lat_e7=int(n*1e7),center_zoom=6,center_lon_e7=int((w+e)/2*1e7),center_lat_e7=int((s+n)/2*1e7)),dict(name='ENROUTE CHART - MALAYSIAN AIRSPACE - ICAO (REVIEW ONLY)',attribution='CAAM AIP Malaysia ENR 6-3',source=SOURCE,frame=frame,reviewRequired=True,releaseReady=False,maskedInset=True))
  tmp.replace(out)
- report['pmtiles']={'bytes':out.stat().st_size,'tileCount':len(alltiles),'minZoom':zmin,'maxZoom':zmax,'sha256':hashlib.sha256(out.read_bytes()).hexdigest()}
+ report['pmtiles']={'bytes':out.stat().st_size,'tileCount':len(alltiles),'minZoom':zmin,'maxZoom':zmax,'dpi':dpi,'sha256':hashlib.sha256(out.read_bytes()).hexdigest()}
  print(f'{out.name} {out.stat().st_size} bytes',flush=True)
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('pdf',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--zmin',type=int,default=5);ap.add_argument('--zmax',type=int,default=10);ap.add_argument('--fit-only',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('pdf',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--zmin',type=int,default=5);ap.add_argument('--zmax',type=int,default=11);ap.add_argument('--dpi',type=int,default=400);ap.add_argument('--fit-only',action='store_true');a=ap.parse_args()
  with pymupdf.open(a.pdf) as doc:
   if len(doc)!=1 or (round(doc[0].rect.width),round(doc[0].rect.height))!=(3454,1845):raise ValueError('Unexpected ENR 6-3 sheet size')
   page=doc[0];pts,types,excluded=recover(page);coef,degree,stats=validate(pts)
@@ -176,7 +176,7 @@ def main():
   for lon,lat,x,y in pts:
    px=x*.8;py=y*.8;d.ellipse((px-3,py-3,px+3,py+3),outline='#f00000',width=2)
   im.save(a.out.with_name('enroute-georef.preview.png'))
-  if not a.fit_only:render_tiles(page,coef,degree,a.out,report,a.zmin,a.zmax)
+  if not a.fit_only:render_tiles(page,coef,degree,a.out,report,a.zmin,a.zmax,dpi=a.dpi)
   a.out.with_name('enroute-georef.review.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
 if __name__=='__main__':main()
 
