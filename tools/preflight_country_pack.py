@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import math
 import re
 from pathlib import Path
 
@@ -46,8 +47,20 @@ def check_database(db, code):
     z = db.get("airspace") or {}
     if p.get("type") != "FeatureCollection" or not p.get("features") or not a.get("airports"):
         raise ValueError("Database lacks reviewed provinces or airports")
-    if code == "VN" and len(p["features"]) != 34:
-        raise ValueError("VN requires 34 provincial units")
+    expected = {"MM": 15, "LA": 18, "KH": 25, "VN": 34}[code]
+    if not isinstance(p["features"], list) or len(p["features"]) != expected or any(
+        not isinstance(x, dict) or x.get("type") != "Feature" or
+        (x.get("geometry") or {}).get("type") not in ("Polygon", "MultiPolygon")
+        for x in p["features"]
+    ):
+        raise ValueError(f"{code} requires {expected} provincial polygon features")
+    def valid_airport(row):
+        return (isinstance(row, list) and len(row) >= 6 and isinstance(row[0], str)
+                and re.fullmatch(r"[A-Z0-9]{4}", row[0]) and isinstance(row[2], str)
+                and all(isinstance(v, (int, float)) and math.isfinite(v) and abs(v) <= m
+                        for v, m in zip(row[4:6], (90, 180))))
+    if not isinstance(a["airports"], list) or not all(valid_airport(row) for row in a["airports"]):
+        raise ValueError("Airport table format does not match AirNavFlow")
     if not isinstance(a.get("ad"), str) or not isinstance(a.get("rwy"), str) or not isinstance(z.get("airspace"), list):
         raise ValueError("Database missing required AirNavFlow sections")
     if any(isinstance(x, dict) and x.get("reviewRequired") for x in z["airspace"]):
