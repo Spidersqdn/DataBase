@@ -73,6 +73,9 @@ jobs:
             "$RUNNER_TEMP/my-review/source-review.json" \
             "$RUNNER_TEMP/my-review/provinces.json" \
             "$RUNNER_TEMP/my-release/database.review.json"
+          python3 tools/build_garmin_pack.py \
+            "$RUNNER_TEMP/my-release/database.review.json" \
+            "$RUNNER_TEMP/my-release/garmin.json"
       - name: Upload assets to anf-malaysia-maps release and trigger Pages deploy
         run: |
           set -euo pipefail
@@ -81,7 +84,7 @@ jobs:
               --title "ANF-Malaysia Pack Maps (OSM / Terrain / Enroute / Review DB)" \
               --notes "ANF-Malaysia offline map assets staged for DataBase Pages (AirNavFlow/packs/MY/). Airport PDFs kept private."
           fi
-          ASSETS=("$RUNNER_TEMP/my-release/enroute.pmtiles" "$RUNNER_TEMP/my-release/database.review.json")
+          ASSETS=("$RUNNER_TEMP/my-release/enroute.pmtiles" "$RUNNER_TEMP/my-release/database.review.json" "$RUNNER_TEMP/my-release/garmin.json")
           if [ "${{ inputs.only_enroute_and_db }}" != "true" ]; then
             ASSETS=("$RUNNER_TEMP/my-release/MY.pmtiles" "$RUNNER_TEMP/my-release/MY-terrain.pmtiles" "${ASSETS[@]}")
           fi
