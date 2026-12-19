@@ -1,0 +1,45 @@
+name: Country pack source review (no deployment)
+on:
+  pull_request:
+    paths:
+      - 'tools/country_review.py'
+      - 'tools/test_country_review.py'
+      - '.github/workflows/country-pack-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tools -p test_country_review.py
+  review:
+    needs: test
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        country: [MM, LA, KH, VN]
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare review artifacts (not for navigation)
+        env:
+          CODE: ${{ matrix.country }}
+        run: |
+          set -euo pipefail
+          python tools/country_review.py "$CODE" "$RUNNER_TEMP/candidate-$CODE" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save review-only artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-${{ matrix.country }}
+          path: ${{ runner.temp }}/candidate-${{ matrix.country }}/
+          retention-days: 14
+          if-no-files-found: error
