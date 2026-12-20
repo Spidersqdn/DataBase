@@ -114,7 +114,10 @@ def build(code, output):
     iso = COUNTRIES[code]
     airport_data, airport_source = fetch(AIRPORTS_URL)
     seeds, excluded = airports(airport_data, code)
-    if code == "VN":
+    if code in ("MM", "LA"):
+        from mm_la_boundary_review import load_boundaries
+        province_data, metadata, metadata_source, geo_source = load_boundaries(code)
+    elif code == "VN":
         # The geoBoundaries ADM1 file predates the 2025 administrative reform.
         # Validate the current HDX candidate; fail closed rather than falling back.
         from vietnam_boundary_review import build as build_vietnam
