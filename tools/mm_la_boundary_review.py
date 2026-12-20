@@ -6,6 +6,7 @@ import zipfile
 from collections import defaultdict
 from pathlib import Path
 from shapely.geometry import shape, mapping
+from shapely.validation import make_valid, explain_validity
 from shapely.ops import unary_union
 from country_review import valid_ring
 from vietnam_boundary_review import fetch, OPEN_LICENSES
@@ -38,6 +39,7 @@ def normalize(code, data):
     if data.get("type") != "FeatureCollection" or not isinstance(data.get("features"), list):
         raise ValueError("Expected FeatureCollection")
     groups, seen, source_ids = defaultdict(list), set(), defaultdict(list)
+    repairs = []
     source_names = []
     for f in data["features"]:
         pcode, name = identity(f)
@@ -60,8 +62,27 @@ def normalize(code, data):
         if not polys or not all(rings and all(valid_ring(r) for r in rings) for rings in polys):
             raise ValueError("Invalid polygon ring: " + pcode)
         geom = shape(g)
-        if geom.is_empty or not geom.is_valid:
-            raise ValueError("Invalid source topology: " + pcode)
+        if geom.is_empty:
+            raise ValueError("Empty source geometry: " + pcode)
+        if not geom.is_valid:
+            # CAD/topology defects in source polygon rings must not disappear silently.
+            # Keep only polygonal output of GEOS make_valid; reject large source area changes.
+            reason = explain_validity(geom).split("[")[0]
+            before = geom.area
+            fixed = make_valid(geom)
+            def polygon_parts(g):
+                if g.geom_type == "Polygon":
+                    return [g]
+                if g.geom_type in ("GeometryCollection", "MultiPolygon"):
+                    return [p for item in g.geoms for p in polygon_parts(item)]
+                return []
+            parts = polygon_parts(fixed)
+            corrected = unary_union(parts)
+            if corrected.is_empty or not corrected.is_valid or corrected.geom_type not in ("Polygon", "MultiPolygon") or abs(corrected.area - before) > max(before * 1e-4, 1e-10):
+                raise ValueError("Topology repair changes area or fails: " + pcode)
+            repairs.append({"pcode": pcode, "method": "GEOS make_valid polygonal parts", "reason": reason,
+                            "relativeAreaChange": abs(corrected.area - before) / before if before else None})
+            geom = corrected
         groups[group].append(geom)
         source_ids[group].append({"pcode": pcode, "name": name})
     if code == "MM":
@@ -81,7 +102,7 @@ def normalize(code, data):
             raise ValueError("Boundary union failed or overlaps: " + name)
         features.append({"type": "Feature", "geometry": mapping(geom),
                          "properties": {"name": name, "sourceUnits": source_ids[name]}})
-    return {"type": "FeatureCollection", "features": features}
+    return {"type": "FeatureCollection", "features": features, "topologyRepairs": repairs}
 
 def read_zip(raw, code):
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
@@ -113,6 +134,7 @@ def load_boundaries(code):
               "licenseUrl": metadata.get("license_url"), "boundarySource": attribution,
               "datasetUrl": "https://data.humdata.org/dataset/" + dataset,
               "sourceUnits": sum(len(f["properties"]["sourceUnits"]) for f in result["features"]),
+              "topologyRepairs": result["topologyRepairs"],
               "aggregation": "Bago/Shan source subdivisions unioned where present; all source identifiers retained" if code == "MM" else "none"}
     print(json.dumps({"code": code, **report, "provinceCandidates": len(result["features"])}, ensure_ascii=False))
     return result, report, metadata_source, geo_source

@@ -22,3 +22,13 @@ class BoundaryTests(unittest.TestCase):
         self.assertEqual(len(normalize("LA",fixture([f"Fixture {i}" for i in range(18)]))["features"]),18)
         with self.assertRaises(ValueError):
             normalize("LA",fixture(["Fixture"]*18))
+
+    def test_repair_is_logged(self):
+        data = fixture([f"Fixture {i}" for i in range(18)])
+        data["features"][0]["geometry"] = {"type": "MultiPolygon", "coordinates": [
+            [[[0,0],[1,0],[1,1],[0,1],[0,0]]],
+            [[[1,0],[2,0],[2,1],[1,1],[1,0]]]
+        ]}
+        result = normalize("LA", data)
+        self.assertEqual(len(result["topologyRepairs"]), 1)
+        self.assertEqual(result["topologyRepairs"][0]["relativeAreaChange"], 0)
