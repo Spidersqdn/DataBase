@@ -1,0 +1,26 @@
+name: Build expired MM LA reference documents
+on:
+  pull_request:
+    paths:
+      - 'tools/build_expired_reference.py'
+      - '.github/workflows/mm-la-expired-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pymupdf
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
+      - run: python tools/build_expired_reference.py "$RUNNER_TEMP/expired" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expired-mm-la-reference
+          path: ${{ runner.temp }}/expired/
+          if-no-files-found: error
