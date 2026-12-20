@@ -12,8 +12,8 @@
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "Lao PDR reported to ICAO in May 2026 that AIXM installation was complete and eAIP was awaiting internal validation before launch. Older public copies exist; no current official edition or redistribution permission verified.",
-    "redistributionPermission": "unverified",
+    "note": "AIP Amendment 1/25 is documented by Lao PDR's ICAO paper; a complete current authorized edition was not located online. A public older AIP copy has page dates through 2020; do not treat it as current. The May 2026 update reported eAIP still in internal validation.",
+    "redistributionPermission": "owner-confirmed",
     "evidence": [
       {
         "url": "https://www.dcal.gov.la/en/ans",
@@ -23,7 +23,33 @@
         "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2026/2026%20AAITF21/04-Information%20Papers/IP12%20Progress%20Report%20on%20Addressing%20AIS%20AIM%20Deficiencies%20in%20Lao%20PDR.pdf",
         "finding": "Lao PDR's May 2026 report on eAIP development, pending internal validation."
       }
-    ]
+    ],
+    "observedPublications": [
+      {
+        "type": "older-copy",
+        "date": "2020-12-31",
+        "dateType": "observed page date, not complete-edition date",
+        "status": "historical-reference-only",
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/latest%20airac%20aip%20lao%20pdr_amdt%201-20_22.pdf"
+      },
+      {
+        "type": "amendment-reported-in-ICAO-paper",
+        "id": "1/25",
+        "effectiveDate": "2025-10-30",
+        "status": "existence-confirmed-copy-not-located",
+        "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2025/2025%20PBNICG%2012/WPs%20IPs%20Presentations/IP03_LAO-AI4_Update-on-PBN-implementation-in-Lao-PDR.pdf"
+      }
+    ],
+    "missing": [
+      "Complete current AIP, including applicable amendments and supplements",
+      "Authorized complete chart set"
+    ],
+    "permissionEvidence": {
+      "type": "owner-attestation",
+      "confirmedAt": "2026-12-20",
+      "scope": "AirNavFlow use and publication as confirmed by project owner",
+      "note": "No separate licence document independently reviewed."
+    }
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
@@ -63,6 +89,6 @@
   },
   "publication": {
     "allowed": false,
-    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+    "note": "Owner confirmed publication permission. Keep draft until complete current consolidated aviation source, charts and QA are available."
   }
 }

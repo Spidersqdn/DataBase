@@ -12,8 +12,8 @@
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "DCA identifies the electronic AIP in AIXM/PDF and describes subscription access. Public availability of selected pages is not evidence of an open redistribution licence.",
-    "redistributionPermission": "unverified",
+    "note": "Official legacy eAIP index labels a 2022 issue as current. The separate DCA amendment page provides newer replacement-page PDFs, not a verified complete consolidated current edition. Public download is not evidence of permission to redistribute or derive charts.",
+    "redistributionPermission": "owner-confirmed",
     "evidence": [
       {
         "url": "https://dcamyanmar.com/dcadca/index.php?id=44&option=com_content&view=article",
@@ -22,8 +22,65 @@
       {
         "url": "https://ais.gov.mm/",
         "finding": "Official AIS portal; current edition and republication licence not confirmed."
+      },
+      {
+        "url": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+        "finding": "Legacy eAIP index lists 30 May 2022 as currently effective; later amendments exist."
+      },
+      {
+        "url": "https://ais.gov.mm/aip-amdts/",
+        "finding": "Official amendment PDF index with 2025 and 2026 headings."
+      },
+      {
+        "url": "https://ais.gov.mm/wp-content/uploads/2025/07/GEN-0.2.pdf",
+        "finding": "Official record lists AIRAC amendments 01/2022, 01/2024 and 01/2025 in sequence."
       }
-    ]
+    ],
+    "observedPublications": [
+      {
+        "type": "legacy-eaip-index",
+        "date": "2022-05-30",
+        "dateType": "publication date",
+        "status": "not-confirmed-current",
+        "url": "https://www.ais.gov.mm/eAIP/history-en-GB.html"
+      },
+      {
+        "type": "amendment-cover",
+        "id": "01/2024",
+        "publicationDate": "2024-08-22",
+        "effectiveDate": "2024-10-03",
+        "status": "partial-amendment-not-complete-edition",
+        "url": "https://ais.gov.mm/wp-content/uploads/2024/09/Cover-Page.pdf"
+      },
+      {
+        "type": "amendment-cover",
+        "id": "01/2025",
+        "publicationDate": "2025-05-29",
+        "effectiveDate": "2025-07-10",
+        "status": "partial-amendment-not-complete-edition",
+        "url": "https://ais.gov.mm/wp-content/uploads/2025/07/Cover-Page.pdf"
+      },
+      {
+        "type": "amendment-cover",
+        "id": "01/2026",
+        "publicationDate": "2026-11-11",
+        "effectiveDate": "2026-12-24",
+        "status": "future-effective-as-of-2026-12-20",
+        "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf"
+      }
+    ],
+    "missing": [
+      "Complete consolidated AIP or verified base plus all applicable amendments",
+      "Current applicable supplements",
+      "Current authorized chart set"
+    ],
+    "permissionEvidence": {
+      "type": "owner-attestation",
+      "confirmedAt": "2026-12-20",
+      "scope": "AirNavFlow use and publication as confirmed by project owner",
+      "note": "No separate licence document independently reviewed."
+    },
+    "legacyPackageUrl": "https://www.ais.gov.mm/eAIP/2022-05-30/html/index-en-GB.html"
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
@@ -63,6 +120,6 @@
   },
   "publication": {
     "allowed": false,
-    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+    "note": "Owner confirmed publication permission. Keep draft until complete current consolidated aviation source, charts and QA are available."
   }
 }
