@@ -70,15 +70,15 @@ def stamped(doc, pages, output, label):
     for index in pages:
         original = doc[index]
         width,height = original.rect.width,original.rect.height
-        banner = max(36, width*.055)
+        banner = max(60, width*.055)
         page = out.new_page(width=width,height=height+banner)
         page.show_pdf_page(fitz.Rect(0,banner,width,height+banner),doc,index)
         page.draw_rect(fitz.Rect(0,0,width,banner),color=(.7,0,0),fill=(1,.94,.94),width=1)
-        size = min(14, width/28)
-        page.insert_textbox(fitz.Rect(4,3,width-6,banner/2+3),"EXPIRED ISSUE",fontsize=size,
-                            fontname="hebo",color=(.75,0,0),align=fitz.TEXT_ALIGN_RIGHT)
-        page.insert_textbox(fitz.Rect(4,banner/2,width-6,banner-2),"NOT FOR NAVIGATION | HISTORICAL REFERENCE",
-                            fontsize=min(9,width/50),fontname="hebo",color=(.75,0,0),align=fitz.TEXT_ALIGN_RIGHT)
+        for text, font_size, baseline in (("EXPIRED ISSUE", min(18,width/20), 23),
+                ("NOT FOR NAVIGATION | HISTORICAL REFERENCE", min(10,width/48), 42)):
+            text_width = fitz.get_text_length(text, fontname="hebo", fontsize=font_size)
+            page.insert_text((max(4,width-10-text_width),baseline),text,fontsize=font_size,
+                             fontname="hebo",color=(.75,0,0),overlay=True)
     out.set_metadata({"title":"EXPIRED ISSUE - "+label,"subject":"Historical reference only; not for navigation"})
     output.parent.mkdir(parents=True,exist_ok=True)
     out.save(output,garbage=4,deflate=True)
@@ -130,7 +130,7 @@ def build(folder):
                 if len(found)<2:
                     results["LA"]["notes"].append("Not all actual lower/upper chart images could be identified; no substitute chart manufactured.")
         except Exception as exc:
-            results["LA"]["notes"].append("Source review failed: "+type(exc).__name__)
+            results["LA"]["notes"].append("Source review failed: "+type(exc).__name__+": "+str(exc)[:120])
         for url in MM_URLS:
             try:
                 mm=temp/"mm.pdf"
