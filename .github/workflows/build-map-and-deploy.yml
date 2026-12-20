@@ -307,6 +307,9 @@ jobs:
           fi
           rm -rf "$RUNNER_TEMP/charts"
 
+      - name: Verify new country map Pages endpoints before excluding legacy MY map files
+        run: python3 tools/check_country_map_pages.py
+
       - name: Site folder (one folder per project)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -321,11 +324,15 @@ jobs:
             cp -r "$RUNNER_TEMP/site-charts" site/AirNavFlow/charts
           fi
           find site/AirNavFlow/poc -type f -iname "*.txt" -delete 2>/dev/null || true   # never serve plain POC contacts
-          # Stage ANF-Malaysia assets from Release "anf-malaysia-maps" into AirNavFlow/packs/MY/ when present.
-          if gh release view anf-malaysia-maps -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' 2>/dev/null | grep -vq '^0$'; then
-            mkdir -p site/AirNavFlow/packs/MY
-            gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
-          fi
+          # OSM and Terrain now live on MapData and TerrainData; stage only MY aviation assets.
+          # Fail before deployment if the replacement endpoints or mandatory MY assets are unavailable.
+          mkdir -p site/AirNavFlow/packs/MY
+          gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber \
+            -p enroute.pmtiles -p database.review.json
+          test -s site/AirNavFlow/packs/MY/enroute.pmtiles
+          test -s site/AirNavFlow/packs/MY/database.review.json
+          test ! -e site/AirNavFlow/packs/MY/MY.pmtiles
+          test ! -e site/AirNavFlow/packs/MY/MY-terrain.pmtiles
           # Build compact garmin.json for any staged country pack (MY, and future VN/MM/LA/KH)
           for pdir in site/AirNavFlow/packs/*; do
             [ -d "$pdir" ] || continue
@@ -353,6 +360,17 @@ jobs:
       - name: Add place-search index to the site (CoWork/places.json)
         run: |
           if [ -f map/places.json ]; then mkdir -p site/CoWork && cp map/places.json site/CoWork/; ls -lh site/CoWork/places.json; fi
+
+      - name: Enforce DataBase Pages size budget
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("site")
+          size = sum(f.stat().st_size for f in p.rglob("*") if f.is_file())
+          print(f"DataBase site: {size:,} bytes")
+          if size >= 950_000_000:
+              raise SystemExit("DataBase Pages must stay below 950 MB")
+          PY
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
