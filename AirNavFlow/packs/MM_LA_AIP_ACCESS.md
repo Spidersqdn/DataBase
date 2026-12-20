@@ -20,4 +20,6 @@ Could you advise how to obtain the complete, currently effective civil AIP, appl
 Thank you.
 
 ## Gate
-No edition has been approved or downloaded into this repository. Keep production fields and release flags unset. Historical and future-effective material is reference only. Publicly readable does not establish permission for redistribution; obtain applicable terms from the issuer. No AIP content, charts or binary files staged.
+The project owner confirmed publication permission on 2026-12-20; separate written licence evidence was not independently reviewed. No complete current edition has been validated or downloaded into this repository. Keep production fields and release flags unset. Historical and future-effective material is reference only. Publicly readable does not establish permission for redistribution; retain applicable terms from the issuer. No AIP content, charts or binary files staged.
+
+The manual source availability workflow probes the legacy index, amendment covers/record and older Lao reference using bounded HTML and PDF signatures only. It records availability, dates, and counts, not operational content. The record of amendments lists 01/2022, 01/2024 and 01/2025; the complete page chain and current supplements still require review. A successful workflow is not a release approval.
