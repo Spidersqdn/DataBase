@@ -5,6 +5,8 @@ on:
       - 'tools/build_mm_la_reference.py'
       - 'tools/test_build_mm_la_reference.py'
       - '.github/workflows/mm-la-reference.yml'
+      - 'tools/build_geographic_pack.py'
+      - 'tools/test_build_geographic_pack.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,6 +20,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install shapely==2.1.2
       - run: python -m unittest discover -s tools -p test_build_mm_la_reference.py
+      - run: python -m unittest discover -s tools -p test_build_geographic_pack.py
       - run: |
           set -euo pipefail
           for code in MM LA; do
@@ -27,4 +30,21 @@ jobs:
         with:
           name: mm-la-geographic-reference
           path: ${{ runner.temp }}/reference/
+          if-no-files-found: error
+      - name: Assemble downloadable geographic Country Packs
+        run: |
+          set -euo pipefail
+          python tools/build_geographic_pack.py MM "$RUNNER_TEMP/reference/MM/reference.json" "$RUNNER_TEMP/packs/ANF-Myanmar.airnavpack" | tee -a "$GITHUB_STEP_SUMMARY"
+          python tools/build_geographic_pack.py LA "$RUNNER_TEMP/reference/LA/reference.json" "$RUNNER_TEMP/packs/ANF-Laos.airnavpack" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ANF-Myanmar-geographic-pack
+          path: ${{ runner.temp }}/packs/ANF-Myanmar.airnavpack
+          compression-level: 0
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ANF-Laos-geographic-pack
+          path: ${{ runner.temp }}/packs/ANF-Laos.airnavpack
+          compression-level: 0
           if-no-files-found: error
