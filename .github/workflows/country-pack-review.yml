@@ -4,6 +4,10 @@ on:
     paths:
       - 'tools/country_review.py'
       - 'tools/test_country_review.py'
+      - 'tools/mm_la_boundary_review.py'
+      - 'tools/country_reference_review.py'
+      - 'tools/test_country_reference_review.py'
+      - 'tools/test_mm_la_boundary_review.py'
       - 'tools/vietnam_boundary_review.py'
       - 'tools/test_vietnam_boundary_review.py'
       - '.github/workflows/country-pack-review.yml'
@@ -18,6 +22,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install shapely==2.1.2
+      - run: python -m unittest discover -s tools -p test_mm_la_boundary_review.py
+      - run: python -m unittest discover -s tools -p test_country_reference_review.py
       - run: python -m unittest discover -s tools -p test_country_review.py
       - run: python -m unittest discover -s tools -p test_vietnam_boundary_review.py
   review:
@@ -33,6 +40,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install shapely==2.1.2
       - name: Prepare review artifacts (not for navigation)
         env:
           CODE: ${{ matrix.country }}

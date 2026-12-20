@@ -114,7 +114,10 @@ def build(code, output):
     iso = COUNTRIES[code]
     airport_data, airport_source = fetch(AIRPORTS_URL)
     seeds, excluded = airports(airport_data, code)
-    if code == "VN":
+    if code in ("MM", "LA"):
+        from mm_la_boundary_review import load_boundaries
+        province_data, metadata, metadata_source, geo_source = load_boundaries(code)
+    elif code == "VN":
         # The geoBoundaries ADM1 file predates the 2025 administrative reform.
         # Validate the current HDX candidate; fail closed rather than falling back.
         from vietnam_boundary_review import build as build_vietnam
@@ -156,6 +159,12 @@ def build(code, output):
               "sources": {"airportCsv": airport_source, "boundaryMetadata": metadata_source, "boundaryGeoJSON": geo_source},
               "warnings": review_warnings(code, metadata, count)}
     write_json(output/"review-report.json", report)
+    if code in ("MM", "LA"):
+        from country_reference_review import build_reference
+        reference = build_reference(code, province_data, seeds, report)
+        write_json(output/"geographic-review-checklist.json", reference)
+        print(json.dumps({"code": code, "geographicMatches": reference["matches"],
+                          "reviewOnly": True}, ensure_ascii=False))
     print(json.dumps({k:v for k,v in report.items() if k!="sources"}, ensure_ascii=False))
 
 if __name__ == "__main__":
