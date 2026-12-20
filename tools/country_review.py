@@ -159,6 +159,12 @@ def build(code, output):
               "sources": {"airportCsv": airport_source, "boundaryMetadata": metadata_source, "boundaryGeoJSON": geo_source},
               "warnings": review_warnings(code, metadata, count)}
     write_json(output/"review-report.json", report)
+    if code in ("MM", "LA"):
+        from country_reference_review import build_reference
+        reference = build_reference(code, province_data, seeds, report)
+        write_json(output/"geographic-review-checklist.json", reference)
+        print(json.dumps({"code": code, "geographicMatches": reference["matches"],
+                          "reviewOnly": True}, ensure_ascii=False))
     print(json.dumps({k:v for k,v in report.items() if k!="sources"}, ensure_ascii=False))
 
 if __name__ == "__main__":

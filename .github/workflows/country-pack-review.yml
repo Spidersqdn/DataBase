@@ -5,6 +5,8 @@ on:
       - 'tools/country_review.py'
       - 'tools/test_country_review.py'
       - 'tools/mm_la_boundary_review.py'
+      - 'tools/country_reference_review.py'
+      - 'tools/test_country_reference_review.py'
       - 'tools/test_mm_la_boundary_review.py'
       - 'tools/vietnam_boundary_review.py'
       - 'tools/test_vietnam_boundary_review.py'
@@ -22,6 +24,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install shapely==2.1.2
       - run: python -m unittest discover -s tools -p test_mm_la_boundary_review.py
+      - run: python -m unittest discover -s tools -p test_country_reference_review.py
       - run: python -m unittest discover -s tools -p test_country_review.py
       - run: python -m unittest discover -s tools -p test_vietnam_boundary_review.py
   review:

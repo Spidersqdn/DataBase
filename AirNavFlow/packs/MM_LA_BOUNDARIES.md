@@ -5,3 +5,5 @@ Use HDX COD-AB with live licence metadata. Myanmar: [MIMU/OCHA source](https://d
 Laos: [OCHA COD-AB](https://data.humdata.org/dataset/9eb6aff1-9e3f-43d3-99a6-f415fe4b4dff), source boundaries 2019, reviewed in 2025; require 18 distinct provinces/prefecture. No fallback to older source if validation fails.
 
 All outputs remain draft review-only. No AIP, charts, enroute, or operational aviation fields are produced. No repository binary assets or Pages changes.
+
+The review artifacts also include `geographic-review-checklist.json`: each scheduled public airport candidate is matched to the provincial polygon(s) covering its point. Ambiguous and outside results are explicitly reported rather than assigned by proximity. This is a human-review checklist, not an importable AirNavFlow database; all official aviation fields and source approval remain pending.
