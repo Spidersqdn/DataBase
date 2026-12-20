@@ -5,15 +5,25 @@
   "releaseReady": false,
   "issuer": "Vietnam Aeronautical Information Centre (VNAIC) / VATM",
   "portal": "https://english.caa.gov.vn/doc/others/aip-viet-nam.htm",
-  "eaipPortal": "https://www.vnaic.vn/",
-  "checkedAt": "2026-12-19",
+  "eaipPortal": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
+  "checkedAt": "2026-12-20",
   "effectiveDate": null,
   "amendment": null,
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "CAAV links to VNAIC for AIP products; edition and authorised reuse unverified.",
-    "redistributionPermission": "unverified"
+    "note": "VATM's official instructions describe electronic AIP and amendments as restricted products accessed with an assigned account. Viewing/downloading permission does not establish public redistribution permission.",
+    "redistributionPermission": "unverified",
+    "evidence": [
+      {
+        "url": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
+        "finding": "Official AIP access procedure."
+      },
+      {
+        "url": "https://aim.vatm.vn/index.php?Itemid=161&id=157%3Ahng-dn-truy-cp-cho-ngi-dung&lang=en&layout=blog&option=com_content&view=category",
+        "finding": "Official user access instructions for restricted AIP products."
+      }
+    ]
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",

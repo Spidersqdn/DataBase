@@ -6,14 +6,24 @@
   "issuer": "Department of Civil Aviation (Myanmar) — AIS",
   "portal": "https://ais.gov.mm/",
   "eaipPortal": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "effectiveDate": null,
   "amendment": null,
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "Official AIS portal identified; DCA describes AIP subscription; edition and authorised reuse unverified.",
-    "redistributionPermission": "unverified"
+    "note": "DCA identifies the electronic AIP in AIXM/PDF and describes subscription access. Public availability of selected pages is not evidence of an open redistribution licence.",
+    "redistributionPermission": "unverified",
+    "evidence": [
+      {
+        "url": "https://dcamyanmar.com/dcadca/index.php?id=44&option=com_content&view=article",
+        "finding": "Official DCA description of subscription and electronic AIP."
+      },
+      {
+        "url": "https://ais.gov.mm/",
+        "finding": "Official AIS portal; current edition and republication licence not confirmed."
+      }
+    ]
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
