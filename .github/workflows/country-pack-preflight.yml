@@ -4,6 +4,8 @@ on:
     paths:
       - 'tools/preflight_country_pack.py'
       - 'tools/test_preflight_country_pack.py'
+      - 'tools/build_local_country_pack.py'
+      - 'tools/test_build_local_country_pack.py'
       - '.github/workflows/country-pack-preflight.yml'
   workflow_dispatch:
 permissions:
@@ -17,3 +19,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tools -p test_preflight_country_pack.py
+      - run: python -m unittest discover -s tools -p test_build_local_country_pack.py
