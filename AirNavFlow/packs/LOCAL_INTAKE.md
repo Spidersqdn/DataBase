@@ -24,3 +24,7 @@ Example approval fields (fill with actual information; do not commit):
 ```
 
 Run locally with Python 3.12: `python tools/preflight_country_pack.py MM /path/to/MM`. The output inventories sizes and SHA-256 checksums and returns failure for missing/invalid components. The script never uploads, publishes, or creates an archive. A pass verifies structural completeness only, not licensing, chart alignment, currentness, or flight safety. Use the application's existing import workflow for locally authorized data. Any subsequent public release requires separate explicit redistribution approval and Pages-size verification. 
+
+## Local archive build
+
+Once the reviewed inputs pass preflight, run `python tools/build_local_country_pack.py MM /path/to/MM /path/to/ANF-Myanmar.airnavpack` (LA likewise). The builder streams files to a local archive using the app's v1 manifest and verified byte sizes/checksums; requires a local filesystem supporting hard links for the final no-overwrite operation. It never publishes or downloads data. Do not share the archive unless the relevant rights authorize that distribution; it includes local unencrypted PDFs. Tests use synthetic files, not real charts. Import on iOS still requires a device test and sufficient storage.
