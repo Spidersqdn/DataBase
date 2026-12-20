@@ -350,9 +350,22 @@ jobs:
           fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
 
+      - name: Stage MM and LA geographic references (not aviation databases)
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet shapely==2.1.2
+          for code in MM LA; do
+            python3 tools/build_mm_la_reference.py "$code" "site/AirNavFlow/packs/$code/reference.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+
       - name: Add place-search index to the site (CoWork/places.json)
         run: |
           if [ -f map/places.json ]; then mkdir -p site/CoWork && cp map/places.json site/CoWork/; ls -lh site/CoWork/places.json; fi
+
+      - name: Check complete Pages size
+        run: |
+          # The full site must remain under the Pages ceiling.
+          python3 -c 'from pathlib import Path; size=sum(p.stat().st_size for p in Path("site").rglob("*") if p.is_file()); print("Site bytes:",size); assert size < 950_000_000'
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
