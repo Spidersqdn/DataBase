@@ -1,0 +1,22 @@
+name: Verify split country map Pages
+
+on:
+  pull_request:
+    paths:
+      - 'tools/check_country_map_pages.py'
+      - 'tools/test_check_country_map_pages.py'
+      - '.github/workflows/country-map-cutover-check.yml'
+      - '.github/workflows/build-map-and-deploy.yml'
+      - '.github/workflows/malaysia-publish-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tools -p test_check_country_map_pages.py
+      - run: python3 tools/check_country_map_pages.py | tee -a "$GITHUB_STEP_SUMMARY"
