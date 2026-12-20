@@ -6,14 +6,20 @@
   "issuer": "Cambodia Air Traffic Services (CATS), under SSCA",
   "portal": "https://aim.cats.com.kh/",
   "eaipPortal": "https://aim.cats.com.kh/eaip.html",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "effectiveDate": null,
   "amendment": null,
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "Official eAIP page requires registration and terms of use; obtain authorised access and reuse permission.",
-    "redistributionPermission": "unverified"
+    "note": "CATS requires authorized reuse for extraction, storage, modification and redistribution of eAIP contents; registration is required for first-time readers. Do not mirror or transform charts without authorization.",
+    "redistributionPermission": "unverified",
+    "evidence": [
+      {
+        "url": "https://aim.cats.com.kh/eaip.html",
+        "finding": "Official eAIP access and terms; authorization required for extraction and redistribution."
+      }
+    ]
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",

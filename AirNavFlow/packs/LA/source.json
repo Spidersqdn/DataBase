@@ -6,14 +6,24 @@
   "issuer": "Department of Civil Aviation (Lao PDR) — AIS",
   "portal": "https://www.dcal.gov.la/en/ans",
   "eaipPortal": null,
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-20",
   "effectiveDate": null,
   "amendment": null,
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "Official DCA ANS portal identified; current AIP download and edition not verified. Obtain from DCA/AIS.",
-    "redistributionPermission": "unverified"
+    "note": "Lao PDR reported to ICAO in May 2026 that AIXM installation was complete and eAIP was awaiting internal validation before launch. Older public copies exist; no current official edition or redistribution permission verified.",
+    "redistributionPermission": "unverified",
+    "evidence": [
+      {
+        "url": "https://www.dcal.gov.la/en/ans",
+        "finding": "Official DCA air navigation services portal."
+      },
+      {
+        "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2026/2026%20AAITF21/04-Information%20Papers/IP12%20Progress%20Report%20on%20Addressing%20AIS%20AIM%20Deficiencies%20in%20Lao%20PDR.pdf",
+        "finding": "Lao PDR's May 2026 report on eAIP development, pending internal validation."
+      }
+    ]
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
