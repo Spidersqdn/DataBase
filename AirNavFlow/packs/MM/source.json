@@ -12,7 +12,7 @@
   "editionBase": null,
   "sourceAccess": {
     "status": "pending",
-    "note": "DCA identifies the electronic AIP in AIXM/PDF and describes subscription access. Public availability of selected pages is not evidence of an open redistribution licence.",
+    "note": "Official legacy eAIP index labels a 2022 issue as current. The separate DCA amendment page provides newer replacement-page PDFs, not a verified complete consolidated current edition. Public download is not evidence of permission to redistribute or derive charts.",
     "redistributionPermission": "unverified",
     "evidence": [
       {
@@ -22,7 +22,46 @@
       {
         "url": "https://ais.gov.mm/",
         "finding": "Official AIS portal; current edition and republication licence not confirmed."
+      },
+      {
+        "url": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+        "finding": "Legacy eAIP index lists 30 May 2022 as currently effective; later amendments exist."
+      },
+      {
+        "url": "https://ais.gov.mm/aip-amdts/",
+        "finding": "Official amendment PDF index with 2025 and 2026 headings."
       }
+    ],
+    "observedPublications": [
+      {
+        "type": "legacy-eaip-index",
+        "date": "2022-05-30",
+        "dateType": "publication date",
+        "status": "not-confirmed-current",
+        "url": "https://www.ais.gov.mm/eAIP/history-en-GB.html"
+      },
+      {
+        "type": "amendment-cover",
+        "id": "01/2025",
+        "publicationDate": "2025-05-29",
+        "effectiveDate": "2025-07-10",
+        "status": "partial-amendment-not-complete-edition",
+        "url": "https://ais.gov.mm/wp-content/uploads/2025/07/Cover-Page.pdf"
+      },
+      {
+        "type": "amendment-cover",
+        "id": "01/2026",
+        "publicationDate": "2026-11-11",
+        "effectiveDate": "2026-12-24",
+        "status": "future-effective-as-of-2026-12-20",
+        "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf"
+      }
+    ],
+    "missing": [
+      "Complete consolidated AIP or verified base plus all applicable amendments",
+      "Current applicable supplements",
+      "Explicit permission for reuse and public redistribution",
+      "Current authorized chart set"
     ]
   },
   "mapCoverage": {
