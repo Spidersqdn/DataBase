@@ -14,7 +14,9 @@ LA_URL = "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/late
 MM_URLS = (
     "https://www.ais.gov.mm/eAIP/2022-05-30/pdf/ENR-2.1.pdf",
     "https://www.ais.gov.mm/eAIP/2022-01-21-AIRAC/pdf/ENR-2.1.pdf",
-    "https://www.ais.gov.mm/eAIP/2020-09-10-AIRAC/pdf/ENR-2.1.pdf",
+    "https://www.ais.gov.mm/eAIP/2020-06-04-AIRAC/pdf/ENR-2.1.pdf",
+    "https://www.ais.gov.mm/eAIP/2019-10-24-AIRAC/pdf/ENR-2.1.pdf",
+    "https://www.ais.gov.mm/eAIP/2017-12-07-AIRAC/pdf/ENR-2.1.pdf",
 )
 ALLOWED = {"aim.vatm.vn", "www.ais.gov.mm", "ais.gov.mm"}
 MAX = 200 * 1024 * 1024
