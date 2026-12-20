@@ -1,0 +1,30 @@
+name: Build MM and LA geographic references
+on:
+  pull_request:
+    paths:
+      - 'tools/build_mm_la_reference.py'
+      - 'tools/test_build_mm_la_reference.py'
+      - '.github/workflows/mm-la-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install shapely==2.1.2
+      - run: python -m unittest discover -s tools -p test_build_mm_la_reference.py
+      - run: |
+          set -euo pipefail
+          for code in MM LA; do
+            python tools/build_mm_la_reference.py "$code" "$RUNNER_TEMP/reference/$code/reference.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mm-la-geographic-reference
+          path: ${{ runner.temp }}/reference/
+          if-no-files-found: error
