@@ -1,0 +1,50 @@
+name: Build expired MM LA reference documents
+on:
+  pull_request:
+    paths:
+      - 'tools/build_expired_reference.py'
+      - 'tools/build_geographic_pack.py'
+      - 'tools/test_build_expired_reference.py'
+      - '.github/workflows/mm-la-expired-reference.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pymupdf shapely==2.1.2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
+      - run: python -m unittest discover -s tools -p test_build_expired_reference.py
+      - run: python -m unittest discover -s tools -p test_build_geographic_pack.py
+      - run: python tools/build_expired_reference.py "$RUNNER_TEMP/expired" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expired-mm-la-reference
+          path: ${{ runner.temp }}/expired/
+          if-no-files-found: error
+      - name: Build Country Packs with historical document attachments
+        run: |
+          set -euo pipefail
+          for code in MM LA; do
+            python tools/build_mm_la_reference.py "$code" "$RUNNER_TEMP/reference/$code/reference.json"
+          done
+          python tools/build_geographic_pack.py MM "$RUNNER_TEMP/reference/MM/reference.json" "$RUNNER_TEMP/packs/ANF-Myanmar.airnavpack" --historical-dir "$RUNNER_TEMP/expired/MM" | tee -a "$GITHUB_STEP_SUMMARY"
+          python tools/build_geographic_pack.py LA "$RUNNER_TEMP/reference/LA/reference.json" "$RUNNER_TEMP/packs/ANF-Laos.airnavpack" --historical-dir "$RUNNER_TEMP/expired/LA" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ANF-Myanmar-expired-reference-pack
+          path: ${{ runner.temp }}/packs/ANF-Myanmar.airnavpack
+          compression-level: 0
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ANF-Laos-expired-reference-pack
+          path: ${{ runner.temp }}/packs/ANF-Laos.airnavpack
+          compression-level: 0
+          if-no-files-found: error
