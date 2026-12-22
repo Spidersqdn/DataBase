@@ -70,9 +70,9 @@
   "components": {
     "database": "22 airports, 54 runway ends, 34 provinces; review-only candidate verified; 73/74 PRD geometries, 15/22 CTR geometries",
     "enroute": "Review PMTiles built; 19,285,026 bytes; z5-z11; holdout georeference QA passed; independent review pending",
-    "chart": "1243 unique current official source PDF URLs across 23 groups; build review ongoing",
+    "chart": "All 23 chart bundles passed source PDF validation; 1,243 unique PDF URLs; artifacts not deployed",
     "garmin": "22 airports and 73 PRD geometries; compatibility candidates only; incomplete airspace; no activation",
-    "atsReferences": "Expanded ENR 2–5 and AD 2.17/2.19/2.22 inventory and fix reference audit; unresolved geometry excluded"
+    "atsReferences": "ENR 2–5 (19 sections), AD 2.17/2.19/2.22 (66 sections), 151 unique ENR fixes, airport-scoped local reference registry; eight named geometry blockers and ATS enroute geometry incomplete"
   },
   "publication": {
     "allowed": false,

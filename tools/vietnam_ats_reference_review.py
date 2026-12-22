@@ -47,12 +47,13 @@ def airport_fix_registry(table, coordinate_pairs, source):
     """AD 2.22 numbered local fix rows; airport-scoped, not global fixes."""
     registry = {}
     for row in table:
-        if len(row) < 3 or not row[0].isdigit() or not re.fullmatch(r"[A-Z]{5}", row[1]):
+        if len(row) < 3 or not row[0].isdigit() or not re.fullmatch(r"(?=[A-Z0-9 ()/-]{2,24}$)(?=.*[A-Z])[A-Z0-9 ()/-]+", row[1]):
             continue
         points = coordinate_pairs(row[2])
         if len(points) != 1:
             continue
-        entry = dict(coordinates=points[0], coordinateText=row[2], sourceUrl=source)
+        entry = dict(coordinates=points[0], coordinateText=row[2], sourceUrl=source,
+                     role="runway-threshold" if len(row)>3 and row[3].upper() in ("THR","DTHR") else "local-reference")
         entries = registry.setdefault(row[1], [])
         if entry not in entries:
             entries.append(entry)

@@ -21,6 +21,12 @@ class Tests(unittest.TestCase):
         p=parse(b'<table><tr><th>Type of aid</th><th>ID</th><th>Frequency</th></tr><tr><td>DVOR/DME</td><td>ABC</td><td>112.100 MHZ CH 58X</td></tr></table>')
         self.assertEqual(navigation(p)[0],[("VOR","112.100 MHZ / CH 58X [ABC]"),("MORSE","ABC")])
 
+    def test_local_comms_and_joined_frequency(self):
+        p=parse(b'<table><tr><th>Service</th><th>Call sign</th><th>Frequency</th></tr><tr><td>CTL</td><td>Control</td><td>125.300 MHZ</td></tr><tr><td>GCU</td><td>Ground</td><td>121.925 MHZ</td></tr></table>')
+        self.assertEqual(comms(p),([("CTL","125.300"),("GCU","121.925")],[]))
+        p=parse(b'<table><tr><th>Type of aid</th><th>ID</th><th>Frequency</th></tr><tr><td>ILS/GP-DME</td><td>IHA</td><td>330.5 MHzCH 24X</td></tr></table>')
+        self.assertEqual(navigation(p),([("GP","330.5 MHz / CH 24X [IHA]"),("DME","CH 24X [IHA]"),("MORSE","IHA")],[]))
+
     def test_chart_dedupe_and_rejection(self):
         a={"group":"VVZZ","url":BASE+"graphics/123","page":"AD 2-VVZZ-2-1","title":"Test"}
         b={**a,"page":"AD 2-VVZZ-2-2"}

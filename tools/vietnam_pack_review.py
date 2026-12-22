@@ -112,7 +112,7 @@ def runways(section):
     return result,issues
 
 FREQ=re.compile(r"\b(\d{2,3}(?:\.\d+)?)\s*MHZ\b",re.I)
-SERVICE=re.compile(r"^(TWR|GND|APP|ATIS|D-ATIS|DEL|DCL|ACC|FIC|AFIS|RDO|CLD)\b",re.I)
+SERVICE=re.compile(r"^(TWR|GND|APP|ATIS|D-ATIS|DEL|DCL|ACC|FIC|AFIS|RDO|CLD|CTL|GCU)\b",re.I)
 
 def comms(section):
     t=table(section,lambda h:"FREQUENCY" in h and ("SERVICE" in h or "DESIGNATION" in h))
@@ -150,15 +150,18 @@ def navigation(section):
         if "LOC" in kind:key="ILS"
         elif "NDB" in kind:key="NDB"
         elif "DVOR" in kind or "VOR" in kind:key="VOR"
-        elif "DME" in kind:key="DME"
         elif "GP" in kind:key="GP"
+        elif "DME" in kind:key="DME"
         else:continue
-        hz=re.findall(r"\b\d{2,4}(?:\.\d+)?\s*(?:MHZ|KHZ)\b",c[2],re.I)
-        ch=re.findall(r"\bCH\s*\d{1,3}[XY]\b",c[2],re.I)
+        hz=re.findall(r"\b\d{2,4}(?:\.\d+)?\s*(?:MHZ|KHZ)(?=\b|CH)",c[2],re.I)
+        ch=re.findall(r"(?<![A-Z0-9])CH\s*\d{1,3}[XY]\b|(?<=MHZ)CH\s*\d{1,3}[XY]\b",c[2],re.I)
         if not hz and not ch:
             issues.append(key+" "+ident+": frequency/channel needs review");continue
         entry=(key," / ".join(hz+ch)+" ["+ident+"]")
         if entry not in result:result.append(entry)
+        if key=="GP" and "DME" in kind and ch:
+            dme=("DME"," / ".join(ch)+" ["+ident+"]")
+            if dme not in result:result.append(dme)
         if ident not in ids:ids.append(ident)
     if ids:result.append(("MORSE"," ".join(ids)))
     return result,issues
@@ -276,6 +279,18 @@ def assemble(source,out):
             valid.append({**z,"reviewRequired":True})
         missing=sorted({z["id"] for z in raw}-{z["id"] for z in valid})
         report["omittedAirspace"]=missing
+        # Ship the complete source roster alongside candidate geometries. A missing
+        # geometry is not the same as an absent or inactive airspace.
+        dump(out/"airspace-source.review.json",dict(
+            code="VN",effectiveDate=EFFECTIVE,notForNavigation=True,releaseReady=False,
+            prdInventory=raw,atsInventory=ats,
+            missingGeometry=dict(prd=missing,ctr=ctr_omitted),
+            coverage=dict(prdTotal=len(raw),prdGeometry=len(valid),
+                          ctrTotal=len(airports),ctrGeometry=len(ctr),
+                          atsEnrouteGeometryComplete=False)))
+        report["geometryCoverage"]=dict(prd=len(valid),prdTotal=len(raw),
+                                         ctr=len(ctr),ctrTotal=len(airports),
+                                         atsEnrouteGeometryComplete=False)
         db=dict(code="VN",name="ANF-Vietnam",effectiveDate=EFFECTIVE,amendment="05/26",
             releaseReady=False,notForNavigation=True,reviewRequired=True,airspaceComplete=False,
             omittedAirspace=missing,provinces=provinces,airports=dict(airports=airports,ad="\n".join(ad),rwy="\n".join(rwy)),airspace=dict(airspace=valid))
