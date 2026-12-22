@@ -52,13 +52,15 @@ def build(src, manifest, database, ats, ats_source, out):
     if db["effectiveDate"]!=TARGET or db["releaseReady"] or len(db["airports"]["airports"])!=22:raise ValueError("base mismatch")
     aps=db["airports"]; by={x[0]:x for x in aps["airports"]}
     by["VVCM"][4:7]=[*coords(cmarp),round(3/.3048)]
+    # SUP 71/26 pp 24,26,27,29: all four printed ILS charts agree on AD elevation.
+    by["VVPQ"][6]=27
     oldrwy=aps["rwy"].splitlines()
     removed=[r for r in oldrwy if r.split(" | ")[0] in ("VVCM","VVPQ")]
     if len(removed)!=4:raise ValueError("unexpected base runway count")
     aps["rwy"]="\n".join(sorted([r for r in oldrwy if r not in removed]+[" | ".join((i,*r)) for i,rr in [("VVCM",cmrwy),("VVPQ",pqrwy)] for r in rr]))
     oldad=aps["ad"].splitlines()
     withheld=[r for r in oldad if r.startswith(("VVCM | NDB","VVCM | MORSE","VVPQ | ILS","VVPQ | DME","VVPQ | MORSE","VVCI | APP","VVVD | APP","VVPQ | APP"))]
-    newad=["VVCM | VOR | 112.200 MHZ [CMA]","VVCM | ILS | 108.900 MHZ [ICM]","VVCM | GP | 329.300 MHZ [ICM]","VVCM | MORSE | CMA ICM","VVCI | APP | 126.525 / 124.825 / 121.500","VVVD | APP | 126.525 / 124.825 / 121.500","VVPQ | APP | 120.375 / 119.575 / 121.500","VVPQ | MORSE | PQU"]
+    newad=["VVCM | VOR | 112.200 MHZ [CMA]","VVCM | ILS | 108.900 MHZ [ICM]","VVCM | GP | 329.300 MHZ [ICM]","VVCM | MORSE | CMA ICM","VVCI | APP | 126.525 / 124.825 / 121.500","VVVD | APP | 126.525 / 124.825 / 121.500","VVPQ | APP | 120.375 / 119.575 / 121.500","VVPQ | ILS | 110.700 MHZ [IQC]","VVPQ | GP | 330.200 MHZ [IQC]","VVPQ | DME | CH 44X [IQC]","VVPQ | ILS | 109.500 MHZ [IQU]","VVPQ | GP | 332.600 MHZ [IQU]","VVPQ | DME | CH 32X [IQU]","VVPQ | MORSE | PQU IQC IQU"]
     aps["ad"]="\n".join(sorted([r for r in oldad if r not in withheld]+newad))
     def poly(i,pts,vertical,s,p,hours):
         points=[coords(v) for v in pts]
@@ -84,10 +86,11 @@ def build(src, manifest, database, ats, ats_source, out):
     a["unresolvedTMA"]=["VVPQ: exact HCM/Phnom Penh FIR segment and CTR exclusion","VVCI/VVVD: tangent geometry excluding Noi Bai TMA"]
     patch=dict(code="VN",effectiveDate=TARGET,releaseReady=False,notForNavigation=True,applicabilityVerified=False,sources=sources,
         airportARP={"VVCM":{"coordinates":coords(cmarp),"elevationM":3,"source":ref("64",1)}},
+        manualChartVerification={"VVPQ":{"elevationFt":27,"RWY10L":{"locMHz":110.7,"gpMHz":330.2,"dmeChannel":"44X","identifier":"IQC","sourcePages":[ref("71",24),ref("71",26)]},"RWY28R":{"locMHz":109.5,"gpMHz":332.6,"dmeChannel":"32X","identifier":"IQU","sourcePages":[ref("71",27),ref("71",29)]},"method":"Independent visual transcription across Y and Z charts, original SUP 71 SHA256 pinned; not a positional antenna survey."}},
         replacementRunways={"VVCM":cmrwy,"VVPQ":pqrwy},withdrawnBaseRunwayRows=removed,
         runwayClosure={"VVPQ":{"closed":["10R","28L"],"estimatedUntilUTC":"2027-06-09T23:59:00Z","source":ref("70",1),"associatedProceduresSuspended":True}},
         withheldADRows=withheld,newADRows=newad,replacementCTR=replacements,compoundCTR=catbi,
-        pending=["Verify VVPQ new runway ILS identifiers/frequencies and restore only applicable navaids","Check NOTAM and date-specific applicability","Complete missing ATS/PRD geometries","Publish corrected charts and enroute","Confirm VVLT listing conflict"])
+        pending=["Confirm VVPQ new ARP and radio aid antenna coordinates if required; procedure chart frequencies verified and replaced","Check NOTAM and date-specific applicability","Complete missing ATS/PRD geometries","Publish corrected charts and enroute","Confirm VVLT listing conflict"])
     db["supplementReview"]=patch
     db["releaseReady"]=False;db["notForNavigation"]=True
     save(out/"database-sup.review.json",db);save(out/"ats-sup.review.json",a);save(out/"sup-overlay.review.json",patch)
