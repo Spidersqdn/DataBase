@@ -1,0 +1,36 @@
+name: Vietnam independent source cross-checks (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_external_reference_review.py'
+      - '.github/workflows/vietnam-external-reference-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vn-external-crosscheck-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 shapely==2.1.2 pymupdf==1.26.7 pyproj==3.7.2
+      - name: Prepare official base data
+        run: |
+          python tools/vietnam_aip_review.py "$RUNNER_TEMP/vn-aip"
+          python tools/vietnam_pack_review.py "$RUNNER_TEMP/vn-aip" "$RUNNER_TEMP/vn-db"
+          python tools/vietnam_ats_reference_review.py "$RUNNER_TEMP/vn-refs"
+      - name: Compare official database with independent sources
+        run: python tools/vietnam_external_reference_review.py "$RUNNER_TEMP/vn-db/database.review.json" "$RUNNER_TEMP/vn-refs/ats-source.inventory.json" "$RUNNER_TEMP/vn-external" --patch AirNavFlow/packs/VN/supplement-overlay.review.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: VN-independent-crosscheck-review
+          path: ${{ runner.temp }}/vn-external/
+          retention-days: 14
+          if-no-files-found: ignore
