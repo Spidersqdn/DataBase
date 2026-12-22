@@ -24,7 +24,7 @@ class ReviewTests(unittest.TestCase):
                 geometry(text)
 
     def test_airport_and_charts(self):
-        page=parse(b'<div id="VVZZ-AD-2.2"><table><tr><td>1</td><td>ARP coordinates</td><td>120000N - 1080000E</td></tr><tr><td>3</td><td>Elevation/Reference temperature</td><td>100 M/30 C</td></tr></table></div><div id="VVZZ-AD-2.24"><table><tr><td>Chart example</td><td><a href="../../graphics/123">AD 2-VVZZ-1</a></td></tr></table></div>')
+        page=parse(b'<div id="VVZZ-AD-2.2"><table><tr><td>1</td><td>ARP coordinates</td><td>120000N<span class="sdParams" style="display:none">TAD_HP;GEO_LAT;123</span> - 1080000E<span class="sdParams">TAD_HP;GEO_LONG;123</span></td></tr><tr><td>3</td><td>Elevation/Reference temperature</td><td>100<span class="sdParams">TAD_HP;VAL_ELEV;123</span> M/30 C</td></tr></table></div><div id="VVZZ-AD-2.24"><table><tr><td>Chart example</td><td><a href="../../graphics/123">AD 2-VVZZ-1</a></td></tr></table></div>')
         url=BASE+"html/eAIP/example.html"
         self.assertEqual(airport(page,"VVZZ","REGION/EXAMPLE",url)["elevationFt"],328)
         self.assertEqual(charts(page,"VVZZ-AD-2.24",url,"VVZZ")[0]["url"],BASE+"graphics/123")
