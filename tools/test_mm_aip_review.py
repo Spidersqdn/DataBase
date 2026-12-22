@@ -31,8 +31,22 @@ class ReviewTests(unittest.TestCase):
   self.assertEqual(len(d['matchedChartRows']),len(z['entries']))
   self.assertEqual(len(z['entries']),len({x['f'].casefold() for x in z['entries']}))
   self.assertTrue(all(len(x['sha256'])==64 for x in z['entries']))
+ def test_display_candidates(self):
+  d=self.read('database.review.json');g=self.read('garmin.review.json');ats=self.read('ats-airspace.review.json')
+  a=d['airports'];qa=d['displayReview'];c=qa['counts']
+  self.assertEqual(len(a['airports']),qa['provinceAssignments'])
+  self.assertEqual(d['geographicArtifact']['provinceCount'],15)
+  self.assertEqual(len(a['ad'].splitlines()),c['communication']+c['navigationAid'])
+  self.assertEqual(len(a['rwy'].splitlines()),c['runway'])
+  self.assertEqual(c['runway']%2,0)
+  self.assertEqual(next(x[2] for x in a['airports'] if x[0]=='VYMD'),'MANDALAY INTERNATIONAL')
+  self.assertTrue(all(len(x.split('|'))==6 for x in a['rwy'].splitlines()))
+  self.assertTrue(any(x[5] for x in g['ap']))
+  self.assertTrue(all(x['reviewRequired'] for x in ats['entries']))
+  self.assertTrue(qa['issues'])
  def test_release_block(self):
   d=self.read('coverage.review.json')
   self.assertTrue(d['unresolved']);self.assertTrue(d['numericChecklist']['unmatched'])
   self.assertTrue(d['airspaceSourceInvalidPolygons'])
 if __name__=='__main__':unittest.main()
+
