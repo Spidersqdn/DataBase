@@ -46,6 +46,32 @@
       "source": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-64-26-approvedbycaav.pdf#page=1"
     }
   },
+  "manualChartVerification": {
+    "VVPQ": {
+      "elevationFt": 27,
+      "RWY10L": {
+        "locMHz": 110.7,
+        "gpMHz": 330.2,
+        "dmeChannel": "44X",
+        "identifier": "IQC",
+        "sourcePages": [
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=24",
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=26"
+        ]
+      },
+      "RWY28R": {
+        "locMHz": 109.5,
+        "gpMHz": 332.6,
+        "dmeChannel": "32X",
+        "identifier": "IQU",
+        "sourcePages": [
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=27",
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=29"
+        ]
+      },
+      "method": "Independent visual transcription across Y and Z charts, original SUP 71 SHA256 pinned; not a positional antenna survey."
+    }
+  },
   "replacementRunways": {
     "VVCM": [
       [
@@ -116,7 +142,13 @@
     "VVCI | APP | 126.525 / 124.825 / 121.500",
     "VVVD | APP | 126.525 / 124.825 / 121.500",
     "VVPQ | APP | 120.375 / 119.575 / 121.500",
-    "VVPQ | MORSE | PQU"
+    "VVPQ | ILS | 110.700 MHZ [IQC]",
+    "VVPQ | GP | 330.200 MHZ [IQC]",
+    "VVPQ | DME | CH 44X [IQC]",
+    "VVPQ | ILS | 109.500 MHZ [IQU]",
+    "VVPQ | GP | 332.600 MHZ [IQU]",
+    "VVPQ | DME | CH 32X [IQU]",
+    "VVPQ | MORSE | PQU IQC IQU"
   ],
   "replacementCTR": [
     {
@@ -239,7 +271,7 @@
     "reviewRequired": true
   },
   "pending": [
-    "Verify VVPQ new runway ILS identifiers/frequencies and restore only applicable navaids",
+    "Confirm VVPQ new ARP and radio aid antenna coordinates if required; procedure chart frequencies verified and replaced",
     "Check NOTAM and date-specific applicability",
     "Complete missing ATS/PRD geometries",
     "Publish corrected charts and enroute",
