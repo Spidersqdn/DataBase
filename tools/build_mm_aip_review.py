@@ -1,7 +1,7 @@
 """Generate non-operational Myanmar staging data from local DCA source PDFs.
 Requires PyMuPDF. No raw publications are written to the repository.
 """
-import argparse, json, re
+import argparse, json, re, math
 from pathlib import Path
 import fitz
 
@@ -87,10 +87,32 @@ with fitz.open(p) as d:
             coords=points(block)
             limits=re.findall(r'(?im)^\s*(FL\s*\d+\s*(?:STD)?|\d[\d,]*\s*FT\s*(?:AMSL|AGL|ALT)?|GND|SFC|UNL)\s*$',block)
             prohibited=re.search(r'\b(?:arc|radius|sector|circle|border|boundary|coast)\b',block,re.I)
+            basezone={"id":ident,"type":ident[2],"color":{"P":"#ff1a1a","R":"#ff8800","D":"#e6bc00"}[ident[2]],"limits":" / ".join(x.strip() for x in limits),"activity":"Verify current AIP and NOTAM","desc":"Machine-extracted geometry; not verified."}
+            geometry=None
             if len(coords)>=4 and coords[0]==coords[-1] and len(set(map(tuple,coords[:-1])))==len(coords)-1 and len(limits)==2 and not prohibited:
-                zones.append({"id":ident,"type":ident[2],"color":{"P":"#ff1a1a","R":"#ff8800","D":"#e6bc00"}[ident[2]],"limits":" / ".join(x.strip() for x in limits),"activity":"Verify current AIP and NOTAM","desc":"Machine-extracted closed polygon; not verified.","shape":"polygon","points":coords[:-1]})
-            else:
-                omitted.append({"id":ident,"source":ref(p,pg.number),"reason":"Geometry or vertical limits not unambiguously machine-readable"})
+                geometry={"shape":"polygon","points":coords[:-1]}
+            # Single center, exact two true bearings and two radii: annular sector.
+            # No implicit center, mixed altitude sectors or cross-page continuation.
+            bearings=[float(x) for x in re.findall(r"(\d{1,3}(?:\.\d+)?)\s*°",block)]
+            radii=[float(x) for x in re.findall(r"(\d+(?:\.\d+)?)\s*NM\b",block,re.I)]
+            if len(coords)==1 and len(limits)==2 and re.search(r"\bsector\b|\barcs?\b",block,re.I) and len(bearings)==2 and 0<=bearings[0]<=360 and 0<=bearings[1]<=360 and len(radii) in [1,2] and all(0<x<=200 for x in radii) and not re.search(r"Sector\s*\d",block,re.I):
+                start,end=bearings; sweep=(end-start)%360
+                if 0<sweep<360 and (len(radii)==1 or radii[0]<radii[1]):
+                    lat,lon=coords[0]; inner=0 if len(radii)==1 else radii[0]; outer=radii[-1]
+                    if inner==0:
+                        geometry={"shape":"sector","lat":lat,"lng":lon,"radiusNM":outer,"startBearing":start,"endBearing":end}
+                    else:
+                        def dest(bearing,radius):
+                            phi,lam,br=map(math.radians,[lat,lon,bearing]); delta=radius*1852/6371008.8
+                            p2=math.asin(math.sin(phi)*math.cos(delta)+math.cos(phi)*math.sin(delta)*math.cos(br))
+                            l2=lam+math.atan2(math.sin(br)*math.sin(delta)*math.cos(phi),math.cos(delta)-math.sin(phi)*math.sin(p2))
+                            return [round(math.degrees(p2),8),round(math.degrees(l2),8)]
+                        n=max(2,math.ceil(sweep/10))
+                        values=[start+sweep*k/n for k in range(n+1)]
+                        geometry={"shape":"polygon","points":[dest(v,outer) for v in values]+[dest(v,inner) for v in reversed(values)]}
+                    basezone["desc"]="Single-sector mathematical approximation; independently verify geometry, limits, and Garmin simplification."
+            if geometry: zones.append({**basezone,**geometry,"reviewRequired":True})
+            else: omitted.append({"id":ident,"source":ref(p,pg.number),"reason":"Geometry or vertical limits not unambiguously machine-readable"})
 # Identify duplicate IDs; exclude all their polygons to avoid silently losing layers.
 from collections import Counter
 counts=Counter(x['id'] for x in inventory)
@@ -114,5 +136,5 @@ for f in sorted((root/'amdt').rglob('*.pdf')):
 for f in sorted((root/'sup').glob('*.pdf')):
     with fitz.open(f) as d: chart.append({"file":f.relative_to(root).as_posix(),"pages":len(d),"status":"supplement candidate; applicability not reconciled"})
 write("charts-index.review.json",{**base,"entries":chart,"limitations":["Candidate inventory, not unique current charts. Some image-only charts may be missed. No georeferencing or PMTiles."]})
-write("coverage.review.json",{**base,"numericChecklist":{"captured":audit['checklistNumericRowsCaptured'],"matched":audit['matchingNumericRows'],"unmatched":audit['unmatched']},"aerodromes":len(aps),"aerodromesOmitted":len(missing),"aerodromesChecklistMatched":sum(x["checklistMatch"] for x in provenance),"enr51Identifiers":len(counts),"candidatePolygons":len(zones),"chartCandidates":len(chart),"unresolved":["Confirm VYFS SURBUNG (2026 cover announcement) and AD index","Reconcile chart identifiers including scanned pages","Complete ENR geometry and route chart, current SUP/NOTAM, province features","Independent verification and preflight"]})
+write("coverage.review.json",{**base,"numericChecklist":{"captured":audit['checklistNumericRowsCaptured'],"matched":audit['matchingNumericRows'],"unmatched":audit['unmatched']},"aerodromes":len(aps),"aerodromesOmitted":len(missing),"aerodromesChecklistMatched":sum(x["checklistMatch"] for x in provenance),"enr51Identifiers":len(counts),"candidateGeometries":len(zones),"chartCandidates":len(chart),"unresolved":["Confirm VYFS SURBUNG (2026 cover announcement) and AD index","Reconcile chart identifiers including scanned pages","Complete ENR geometry and route chart, current SUP/NOTAM, province features","Independent verification and preflight"]})
 print("Airports",len(aps),"missing",missing,"polygons",len(zones),"ENR5.1 ids",len(counts),"chart candidates",len(chart))

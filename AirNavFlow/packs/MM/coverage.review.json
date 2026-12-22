@@ -35,12 +35,22 @@
   "aerodromesOmitted": 0,
   "aerodromesChecklistMatched": 30,
   "enr51Identifiers": 52,
-  "candidatePolygons": 22,
+  "candidateGeometries": 31,
   "chartCandidates": 188,
   "unresolved": [
     "Confirm VYFS SURBUNG (2026 cover announcement) and AD index",
     "Reconcile chart identifiers including scanned pages",
     "Complete ENR geometry and route chart, current SUP/NOTAM, province features",
     "Independent verification and preflight"
-  ]
+  ],
+  "airportTableReview": {
+    "airportsWithDetectedTables": 32,
+    "rowsBySection": {
+      "runway": 62,
+      "atsAirspace": 32,
+      "communication": 58,
+      "navigationAid": 46
+    }
+  },
+  "routeIndexCandidates": 65
 }
