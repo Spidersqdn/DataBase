@@ -1,0 +1,1963 @@
+{
+  "code": "MM",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "matchedChartRows": [
+    {
+      "key": "AD2.VYYY-VFRPROC",
+      "date": "2018-03-29",
+      "ocrColumn": "4-2",
+      "line": 15,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        },
+        {
+          "file": "base-pdf/VYYY-VFR-PRO-AIRAC-2018-2.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-ADC",
+      "date": "2020-10-08",
+      "ocrColumn": "4-2",
+      "line": 16,
+      "ocrRawKey": "AD2.VYYY-ADG",
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 17,
+          "printedDateCandidates": [
+            "2020-10-08"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 17,
+          "printedDateCandidates": [
+            "2020-10-08"
+          ]
+        },
+        {
+          "file": "base-pdf/VYYY-ADC-02-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-10-08"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-LAYOUT",
+      "date": "2022-02-24",
+      "ocrColumn": "4-2",
+      "line": 17,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 19,
+          "printedDateCandidates": [
+            "2022-02-24"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 19,
+          "printedDateCandidates": [
+            "2022-02-24"
+          ]
+        },
+        {
+          "file": "base-pdf/VYYY-AD-LAYOUT-AIRAC-AMDT-01-2022.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2022-02-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-VOR21",
+      "date": "2025-07-10",
+      "ocrColumn": "4-2",
+      "line": 18,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 21,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 21,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-NDB03",
+      "date": "2025-07-10",
+      "ocrColumn": "4-2",
+      "line": 19,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 23,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 23,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-TMA",
+      "date": "2018-03-29",
+      "ocrColumn": "4-2",
+      "line": 20,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 25,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 25,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        },
+        {
+          "file": "base-pdf/VYYY-TMA-AIRAC-2018-2.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-ILSY21",
+      "date": "2026-12-24",
+      "ocrColumn": "4-2",
+      "line": 21,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 27,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-ILSZ21",
+      "date": "2026-12-24",
+      "ocrColumn": "4-2",
+      "line": 22,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 29,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 30,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYYY-ILSZ21-1",
+      "date": "2026-12-24",
+      "ocrColumn": "4-2",
+      "line": 23,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 30,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYAN-VAC",
+      "date": "2020-07-16",
+      "ocrColumn": "4-2",
+      "line": 30,
+      "ocrRawKey": "AD2.VYAN-VAG",
+      "sources": [
+        {
+          "file": "base-pdf/VYAN-VAC-AIRAC-AMDT-01-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-07-16"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYAS-ADC",
+      "date": "2026-12-24",
+      "ocrColumn": "4-2",
+      "line": 36,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYAS-VOR21",
+      "date": "2026-12-24",
+      "ocrColumn": "4-2",
+      "line": 37,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYAS-ILS21",
+      "date": "2026-12-24",
+      "ocrColumn": "4-2",
+      "line": 38,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBG-ADC",
+      "date": "2025-07-10",
+      "ocrColumn": "4-2",
+      "line": 45,
+      "ocrRawKey": "AD2.VYBG-ADCG",
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBG-VOR/DME18",
+      "date": "2018-01-04",
+      "ocrColumn": "4-2",
+      "line": 46,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        },
+        {
+          "file": "base-pdf/VYBG-VORDME18-AIRAC-2018-01.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBG-VOR/DME36",
+      "date": "2018-01-04",
+      "ocrColumn": "4-2",
+      "line": 47,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        },
+        {
+          "file": "base-pdf/VYBG-VORDME36-AIRAC-2018-01.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBG-NDB18",
+      "date": "2019-01-03",
+      "ocrColumn": "4-2",
+      "line": 48,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        },
+        {
+          "file": "base-pdf/VYBG-NDB18-AIRAC-AMDT-2018-04-COR.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBG-NDB36",
+      "date": "2019-01-03",
+      "ocrColumn": "4-2",
+      "line": 49,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        },
+        {
+          "file": "base-pdf/VYBG-NDB36-AIRAC-AMDT-2018-04-COR.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYBMAD2-7",
+      "date": "2011-01-01",
+      "ocrColumn": "4-2",
+      "line": 55,
+      "sources": [
+        {
+          "file": "base-pdf/VYBM-ADC.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYBMAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "4-2",
+      "line": 56,
+      "sources": [
+        {
+          "file": "base-pdf/VYBM-IAC-15.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYBMAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "4-2",
+      "line": 57,
+      "sources": [
+        {
+          "file": "base-pdf/VYBM-IAC-33.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBP-ADC",
+      "date": "2020-10-08",
+      "ocrColumn": "4-2",
+      "line": 63,
+      "sources": [
+        {
+          "file": "base-pdf/VYBP-ADC-02-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-10-08"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYDW-ADC",
+      "date": "2025-07-10",
+      "ocrColumn": "4-2",
+      "line": 70,
+      "ocrRawKey": "AD2.VYDW-ADG",
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYDW-VOR16",
+      "date": "2019-12-05",
+      "ocrColumn": "4-2",
+      "line": 71,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        },
+        {
+          "file": "base-pdf/VYDW-VOR16-AIRAC-AMDT-02-2019.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYDWAD2-13",
+      "date": "2011-01-01",
+      "ocrColumn": "4-2",
+      "line": 72,
+      "sources": [
+        {
+          "file": "base-pdf/VYDW-IAC-NDB-16.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYFS-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "4-2",
+      "line": 79,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYHH-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "4-3",
+      "line": 7,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYHH-VOR/DME36",
+      "date": "2020-07-16",
+      "ocrColumn": "4-3",
+      "line": 8,
+      "sources": [
+        {
+          "file": "base-pdf/VYHH-VOR-DME36-AIRAC-AMDT-01-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-07-16"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYHL-ADC",
+      "date": "2026-12-24",
+      "ocrColumn": "4-3",
+      "line": 14,
+      "ocrRawKey": "AD2.VYHLADC",
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYHL-NDB16",
+      "date": "2026-12-24",
+      "ocrColumn": "4-3",
+      "line": 15,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYHL-NDB34",
+      "date": "2026-12-24",
+      "ocrColumn": "4-3",
+      "line": 16,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYKG-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "4-3",
+      "line": 23,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYKG_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYKG-NDB12",
+      "date": "2019-12-05",
+      "ocrColumn": "4-3",
+      "line": 24,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        },
+        {
+          "file": "base-pdf/VYKG-NDB12-AIRAC-AMDT-02-2019.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYKGAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "4-3",
+      "line": 25,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        },
+        {
+          "file": "base-pdf/VYKG-IAC-30.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYKIAD2-7",
+      "date": "2015-11-12",
+      "ocrColumn": "4-3",
+      "line": 31,
+      "sources": [
+        {
+          "file": "base-pdf/VYKI-ADC.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2015-11-12"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYKIAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "4-3",
+      "line": 32,
+      "sources": [
+        {
+          "file": "base-pdf/VYKI-IAC-NDB-03.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYKL-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "4-3",
+      "line": 39,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYKL_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYKL-NDB28",
+      "date": "2026-12-24",
+      "ocrColumn": "4-3",
+      "line": 40,
+      "ocrRawKey": "VYKLADNDB28",
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYKP-ADC",
+      "date": "2018-09-13",
+      "ocrColumn": "4-3",
+      "line": 46,
+      "ocrRawKey": "AD2.VYKP-ADG",
+      "sources": [
+        {
+          "file": "base-pdf/VYKP-ADC-AIRAC-2018.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-09-13"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYKPAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "4-3",
+      "line": 47,
+      "sources": [
+        {
+          "file": "base-pdf/VYKP-IAC-18.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYKPAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "4-3",
+      "line": 48,
+      "sources": [
+        {
+          "file": "base-pdf/VYKP-IAC-36.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYKT-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "4-3",
+      "line": 54,
+      "ocrRawKey": "AD2.VYKT-ADG",
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYKTAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "4-3",
+      "line": 55,
+      "sources": [
+        {
+          "file": "base-pdf/VYKT-IAC-NDB-27.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYLK-ADC",
+      "date": "2020-10-08",
+      "ocrColumn": "4-3",
+      "line": 66,
+      "ocrRawKey": "AD2.VYLK-ADG",
+      "sources": [
+        {
+          "file": "base-pdf/VYLK-ADC-02-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-10-08"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYLKAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "4-3",
+      "line": 67,
+      "sources": [
+        {
+          "file": "base-pdf/VYLK-IAC-NDB-19.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYLS-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "4-3",
+      "line": 74,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYLS_.pdf",
+          "page": 3,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYLS-VAC",
+      "date": "2019-01-03",
+      "ocrColumn": "4-3",
+      "line": 75,
+      "ocrRawKey": "AD2.VYLS-VAG",
+      "sources": [
+        {
+          "file": "base-pdf/VYLS-VAC-AIRAC-AMDT-2018-04.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-01-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYMDAD2-8.1",
+      "date": "2026-12-24",
+      "ocrColumn": "5-1",
+      "line": 5,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMD-ILS17",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 7,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMD_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMD-VOR17",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 8,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMD_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 17,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMD-VOR35",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 9,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMD_.pdf",
+          "page": 17,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 19,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMD-NDB17",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 10,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMD_.pdf",
+          "page": 19,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 21,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMD-NDB35",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 11,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMD_.pdf",
+          "page": 21,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 23,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYME-ADC",
+      "date": "2020-07-16",
+      "ocrColumn": "5-1",
+      "line": 17,
+      "ocrRawKey": "AD2.VYME-ADC.",
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2020-07-16"
+          ]
+        },
+        {
+          "file": "base-pdf/VYME-ADC-AIRAC-AMDT-01-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-07-16"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYME-NDB18",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 18,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYME-NDB36",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 19,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMK-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-1",
+      "line": 25,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYMK_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMK-VOR/DME04",
+      "date": "2018-09-13",
+      "ocrColumn": "5-1",
+      "line": 28,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2018-09-13"
+          ]
+        },
+        {
+          "file": "base-pdf/VYMK-VORDME04-AIRAC-2018-03.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-09-13"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMK-VOR/DME22",
+      "date": "2018-09-13",
+      "ocrColumn": "5-1",
+      "line": 29,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2018-09-13"
+          ]
+        },
+        {
+          "file": "base-pdf/VYMK-VORDME22-AIRAC-2018-03.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-09-13"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYMMAD2-9",
+      "date": "2011-04-01",
+      "ocrColumn": "5-1",
+      "line": 36,
+      "sources": [
+        {
+          "file": "base-pdf/VYMM-IAC-04.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-04-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYMMAD2-11",
+      "date": "2011-04-01",
+      "ocrColumn": "5-1",
+      "line": 37,
+      "sources": [
+        {
+          "file": "base-pdf/VYMM-IAC-22.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-04-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMN-NDB16",
+      "date": "2019-12-05",
+      "ocrColumn": "5-1",
+      "line": 43,
+      "sources": [
+        {
+          "file": "base-pdf/VYMN-NDB16-AIRAC-AMDT-02-2019.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMN-NDB34",
+      "date": "2019-12-05",
+      "ocrColumn": "5-1",
+      "line": 44,
+      "sources": [
+        {
+          "file": "base-pdf/VYMN-NDB34-AIRAC-AMDT-02-2019.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMS-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-1",
+      "line": 50,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYMS_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMS-NDB12",
+      "date": "2026-12-24",
+      "ocrColumn": "5-1",
+      "line": 51,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYMWAD2-7",
+      "date": "2011-01-01",
+      "ocrColumn": "5-1",
+      "line": 57,
+      "sources": [
+        {
+          "file": "base-pdf/VYMW-ADC.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYMWAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "5-1",
+      "line": 58,
+      "sources": [
+        {
+          "file": "base-pdf/VYMW-IAC-01.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYMWAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "5-1",
+      "line": 59,
+      "sources": [
+        {
+          "file": "base-pdf/VYMW-IAC-19.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMY-ADC",
+      "date": "2020-07-16",
+      "ocrColumn": "5-1",
+      "line": 65,
+      "sources": [
+        {
+          "file": "base-pdf/VYMY-AD-AIRAC-AMDT-01-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-07-16"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-1",
+      "line": 76,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-PKSFD:",
+      "date": "2024-10-03",
+      "ocrColumn": "5-1",
+      "line": 77,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-ILS16",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 78,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 15,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-VOR16",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 79,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 17,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 17,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-VOR34",
+      "date": "2025-07-10",
+      "ocrColumn": "5-1",
+      "line": 80,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 19,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 19,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-NDB16",
+      "date": "2025-07-10",
+      "ocrColumn": "5-2",
+      "line": 1,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 21,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 21,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYNT-NDB34",
+      "date": "2025-07-10",
+      "ocrColumn": "5-2",
+      "line": 2,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 23,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 23,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYPN-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-2",
+      "line": 13,
+      "ocrRawKey": "AD2.VYPN-ADG",
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYPN-NDB06",
+      "date": "2016-11-10",
+      "ocrColumn": "5-2",
+      "line": 14,
+      "sources": [
+        {
+          "file": "base-pdf/VYPN-NDB06-AIRAC-2016-02.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2016-11-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYPN-NDB24",
+      "date": "2016-11-10",
+      "ocrColumn": "5-2",
+      "line": 15,
+      "sources": [
+        {
+          "file": "base-pdf/VYPN-NDB24-AIRAC-2016-02.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2016-11-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYPN-VOR/DME06",
+      "date": "2016-11-10",
+      "ocrColumn": "5-2",
+      "line": 16,
+      "sources": [
+        {
+          "file": "base-pdf/VYPN-VORDME06-AIRAC-2016-02.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2016-11-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYPN-VOR/DME24",
+      "date": "2016-11-10",
+      "ocrColumn": "5-2",
+      "line": 17,
+      "sources": [
+        {
+          "file": "base-pdf/VYPN-VORDME24-AIRAC-2016-02.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2016-11-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYPT-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-2",
+      "line": 23,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYPTAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "5-2",
+      "line": 24,
+      "sources": [
+        {
+          "file": "base-pdf/VYPT-IAC-17.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYPTAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "5-2",
+      "line": 25,
+      "sources": [
+        {
+          "file": "base-pdf/VYPT-IAC-35.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYSW-ADC",
+      "date": "2018-03-29",
+      "ocrColumn": "5-2",
+      "line": 36,
+      "sources": [
+        {
+          "file": "base-pdf/VYSW-ADC-AIRAC-2018-2.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-03-29"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYSW-VOR/DME11",
+      "date": "2018-01-04",
+      "ocrColumn": "5-2",
+      "line": 37,
+      "sources": [
+        {
+          "file": "base-pdf/VYSW-VORDME11-AIRAC-2018-01.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYSW-VOR29",
+      "date": "2019-12-05",
+      "ocrColumn": "5-2",
+      "line": 38,
+      "sources": [
+        {
+          "file": "base-pdf/VYSW-VOR29-AIRAC-AMDT-02-2019.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2019-12-05"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYTD-ADC",
+      "date": "2020-07-16",
+      "ocrColumn": "5-2",
+      "line": 44,
+      "ocrRawKey": "AD2.VYTD-ADG",
+      "sources": [
+        {
+          "file": "base-pdf/VYTD-ADC-AIRAC-AMDT-01-2020.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2020-07-16"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYTD-VOR/DME02",
+      "date": "2018-01-04",
+      "ocrColumn": "5-2",
+      "line": 45,
+      "sources": [
+        {
+          "file": "base-pdf/VYTD-VORDME02-AIRAC-2018-01-CorVersion.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYTDAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "5-2",
+      "line": 46,
+      "sources": [
+        {
+          "file": "base-pdf/VYTD-IAC-02.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYTDAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "5-2",
+      "line": 47,
+      "sources": [
+        {
+          "file": "base-pdf/VYTD-IAC-20.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYTL-ADC",
+      "date": "2025-07-10",
+      "ocrColumn": "5-2",
+      "line": 53,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYTL_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2025-07-10"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYTL-VOR/DME22",
+      "date": "2018-01-04",
+      "ocrColumn": "5-2",
+      "line": 54,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYTL_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        },
+        {
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        },
+        {
+          "file": "base-pdf/VYTL-VORDME22-AIRAC-2018-01.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2018-01-04"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYTL-NDB22",
+      "date": "2026-12-24",
+      "ocrColumn": "5-2",
+      "line": 55,
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2026-12-24"
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "key": "VYANAD2-7",
+      "date": "2024-10-03",
+      "ocrColumn": "4-2",
+      "line": 29,
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 5,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "method": "manual chart label/date cross-check: printed AD 2.VYAN- AD 2-7",
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYBP-VAC",
+      "date": "2011-07-01",
+      "ocrColumn": "4-2",
+      "line": 64,
+      "ocrRawKey": "AD2.VYBP-VAG",
+      "sources": [
+        {
+          "file": "base-pdf/AD%202.VYBP-VAC.pdf",
+          "page": 1,
+          "printedDateCandidates": [
+            "2011-07-01"
+          ]
+        }
+      ],
+      "method": "manual chart label/date cross-check: visual AD 2.VYBP-VAC / 1 JUL 11",
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMD-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-1",
+      "line": 6,
+      "ocrRawKey": "AD2.VYMD-ADG",
+      "sources": [
+        {
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 13,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "method": "manual chart label/date cross-check: printed VYMD-ADC / 03 OCT 2024",
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMKAD2-9",
+      "date": "2011-01-01",
+      "ocrColumn": "5-1",
+      "line": 26,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 9,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "method": "manual chart label/date cross-check: printed VYMK AD 2-9 / 01 JAN 2011",
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMKAD2-11",
+      "date": "2011-01-01",
+      "ocrColumn": "5-1",
+      "line": 27,
+      "sources": [
+        {
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 11,
+          "printedDateCandidates": [
+            "2011-01-01"
+          ]
+        }
+      ],
+      "method": "manual chart label/date cross-check: printed VYMK AD 2-11 / 01 JAN 2011",
+      "reviewRequired": true
+    },
+    {
+      "key": "AD2.VYMM-ADC",
+      "date": "2024-10-03",
+      "ocrColumn": "5-1",
+      "line": 35,
+      "ocrRawKey": "VYMM-ADC",
+      "sources": [
+        {
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 7,
+          "printedDateCandidates": [
+            "2024-10-03"
+          ]
+        }
+      ],
+      "method": "manual chart label/date cross-check: visual AD 2.VYMM-ADC / 03 OCT 2024",
+      "reviewRequired": true
+    }
+  ],
+  "unmatchedChartRows": [],
+  "limitations": [
+    "OCR checklist includes errors and missing rows; chart matching is not a verified consolidated edition. Chart visual identity/alignment, amendments and supplements still require review."
+  ]
+}

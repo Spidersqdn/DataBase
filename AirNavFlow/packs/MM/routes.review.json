@@ -1,0 +1,2113 @@
+{
+  "code": "MM",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "routes": [
+    {
+      "pageLabel": "ENR3.1-1",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 1
+      },
+      "routeDesignators": [
+        "A201"
+      ],
+      "waypoints": [
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        },
+        {
+          "name": "ANSOS (VYYF/VECF FIR BDRY)",
+          "latLon": [
+            23.45075,
+            93.46333333
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-10",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 10
+      },
+      "routeDesignators": [
+        "R207"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MDY)",
+          "latLon": [
+            21.93427778,
+            96.12975
+          ]
+        },
+        {
+          "name": "SISUK (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            19.80113889,
+            98.04525
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-11",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 11
+      },
+      "routeDesignators": [
+        "V1"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "HEHO DVOR/DME (HHO)",
+          "latLon": [
+            20.74802778,
+            96.78992778
+          ]
+        },
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-12",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 12
+      },
+      "routeDesignators": [
+        "V2"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-13",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 13
+      },
+      "routeDesignators": [
+        "V3"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "LOIKAW NDB (LK)",
+          "latLon": [
+            19.69045556,
+            97.213275
+          ]
+        },
+        {
+          "name": "KENGTUNG NDB (KG)",
+          "latLon": [
+            21.30273333,
+            99.63055833
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-14",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 14
+      },
+      "routeDesignators": [
+        "V4"
+      ],
+      "waypoints": [
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        },
+        {
+          "name": "KENGTUNG NDB (KG)",
+          "latLon": [
+            21.30273333,
+            99.63055833
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-15",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 15
+      },
+      "routeDesignators": [
+        "V5"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "HPA-AN NDB (PA)",
+          "latLon": [
+            16.89211667,
+            97.67513333
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-16",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 16
+      },
+      "routeDesignators": [
+        "V6"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "MAWLAMYINE NDB (MM)",
+          "latLon": [
+            16.44331944,
+            97.65773056
+          ]
+        },
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        },
+        {
+          "name": "MYEIK NDB (ME)",
+          "latLon": [
+            12.45006667,
+            98.61968611
+          ]
+        },
+        {
+          "name": "VYBP BOKPYINN ARP",
+          "latLon": [
+            11.14932222,
+            98.73621389
+          ]
+        },
+        {
+          "name": "KAWTHOUNG NDB (KT)",
+          "latLon": [
+            10.05000833,
+            98.54006944
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-17",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 17
+      },
+      "routeDesignators": [
+        "V7"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-18",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 18
+      },
+      "routeDesignators": [
+        "V8"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "MYEIK NDB (ME)",
+          "latLon": [
+            12.45006667,
+            98.61968611
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-19",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 19
+      },
+      "routeDesignators": [
+        "V9"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "KAWTHOUNG NDB (KT)",
+          "latLon": [
+            10.05000833,
+            98.54006944
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-2",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 2
+      },
+      "routeDesignators": [
+        "A581"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "BOMAS (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            17.38466667,
+            98.09697222
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-20",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 20
+      },
+      "routeDesignators": [
+        "V10"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-21",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 21
+      },
+      "routeDesignators": [
+        "V11"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "MYITKYINA DVOR/DME (MKN)",
+          "latLon": [
+            25.38765556,
+            97.35854444
+          ]
+        },
+        {
+          "name": "PUTAO NDB (PT)",
+          "latLon": [
+            27.32605,
+            97.42415556
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-22",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 22
+      },
+      "routeDesignators": [
+        "V12"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "HEHO DVOR/DME (HHO)",
+          "latLon": [
+            20.74802778,
+            96.78992778
+          ]
+        },
+        {
+          "name": "KENGTUNG NDB (KG)",
+          "latLon": [
+            21.30273333,
+            99.63055833
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-23",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 23
+      },
+      "routeDesignators": [
+        "V13"
+      ],
+      "waypoints": [
+        {
+          "name": "HEHO DVOR/DME (HHO)",
+          "latLon": [
+            20.74802778,
+            96.78992778
+          ]
+        },
+        {
+          "name": "MONG-HSAT NDB (MS)",
+          "latLon": [
+            20.51704722,
+            99.25711389
+          ]
+        },
+        {
+          "name": "TACHILEIK DVOR/DME (TCL)",
+          "latLon": [
+            20.48364167,
+            99.93548611
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-24",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 24
+      },
+      "routeDesignators": [
+        "V14"
+      ],
+      "waypoints": [
+        {
+          "name": "HEHO DVOR/DME (HHO)",
+          "latLon": [
+            20.74802778,
+            96.78992778
+          ]
+        },
+        {
+          "name": "LOIKAW NDB (LK)",
+          "latLon": [
+            19.69045556,
+            97.213275
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-25",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 25
+      },
+      "routeDesignators": [
+        "V15"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "KENGTUNG NDB (KG)",
+          "latLon": [
+            21.30273333,
+            99.63055833
+          ]
+        },
+        {
+          "name": "TACHILEIK DVOR/DME (TCL)",
+          "latLon": [
+            20.48364167,
+            99.93548611
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-26",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 26
+      },
+      "routeDesignators": [
+        "V16"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "KENGTUNG NDB (KG)",
+          "latLon": [
+            21.30273333,
+            99.63055833
+          ]
+        },
+        {
+          "name": "MONG-HSAT NDB (MS)",
+          "latLon": [
+            20.51704722,
+            99.25711389
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-27",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 27
+      },
+      "routeDesignators": [
+        "V17"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "BANMAW NDB (BM)",
+          "latLon": [
+            24.26932778,
+            97.24849722
+          ]
+        },
+        {
+          "name": "MYITKYINA DVOR/DME (MKN)",
+          "latLon": [
+            25.38765556,
+            97.35854444
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-28",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 28
+      },
+      "routeDesignators": [
+        "V18"
+      ],
+      "waypoints": [
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "LOIKAW NDB (LK)",
+          "latLon": [
+            19.69045556,
+            97.213275
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-29",
+      "source": {
+        "date": "2017-09-14",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 29
+      },
+      "routeDesignators": [
+        "V19"
+      ],
+      "waypoints": [
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        },
+        {
+          "name": "TACHILEIK DVOR/DME (TCL)",
+          "latLon": [
+            20.48364167,
+            99.93548611
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-3",
+      "source": {
+        "date": "2018-09-13",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 3
+      },
+      "routeDesignators": [
+        "A599"
+      ],
+      "waypoints": [
+        {
+          "name": "CHILA (VYYF/VGFR FIR BDRY)",
+          "latLon": [
+            22.38416667,
+            92.74888889
+          ]
+        },
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        },
+        {
+          "name": "LINSO (VYYF/ZPPP FIR BDRY)",
+          "latLon": [
+            23.375,
+            98.91666667
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-30",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 30
+      },
+      "routeDesignators": [
+        "W1"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-31",
+      "source": {
+        "date": "2020-10-08",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 31
+      },
+      "routeDesignators": [
+        "W2"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "SITTWE DVOR/DME (STW)",
+          "latLon": [
+            20.13291111,
+            92.87871111
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-32",
+      "source": {
+        "date": "2022-02-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 32
+      },
+      "routeDesignators": [
+        "W3"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "THANDWEDVOR/DME (TDE)",
+          "latLon": [
+            18.45671389,
+            94.29576389
+          ]
+        },
+        {
+          "name": "MANAUNG NDB (MN)",
+          "latLon": [
+            18.84465556,
+            93.68593333
+          ]
+        },
+        {
+          "name": "KYAUKPYU NDB (KP)",
+          "latLon": [
+            19.42919444,
+            93.53663889
+          ]
+        },
+        {
+          "name": "ANN NDB (AN)",
+          "latLon": [
+            19.7799,
+            94.02815
+          ]
+        },
+        {
+          "name": "SITTWE DVOR/DME (STW)",
+          "latLon": [
+            20.13291111,
+            92.87871111
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-33",
+      "source": {
+        "date": "2020-10-08",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 33
+      },
+      "routeDesignators": [
+        "W4"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "KYAUKPYU NDB (KP)",
+          "latLon": [
+            19.42919444,
+            93.53663889
+          ]
+        },
+        {
+          "name": "SITTWE DVOR/DME (STW)",
+          "latLon": [
+            20.13291111,
+            92.87871111
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-34",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 34
+      },
+      "routeDesignators": [
+        "W5"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "BAGAN DVOR/DME (BGN)",
+          "latLon": [
+            21.16953611,
+            94.92815278
+          ]
+        },
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-35",
+      "source": {
+        "date": "2019-06-20",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 35
+      },
+      "routeDesignators": [
+        "W6"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "KALAY NDB (KL)",
+          "latLon": [
+            23.18873333,
+            94.05850278
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-36",
+      "source": {
+        "date": "2019-06-20",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 36
+      },
+      "routeDesignators": [
+        "W7"
+      ],
+      "waypoints": [
+        {
+          "name": "KALAY NDB (KL)",
+          "latLon": [
+            23.18873333,
+            94.05850278
+          ]
+        },
+        {
+          "name": "HOMMALINN NDB (HL)",
+          "latLon": [
+            24.89502778,
+            94.91320556
+          ]
+        },
+        {
+          "name": "KANTI NDB (KI)",
+          "latLon": [
+            25.99050556,
+            95.67839722
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-37",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 37
+      },
+      "routeDesignators": [
+        "W8"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "MAGWAY NDB (MW)",
+          "latLon": [
+            20.16118333,
+            94.97473333
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-38",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 38
+      },
+      "routeDesignators": [
+        "W9"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "PATHEIN VOR/DME (PTN)",
+          "latLon": [
+            16.80868889,
+            94.76955
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-39",
+      "source": {
+        "date": "2019-06-20",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 39
+      },
+      "routeDesignators": [
+        "W10"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "KALAY NDB (KL)",
+          "latLon": [
+            23.18873333,
+            94.05850278
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-4",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 4
+      },
+      "routeDesignators": [
+        "B463"
+      ],
+      "waypoints": [
+        {
+          "name": "LASHIO DVOR/DME (LSO)",
+          "latLon": [
+            22.98096389,
+            97.75421944
+          ]
+        },
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MDY)",
+          "latLon": [
+            21.93427778,
+            96.12975
+          ]
+        },
+        {
+          "name": "ASUMO",
+          "latLon": [
+            20.951,
+            96.16308333
+          ]
+        },
+        {
+          "name": "MOXIS",
+          "latLon": [
+            19.64729167,
+            96.29219722
+          ]
+        },
+        {
+          "name": "IKUGI",
+          "latLon": [
+            18.56786111,
+            96.39644444
+          ]
+        },
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-40",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 40
+      },
+      "routeDesignators": [
+        "W11"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "KANTI NDB (KI)",
+          "latLon": [
+            25.99050556,
+            95.67839722
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-41",
+      "source": {
+        "date": "2019-06-20",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 41
+      },
+      "routeDesignators": [
+        "W12"
+      ],
+      "waypoints": [
+        {
+          "name": "MAGWAY NDB (MW)",
+          "latLon": [
+            20.16118333,
+            94.97473333
+          ]
+        },
+        {
+          "name": "ANN NDB (AN)",
+          "latLon": [
+            19.7799,
+            94.02815
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-42",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 42
+      },
+      "routeDesignators": [
+        "W13"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-43",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 43
+      },
+      "routeDesignators": [
+        "W14"
+      ],
+      "waypoints": [
+        {
+          "name": "BAGAN DVOR/DME (BGN)",
+          "latLon": [
+            21.16953611,
+            94.92815278
+          ]
+        },
+        {
+          "name": "THANDWEDVOR/DME (TDE)",
+          "latLon": [
+            18.45671389,
+            94.29576389
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-44",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 44
+      },
+      "routeDesignators": [
+        "W15"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "THANDWEDVOR/DME (TDE)",
+          "latLon": [
+            18.45671389,
+            94.29576389
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-45",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 45
+      },
+      "routeDesignators": [
+        "W16"
+      ],
+      "waypoints": [
+        {
+          "name": "HEHO DVOR/DME (HHO)",
+          "latLon": [
+            20.74802778,
+            96.78992778
+          ]
+        },
+        {
+          "name": "THANDWEDVOR/DME (TDE)",
+          "latLon": [
+            18.45671389,
+            94.29576389
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-46",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 46
+      },
+      "routeDesignators": [
+        "W17"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "MONYWAR NDB (MY)",
+          "latLon": [
+            22.21911944,
+            95.09458056
+          ]
+        },
+        {
+          "name": "HOMMALINN NDB (HL)",
+          "latLon": [
+            24.89502778,
+            94.91320556
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-47",
+      "source": {
+        "date": "2019-06-20",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 47
+      },
+      "routeDesignators": [
+        "W18"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "MONYWAR NDB (MY)",
+          "latLon": [
+            22.21911944,
+            95.09458056
+          ]
+        },
+        {
+          "name": "KALAY NDB (KL)",
+          "latLon": [
+            23.18873333,
+            94.05850278
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-48",
+      "source": {
+        "date": "2020-10-08",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 48
+      },
+      "routeDesignators": [
+        "W19"
+      ],
+      "waypoints": [
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MIA)",
+          "latLon": [
+            21.71158889,
+            95.97922222
+          ]
+        },
+        {
+          "name": "SITTWE DVOR/DME (STW)",
+          "latLon": [
+            20.13291111,
+            92.87871111
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-49",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 49
+      },
+      "routeDesignators": [
+        "W20"
+      ],
+      "waypoints": [
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "BAGAN DVOR/DME (BGN)",
+          "latLon": [
+            21.16953611,
+            94.92815278
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-5",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 5
+      },
+      "routeDesignators": [
+        "B465"
+      ],
+      "waypoints": [
+        {
+          "name": "APAGO (VYYF/VGFR FIR BDRY)",
+          "latLon": [
+            22.20305556,
+            92.64930556
+          ]
+        },
+        {
+          "name": "MANDALAY INTERNATIONAL VOR/DME (MDY)",
+          "latLon": [
+            21.93427778,
+            96.12975
+          ]
+        },
+        {
+          "name": "AKSAG (VYYF/VLVT FIR BDRY)",
+          "latLon": [
+            20.81666667,
+            100.46666667
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-50",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 50
+      },
+      "routeDesignators": [
+        "W21"
+      ],
+      "waypoints": [
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "MAGWAY NDB (MW)",
+          "latLon": [
+            20.16118333,
+            94.97473333
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-51",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 51
+      },
+      "routeDesignators": [
+        "W22"
+      ],
+      "waypoints": [
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "SITTWE DVOR/DME (STW)",
+          "latLon": [
+            20.13291111,
+            92.87871111
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-52",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 52
+      },
+      "routeDesignators": [
+        "W23"
+      ],
+      "waypoints": [
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "KYAUKPYU NDB (KP)",
+          "latLon": [
+            19.42919444,
+            93.53663889
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-53",
+      "source": {
+        "date": "2026-12-24",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 53
+      },
+      "routeDesignators": [
+        "W24"
+      ],
+      "waypoints": [
+        {
+          "name": "NAYPYITAW INTERNATIONAL DVOR/DME (NPT)",
+          "latLon": [
+            19.626275,
+            96.19569444
+          ]
+        },
+        {
+          "name": "THANDWEDVOR/DME (TDE)",
+          "latLon": [
+            18.45671389,
+            94.29576389
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-54",
+      "source": {
+        "date": "2020-10-08",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 54
+      },
+      "routeDesignators": [
+        "W25"
+      ],
+      "waypoints": [
+        {
+          "name": "KALAY NDB (KL)",
+          "latLon": [
+            23.18873333,
+            94.05850278
+          ]
+        },
+        {
+          "name": "SURBUNGDVOR/DME (SBG)",
+          "latLon": [
+            22.92023056,
+            93.61666389
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-6",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 6
+      },
+      "routeDesignators": [
+        "G331"
+      ],
+      "waypoints": [
+        {
+          "name": "PADET (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            10.00191667,
+            98.28869444
+          ]
+        },
+        {
+          "name": "RENOX",
+          "latLon": [
+            13.43344167,
+            98.21735833
+          ]
+        },
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-7",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 7
+      },
+      "routeDesignators": [
+        "G463"
+      ],
+      "waypoints": [
+        {
+          "name": "AVLED (VYYF/VGFR FIR BDRY)",
+          "latLon": [
+            21.6675,
+            92.34694444
+          ]
+        },
+        {
+          "name": "DORLI",
+          "latLon": [
+            19.25747778,
+            94.70424722
+          ]
+        },
+        {
+          "name": "NIVOG",
+          "latLon": [
+            18.45119444,
+            95.44655556
+          ]
+        },
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "PUMEK",
+          "latLon": [
+            15.91805556,
+            97.54636111
+          ]
+        },
+        {
+          "name": "BETNO (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            15.09819444,
+            98.20866667
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.1-9",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 9
+      },
+      "routeDesignators": [
+        "G473"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "LATAD",
+          "latLon": [
+            17.00133333,
+            97.87963889
+          ]
+        },
+        {
+          "name": "MAKAS (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            16.82972222,
+            98.49691667
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-13",
+      "source": {
+        "date": "2019-01-03",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 13
+      },
+      "routeDesignators": [
+        "P762"
+      ],
+      "waypoints": [
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        },
+        {
+          "name": "LALIT",
+          "latLon": [
+            12.87333333,
+            95.47666667
+          ]
+        },
+        {
+          "name": "LULDA (VYYF/VOMF FIR BDRY)",
+          "latLon": [
+            12.39583333,
+            94.41666667
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-4",
+      "source": {
+        "date": "2018-01-04",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 4
+      },
+      "routeDesignators": [
+        "L524"
+      ],
+      "waypoints": [
+        {
+          "name": "BORBU (VYYF/VECF FIR BDRY)",
+          "latLon": [
+            16.89611111,
+            92.0
+          ]
+        },
+        {
+          "name": "KAMKO",
+          "latLon": [
+            16.11055556,
+            94.21055556
+          ]
+        },
+        {
+          "name": "KAKIP",
+          "latLon": [
+            14.67606944,
+            97.90408611
+          ]
+        },
+        {
+          "name": "NURDA (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            14.41406944,
+            98.55623889
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-5",
+      "source": {
+        "date": "2018-01-04",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 5
+      },
+      "routeDesignators": [
+        "L759"
+      ],
+      "waypoints": [
+        {
+          "name": "TAVUN (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            10.0,
+            96.55005556
+          ]
+        },
+        {
+          "name": "MIPAK",
+          "latLon": [
+            11.83333333,
+            94.41666667
+          ]
+        },
+        {
+          "name": "NISUN (VYYF/VOMF FIR BDRY)",
+          "latLon": [
+            13.93477778,
+            92.33033333
+          ]
+        },
+        {
+          "name": "LIBDI (VYYF/VECF FIR BDRY)",
+          "latLon": [
+            14.25141667,
+            91.99702778
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-6",
+      "source": {
+        "date": "2019-01-03",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 6
+      },
+      "routeDesignators": [
+        "L877"
+      ],
+      "waypoints": [
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        },
+        {
+          "name": "PUMOR (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            14.23899167,
+            98.72995833
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-7",
+      "source": {
+        "date": "2018-01-04",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 7
+      },
+      "routeDesignators": [
+        "M502"
+      ],
+      "waypoints": [
+        {
+          "name": "LALIT",
+          "latLon": [
+            12.87333333,
+            95.47666667
+          ]
+        },
+        {
+          "name": "RENOX",
+          "latLon": [
+            13.43344167,
+            98.21735833
+          ]
+        },
+        {
+          "name": "DALER",
+          "latLon": [
+            13.49425,
+            98.52443333
+          ]
+        },
+        {
+          "name": "AKATO (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            13.62098056,
+            99.17199722
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-8",
+      "source": {
+        "date": "2019-01-03",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 8
+      },
+      "routeDesignators": [
+        "M506"
+      ],
+      "waypoints": [
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        },
+        {
+          "name": "KAMKO",
+          "latLon": [
+            16.11055556,
+            94.21055556
+          ]
+        }
+      ],
+      "reviewRequired": true
+    },
+    {
+      "pageLabel": "ENR3.3-9",
+      "source": {
+        "date": "2024-10-03",
+        "file": "amdt/2024/ENR-3.3.pdf",
+        "page": 1
+      },
+      "routeDesignators": [
+        "M626"
+      ],
+      "waypoints": [
+        {
+          "name": "YANGON DVOR/DME (BGO)",
+          "latLon": [
+            17.31849444,
+            96.519875
+          ]
+        },
+        {
+          "name": "POXEM",
+          "latLon": [
+            15.44308333,
+            97.49638889
+          ]
+        },
+        {
+          "name": "KEVAM",
+          "latLon": [
+            14.94352778,
+            97.76233333
+          ]
+        },
+        {
+          "name": "KAKIP",
+          "latLon": [
+            14.67606944,
+            97.90408611
+          ]
+        },
+        {
+          "name": "DAWEI DVOR/DME (DWI)",
+          "latLon": [
+            14.10056111,
+            98.20680278
+          ]
+        },
+        {
+          "name": "DALER",
+          "latLon": [
+            13.49425,
+            98.52443333
+          ]
+        },
+        {
+          "name": "EKAVO (VYYF/VTBB FIR BDRY)",
+          "latLon": [
+            11.62680556,
+            99.50686111
+          ]
+        }
+      ],
+      "reviewRequired": true
+    }
+  ],
+  "omittedRoutes": [
+    {
+      "pageLabel": "ENR3.1-8",
+      "source": {
+        "date": "2019-01-03",
+        "file": "amdt/2026/ENR-3.1.pdf",
+        "page": 8
+      },
+      "routeDesignators": [
+        "G472"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 3
+    },
+    {
+      "pageLabel": "ENR3.3-1",
+      "source": {
+        "date": "2019-01-03",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 1
+      },
+      "routeDesignators": [
+        "L301"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 4
+    },
+    {
+      "pageLabel": "ENR3.3-10",
+      "source": {
+        "date": "2018-01-04",
+        "file": "amdt/2024/ENR-3.3.pdf",
+        "page": 2
+      },
+      "routeDesignators": [
+        "M770"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 5
+    },
+    {
+      "pageLabel": "ENR3.3-11",
+      "source": {
+        "date": "2018-01-04",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 11
+      },
+      "routeDesignators": [
+        "N895"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 3
+    },
+    {
+      "pageLabel": "ENR3.3-12",
+      "source": {
+        "date": "2018-01-04",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 12
+      },
+      "routeDesignators": [
+        "P646"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 4
+    },
+    {
+      "pageLabel": "ENR3.3-2",
+      "source": {
+        "date": "2020-07-16",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 2
+      },
+      "routeDesignators": [
+        "L507"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 6
+    },
+    {
+      "pageLabel": "ENR3.3-3",
+      "source": {
+        "date": "2018-01-04",
+        "file": "base-section-pdf/ENR-3.3.pdf",
+        "page": 3
+      },
+      "routeDesignators": [
+        "L515"
+      ],
+      "reason": "source/table coordinate sequences disagree or fewer than two rows",
+      "pairedRows": 0,
+      "textCoordinates": 2
+    }
+  ],
+  "limitations": [
+    "Page-local candidate sequences only; not a validated connectivity graph. Route remarks, availability and vertical limits not consolidated. Independent check against official ENR and NOTAM required."
+  ]
+}

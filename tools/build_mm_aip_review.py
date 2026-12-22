@@ -4,6 +4,7 @@ Requires PyMuPDF. No raw publications are written to the repository.
 import argparse, json, re, math
 from pathlib import Path
 import fitz
+from geometry_qa import valid_ring, sector_geometry
 
 parser=argparse.ArgumentParser()
 parser.add_argument("source",type=Path)
@@ -80,9 +81,9 @@ with fitz.open(p) as d:
         t=pg.get_text()
         if 'Vertical limits' not in t or 'Identification' not in t: continue
         # Only identifier at start of line; avoid introduction examples.
-        matches=list(re.finditer(r'(?m)^\s*(VY[PRD]\d+[A-Z]?)\s+([^\n]+)',t))
+        matches=list(re.finditer(r'(?m)^\s*(VY[PRD]\s*\d+[A-Z]?)\s+([^\n]+)',t))
         for j,m in enumerate(matches):
-            ident=m[1]; block=t[m.end():matches[j+1].start() if j+1<len(matches) else len(t)]
+            ident=re.sub(r"\s+","",m[1]); block=t[m.end():matches[j+1].start() if j+1<len(matches) else len(t)]
             inventory.append({"id":ident,"source":ref(p,pg.number)})
             coords=points(block)
             limits=re.findall(r'(?im)^\s*(FL\s*\d+\s*(?:STD)?|\d[\d,]*\s*FT\s*(?:AMSL|AGL|ALT)?|GND|SFC|UNL)\s*$',block)
@@ -91,6 +92,9 @@ with fitz.open(p) as d:
             geometry=None
             if len(coords)>=4 and coords[0]==coords[-1] and len(set(map(tuple,coords[:-1])))==len(coords)-1 and len(limits)==2 and not prohibited:
                 geometry={"shape":"polygon","points":coords[:-1]}
+            # Explicitly bounded coordinate lists need not repeat their first vertex.
+            if geometry is None and len(coords)>=3 and len(set(map(tuple,coords)))==len(coords) and len(limits)==2 and not prohibited and re.search(r"bounded by (?:the )?coordinates",block,re.I):
+                geometry={"shape":"polygon","points":coords}
             # Single center, exact two true bearings and two radii: annular sector.
             # No implicit center, mixed altitude sectors or cross-page continuation.
             bearings=[float(x) for x in re.findall(r"(\d{1,3}(?:\.\d+)?)\s*°",block)]
@@ -111,7 +115,10 @@ with fitz.open(p) as d:
                         values=[start+sweep*k/n for k in range(n+1)]
                         geometry={"shape":"polygon","points":[dest(v,outer) for v in values]+[dest(v,inner) for v in reversed(values)]}
                     basezone["desc"]="Single-sector mathematical approximation; independently verify geometry, limits, and Garmin simplification."
-            if geometry: zones.append({**basezone,**geometry,"reviewRequired":True})
+            if geometry and geometry.get("shape")=="polygon" and not valid_ring(geometry["points"]):
+                omitted.append({"id":ident,"source":ref(p,pg.number),"reason":"Published vertex order makes a self-intersecting or degenerate polygon; seek clarification, do not reorder silently"})
+                continue
+            if geometry: zones.append({**basezone,**geometry,"reviewRequired":True,"source":ref(p,pg.number)})
             else: omitted.append({"id":ident,"source":ref(p,pg.number),"reason":"Geometry or vertical limits not unambiguously machine-readable"})
 # Identify duplicate IDs; exclude all their polygons to avoid silently losing layers.
 from collections import Counter

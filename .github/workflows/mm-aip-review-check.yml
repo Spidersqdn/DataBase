@@ -1,0 +1,20 @@
+name: Myanmar AIP review structure (no deployment)
+on:
+  pull_request:
+    paths:
+      - 'AirNavFlow/packs/MM/**'
+      - 'tools/*mm*aip*'
+      - 'tools/geometry_qa.py'
+      - '.github/workflows/mm-aip-review-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review-only:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/test_mm_aip_review.py AirNavFlow/packs/MM

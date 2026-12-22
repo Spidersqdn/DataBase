@@ -1,0 +1,5440 @@
+{
+  "status": "preliminary-machine-match-not-release-approval",
+  "candidateEffectiveDate": "2026-12-24",
+  "checklistNumericRowsCaptured": 449,
+  "pdfPagesScanned": 1435,
+  "matchingNumericRows": 448,
+  "unmatchedNumericRows": 1,
+  "ambiguousNumericRows": 0,
+  "errors": [],
+  "matches": {
+    "GEN0.1-1": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "amdt/2026/GEN-0.1.pdf",
+          "page": 1
+        },
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/GEN-0.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN0.1-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-0.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN0.2-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-0.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN0.3-1": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2025/GEN-0.3.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/GEN-0.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN0.3-2": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-0.3.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN0.3-3": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-0.3.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN0.4-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/Cover-Page.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN0.4-3": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/Cover-Page.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "GEN0.5-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-0.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN0.6-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-0.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.1-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-1.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.2-1": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/GEN-1.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.2-2": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/GEN-1.2.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN1.2-3": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/GEN-1.2.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN1.3-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-1.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.3-2": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-1.3.pdf",
+          "page": 2
+        },
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2026/GEN-1.3.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN1.4-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/GEN-1.4.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.4-2": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/GEN-1.4.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN1.5-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-1.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.6-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-1.6.pdf",
+          "page": 1
+        },
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2026/GEN-1.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.6-2": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-1.6.pdf",
+          "page": 2
+        },
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2026/GEN-1.6.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN1.6-3": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-1.6.pdf",
+          "page": 3
+        },
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2026/GEN-1.6.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN1.6-4": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2024/GEN-1.6.pdf",
+          "page": 4
+        },
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2025/GEN-1.6.pdf",
+          "page": 4
+        },
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/GEN-1.6.pdf",
+          "page": 4
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/GEN-1.6.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "GEN1.7-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2024/GEN-1.7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2025/GEN-1.7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-1.7.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN1.7-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/GEN-1.7.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/GEN-1.7.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN1.7-3": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2025/GEN-1.7.pdf",
+          "page": 3
+        },
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 3
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/GEN-1.7.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN1.7-4": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2025/GEN-1.7.pdf",
+          "page": 4
+        },
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 4
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/GEN-1.7.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "GEN1.7-5": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "GEN1.7-6": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "GEN1.7-7": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/GEN-1.7.pdf",
+          "page": 3
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/GEN-1.7.pdf",
+          "page": 7
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/GEN-1.7.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "GEN2.1-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-2.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.1-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-2.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN2.2-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.2-2": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN2.2-3": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN2.2-4": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "GEN2.2-5": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "GEN2.2-6": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "GEN2.2-7": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "GEN2.2-8": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "GEN2.2-9": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-2.2.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "GEN2.3-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/GEN-2.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.3-2": {
+      "date": "2016-07-08",
+      "sources": [
+        {
+          "date": "2016-07-08",
+          "file": "base-section-pdf/GEN-2.3.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN2.4-1": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/GEN-2.4.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.4-2": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/GEN-2.4.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN2.5-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-2.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.5-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-2.5.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN2.6-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/GEN-2.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.6-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/GEN-2.6.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN2.7-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-2.7.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN2.7-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-2.7.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN3.1-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-3.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN3.1-3": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-3.1.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN3.1-4": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/GEN-3.1.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "GEN3.2-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/GEN-3.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN3.2-2": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/GEN-3.2.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN3.3-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/GEN-3.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN3.3-2": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/GEN-3.3.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN3.3-3": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/GEN-3.3.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN3.4-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/GEN-3.4.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN3.4-2": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/GEN-3.4.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN3.4-3": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/GEN-3.4.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN3.4-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/GEN-3.4.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "GEN3.4-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/GEN-3.4.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "GEN3.5-1": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/GEN-3.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN3.5-2": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/GEN-3.5.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN3.6-1": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/GEN-3.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN3.6-2": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/GEN-3.6.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN3.6-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/GEN-3.6.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "GEN4.1-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/GEN-4.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "GEN4.1-2": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2025/GEN-4.1.pdf",
+          "page": 2
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/GEN-4.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "GEN4.2-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/GEN-4.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR0.6-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/ENR-0.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.1-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.1-2": {
+      "date": "2018-03-29",
+      "sources": [
+        {
+          "date": "2018-03-29",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.1-3": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR1.1-4": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR1.1-5": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "ENR1.1-6": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "ENR1.1-7": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "ENR1.1-8": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "ENR1.1-9": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.1.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "ENR1.2-1": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.2-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.2.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.3-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/ENR-1.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.4-1": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/ENR-1.4.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.5-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.5-2": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.5-3": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR1.5-4": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR1.5-5": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "ENR1.5-6": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "ENR1.5-7": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "ENR1.5-8": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.5.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "ENR1.6-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.6-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.6.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.6-3": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "amdt/2024/ENR-1.6.pdf",
+          "page": 1
+        },
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.6.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR1.6-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/ENR-1.6.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.7-1": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.7.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.7-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.7.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.7-3": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.7.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR1.7-4": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-1.7.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR1.9-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.9.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.9-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.9.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.10-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.10.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.10-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.10.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.11-1": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.11.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.12-1": {
+      "date": "2016-11-10",
+      "sources": [
+        {
+          "date": "2016-11-10",
+          "file": "base-section-pdf/ENR-1.12.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR1.12-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.12.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR1.13-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-1.13.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR2.1-1": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR2.1-2": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR2.1-3": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR2.1-4": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR2.1-5": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "ENR2.1-6": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "ENR2.1-7": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "ENR2.1-8": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "ENR2.1-9": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-2.1.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "ENR3.1-1": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR3.1-2": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 2
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR3.1-3": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 3
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR3.1-4": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 4
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR3.1-5": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 5
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "ENR3.1-6": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 6
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "ENR3.1-7": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 7
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "ENR3.1-8": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 8
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "ENR3.1-9": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 9
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "ENR3.1-12": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 12
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 12
+        }
+      ]
+    },
+    "ENR3.1-13": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 13
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 13
+        }
+      ]
+    },
+    "ENR3.1-14": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 14
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 14
+        }
+      ]
+    },
+    "ENR3.1-15": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 15
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 15
+        }
+      ]
+    },
+    "ENR3.1-16": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 16
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 16
+        }
+      ]
+    },
+    "ENR3.1-17": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 17
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 17
+        }
+      ]
+    },
+    "ENR3.1-18": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 18
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 18
+        }
+      ]
+    },
+    "ENR3.1-19": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 19
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 19
+        }
+      ]
+    },
+    "ENR3.1-20": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 20
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 20
+        }
+      ]
+    },
+    "ENR3.1-21": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 21
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 21
+        }
+      ]
+    },
+    "ENR3.1-22": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 22
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 22
+        }
+      ]
+    },
+    "ENR3.1-23": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 23
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 23
+        }
+      ]
+    },
+    "ENR3.1-24": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 24
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 24
+        }
+      ]
+    },
+    "ENR3.1-25": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 25
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 25
+        }
+      ]
+    },
+    "ENR3.1-26": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 26
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 26
+        }
+      ]
+    },
+    "ENR3.1-27": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 27
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 27
+        }
+      ]
+    },
+    "ENR3.1-28": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 28
+        }
+      ]
+    },
+    "ENR3.1-29": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 29
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 29
+        }
+      ]
+    },
+    "ENR3.1-30": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 30
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 30
+        }
+      ]
+    },
+    "ENR3.1-31": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 31
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 31
+        }
+      ]
+    },
+    "ENR3.1-32": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 32
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 32
+        }
+      ]
+    },
+    "ENR3.1-33": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 33
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 33
+        }
+      ]
+    },
+    "ENR3.1-34": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 34
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 34
+        }
+      ]
+    },
+    "ENR3.1-35": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 35
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 35
+        }
+      ]
+    },
+    "ENR3.1-36": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 36
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 36
+        }
+      ]
+    },
+    "ENR3.1-37": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 37
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 37
+        }
+      ]
+    },
+    "ENR3.1-38": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 38
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 38
+        }
+      ]
+    },
+    "ENR3.1-39": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 39
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 39
+        }
+      ]
+    },
+    "ENR3.1-40": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 40
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 40
+        }
+      ]
+    },
+    "ENR3.1-41": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 41
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 41
+        }
+      ]
+    },
+    "ENR3.1-42": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 42
+        }
+      ]
+    },
+    "ENR3.1-43": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 43
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 43
+        }
+      ]
+    },
+    "ENR3.1-44": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 44
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 44
+        }
+      ]
+    },
+    "ENR3.1-45": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 45
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 45
+        }
+      ]
+    },
+    "ENR3.1-46": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 46
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 46
+        }
+      ]
+    },
+    "ENR3.1-47": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 47
+        },
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 47
+        }
+      ]
+    },
+    "ENR3.1-48": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 48
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 48
+        }
+      ]
+    },
+    "ENR3.1-49": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 49
+        }
+      ]
+    },
+    "ENR3.1-50": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 50
+        }
+      ]
+    },
+    "ENR3.1-51": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 51
+        }
+      ]
+    },
+    "ENR3.1-52": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 52
+        }
+      ]
+    },
+    "ENR3.1-53": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 53
+        }
+      ]
+    },
+    "ENR3.1-54": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 54
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 54
+        }
+      ]
+    },
+    "ENR3.3-1": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR3.3-2": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR3.3-3": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR3.3-4": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR3.3-5": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "ENR3.3-6": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "ENR3.3-7": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "ENR3.3-8": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "ENR3.3-9": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/ENR-3.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR3.3-10": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2024/ENR-3.3.pdf",
+          "page": 2
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 10
+        }
+      ]
+    },
+    "ENR3.3-11": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 11
+        }
+      ]
+    },
+    "ENR3.3-12": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 12
+        }
+      ]
+    },
+    "ENR3.3-13": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.3.pdf",
+          "page": 13
+        }
+      ]
+    },
+    "ENR3.5-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/ENR-3.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR3.6-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-3.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR4.1-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-4.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR4.1-2": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2025/ENR-4.1.pdf",
+          "page": 2
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/ENR-4.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR4.5-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-4.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR5.1-3": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR5.1-4": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "ENR5.1-5": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "ENR5.1-6": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "ENR5.1-7": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "ENR5.1-8": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "ENR5.1-9": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "ENR5.1-10": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 10
+        }
+      ]
+    },
+    "ENR5.1-11": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 11
+        }
+      ]
+    },
+    "ENR5.1-12": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 12
+        }
+      ]
+    },
+    "ENR5.1-13": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 13
+        }
+      ]
+    },
+    "ENR5.1-14": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 14
+        }
+      ]
+    },
+    "ENR5.1-15": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 15
+        }
+      ]
+    },
+    "ENR5.1-16": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 16
+        }
+      ]
+    },
+    "ENR5.1-17": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 17
+        }
+      ]
+    },
+    "ENR5.1-18": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 18
+        }
+      ]
+    },
+    "ENR5.2-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR5.2-2": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "ENR5.2-3": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "ENR5.2-14": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 14
+        }
+      ]
+    },
+    "ENR5.2-15": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 15
+        }
+      ]
+    },
+    "ENR5.2-18": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 18
+        }
+      ]
+    },
+    "ENR5.2-19": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 19
+        }
+      ]
+    },
+    "ENR5.3-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-5.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR5.5-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-5.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "ENR5.6-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/ENR-5.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD0.6-1": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD0.6-5": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD0.6-7": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "AD0.6-10": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 10
+        }
+      ]
+    },
+    "AD0.6-12": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 12
+        }
+      ]
+    },
+    "AD1.1-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-1.1.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD1.1-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-1.1.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD1.1-3": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-1.1.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD1.2-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-1.2.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD1.3-1": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-1.3.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD1.3-2": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-1.3.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD1.3-3": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-1.3.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD1.4-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-1.4.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD1.5-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-1.5.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYYY-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYYY-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYYY-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYYY-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYYY-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYYY-6": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 6
+        },
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 6
+        },
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 6
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYYY.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "AD2.VYYY-7": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 7
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 7
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "AD2.VYYY-8": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 8
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 8
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "AD2.VYYY-9": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYYY_.pdf",
+          "page": 9
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 9
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "AD2.VYYY-10": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 10
+        }
+      ]
+    },
+    "AD2.VYYY-11": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 11
+        },
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 11
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYYY.pdf",
+          "page": 11
+        }
+      ]
+    },
+    "AD2.VYYY-12": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2025/AD-2.VYYY_.pdf",
+          "page": 12
+        },
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 12
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYYY.pdf",
+          "page": 12
+        }
+      ]
+    },
+    "AD2.VYYY-13": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 13
+        }
+      ]
+    },
+    "AD2.VYAN-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYAN.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYAN-2": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYAN.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYAN-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYAN.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYAN-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYAN-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYAS-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYAS_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYAS.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYAS-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYAS-3": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYAS_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYAS.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYAS-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYAS_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYAS-5": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYBG-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBG.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYBG-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYBG-3": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYBG-4": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYBG-5": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2024/AD-2.VYBG_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYBG.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYBG-6": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYBG_.pdf",
+          "page": 6
+        },
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "AD2.VYBM-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYBM_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBM.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYBM-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYBM_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYBM-3": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2024/AD-2.VYBM_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYBM.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYBM-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYBM_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYBM-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBM.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYBP-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBP.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYBP-2": {
+      "date": "2016-07-08",
+      "sources": [
+        {
+          "date": "2016-07-08",
+          "file": "base-section-pdf/AD-2.VYBP.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYBP-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYBP_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYBP-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYBP_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBP.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYBP-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBP.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYDW-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYDW_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYDW.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYDW-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYDW_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYDW-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYDW_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYDW.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYDW-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYDW_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYDW-5": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYFS-1": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYFS.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYFS-2": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYFS.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYFS-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYFS-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYFS-5": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYFS.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYFS-6": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYHH-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYHH-2": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYHH.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYHH-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYHH-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYHH-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYHL-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYHL.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYHL-2": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYHL.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYHL-3": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYHL.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYHL-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYHL.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYHL-5": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYKG-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKG_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYKI-1": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/AD-2.VYKI.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYKI-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKI.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYKI-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKI_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYKI-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYKI_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKI.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYKI-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKI.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYKL-1": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYKL-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYKL_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKL.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYKL-3": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYKL.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYKL-4": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYKL.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYKL-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKL_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYKL-6": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "AD2.VYKP-1": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYKP-2": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYKT-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYKT.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYKT-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYLK-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYLK-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYLK-3": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYLK-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYLK-5": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYLS-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYLS.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYLS-2": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYLS.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYLS-3": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYLS.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYLS-4": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYLS.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYLS-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYLS_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYLS-6": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYLS_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMD-1": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYMD_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2025/AD-2.VYMD_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMD.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMD-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMD-3": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYMD-4": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYMD-5": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMD-6": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "AD2.VYMD-7": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "AD2.VYMD-8": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "AD2.VYMD-9": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 9
+        }
+      ]
+    },
+    "AD2.VYME-1": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2024/AD-2.VYME_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYME.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYME-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYME_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYME-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYME_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYME-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYME_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYME-5": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMK-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2024/AD-2.VYMK_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYMK.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMK-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMK_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMK-3": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYMK-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMK_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYMK-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMK_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMM-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMM.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMM-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMM-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYMM-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYMM-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMN-1": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMN-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMN-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYMN-4": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYMN-5": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMS-1": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMS_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMS-2": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2024/AD-2.VYMS_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYMS.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMS-3": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYMS.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYMS-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMS.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYMS-5": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMW-1": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYMW.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMW-2": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-2.VYMW.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMW-3": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2024/AD-2.VYMW_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/AD-2.VYMW.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYMW-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMW_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMW-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMW.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYMY-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMY.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMY-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMY.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYMY-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMY_.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYMY-4": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2024/AD-2.VYMY_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYMY.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYMY-5": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYMY.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYNT-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYNT-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 5
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYNT-6": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 6
+        }
+      ]
+    },
+    "AD2.VYNT-7": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 7
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 7
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 7
+        }
+      ]
+    },
+    "AD2.VYNT-8": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 8
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 8
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 8
+        }
+      ]
+    },
+    "AD2.VYPA-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYPA-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYPA-3": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYPA-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYPA-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYPN-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYPN.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYPN-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPN.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYPN-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYPN.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYPN-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYPN-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYPT-1": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-2.VYPT.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYPT-2": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYPT.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYPT-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYPT.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYPT-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYPT-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYPU-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPU.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYPU-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYPU-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYPU-4": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPU.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYPU-5": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPU.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYSW-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2024/AD-2.VYSW_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYSW.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYSW-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYSW_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYSW-3": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYSW_.pdf",
+          "page": 3
+        },
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYSW.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYSW-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYSW_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYSW-5": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-2.VYSW.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYTD-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYTD_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYTD.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYTD-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYTD_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYTD-3": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYTD_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYTD-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYTD_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYTD-5": {
+      "date": "2019-12-05",
+      "sources": [
+        {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYTD.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "AD2.VYTL-1": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2025/AD-2.VYTL_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2020-07-16",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 1
+        },
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYTL.pdf",
+          "page": 1
+        }
+      ]
+    },
+    "AD2.VYTL-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 2
+        }
+      ]
+    },
+    "AD2.VYTL-3": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 3
+        }
+      ]
+    },
+    "AD2.VYTL-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYTL_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYTL_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 4
+        }
+      ]
+    },
+    "AD2.VYTL-5": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 5
+        }
+      ]
+    },
+    "GEN0.1-3": {
+      "date": "2015-01-01",
+      "sources": [
+        {
+          "date": "2015-01-01",
+          "file": "base-pdf/GEN-0.1-3.pdf",
+          "page": 1
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "GEN0.4-2": {
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "date": "2026-12-24",
+          "file": "amdt/2026/Cover-Page.pdf",
+          "page": 4
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "GEN3.1-2": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "amdt/2026/GEN-3.1.pdf",
+          "page": 2
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "GEN3.5-3": {
+      "date": "2013-01-01",
+      "sources": [
+        {
+          "date": "2013-01-01",
+          "file": "base-pdf/GEN-3.5-reporting-points.pdf",
+          "page": 1
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "ENR5.2-16": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 16
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "ENR5.2-17": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 17
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-2": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 2
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-3": {
+      "date": "2019-06-20",
+      "sources": [
+        {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 3
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-4": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 4
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-6": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 6
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-8": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 8
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-9": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 9
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-11": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 11
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-13": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 13
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD0.6-14": {
+      "date": "2020-10-08",
+      "sources": [
+        {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-0.6.pdf",
+          "page": 14
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD2.VYNT-9": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 9
+        }
+      ],
+      "method": "manual label/date reconciliation"
+    },
+    "AD2.VYKG-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 1
+        }
+      ],
+      "method": "visual checklist row and source page label/date"
+    },
+    "AD2.VYKT-1": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKT.pdf",
+          "page": 1
+        }
+      ],
+      "method": "visual checklist row and source page label/date"
+    },
+    "AD2.VYKU-1": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-2.VYKU.pdf",
+          "page": 1
+        }
+      ],
+      "method": "visual checklist row and source page label/date"
+    },
+    "AD2.VYNT-1": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 1
+        }
+      ],
+      "method": "visual checklist row and source page label/date"
+    },
+    "ENR3.1-10": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 10
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 10
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR3.1-11": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "amdt/2026/ENR-3.1.pdf",
+          "page": 11
+        },
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-3.1.pdf",
+          "page": 11
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR4.4-1": {
+      "date": "2019-01-03",
+      "sources": [
+        {
+          "date": "2019-01-03",
+          "file": "base-section-pdf/ENR-4.4.pdf",
+          "page": 1
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR4.4-2": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/ENR-4.4.pdf",
+          "page": 2
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.1-1": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 1
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.1-2": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.1.pdf",
+          "page": 2
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-4": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 4
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-5": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 5
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-6": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 6
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-8": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 8
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-11": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 11
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-12": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 12
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR5.2-13": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 13
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKG-2": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKG.pdf",
+          "page": 2
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKG-3": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 3
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKG-4": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKG_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 4
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKG-6": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2024/AD-2.VYKG_.pdf",
+          "page": 4
+        },
+        {
+          "date": "2018-01-04",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 6
+        },
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/AD-2.VYKG.pdf",
+          "page": 6
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKP-3": {
+      "date": "2020-07-16",
+      "sources": [
+        {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 3
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKP-4": {
+      "date": "2018-01-04",
+      "sources": [
+        {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 4
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKP-5": {
+      "date": "2018-09-13",
+      "sources": [
+        {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 5
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKT-2": {
+      "date": "2022-02-24",
+      "sources": [
+        {
+          "date": "2022-02-24",
+          "file": "base-section-pdf/AD-2.VYKT.pdf",
+          "page": 2
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKT-5": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKU-2": {
+      "date": "2016-06-23",
+      "sources": [
+        {
+          "date": "2016-06-23",
+          "file": "base-section-pdf/AD-2.VYKU.pdf",
+          "page": 2
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKU-3": {
+      "date": "2017-09-14",
+      "sources": [
+        {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKU.pdf",
+          "page": 3
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYKU-5": {
+      "date": "2016-07-08",
+      "sources": [
+        {
+          "date": "2016-07-08",
+          "file": "base-section-pdf/AD-2.VYKU.pdf",
+          "page": 5
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "AD2.VYNT-2": {
+      "date": "2024-10-03",
+      "sources": [
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYNT_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYNT_.pdf",
+          "page": 2
+        },
+        {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 2
+        }
+      ],
+      "method": "OCR visual row cross-checked with exact PDF label/date"
+    },
+    "ENR0.6-2": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-0.6.pdf",
+          "page": 2
+        }
+      ],
+      "method": "manual PDF label and date check following OCR pass"
+    },
+    "ENR5.2-7": {
+      "date": "2025-07-10",
+      "sources": [
+        {
+          "date": "2025-07-10",
+          "file": "amdt/2025/ENR-5.2.pdf",
+          "page": 7
+        }
+      ],
+      "method": "manual PDF label and date check following OCR pass"
+    }
+  },
+  "unmatched": {
+    "GEN0.6-2": "2025-07-10"
+  },
+  "ambiguous": {},
+  "limitations": [
+    "Only unambiguous numeric page/date rows are indexed; chart identifiers and irregular rows omitted.",
+    "Text header and date matches do not establish completeness, accuracy or chart alignment.",
+    "Manual GEN 0.4 review still required.",
+    "The exact count refers to captured numeric rows only; other rows and chart identities still require reconciliation. GEN 0.6-2 dated 01 JUL 2025 differs from checklist date 10 JUL 2025.",
+    "OCR secondary pass is not complete, may misread chart identities and irregular labels. Unmatched rows may reflect OCR or source errors."
+  ],
+  "manualAdditionalRows": 4,
+  "manualResolvedRows": 16,
+  "unresolvedSourceDateConflict": {
+    "GEN0.6-2": {
+      "checklistDate": "2025-07-10",
+      "sourcePrintedDate": "2025-07-01",
+      "file": "amdt/2025/GEN-0.6.pdf",
+      "page": 2
+    }
+  },
+  "ocrRowsCaptured": 446,
+  "ocrOtherRows": 120,
+  "releaseReady": false,
+  "notForNavigation": true
+}

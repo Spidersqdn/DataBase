@@ -82,9 +82,10 @@
       }
     ],
     "missing": [
-      "Manual reconciliation of the complete current edition including applicable replacements against GEN 0.4",
-      "Current applicability and cancellation status of supplements and NOTAM",
-      "Chart identity, alignment and validation"
+      "Official clarification of GEN 0.6-2 and source self-intersecting airspace polygons; full checklist reconciliation",
+      "Current SUP/NOTAM and PIB from official AIS Pilot Portal; no account or verified export",
+      "Independent chart identity/georeferencing and remaining airspace, ENR geometry and complete validated province coverage",
+      "AIRAC 01/2026 is future-effective on 2026-12-22; actual effective edition and deployment tests pending"
     ],
     "permissionEvidence": {
       "type": "owner-attestation",
@@ -126,11 +127,13 @@
       "archiveSha256": "3150016dd3f689976fc4091ca17d377ebc720f7b361eb881b0bc4e6faf17f22c",
       "pageCheck": {
         "candidateEdition": "01/2026",
-        "numericChecklistRowsCaptured": 417,
+        "numericChecklistRowsCaptured": 449,
         "exactMachinePageDateMatches": 400,
-        "unmatched": 17,
+        "unmatched": 1,
         "chartRowsNotAudited": true,
-        "note": "Preliminary machine matching only; numeric rows captured are not a full checklist. Current supplement status, chart page identity and manual validation outstanding."
+        "note": "Captured subset only. 448 matched after OCR/visual/manual reconciliation; GEN 0.6-2 date conflict. 100 captured AD chart labels/date candidates matched; current edition, irregular rows and georeferencing not certified.",
+        "additionalOcrAndManualMatches": 48,
+        "totalPageDateMatches": 448
       }
     }
   },
@@ -165,10 +168,10 @@
     "ENR 6"
   ],
   "components": {
-    "database": "Review-only: 34 aerodromes, 31 candidate ENR 5.1 geometries including approximated sectors; 52 table identifiers; 32 aerodromes have extracted AD detail tables. Incomplete, not validated.",
-    "enroute": "65 route designator candidates indexed from date-matched ENR 3.1/3.3 pages, no route geometry; pending manual verification and georeferencing",
-    "chart": "188 chart source inventory entries, not unique current charts; alignment and georeferencing still pending",
-    "garmin": "Review-only data 34 airports, 31 airspace geometries. Converter schema count checks passed; no watch sync or device test"
+    "database": "Review-only: 34 aerodromes (34 source page matches), 74 candidate geometry records covering 33 ENR5.1 identifiers; 7 self-intersecting source polygons excluded. 34 AD table extracts. No activation.",
+    "enroute": "67 route candidate records, 60 page-local waypoint sequences (166 rows); no validated connectivity or georeferenced enroute PMTiles.",
+    "chart": "100 captured AD chart rows matched (94 text/OCR, 6 manual). Local 100-page review ZIP extracted and checked; index and hashes committed, no PDFs or PMTiles committed. Georeferencing, full coverage and SUP/NOTAM pending.",
+    "garmin": "Review-only: 34 airports, 74 airspace records. Structural QA passed; no deployed/watch tests."
   },
   "publication": {
     "allowed": false,

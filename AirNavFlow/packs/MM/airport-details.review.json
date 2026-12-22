@@ -1061,6 +1061,40 @@
     ],
     "VYKG": [
       {
+        "kind": "runway",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "12",
+            "122.00°",
+            "2438 M x 46 M",
+            "60,781 KG Asphalt Concrete",
+            "211826.45N 0993732.42E",
+            "824.4M"
+          ],
+          [
+            "30",
+            "302.00°",
+            null,
+            null,
+            "211745.64N 0993845.29E",
+            "824.5M"
+          ]
+        ]
+      },
+      {
         "kind": "atsAirspace",
         "source": {
           "date": "2024-10-03",
@@ -1405,6 +1439,132 @@
         ]
       }
     ],
+    "VYKP": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "180°",
+            "2286 M x 30 M",
+            "33,112 KG Bitumen",
+            "192558.43N 0933204.84E",
+            "2.8M"
+          ],
+          [
+            "36",
+            "360°",
+            null,
+            null,
+            "192444.30N 0933204.90E",
+            "2.7M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KYAUKPYU ATZ Circle: radius 5 NM, centred 2000 FT AMSL at GND 192535.57N 0933204.86E ARP C",
+            "KYAUKPYU TOWER",
+            "KYAUKPYU TOWER: EN HO",
+            "5000 FT",
+            "Nil"
+          ],
+          [
+            "KYAUKPYU CTR Circle: radius 20 NM, FL 130 STD centred at GND 192535.57N 0933204.86E ARP C",
+            "KYAUKPYU APPROACH",
+            "KYAUKPYU APPROACH: EN HO",
+            "5000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KYAUKPYU APPROACH",
+            "KYAUKPYU APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KYAUKPYU TOWER",
+            "KYAUKPYU TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KP",
+            "250 kHz",
+            "HO",
+            "192545.10N 0933211.90E",
+            "Not applicable",
+            "Coverage 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
     "VYKT": [
       {
         "kind": "runway",
@@ -1437,6 +1597,125 @@
             null,
             "100325.84N 0983226.14E",
             "12.4M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KAWTHOUNG CTR Circle: radius 20 NM, FL 130 STD centred at GND 100258.55N 0983217.25E C",
+            "KAWTHOUNG APPROACH CONTROL",
+            "KAWTHOUNG APPROACH: EN HO",
+            "4000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KAWTHOUNG APPROACH CONTROL",
+            "KAWTHOUNG APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KAWTHOUNG TOWER",
+            "KAWTHOUNG TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KT",
+            "290 kHz",
+            "HO",
+            "100300.03N0983224.25E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYKU": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKU.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "04",
+            "040°",
+            "3048 M x 30 M",
+            "395,987 KG Concrete",
+            "-",
+            "-"
+          ],
+          [
+            "22",
+            "220°",
+            null,
+            null,
+            "-",
+            "-"
           ]
         ]
       }

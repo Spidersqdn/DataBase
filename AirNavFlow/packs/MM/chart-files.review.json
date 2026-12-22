@@ -1,0 +1,1510 @@
+{
+  "releaseReady": false,
+  "notForNavigation": true,
+  "effectiveDate": "2026-12-24",
+  "entries": [
+    {
+      "f": "AD2_VYYY-VFRPROC.pdf",
+      "checklistLabel": "AD2.VYYY-VFRPROC",
+      "date": "2018-03-29",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 15,
+        "printedDateCandidates": [
+          "2018-03-29"
+        ]
+      },
+      "bytes": 551040,
+      "sha256": "29ee898eaa0f1ae8b2d933a2e862e2394d524435ce123e7a72d4d36f04b77229",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-ADC.pdf",
+      "checklistLabel": "AD2.VYYY-ADC",
+      "date": "2020-10-08",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 17,
+        "printedDateCandidates": [
+          "2020-10-08"
+        ]
+      },
+      "bytes": 174963,
+      "sha256": "c639e49b7bfeff4274cb10c63b74a4adbe22607dd6286f4d1537a7c2b355fabf",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-LAYOUT.pdf",
+      "checklistLabel": "AD2.VYYY-LAYOUT",
+      "date": "2022-02-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 19,
+        "printedDateCandidates": [
+          "2022-02-24"
+        ]
+      },
+      "bytes": 200682,
+      "sha256": "d11a01e643904a005299c7b76b18fe90c331d11dca54aa63af277dbb46d7a95a",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-VOR21.pdf",
+      "checklistLabel": "AD2.VYYY-VOR21",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 21,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 369845,
+      "sha256": "0cb54c261e7cf08460c9a002ed267bb7f44058ba71267471917937e1b9c1b614",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-NDB03.pdf",
+      "checklistLabel": "AD2.VYYY-NDB03",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 23,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 350455,
+      "sha256": "44fe109170e50a7e1a1f552b7973f1514b3bad9cbca6e1faef161c84ad688539",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-TMA.pdf",
+      "checklistLabel": "AD2.VYYY-TMA",
+      "date": "2018-03-29",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 25,
+        "printedDateCandidates": [
+          "2018-03-29"
+        ]
+      },
+      "bytes": 337992,
+      "sha256": "0f7891f99d6d1a5256e6e79a96a602de9b896acb7cc409e8a44b358774f05e16",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-ILSY21.pdf",
+      "checklistLabel": "AD2.VYYY-ILSY21",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 27,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 271266,
+      "sha256": "816ef39b6395fa999201d253a641330f7c0aa64763d5aba738ffb069964caf88",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-ILSZ21.pdf",
+      "checklistLabel": "AD2.VYYY-ILSZ21",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 30,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 202400,
+      "sha256": "118411cdf3902e690498ef9a2680523d284da463c423f6e623d73a38958c021e",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYYY-ILSZ21-1.pdf",
+      "checklistLabel": "AD2.VYYY-ILSZ21-1",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 30,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 202400,
+      "sha256": "6c273e71dc9a4261ebbd8eff3804f837a7bff0b233029ffc8c9b79bfdec319c5",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYAN-VAC.pdf",
+      "checklistLabel": "AD2.VYAN-VAC",
+      "date": "2020-07-16",
+      "source": {
+        "file": "base-pdf/VYAN-VAC-AIRAC-AMDT-01-2020.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2020-07-16"
+        ]
+      },
+      "bytes": 269766,
+      "sha256": "ecfc55408c410b936e91a5130166b1d2d327fb0c383f40a589a60f5ae0645849",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYAS-ADC.pdf",
+      "checklistLabel": "AD2.VYAS-ADC",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYAS_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 542492,
+      "sha256": "625e20bdedcbf4d0acbda2fba1773e177e09c9b0b342ea57eb74e5b2addd0169",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYAS-VOR21.pdf",
+      "checklistLabel": "AD2.VYAS-VOR21",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYAS_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 544193,
+      "sha256": "7f420d1b429b0d853b522d6a43ba5b4ce01a6b3dcf35351abf89a9e1af34fb85",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYAS-ILS21.pdf",
+      "checklistLabel": "AD2.VYAS-ILS21",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYAS_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 595763,
+      "sha256": "2bf8368638ee336fee13c86473bfb07572526e79bcc16e00283e2306d6bfdbe5",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBG-ADC.pdf",
+      "checklistLabel": "AD2.VYBG-ADC",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYBG_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 370202,
+      "sha256": "22f6b37fe7e063fcb401752483a1d641a4d4b85e5c474df6671fa2bae32548f1",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBG-VOR_DME18.pdf",
+      "checklistLabel": "AD2.VYBG-VOR/DME18",
+      "date": "2018-01-04",
+      "source": {
+        "file": "amdt/2026/AD-2.VYBG_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2018-01-04"
+        ]
+      },
+      "bytes": 372425,
+      "sha256": "2a7cfb85cd1fecb609a38c61b4eacaadb2b791c02e9119397631eedda51c83c5",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBG-VOR_DME36.pdf",
+      "checklistLabel": "AD2.VYBG-VOR/DME36",
+      "date": "2018-01-04",
+      "source": {
+        "file": "amdt/2026/AD-2.VYBG_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2018-01-04"
+        ]
+      },
+      "bytes": 372524,
+      "sha256": "53298d63fee3e796fb47ccc555336f6bdea07e300c451aaf6afeeb46f0b2f285",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBG-NDB18.pdf",
+      "checklistLabel": "AD2.VYBG-NDB18",
+      "date": "2019-01-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYBG_.pdf",
+        "page": 13,
+        "printedDateCandidates": [
+          "2019-01-03"
+        ]
+      },
+      "bytes": 644187,
+      "sha256": "15f4fda15a8450fbe5b64e5ebc44bee04d320bb625f475257c3067e66f02f019",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBG-NDB36.pdf",
+      "checklistLabel": "AD2.VYBG-NDB36",
+      "date": "2019-01-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYBG_.pdf",
+        "page": 15,
+        "printedDateCandidates": [
+          "2019-01-03"
+        ]
+      },
+      "bytes": 644093,
+      "sha256": "8bff3709c7640d06c0a1820f5e40abda37817d334fb1c3953a6c7bc5b00fe0d1",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYBMAD2-7.pdf",
+      "checklistLabel": "VYBMAD2-7",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYBM-ADC.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 79938,
+      "sha256": "a5cc1c33360622e3b307f2b7b1b4a836a826da4422ef9d0b7d4ad9aae997fdec",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYBMAD2-9.pdf",
+      "checklistLabel": "VYBMAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYBM-IAC-15.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 394303,
+      "sha256": "bd2fda7dddeaaf3fbfe0257e1ad4c044d4cb71ac4a3f27436ae1f9786e5f7371",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYBMAD2-11.pdf",
+      "checklistLabel": "VYBMAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYBM-IAC-33.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 394874,
+      "sha256": "9ff1c244961807106151c40d78778968a380a77b2c3e221e9f8f2c03c7e634e0",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBP-ADC.pdf",
+      "checklistLabel": "AD2.VYBP-ADC",
+      "date": "2020-10-08",
+      "source": {
+        "file": "base-pdf/VYBP-ADC-02-2020.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2020-10-08"
+        ]
+      },
+      "bytes": 116444,
+      "sha256": "5159824f1c9e3ecacbcd756bb75fddbff3fd2c68a62794371af1dfa3847b8350",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYDW-ADC.pdf",
+      "checklistLabel": "AD2.VYDW-ADC",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2025/AD-2.VYDW_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 222854,
+      "sha256": "060e8dd94244f868491b41aa46aafae51634bb10e4c4f33cd6a40058ce84046c",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYDW-VOR16.pdf",
+      "checklistLabel": "AD2.VYDW-VOR16",
+      "date": "2019-12-05",
+      "source": {
+        "file": "amdt/2025/AD-2.VYDW_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2019-12-05"
+        ]
+      },
+      "bytes": 361917,
+      "sha256": "6a30897d9bd85658d5e189900a3ebc6e9e141dd2bca01a13751fde85dda6cd69",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYDWAD2-13.pdf",
+      "checklistLabel": "VYDWAD2-13",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYDW-IAC-NDB-16.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 536556,
+      "sha256": "b6835162d0d47c99db4c8bdb7254342c0cc24b209f5e6a5cd52cc4aef45c17b8",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYFS-ADC.pdf",
+      "checklistLabel": "AD2.VYFS-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYFS_.pdf",
+        "page": 5,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 233913,
+      "sha256": "eaa9200034f6f13c055af8c55de260a78f612b7dabbbd509fe92ac6f2833eea8",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYHH-ADC.pdf",
+      "checklistLabel": "AD2.VYHH-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYHH_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 174651,
+      "sha256": "a2b0b06959b3de8d5885d8a6ceb5e96d1b8e80414f1d7c15ede6f7393d8911ea",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYHH-VOR_DME36.pdf",
+      "checklistLabel": "AD2.VYHH-VOR/DME36",
+      "date": "2020-07-16",
+      "source": {
+        "file": "base-pdf/VYHH-VOR-DME36-AIRAC-AMDT-01-2020.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2020-07-16"
+        ]
+      },
+      "bytes": 316164,
+      "sha256": "f5052479658768d1c7cbf4e9e4d032cbb7401a03347c7f1aa461340adae89573",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYHL-ADC.pdf",
+      "checklistLabel": "AD2.VYHL-ADC",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYHL_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 34526,
+      "sha256": "fdc10c584e16b60069c13809b783480037f1ec860478e36bd6c22ad244fe9c60",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYHL-NDB16.pdf",
+      "checklistLabel": "AD2.VYHL-NDB16",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYHL_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 463113,
+      "sha256": "46d9869f49db879216b1363a2899528f887afebae4f6e3cb340625f3d10d8f28",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYHL-NDB34.pdf",
+      "checklistLabel": "AD2.VYHL-NDB34",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYHL_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 576865,
+      "sha256": "77956148e8be0ef7bd6f0e5ab63cc3bc04a7b7ea5086fbe9052d3af1036e9c41",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYKG-ADC.pdf",
+      "checklistLabel": "AD2.VYKG-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2025/AD-2.VYKG_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 160790,
+      "sha256": "d9cbaf53446a494d61da882eb6fb225ebed3618a4b68567395a10834f2c96185",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYKG-NDB12.pdf",
+      "checklistLabel": "AD2.VYKG-NDB12",
+      "date": "2019-12-05",
+      "source": {
+        "file": "amdt/2025/AD-2.VYKG_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2019-12-05"
+        ]
+      },
+      "bytes": 420317,
+      "sha256": "3e2fa27b02019f6caab48c94e41e12218faba8ce6e07c10f9df55c6a397a6c77",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYKGAD2-11.pdf",
+      "checklistLabel": "VYKGAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "amdt/2025/AD-2.VYKG_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 446208,
+      "sha256": "dbce1a28f2877d2d5fdf897ab77edd473858591a83380ea662121bfc896290ee",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYKIAD2-7.pdf",
+      "checklistLabel": "VYKIAD2-7",
+      "date": "2015-11-12",
+      "source": {
+        "file": "base-pdf/VYKI-ADC.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2015-11-12"
+        ]
+      },
+      "bytes": 54896,
+      "sha256": "458c29704d3fb918728664c37552fc235d83356af4b48c4f6a47bf1883c95a09",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYKIAD2-9.pdf",
+      "checklistLabel": "VYKIAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYKI-IAC-NDB-03.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 389619,
+      "sha256": "cf008408b85d42e1173adf3ec029bd5c6806983bb7ce263de261a7477ec2d26a",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYKL-ADC.pdf",
+      "checklistLabel": "AD2.VYKL-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYKL_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 154803,
+      "sha256": "acdf1037f3ad5e2f1bd9305af19f57857e27e24b34ceaf22c6aa7b6f64f5a946",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYKL-NDB28.pdf",
+      "checklistLabel": "AD2.VYKL-NDB28",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYKL_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 326107,
+      "sha256": "9192fe28f897a21d9c4b5ffd62a6354506975d43d87a8a47679576291512be34",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYKP-ADC.pdf",
+      "checklistLabel": "AD2.VYKP-ADC",
+      "date": "2018-09-13",
+      "source": {
+        "file": "base-pdf/VYKP-ADC-AIRAC-2018.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2018-09-13"
+        ]
+      },
+      "bytes": 92372,
+      "sha256": "129632b52d63e48d0de1fd7e991341f25138294e132f5799e606b7e37ccc280f",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYKPAD2-9.pdf",
+      "checklistLabel": "VYKPAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYKP-IAC-18.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 351147,
+      "sha256": "e6ce739b3581d1a0e71510d673aecd92d8356866be7eede008789b95bcf9b34f",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYKPAD2-11.pdf",
+      "checklistLabel": "VYKPAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYKP-IAC-36.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 348741,
+      "sha256": "b8f3b2a05e7ec52f1560f65bd8d72911fd76be4a7dbb389b07f5936656a66650",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYKT-ADC.pdf",
+      "checklistLabel": "AD2.VYKT-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYKT_.pdf",
+        "page": 5,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 226855,
+      "sha256": "6d88b4c89489e41b07f748aa7e9e08817d26c28e89db741aef2177e55828c8ca",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYKTAD2-9.pdf",
+      "checklistLabel": "VYKTAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYKT-IAC-NDB-27.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 400066,
+      "sha256": "cebac2fe41eac211fe33ced980a49c9a2b42dbe07c20f0ae39a6a8156fa4b446",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYLK-ADC.pdf",
+      "checklistLabel": "AD2.VYLK-ADC",
+      "date": "2020-10-08",
+      "source": {
+        "file": "base-pdf/VYLK-ADC-02-2020.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2020-10-08"
+        ]
+      },
+      "bytes": 96456,
+      "sha256": "5cf93ba4121166012c0f41b2e3810d06508b28fe7b38756292b6afc9805e7874",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYLKAD2-9.pdf",
+      "checklistLabel": "VYLKAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYLK-IAC-NDB-19.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 391652,
+      "sha256": "d650f43816a27f6e3d135beba57c9b349d34afa750b7eb451b49f27ba9749f64",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYLS-ADC.pdf",
+      "checklistLabel": "AD2.VYLS-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYLS_.pdf",
+        "page": 3,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 257272,
+      "sha256": "b808218adc3eac26d810741cfd57003e3e288674361b4e0df142af42b3a3dc98",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYLS-VAC.pdf",
+      "checklistLabel": "AD2.VYLS-VAC",
+      "date": "2019-01-03",
+      "source": {
+        "file": "base-pdf/VYLS-VAC-AIRAC-AMDT-2018-04.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2019-01-03"
+        ]
+      },
+      "bytes": 390229,
+      "sha256": "d502f67052747b680e1ece0c6cb6566b124904f6860c0def37e4bbc3ffd125fd",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYMDAD2-8_1.pdf",
+      "checklistLabel": "VYMDAD2-8.1",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 199314,
+      "sha256": "501986c29901341bf867c6412f08b87f0ff801d3ed019f5bf5f066b63a081c2e",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMD-ILS17.pdf",
+      "checklistLabel": "AD2.VYMD-ILS17",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 15,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 409361,
+      "sha256": "82cd2cdf706da7cc713bcf5b2342195e62583e411e4131aaedfd0e9326f873a0",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMD-VOR17.pdf",
+      "checklistLabel": "AD2.VYMD-VOR17",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 17,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 433322,
+      "sha256": "afb330ecd38edd3a98e0225bef260d72cf38e2d6174fb38e5c8ae8e48c72294f",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMD-VOR35.pdf",
+      "checklistLabel": "AD2.VYMD-VOR35",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 19,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 461365,
+      "sha256": "9e935c608824a8448b15ad3c0302b34544d3cd4a8fd5133cceb00f1832a20290",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMD-NDB17.pdf",
+      "checklistLabel": "AD2.VYMD-NDB17",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 21,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 542475,
+      "sha256": "eca2feb8376e679b2f85aa7d2be0528245a2858497feeba23ba8e6c908f1dbd8",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMD-NDB35.pdf",
+      "checklistLabel": "AD2.VYMD-NDB35",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 23,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 538576,
+      "sha256": "bbfe582187e704660848515a0e544068649819192d15b73036f1cc010218a3dd",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYME-ADC.pdf",
+      "checklistLabel": "AD2.VYME-ADC",
+      "date": "2020-07-16",
+      "source": {
+        "file": "amdt/2025/AD-2.VYME_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2020-07-16"
+        ]
+      },
+      "bytes": 174541,
+      "sha256": "7392cb9a684d802baed4c18f9bc8007e12397a97baec815c8d86ca73ab3a896a",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYME-NDB18.pdf",
+      "checklistLabel": "AD2.VYME-NDB18",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2025/AD-2.VYME_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 350199,
+      "sha256": "731eee1a26b30ab850edf78100d0275b7fd879762b41888621f2a81bd3e06f0e",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYME-NDB36.pdf",
+      "checklistLabel": "AD2.VYME-NDB36",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2025/AD-2.VYME_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 350124,
+      "sha256": "54fa5d51c13e0e7204a92fcd1e5bfaf4efdfd7d95dc3acb2df446302e4f7db74",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMK-ADC.pdf",
+      "checklistLabel": "AD2.VYMK-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2025/AD-2.VYMK_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 206533,
+      "sha256": "8915163140e91cabb8f45c5963e28c47735cea963421b7732b9ca0a8ad77948a",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMK-VOR_DME04.pdf",
+      "checklistLabel": "AD2.VYMK-VOR/DME04",
+      "date": "2018-09-13",
+      "source": {
+        "file": "amdt/2025/AD-2.VYMK_.pdf",
+        "page": 13,
+        "printedDateCandidates": [
+          "2018-09-13"
+        ]
+      },
+      "bytes": 489140,
+      "sha256": "1e699c24e22cafa8b1995b829d1de35b3c9b5fb6c7669dab53acd84f58ed738a",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMK-VOR_DME22.pdf",
+      "checklistLabel": "AD2.VYMK-VOR/DME22",
+      "date": "2018-09-13",
+      "source": {
+        "file": "amdt/2025/AD-2.VYMK_.pdf",
+        "page": 15,
+        "printedDateCandidates": [
+          "2018-09-13"
+        ]
+      },
+      "bytes": 513006,
+      "sha256": "9a0b6fe2b7b2daa96ece504e393cfe9c1f10b1c41168d01832cbcca59d896778",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYMMAD2-9.pdf",
+      "checklistLabel": "VYMMAD2-9",
+      "date": "2011-04-01",
+      "source": {
+        "file": "base-pdf/VYMM-IAC-04.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-04-01"
+        ]
+      },
+      "bytes": 144090,
+      "sha256": "77c22a82e5fa09666010f419e19ca83e9cac9c253facbbc4dfd3f036de022cd7",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYMMAD2-11.pdf",
+      "checklistLabel": "VYMMAD2-11",
+      "date": "2011-04-01",
+      "source": {
+        "file": "base-pdf/VYMM-IAC-22.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-04-01"
+        ]
+      },
+      "bytes": 139131,
+      "sha256": "bf0f435a0e0c101969dc90eba8effed33ff756124b263119e329c4cff3378048",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMN-NDB16.pdf",
+      "checklistLabel": "AD2.VYMN-NDB16",
+      "date": "2019-12-05",
+      "source": {
+        "file": "base-pdf/VYMN-NDB16-AIRAC-AMDT-02-2019.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2019-12-05"
+        ]
+      },
+      "bytes": 239408,
+      "sha256": "153327343fc3c859367ac17b3c4e33e5cab6a351618a2162a3c49a64981bba7f",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMN-NDB34.pdf",
+      "checklistLabel": "AD2.VYMN-NDB34",
+      "date": "2019-12-05",
+      "source": {
+        "file": "base-pdf/VYMN-NDB34-AIRAC-AMDT-02-2019.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2019-12-05"
+        ]
+      },
+      "bytes": 240032,
+      "sha256": "23273800c36f04b5c10da60a30d50ba69101eee66e9d7ccc4126b61728dd6d6c",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMS-ADC.pdf",
+      "checklistLabel": "AD2.VYMS-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMS_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 187214,
+      "sha256": "410ec0b9245083b105e564bf4b933db72efba264779704de19c640812a4beedb",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMS-NDB12.pdf",
+      "checklistLabel": "AD2.VYMS-NDB12",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMS_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 520308,
+      "sha256": "3b64ddd237b119e3f3928270fc9d006ea76d00ca47a81a8a19446ac9eff30143",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYMWAD2-7.pdf",
+      "checklistLabel": "VYMWAD2-7",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYMW-ADC.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 66825,
+      "sha256": "4a3cf7897dd675f556c3fd69e8233098d040d694d5ad6743f3741a4fe20015ce",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYMWAD2-9.pdf",
+      "checklistLabel": "VYMWAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYMW-IAC-01.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 364028,
+      "sha256": "931ae61f83e64bcc3e598e18df0400be37c5057e4a52fea816ef942d178221be",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYMWAD2-11.pdf",
+      "checklistLabel": "VYMWAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYMW-IAC-19.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 363418,
+      "sha256": "52a81f448836431e7ab69162769427de35afb4c1e14de345e9a3028a04eb340e",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMY-ADC.pdf",
+      "checklistLabel": "AD2.VYMY-ADC",
+      "date": "2020-07-16",
+      "source": {
+        "file": "base-pdf/VYMY-AD-AIRAC-AMDT-01-2020.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2020-07-16"
+        ]
+      },
+      "bytes": 124124,
+      "sha256": "a124e9301e267a46f3cd6b06e68dfd34e81e71c2809c636b10776a27297fbcf5",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-ADC.pdf",
+      "checklistLabel": "AD2.VYNT-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 671739,
+      "sha256": "f4a46dfbac3ee1e3648481dca33cc0f49f50f7d18e419c008a1c2267e29bdec8",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-PKSFD_.pdf",
+      "checklistLabel": "AD2.VYNT-PKSFD:",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 13,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 277411,
+      "sha256": "6df12e18c8d1a23ffe4b65b122e14c1fcbf3bebe6ccef6c0208f6feb61ea2d10",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-ILS16.pdf",
+      "checklistLabel": "AD2.VYNT-ILS16",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 15,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 765531,
+      "sha256": "0f266315125ca3ae65f841ae3912918cdc7ba83fbdff6f96a23ef1c54a315924",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-VOR16.pdf",
+      "checklistLabel": "AD2.VYNT-VOR16",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 17,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 461012,
+      "sha256": "7d740b3dc640d0f74d33cfed22026b429778ffae23d627a1bee8f60c4a7d2c45",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-VOR34.pdf",
+      "checklistLabel": "AD2.VYNT-VOR34",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 19,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 487407,
+      "sha256": "e1f9b47430f6e090e5055cfeabb09f35548cd8fc61cca46a260a970418921123",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-NDB16.pdf",
+      "checklistLabel": "AD2.VYNT-NDB16",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 21,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 897405,
+      "sha256": "7c5251f831e257f3f2dddcc9c929345102c4a3e8314afd2a0c666bede4fed061",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYNT-NDB34.pdf",
+      "checklistLabel": "AD2.VYNT-NDB34",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 23,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 780905,
+      "sha256": "7f83acc05f6dec281384ffb1d39929dfdab93da92caf08be4d394eb08e3ea61b",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYPN-ADC.pdf",
+      "checklistLabel": "AD2.VYPN-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYPN_.pdf",
+        "page": 5,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 142865,
+      "sha256": "7fa0592f51aae4026222faa742742912c9b0dde6c228567cf40d6e70dfed50e2",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYPN-NDB06.pdf",
+      "checklistLabel": "AD2.VYPN-NDB06",
+      "date": "2016-11-10",
+      "source": {
+        "file": "base-pdf/VYPN-NDB06-AIRAC-2016-02.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2016-11-10"
+        ]
+      },
+      "bytes": 421664,
+      "sha256": "9fc412ce3e88abdf03a9120a179fcd8ab0b59b429de8e748d468a6c5fe9d8316",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYPN-NDB24.pdf",
+      "checklistLabel": "AD2.VYPN-NDB24",
+      "date": "2016-11-10",
+      "source": {
+        "file": "base-pdf/VYPN-NDB24-AIRAC-2016-02.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2016-11-10"
+        ]
+      },
+      "bytes": 423550,
+      "sha256": "0b5f3ec087ebd91cbd59058dc3ec4be3ca1c7326eaca1cdd5d4b89095a3e0079",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYPN-VOR_DME06.pdf",
+      "checklistLabel": "AD2.VYPN-VOR/DME06",
+      "date": "2016-11-10",
+      "source": {
+        "file": "base-pdf/VYPN-VORDME06-AIRAC-2016-02.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2016-11-10"
+        ]
+      },
+      "bytes": 422000,
+      "sha256": "d7bf4b36afa0162544070f531356565f595291c8d611efd1eabe2467b9a0f55f",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYPN-VOR_DME24.pdf",
+      "checklistLabel": "AD2.VYPN-VOR/DME24",
+      "date": "2016-11-10",
+      "source": {
+        "file": "base-pdf/VYPN-VORDME24-AIRAC-2016-02.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2016-11-10"
+        ]
+      },
+      "bytes": 423633,
+      "sha256": "45a5f5b0958dc004553a869f753cce2ef3014d1a71847bdf43e4010b4fc5adde",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYPT-ADC.pdf",
+      "checklistLabel": "AD2.VYPT-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYPT_.pdf",
+        "page": 5,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 199894,
+      "sha256": "4d1baa278f3e97c24a9a4b22eeea9d74243cfcd5ad18c2b25d2a2a79adaa2e1d",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYPTAD2-9.pdf",
+      "checklistLabel": "VYPTAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYPT-IAC-17.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 418595,
+      "sha256": "a7dbe4221129f9cac9d0948afeb5c1bdc8de79e573ee0ecb9cea8c9259db4720",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYPTAD2-11.pdf",
+      "checklistLabel": "VYPTAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYPT-IAC-35.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 419457,
+      "sha256": "dc6384cf6bd5d83a90105f939b11516a90b5f92d17b3d402a4c90beb77bdbdc1",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYSW-ADC.pdf",
+      "checklistLabel": "AD2.VYSW-ADC",
+      "date": "2018-03-29",
+      "source": {
+        "file": "base-pdf/VYSW-ADC-AIRAC-2018-2.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2018-03-29"
+        ]
+      },
+      "bytes": 172886,
+      "sha256": "3a3328104c1e195d044b9a4ec2d15dc7704667a8e450c6d179652ad13f85a7ab",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYSW-VOR_DME11.pdf",
+      "checklistLabel": "AD2.VYSW-VOR/DME11",
+      "date": "2018-01-04",
+      "source": {
+        "file": "base-pdf/VYSW-VORDME11-AIRAC-2018-01.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2018-01-04"
+        ]
+      },
+      "bytes": 261547,
+      "sha256": "5982762fc3b19eaf348623729e73595a62bc8536a357f06b1ffa38898f74087b",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYSW-VOR29.pdf",
+      "checklistLabel": "AD2.VYSW-VOR29",
+      "date": "2019-12-05",
+      "source": {
+        "file": "base-pdf/VYSW-VOR29-AIRAC-AMDT-02-2019.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2019-12-05"
+        ]
+      },
+      "bytes": 188178,
+      "sha256": "1704e67ad2664c0d8b4bedf708f1fa683a720c54fbce949805aedcdfeddea19a",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYTD-ADC.pdf",
+      "checklistLabel": "AD2.VYTD-ADC",
+      "date": "2020-07-16",
+      "source": {
+        "file": "base-pdf/VYTD-ADC-AIRAC-AMDT-01-2020.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2020-07-16"
+        ]
+      },
+      "bytes": 157345,
+      "sha256": "5eef293f61de57a2a029b61d0e5e35a278d0b8f02983fce9023a982036c41709",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYTD-VOR_DME02.pdf",
+      "checklistLabel": "AD2.VYTD-VOR/DME02",
+      "date": "2018-01-04",
+      "source": {
+        "file": "base-pdf/VYTD-VORDME02-AIRAC-2018-01-CorVersion.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2018-01-04"
+        ]
+      },
+      "bytes": 390807,
+      "sha256": "f5e47c4c3b5b5bd1649b23bba8385be6ac6d9d32645a1271540200af5477b505",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYTDAD2-9.pdf",
+      "checklistLabel": "VYTDAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYTD-IAC-02.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 420065,
+      "sha256": "c49897d73d512d0132434cd2fdfe55b80bfb2c3028bbaae5516e7cc1f015b355",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYTDAD2-11.pdf",
+      "checklistLabel": "VYTDAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "base-pdf/VYTD-IAC-20.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 422376,
+      "sha256": "9251573b92329e48c988d7b2b0da5ff2f825e51f073a7c1f3e834e1f909912e8",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYTL-ADC.pdf",
+      "checklistLabel": "AD2.VYTL-ADC",
+      "date": "2025-07-10",
+      "source": {
+        "file": "amdt/2026/AD-2.VYTL_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2025-07-10"
+        ]
+      },
+      "bytes": 251519,
+      "sha256": "4767379f4ac299e005dc19347b3df65e765b919a44f2ad4e244bdabfc7cf64f1",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYTL-VOR_DME22.pdf",
+      "checklistLabel": "AD2.VYTL-VOR/DME22",
+      "date": "2018-01-04",
+      "source": {
+        "file": "amdt/2026/AD-2.VYTL_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2018-01-04"
+        ]
+      },
+      "bytes": 275632,
+      "sha256": "727d867868cc9581ff658843b163de54b2c77692eb85184b1b16007d435c1b8d",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYTL-NDB22.pdf",
+      "checklistLabel": "AD2.VYTL-NDB22",
+      "date": "2026-12-24",
+      "source": {
+        "file": "amdt/2026/AD-2.VYTL_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2026-12-24"
+        ]
+      },
+      "bytes": 431087,
+      "sha256": "c39bafd3c31aefd7a370cc65ed9894ecf6ae59696674c350f4f17553237b2eec",
+      "reviewRequired": true
+    },
+    {
+      "f": "VYANAD2-7.pdf",
+      "checklistLabel": "VYANAD2-7",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYAN_.pdf",
+        "page": 5,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 156244,
+      "sha256": "0d8f7a71e9988725ca2f4d34dc6e10734dc6eac0b83491cd0423db3ba7bdda87",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYBP-VAC.pdf",
+      "checklistLabel": "AD2.VYBP-VAC",
+      "date": "2011-07-01",
+      "source": {
+        "file": "base-pdf/AD%202.VYBP-VAC.pdf",
+        "page": 1,
+        "printedDateCandidates": [
+          "2011-07-01"
+        ]
+      },
+      "bytes": 355866,
+      "sha256": "98131569dab5771b2e02922978d461a57886375c4ffedbd985d33b39550171c4",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMD-ADC.pdf",
+      "checklistLabel": "AD2.VYMD-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 13,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 720145,
+      "sha256": "8a2a4bb746b82448b5d580ee01e00963afd5afa0f3c7dc3252d330c93e9284c4",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMKAD2-9.pdf",
+      "checklistLabel": "AD2.VYMKAD2-9",
+      "date": "2011-01-01",
+      "source": {
+        "file": "amdt/2025/AD-2.VYMK_.pdf",
+        "page": 9,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 434981,
+      "sha256": "6ec70c10b74a0bf730824f9d9fcd5bf17878b96a8d7e3366ce3b8f670e1694fb",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMKAD2-11.pdf",
+      "checklistLabel": "AD2.VYMKAD2-11",
+      "date": "2011-01-01",
+      "source": {
+        "file": "amdt/2025/AD-2.VYMK_.pdf",
+        "page": 11,
+        "printedDateCandidates": [
+          "2011-01-01"
+        ]
+      },
+      "bytes": 440570,
+      "sha256": "1c5035ff65de4ca56df62d17f179c174d6d5841cd8006bf1d5a2388b6813077f",
+      "reviewRequired": true
+    },
+    {
+      "f": "AD2_VYMM-ADC.pdf",
+      "checklistLabel": "AD2.VYMM-ADC",
+      "date": "2024-10-03",
+      "source": {
+        "file": "amdt/2024/AD-2.VYMM_.pdf",
+        "page": 7,
+        "printedDateCandidates": [
+          "2024-10-03"
+        ]
+      },
+      "bytes": 639210,
+      "sha256": "0be38352fe62538432a29e2bb1bd00cbeaa48194da2d68e86c1fcf512f5cba59",
+      "reviewRequired": true
+    }
+  ],
+  "limitations": [
+    "Captured chart checklist rows only; not a consolidated chart set. No georeferencing; no current SUP/NOTAM verification."
+  ]
+}
