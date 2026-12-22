@@ -7,9 +7,9 @@
   "portal": "https://english.caa.gov.vn/doc/others/aip-viet-nam.htm",
   "eaipPortal": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
   "checkedAt": "2026-12-22",
-  "effectiveDate": "2026-10-29",
-  "amendment": "AIRAC AIP AMDT 04/26",
-  "editionBase": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-10-29-AIRAC/html/index-en-GB.html",
+  "effectiveDate": "2026-12-24",
+  "amendment": "AIRAC AIP AMDT 05/26",
+  "editionBase": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html",
   "sourceAccess": {
     "status": "target-edition-access-confirmed",
     "note": "VATM's official instructions describe electronic AIP and amendments as restricted products accessed with an assigned account. Viewing/downloading permission does not establish public redistribution permission.",
@@ -68,19 +68,18 @@
     "ENR 6"
   ],
   "components": {
-    "database": "AIP intake under development; pending review",
-    "enroute": "pending source, redistribution permission and georeferencing QA",
-    "chart": "pending source, redistribution permission and QA",
-    "garmin": "pending reviewed database and pack schema validation"
+    "database": "22 airports, 54 runway ends, 34 provinces; review-only candidate verified; 73/74 PRD geometries, 15/22 CTR geometries",
+    "enroute": "Review PMTiles built; 19,285,026 bytes; z5-z11; holdout georeference QA passed; independent review pending",
+    "chart": "1243 unique current official source PDF URLs across 23 groups; build review ongoing",
+    "garmin": "22 airports and 73 PRD geometries; compatibility candidates only; incomplete airspace; no activation",
+    "atsReferences": "Expanded ENR 2–5 and AD 2.17/2.19/2.22 inventory and fix reference audit; unresolved geometry excluded"
   },
   "publication": {
     "allowed": false,
-    "note": "Owner confirms public redistribution rights for target edition. Release still blocked pending complete ingestion, QA and effective date."
+    "note": "Owner confirms public redistribution rights. No activation before 2026-12-24 or until complete independent QA, including unresolved geometries and application integration."
   },
   "editionReview": {
     "historyUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
-    "publicationDate": "2026-10-01",
-    "supersededEffectiveDate": "2026-12-24",
     "nextEdition": {
       "effectiveDate": "2026-12-24",
       "publicationDate": "2026-11-26",
@@ -97,6 +96,11 @@
     "observedCounts": {
       "AD2": 22,
       "ENR51": 74
+    },
+    "previousEdition": {
+      "effectiveDate": "2026-10-29",
+      "amendment": "AIRAC AIP AMDT 04/26",
+      "publicationDate": "2026-10-01"
     }
   }
 }

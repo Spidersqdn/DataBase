@@ -1,0 +1,31 @@
+name: Vietnam ATS references (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_ats_reference_review.py'
+      - '.github/workflows/vietnam-ats-reference-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vn-ats-reference-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - name: Archive official source references
+        run: |
+          set -o pipefail
+          python tools/vietnam_ats_reference_review.py "$RUNNER_TEMP/vn-ats-reference" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VN-ats-reference-review
+          path: ${{ runner.temp }}/vn-ats-reference/
+          retention-days: 14
