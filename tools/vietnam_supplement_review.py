@@ -10,6 +10,7 @@ import pymupdf
 from shapely.geometry import Polygon, Point, shape
 from vietnam_aip_review import EFFECTIVE, dms
 from build_garmin_pack import convert_database
+from vietnam_supplement_inventory import listing
 
 BASE="https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/"
 SOURCES={
@@ -58,6 +59,10 @@ def retrieve(url,destination):
 
 def build(out,base_db):
     out.mkdir(parents=True,exist_ok=False)
+    live_entries,listing_sha=listing()
+    live={e["id"]:e for e in live_entries}
+    status={key:live.get(key+"/26",{}).get("status","not-listed") for key in SOURCES}
+    applicable=all(v=="listed-valid" for v in status.values())
     records={}
     for key,url in SOURCES.items():
         records[key]=retrieve(url,out/f"VVLT-SUP-{key}-26.pdf")
@@ -78,12 +83,14 @@ def build(out,base_db):
     airport=["VVLT","","LONG THANH INTL","",*centre,round(60/.3048),""]
     overlay=dict(code="VN",effectiveDate=EFFECTIVE,releaseReady=False,notForNavigation=True,
         sourceScope="SUP 61/26 + 62/26 only; full active SUP/NOTAM cross-check pending",sources=records,
+        officialListingStatus=status,listingSHA256=listing_sha,applicabilityVerified=False,
+        overlayEligible=applicable,
         airport=airport,runways=[" | ".join(("VVLT",*r)) for r in RWYS],
         ad=[" | ".join(("VVLT",k,v)) for k,v in COMMS+NAVAIDS],
         ctr=dict(id="VVLT CTR",type="CTR",classification="C",shape="polygon",points=verts,
                  verticalText="SFC–2500 FT altitude inclusive",sourceUrl=SOURCES["61"]+"#page=12",reviewRequired=True),
         notGarminAirspace=True)
-    if base_db:
+    if base_db and applicable:
         db=json.loads(base_db.read_text(encoding="utf-8"))
         if db.get("effectiveDate")!=EFFECTIVE or db.get("releaseReady") or not db.get("notForNavigation"):
             raise ValueError("Unexpected base database status")
@@ -105,13 +112,13 @@ def build(out,base_db):
         dump(out/"garmin-with-vvlt.review.json",watch)
         overlay["integratedAirportCount"]=23
     dump(out/"vvlt-supplement.review.json",overlay)
-    dump(out/"index.review.json",dict(reviewRequired=True,releaseReady=False,charts=[
+    dump(out/"index.review.json",dict(reviewRequired=True,releaseReady=False,applicabilityVerified=False,listedStatus=status,charts=[
         dict(f=s["file"],k="VN/"+s["file"],title="VVLT AIRAC SUP "+n+"/26",aip=True,
              bytes=s["bytes"],pages=s["pages"],labels=[f"SUP {n}/26 p{i}" for i in range(1,s["pages"]+1)],
              geo=[None]*s["pages"],nts=[None]*s["pages"],reviewRequired=True)
         for n,s in records.items()]))
     print(json.dumps(dict(airport="VVLT",effectiveDate=EFFECTIVE,releaseReady=False,
-                         integratedAirportCount=overlay.get("integratedAirportCount"),sources=records),ensure_ascii=False))
+                         integratedAirportCount=overlay.get("integratedAirportCount"),officialListingStatus=status,sources=records),ensure_ascii=False))
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
