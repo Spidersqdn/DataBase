@@ -72,7 +72,7 @@
     "enroute": "Review PMTiles built; 19,285,026 bytes; z5-z11; holdout georeference QA passed; independent review pending",
     "chart": "All 23 chart bundles passed source PDF validation; 1,243 unique PDF URLs; artifacts not deployed",
     "garmin": "22 airports and 73 PRD geometries; compatibility candidates only; incomplete airspace; no activation",
-    "atsReferences": "ENR 2–5 (19 sections), AD 2.17/2.19/2.22 (66 sections), 151 unique ENR fixes, airport-scoped local reference registry; eight named geometry blockers and ATS enroute geometry incomplete"
+    "atsReferences": "ENR 2–5 (19 sections), AD 2.17/2.19/2.22 (66 sections), 151 unique ENR fixes, airport-scoped local reference registry; eight named geometry blockers and ATS enroute geometry incomplete; Phu Quoc lateral arc review validated, ground exception remains explicit"
   },
   "publication": {
     "allowed": false,
@@ -102,5 +102,15 @@
       "amendment": "AIRAC AIP AMDT 04/26",
       "publicationDate": "2026-10-01"
     }
+  },
+  "supplementReview": {
+    "status": "source-confirmed-ingestion-pending",
+    "effectiveDate": "2026-12-24",
+    "airport": "VVLT",
+    "sources": [
+      "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-61-26-approvedbycaav.pdf",
+      "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-62-26-approvedbycaav.pdf"
+    ],
+    "scope": "Long Thanh aerodrome data and procedure charts; full effective supplement and NOTAM review pending"
   }
 }
