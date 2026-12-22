@@ -1,0 +1,64 @@
+name: Vietnam Enroute PMTiles (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_enroute_review.py'
+      - '.github/workflows/vietnam-enroute-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vn-enroute-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  enroute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 pymupdf==1.26.7 numpy==2.2.6 scipy==1.15.3 pillow==11.3.0 pmtiles==3.4.1
+      - name: Verify source charts, grid control points and generate tiles
+        run: |
+          set -o pipefail
+          python tools/vietnam_enroute_review.py "$RUNNER_TEMP/vn-enroute" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Validate PMTiles metadata and sample nonempty tile
+        run: |
+          python - <<'PY'
+          import os, json, hashlib
+          from pathlib import Path
+          from pmtiles.reader import Reader, MmapSource
+          from PIL import Image
+          import io
+          root=Path(os.environ['RUNNER_TEMP'])/'vn-enroute'
+          path=root/'enroute.review.pmtiles'
+          report=json.loads((root/'enroute.georef.review.json').read_text())
+          assert hashlib.sha256(path.read_bytes()).hexdigest()==report['pmtiles']['sha256']
+          with path.open('rb') as fp:
+              reader=Reader(MmapSource(fp))
+              header=reader.header()
+              assert header['min_zoom']==5 and header['max_zoom']==11
+              assert reader.metadata()['reviewRequired'] is True
+              # Independently verify both north and south sheets can be read.
+              for lat,lon in [(21.2,105.8),(10.8,106.7)]:
+                  import math
+                  n=2**9
+                  x=int((lon+180)/360*n)
+                  y=int((1-math.asinh(math.tan(math.radians(lat)))/math.pi)/2*n)
+                  raw=reader.get(9,x,y)
+                  assert raw
+                  im=Image.open(io.BytesIO(raw)).convert('RGBA')
+                  assert im.size==(256,256) and im.getchannel('A').getbbox()
+              print('Verified PMTiles, north and south coverage')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: VN-enroute-review
+          path: |
+            ${{ runner.temp }}/vn-enroute/*.json
+            ${{ runner.temp }}/vn-enroute/*.pmtiles
+          retention-days: 14
+          if-no-files-found: ignore
