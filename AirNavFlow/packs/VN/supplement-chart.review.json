@@ -1,0 +1,6496 @@
+{
+  "code": "VN",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "scope": "Static AIP SUP review, no NOTAM integration. Explicit references are candidates, not approved replacements; absence of a reference does not mean unaffected. Page renders are integrity checks only.",
+  "documents": [
+    {
+      "id": "71/26",
+      "scope": "VVPQ procedure chart replacements and suspensions",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-13",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf",
+      "sha256": "f8433fe760cf65e95d4926ed0cf265c89a18a328bffedcc57d262597b6c014ce",
+      "pages": 30,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "explicitBundle": {
+        "airport": "VVPQ",
+        "referencePdfPages": [
+          1,
+          2,
+          3
+        ],
+        "newPdfPages": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "action": "consolidated SID/STAR/IAP and minima for RWY 10L/28R; review base and SUP 70/26 together"
+      },
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 4,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 9,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 15,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 16,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 17,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 18,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 19,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 20,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 21,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 22,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 23,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 24,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 25,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 26,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 27,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 28,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 29,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 30,
+          "referencePdfPages": [
+            3
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 4,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "36475a4f4b08a2b7db82687f5e519a04f62b51fa14c0d8a3a783033ff5cba5e9"
+        },
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "63018aa9379da609bdf97d2d0abd5b0b8e448021b7a7ad7894ddcd7160d3cf4c"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "475e03b990f1da3e5912a3d00339fb8c6b526613b3a08d49d7725bdca16372e1"
+        },
+        {
+          "pdfPage": 7,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "743167b44e50691ccaeea9d2d2a5b4b10c1fd41bb1a4fb44c0724b244c9fb040"
+        },
+        {
+          "pdfPage": 8,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "fa4ce068e0cfa224e556650acd5b535eb38eb773245fb2cc9e1895453800bc61"
+        },
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d3a5748f64205796196e8d9ca55b4ba459ea9b9451b916ba13f18babde2ed508"
+        },
+        {
+          "pdfPage": 10,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "6d31b628ab5fda11cb49242a146be5fef1576351476a8be4928b535d36691865"
+        },
+        {
+          "pdfPage": 11,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "2d0336b2b4b4a94d53645781d354019aeedd7c5ca142b0d9750e8cbac8f0a076"
+        },
+        {
+          "pdfPage": 12,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "cece0c245d1159f91e6ce67f62946f5554f8ae531a9a0f3ad9b298a06fa340eb"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f79bff0c72cdae6655e9c24fdef6577c6653aa0a8ed0aaa75761ed7834a063c6"
+        },
+        {
+          "pdfPage": 14,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "e84058e2aeebe490b348b6a0db06a8773ea90f43a6f925e48bc79bd3a2669863"
+        },
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "62e97c6d7cfb433e7c6bf8d8c44fe21a247981486e4c556d09763951495a407c"
+        },
+        {
+          "pdfPage": 16,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "581fb0236d78c1366704ccd95107a88e27496afb5252116cb0572a43d8055635"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4abb00b9cc54c6b16299bce5302a800173702a4b2386e21effefc790afc2d511"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a3280c977468e8fdff93a9d5a2270042b1a9f0c81935de6be138bab77bec57e7"
+        },
+        {
+          "pdfPage": 19,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9af96d4b0cd5729340f6da7e906e9b1accc5376453cb52b31cea2c08728f9832"
+        },
+        {
+          "pdfPage": 20,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f904c112ea88208d136568db6292ae744d62ed4b9ee41338c8f6374dd1d9b5c6"
+        },
+        {
+          "pdfPage": 21,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "16db83f22f6d4849a40cf0bf7bf12ade060db6a5e3b63c1d72844b5a54255a07"
+        },
+        {
+          "pdfPage": 22,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f64bc68fd26f48b672dc69b85fbee940323e582082c6aaa4a64b6707a8051a15"
+        },
+        {
+          "pdfPage": 23,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "48424bb774b566478bf3a344186810ab7e9f7cefb58282152965e4837e07be5e"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "cf0614bf54516a52f85d7653f62c7709f8e5adea8655edcc9374de6acf1716de"
+        },
+        {
+          "pdfPage": 25,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "0e1f4b23ef96990a7dde6a733c08538306cd2ca890e5b79669a6b9c8d324401c"
+        },
+        {
+          "pdfPage": 26,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "30869d45bc7aed9130d5891d5c3f561ce63f23786ae335d63daf58c115cc30c3"
+        },
+        {
+          "pdfPage": 27,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c70c308210b5967712980ece31d5fd16a0c321eae4baeb6248ecc0059c25fb25"
+        },
+        {
+          "pdfPage": 28,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "a9f8d6d9f2685a934feb4f0bb3aff9de4c8ecb2ed9561bec1894350e62677414"
+        },
+        {
+          "pdfPage": 29,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f70980b8f500a3fc1628e6f6bda163aba20c825c3c3b3ee7583a5f3bc48ffbf9"
+        },
+        {
+          "pdfPage": 30,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9cb6590873ec76f2ab5902048b4437f7ae39f402e6844c80b051e5ba2be355cc"
+        }
+      ]
+    },
+    {
+      "id": "70/26",
+      "scope": "VVPQ runway closure and aerodrome charts",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-13",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-70-26-approvedbycaav.pdf",
+      "sha256": "aeceaaf92767c8aeb14c1423db6cf2c95f9d4739df55b71cca8455a112eb4298",
+      "pages": 26,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 23,
+          "referencePdfPages": [
+            22
+          ]
+        },
+        {
+          "pdfPage": 24,
+          "referencePdfPages": [
+            22
+          ]
+        },
+        {
+          "pdfPage": 25,
+          "referencePdfPages": [
+            22
+          ]
+        },
+        {
+          "pdfPage": 26,
+          "referencePdfPages": [
+            22
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 23,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "bfa5d4020bda1d68fc7759133994e72cc99a79e8a7e6de4bde67be2f594591d9"
+        },
+        {
+          "pdfPage": 24,
+          "width": 358,
+          "height": 253,
+          "renderSHA256": "c1398bee9c186011b5512d185fdac1c8be25d3d472048bf5788fc5bcbe841efb"
+        },
+        {
+          "pdfPage": 25,
+          "width": 358,
+          "height": 253,
+          "renderSHA256": "3e042be1a020ccd7118b67f6f1609b272851bb7441bd354c2b420ea9045b4f84"
+        },
+        {
+          "pdfPage": 26,
+          "width": 506,
+          "height": 358,
+          "renderSHA256": "69ac33909f1e089095ab9d2db762ee21bfeb6f1b745bb4c0b44bdf168fc46bed"
+        }
+      ]
+    },
+    {
+      "id": "69/26",
+      "scope": "VVRG stands and runway loading",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-08",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-69-26-approvedbycaav.pdf",
+      "sha256": "82c6d2b9b18569b6eaeb3986d641b97363a85bd322f0d6aa4996d744688a361c",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "68/26",
+      "scope": "VVDN runway works and restrictions",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-03",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-68-26-approvedbycaav.pdf",
+      "sha256": "ec4d05ef6e4cac9a14f35b4efb8fa3ac69e2d327331c1e8e250792a0bfb3ba9b",
+      "pages": 3,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "67/26",
+      "scope": "VVCM obstacles",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-67-26-approvedbycaav.pdf",
+      "sha256": "2f066ce7407c30c1ef7bdf64839291ed8278f5d2834ead93c199297072df6fd5",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 2,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 2,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7ea0bb3cff459c672ba920a94a548030d71cf7e26719a9c0edfb1e3e34179d7e"
+        }
+      ]
+    },
+    {
+      "id": "66/26",
+      "scope": "VVCT procedure charts and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-66-26-approvedbycaav.pdf",
+      "sha256": "c1f805bbc5274169f3c559b02fdb13f1b82d1abdeb57a4d510cae92a1fa6ff4c",
+      "pages": 32,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVCT-11-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-10",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-3",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-4",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-6",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-7",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-8",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-11-9",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-10",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-11",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-12",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-13",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-14",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-5",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-7",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-8",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-13-9",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-3-1",
+          "referencePdfPages": [
+            3,
+            32
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-3-2",
+          "referencePdfPages": [
+            3,
+            32
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-8-1",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-1",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-19",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-20",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-21",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-3",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-7",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-8",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCT-9-9",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        }
+      ],
+      "exactReferenceCandidates": [
+        {
+          "basePage": "AD 2-VVCT-11-1",
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RWY 06/24: CHUTA 3A, VINLO 3A, XUTHO 3A, DOTHA 3A, CANTO 2A, ANHOA 1A"
+        },
+        {
+          "basePage": "AD 2-VVCT-11-10",
+          "pdfPage": 21,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNP RWY 06: DADEM 1H, RG 1H, QL 1H, BIBAN 1H, VEPKI 1M, MOXEB 1H, ENPAS 1H (Connecting track specification)"
+        },
+        {
+          "basePage": "AD 2-VVCT-11-3",
+          "pdfPage": 15,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNP RWY 06: DADEM 1G, RG 1G, QL 1G, BIBAN 1G, VEPKI 1L, MOXEB 1G, ENPAS 1J"
+        },
+        {
+          "basePage": "AD 2-VVCT-11-6",
+          "pdfPage": 17,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNP RWY 06: DADEM 1G, RG 1G, QL 1G, BIBAN 1G, VEPKI 1L, MOXEB 1G, ENPAS 1J (Connecting track specification)"
+        },
+        {
+          "basePage": "AD 2-VVCT-11-7",
+          "pdfPage": 18,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNP RWY 24: DADEM 1H, RG 1H, QL 1H, BIBAN 1H, VEPKI 1M, MOXEB 1H, ENPAS 1H"
+        },
+        {
+          "basePage": "AD 2-VVCT-11-8",
+          "pdfPage": 19,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNP RWY 06: DADEM 1H, RG 1H, QL 1H, BIBAN 1H, VEPKI 1M, MOXEB 1H, ENPAS 1H (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-11-9",
+          "pdfPage": 20,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNP RWY 06: DADEM 1H, RG 1H, QL 1H, BIBAN 1H, VEPKI 1M, MOXEB 1H, ENPAS 1H (Procedure coding (cont.))"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-1",
+          "pdfPage": 22,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR RWY 06"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-10",
+          "pdfPage": 27,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 06 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-11",
+          "pdfPage": 28,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Y RWY 06"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-12",
+          "pdfPage": 29,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Y RWY 06 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-13",
+          "pdfPage": 30,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 06"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-14",
+          "pdfPage": 31,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 06 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-5",
+          "pdfPage": 23,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS RWY 06"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-7",
+          "pdfPage": 24,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 06"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-8",
+          "pdfPage": 25,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 06 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-13-9",
+          "pdfPage": 26,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 06"
+        },
+        {
+          "basePage": "AD 2-VVCT-8-1",
+          "pdfPage": 5,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Area Chart – ICAO"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-1",
+          "pdfPage": 6,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RWY 06: DOTHA 4C, CHUTA 4C, CANTO 3C, VINLO 3C, XUTHO 3C, ANHOA 2C"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-19",
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 24: RG 1F, QL 1F, BIBAN 1F, VEPKI 1K"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-20",
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 24: RG 1F, QL 1F, BIBAN 1F, VEPKI 1K (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-21",
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 24: RG 1F, QL 1F, BIBAN 1F, VEPKI 1K (Connecting track specification)"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-3",
+          "pdfPage": 7,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RWY 24: DOTHA 4D, CHUTA 4D, CANTO 3D, VINLO 3D, XUTHO 4D, ANHOA 2D"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-7",
+          "pdfPage": 8,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 06: RG 1E, QL 1E, BIBAN 1E, VEPKI 1J"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-8",
+          "pdfPage": 9,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 06: RG 1E, QL 1E, BIBAN 1E, VEPKI 1J (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCT-9-9",
+          "pdfPage": 10,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 06: RG 1E, QL 1E, BIBAN 1E, VEPKI 1J (Connecting track specification)"
+        }
+      ],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 16,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 32,
+          "referencePdfPages": [
+            3
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0a8258765bd34d3b0327f756e7e4e89cd82eee1592584c72d8c9f4b12489ae47"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2b25a0934a2da09d320ab44b553dc76558a3d4e1adc74bef2239201d87f2808f"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c2036ffc2125a90f9c15620623bd5c8601706a5fba31ed7612d42a2f2a646806"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "1f78e53a63609ed7ddd58652e92f9347db4e819afc609e50fa715bbb77f365db"
+        },
+        {
+          "pdfPage": 9,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "dff3a91778d18397e9af559444017b12aab89df2ed2c9a87409e21af03b2c4a8"
+        },
+        {
+          "pdfPage": 10,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "82bdd72bddf47853bf0dcbeedef17e85d5558c8274d0cd2a004d791e7a00170f"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d02a878f2890ccca7c87caab5582ec0dc194b50896f506fc5f9c2fa9870a5345"
+        },
+        {
+          "pdfPage": 12,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "49f758bfebb623a635adc1238fe813fa608519266d62f469eb9d806d6f985048"
+        },
+        {
+          "pdfPage": 13,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "c8b310a0678ddbfd97fa62c201ed1925b3d084925013c42edcccd3c6fc4d6240"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "189ba1a934bbde15e2860ab2265d6b52b13e6e364a138d44213e7ccca2ce8de8"
+        },
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "576ff3e5aadfc8eea1f0972466d343fa8d7fa56203c510f1f8c79fba943a3bf4"
+        },
+        {
+          "pdfPage": 16,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "c48c5191f46a4ec313d49a1ff5cecb44d9867541de91fbfaf520e9a1ea5ec38e"
+        },
+        {
+          "pdfPage": 17,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "0d28bc727b424bd1ce96d3de783c7c883534cc9cdbdca23df359c4538a97ceb3"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c75c8ebeebf507994eb4414db4f6725e72a279836f68e48f18f4558e496d3786"
+        },
+        {
+          "pdfPage": 19,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "5f5566777d9753d63e5175ea34af7c07866e37316d3221dbb854421c677edf2c"
+        },
+        {
+          "pdfPage": 20,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "3483e1db9c68d29885f8050a70c64ce6f6fc6088e0e646834aa150cc59c34255"
+        },
+        {
+          "pdfPage": 21,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "8628d153247840c21990555137678e6ea98e00b6703e15a29fd8c0bdc070e109"
+        },
+        {
+          "pdfPage": 22,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3f3d5bd50edef997b761264a4e7405520448c439989adcf46b3e24396ca881bc"
+        },
+        {
+          "pdfPage": 23,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a24b5be0c6c515de0088adb38bf2ee2ab7f0f37421c071f8b0700f730a0a7038"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "eaa3df17f35a92572aa8ab64accaa4e945c718aa56fa576a479415313b480230"
+        },
+        {
+          "pdfPage": 25,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "16766879850648e78aa828c18aa1c76b2bd6cd095f977157670ff67b2ff03f7c"
+        },
+        {
+          "pdfPage": 26,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "fa5ec26b3df605884b753a559b872dbfc0e5d9623560d66a510edbc45e25a59c"
+        },
+        {
+          "pdfPage": 27,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "ec7cfa19bd9aa6b8b380941f0e82569422d39feb3a3ece530bd54b9f5dc3d102"
+        },
+        {
+          "pdfPage": 28,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f1faf8077f161f3071331a200e686a6502782f0f2ecc14697ee9333273513078"
+        },
+        {
+          "pdfPage": 29,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "246a3231c6211da63c490a5e1f754f5e7b648113e392cfa0c4f91620db930f91"
+        },
+        {
+          "pdfPage": 30,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "712de764ba7acac4feba559fecc4d8b58da0381c2b33f24d2c87e4e9651d8474"
+        },
+        {
+          "pdfPage": 31,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "fdf7f802731176c5cf3771825ad236bb66c744a4974e4e251ab83e5a5eae736a"
+        },
+        {
+          "pdfPage": 32,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3622915fca8ebdea8bb9123f78840693395abc92f65eda4a9ea63a975fadb9df"
+        }
+      ]
+    },
+    {
+      "id": "65/26",
+      "scope": "VVCM CTR, W18, NDB withdrawal and chart replacements",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-65-26-approvedbycaav.pdf",
+      "sha256": "6729bc7e72c9047e8bcee30a9ee9f84232bed0805667fea7d50b4141caba5ff8",
+      "pages": 24,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVCM-11-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-11-4",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-13-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-13-12",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-14-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-14-3",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-3-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-8-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-9-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCM-9-4",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        }
+      ],
+      "exactReferenceCandidates": [],
+      "explicitBundle": {
+        "airport": "VVCM",
+        "referencePdfPages": [
+          3,
+          4
+        ],
+        "withdrawnBasePages": [
+          "AD 2-VVCM-3-1",
+          "AD 2-VVCM-8-1",
+          "AD 2-VVCM-14-1",
+          "AD 2-VVCM-14-3",
+          "AD 2-VVCM-9-1",
+          "AD 2-VVCM-9-2",
+          "AD 2-VVCM-9-3",
+          "AD 2-VVCM-9-4",
+          "AD 2-VVCM-11-1",
+          "AD 2-VVCM-11-2",
+          "AD 2-VVCM-11-3",
+          "AD 2-VVCM-11-4",
+          "AD 2-VVCM-13-1",
+          "AD 2-VVCM-13-2",
+          "AD 2-VVCM-13-3",
+          "AD 2-VVCM-13-4",
+          "AD 2-VVCM-13-5",
+          "AD 2-VVCM-13-6",
+          "AD 2-VVCM-13-7",
+          "AD 2-VVCM-13-8",
+          "AD 2-VVCM-13-9",
+          "AD 2-VVCM-13-10",
+          "AD 2-VVCM-13-11",
+          "AD 2-VVCM-13-12"
+        ],
+        "newPdfPages": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "action": "withdraw-and-establish"
+      },
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 5,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 9,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 10,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 12,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 13,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 14,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 15,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 16,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 17,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 18,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 19,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 20,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 21,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 22,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 23,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 24,
+          "referencePdfPages": [
+            4
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 5,
+          "width": 253,
+          "height": 358,
+          "renderSHA256": "e397b30489cdc65ee93cc03ffa6739da62893fe5bc59b8d5c333a04689a3e7ed"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "18956103cadb44fa9c9765d1ae67e703063f477afe401c1eb75577894b93712b"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "81c395f3f8092ef3e05ca3869a5b000293286d69c68f2098dfc7480a532dad65"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "42ad88f409ce2fb31e6f5ae5e424b092494dc353eb0a30edbdeec93ba483a52c"
+        },
+        {
+          "pdfPage": 9,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "df71fb3b32d9d83b555e1d131da16fcf0d579e56e52c78b425c7267ee4cca96c"
+        },
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3f668ba0ada156698e0abfd32a22640a53ebd7a67abe27636ffe5e42f0d4c92d"
+        },
+        {
+          "pdfPage": 11,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "e7da8a050be5b5adf2727b3d9dcef22a027a239ba160416b74cf7dd6a087aa34"
+        },
+        {
+          "pdfPage": 12,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0f8cfede9ff3083759eda0402b0af5714c228188b8be816667c750f3fefa47b5"
+        },
+        {
+          "pdfPage": 13,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "57432c048ced5edf2b944f8331ee60a195e551db7235096ab51070724021a5a9"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "1d46ec51f2a9a9a0c9101b9bb542ef578f6db9d0879b04f89828aedb22083555"
+        },
+        {
+          "pdfPage": 15,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "d861d14af21df34d210c00479bf2be3b4e9a6d24030064daaf4e7347ea950300"
+        },
+        {
+          "pdfPage": 16,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3b21951c6efa20d30328b4f56757cfd3a3ec6d419ffb5534fe356e366f795bdc"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a77d1ca8a4829b692105f39f0432e9ea20f545aa32fcd77c5bf8fc18705bbab0"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "fe407787652acceb455be55297051d39b742877b178deffff9176cb1fe8c0142"
+        },
+        {
+          "pdfPage": 19,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "ea1602d5e691d83fa5b4633f18c755f85e19fe3dce882998a6eb6fed12319584"
+        },
+        {
+          "pdfPage": 20,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "28e9a22d21ebebddb1050789555f312299bb5624aab99fc9bd8a5433aa91f729"
+        },
+        {
+          "pdfPage": 21,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "e2bdb5711c8971d6fcf0d58f9c3ca56eefdcd1af60001bf3e88d792509a05190"
+        },
+        {
+          "pdfPage": 22,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6173323dc34d39675acc0b36d2ba7e0ca6c611ac12d612a0e45a49d5f8879c82"
+        },
+        {
+          "pdfPage": 23,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3547ea03a0ed9da45774578ccaa63554519600845c6b9bc66a9dd0b91cc6b5ef"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8bf50965973b7a8c96fd7260a4e1ffded2fd8527d86564e85d491a467d4699cd"
+        }
+      ]
+    },
+    {
+      "id": "64/26",
+      "scope": "VVCM reopening, ARP, runway and aerodrome data",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-64-26-approvedbycaav.pdf",
+      "sha256": "a73e09f77e66fee3edbf928743b9a98af655563f529d39d29e55c6154360b145",
+      "pages": 11,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD2-VVCM-4-2",
+          "referencePdfPages": [
+            7
+          ],
+          "baseCatalogueMatches": 0
+        }
+      ],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 9,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 10,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "referencePdfPages": [
+            8
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8d3752f4b5747ac8e0de4b13663230d76f634dac0d832befa17b6d3cf8386fb0"
+        },
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "883a188d21d0877c8cbc9685deb89effdb8f5bdbc09e0c820de3b5a70f7129f2"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ca2ee7e9f6cbedea56c8aa2a1ac3b2f46d3e04eb057010e41422daf111e57a28"
+        }
+      ]
+    },
+    {
+      "id": "63/26",
+      "scope": "ERC-2 replacement page 2",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-63-26-approvedbycaav.pdf",
+      "sha256": "829675d92f849de5cc70d2bff98d4a57fefd77191a2316e5958750a59cc30ae9",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 2,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 2,
+          "width": 716,
+          "height": 506,
+          "renderSHA256": "dbe865fcdc838f53ad185639044d5d5e738381a5ed2f2642556eddec4d170c52"
+        }
+      ]
+    },
+    {
+      "id": "58/26",
+      "scope": "VVDN stand and ground chart corrections",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-29",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-58-26-approvedbycaav.pdf",
+      "sha256": "79e0eb4223e7ff62388bbbe91b01722d816aef6cc21c908bf45961f61d279a05",
+      "pages": 8,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD2-VVDN-4-2",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 0
+        }
+      ],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            5
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 252,
+          "renderSHA256": "727963ce48c3225be78b3252d92368864f89485178aaa3a03ee86c3c3427d8c3"
+        },
+        {
+          "pdfPage": 7,
+          "width": 349,
+          "height": 251,
+          "renderSHA256": "064b294dddf9d9ad2b6a0080f677d7e039cad10bd2c86cb437e8442e5ef1ab93"
+        },
+        {
+          "pdfPage": 8,
+          "width": 349,
+          "height": 250,
+          "renderSHA256": "ed37af6fd44d40bb10de86c8c551ce4d0cf052fd5f3c6943e6ca61601af1b84b"
+        }
+      ]
+    },
+    {
+      "id": "57/26",
+      "scope": "VVPQ obstacles",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-20",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-57-26-approvedbycaav.pdf",
+      "sha256": "9cfcbe0cdd71b97bf44e7c222982943cc5e3a7f9d4f954b0925e051335a4428e",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 2,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 2,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6ebd2a2f29f54d66b7a6f07163fd536364bb9bf70d732377898d116d9d98869e"
+        }
+      ]
+    },
+    {
+      "id": "56/26",
+      "scope": "VVPQ surveillance chart replacement",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-11-26",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-56-26-approvedbycaav.pdf",
+      "sha256": "622f039dd0531614a9db69c16a8b479ba647049d009595a4cf984803352591bd",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "53/26",
+      "scope": "VVTS crane obstacles",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-25",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-53-26-approvedbycaav.pdf",
+      "sha256": "be078c1d98df5bf65a0cf9b880be2bc9d06ecbb6fb0f36836ea18de00f50049a",
+      "pages": 3,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 3,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 3,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "71f7f839af9f32988cb1da9f0e14e015cc447bbc9089bd68d90311a647abcdf2"
+        }
+      ]
+    },
+    {
+      "id": "52/26",
+      "scope": "VVPC parallel runway data and procedures",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-29",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-52-26-approvedbycaav.pdf",
+      "sha256": "231b30bbdd9b505652ae3ef555d2a8eebacbb7210897cc0deffe506624a22929",
+      "pages": 63,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVPC-11-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-11-5",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-13-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-13-19",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-14-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-2-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-3-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 2
+        },
+        {
+          "basePage": "AD 2-VVPC-4-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-5-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-8-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 2
+        },
+        {
+          "basePage": "AD 2-VVPC-9-1",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVPC-9-15",
+          "referencePdfPages": [
+            11
+          ],
+          "baseCatalogueMatches": 0
+        }
+      ],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 15,
+          "referencePdfPages": [
+            11
+          ]
+        },
+        {
+          "pdfPage": 16,
+          "referencePdfPages": [
+            11
+          ]
+        },
+        {
+          "pdfPage": 17,
+          "referencePdfPages": [
+            11
+          ]
+        },
+        {
+          "pdfPage": 18,
+          "referencePdfPages": [
+            11
+          ]
+        },
+        {
+          "pdfPage": 19,
+          "referencePdfPages": [
+            11
+          ]
+        },
+        {
+          "pdfPage": 20,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 21,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 22,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 23,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 24,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 25,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 26,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 27,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 28,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 29,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 30,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 31,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 32,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 33,
+          "referencePdfPages": [
+            12
+          ]
+        },
+        {
+          "pdfPage": 34,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 35,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 36,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 37,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 38,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 39,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 40,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 41,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 42,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 43,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 44,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 45,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 46,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 47,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 48,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 49,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 50,
+          "referencePdfPages": [
+            13
+          ]
+        },
+        {
+          "pdfPage": 51,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 52,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 53,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 54,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 55,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 56,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 57,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 58,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 59,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 60,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 61,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 62,
+          "referencePdfPages": [
+            14
+          ]
+        },
+        {
+          "pdfPage": 63,
+          "referencePdfPages": [
+            14
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ee9dce9a31f66b11449a6c5f252955f2b7d766e254053223062bdfcd6b0a8828"
+        },
+        {
+          "pdfPage": 16,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a1cadb145228a0164a0e4b7958d622f99241ccfa7952f629d1a6bce36911e741"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "903dbed872d7ca127136148cec17bc654ce6abba432e5d32433718365d0bec07"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0bf32515962cb022e650ed6aafc07ff6a5ccdd9dfb8ac75feaa51f00092c954f"
+        },
+        {
+          "pdfPage": 19,
+          "width": 179,
+          "height": 247,
+          "renderSHA256": "a6b6ea5e6399d0b9f83d4f3bddf55e6fcb48b7a9205d84f0b44a20da1761094c"
+        },
+        {
+          "pdfPage": 20,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b719f5af17e860e73e99da4e6e651c7b7cfb657437a21692a9a98988740cbf83"
+        },
+        {
+          "pdfPage": 21,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "53342cbe42abd8f26cd6e82b51f8eb86409ba0816510901bd7dc47f25224db6a"
+        },
+        {
+          "pdfPage": 22,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6d4e2b5412d6487c80688595e6164e817cac6d1f2dc62fe784b55e02436344b8"
+        },
+        {
+          "pdfPage": 23,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6aae6dec8e516ff0621c86170c8954e83f35cef5bbbe4c9c1452ee58b7bb6956"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "47f787b4660ecc3fa203b24fe6f5cf90d50d3610bac06ee3520c6c14415464ee"
+        },
+        {
+          "pdfPage": 25,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a1ce0da3185ebb675b6d26b8b6a86055daa5902a5d7a12922ca86d99c4e1d129"
+        },
+        {
+          "pdfPage": 26,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "17da7e17500efffee45c7c694dcdde4f8f14a747135d720479ef2c2badc5e4bf"
+        },
+        {
+          "pdfPage": 27,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "24937cb4bca5d37998a30e62b3b0cde12a218656ad912ad041b7030a28e27bf9"
+        },
+        {
+          "pdfPage": 28,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ce4c5a033bce95f04f169d003f70e34a0a360033c5e00a1aa25a9da3a1b98029"
+        },
+        {
+          "pdfPage": 29,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "71a2bb6f80277ffcdc7394c8eb8da15a538d45c880d9b5d8213293aa8e4d5ead"
+        },
+        {
+          "pdfPage": 30,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ee4fe1015bde70d2f4a2a3fb398a1328936edf19751a818799ed7089adfc9f7f"
+        },
+        {
+          "pdfPage": 31,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ac015b39623cd41f6efb86196215284e5789f74ee7ebf1dcccac337392967766"
+        },
+        {
+          "pdfPage": 32,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "dde83f121e35e884635aec7061bfeb6cc602bf6bf2cff812f9d7c04597a602ce"
+        },
+        {
+          "pdfPage": 33,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2b4b1e846ba397fea904cd826589a64b62f527d8c259e61416d1f2a68797dac5"
+        },
+        {
+          "pdfPage": 34,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0e9914cc170d9fa9b73de856388d3c6ece3b5bc6c744ac7fde33f09392684503"
+        },
+        {
+          "pdfPage": 35,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "98ff6be13a107aafcd390f6961e06ec40d29b2777260874ce2563c29447e6a2f"
+        },
+        {
+          "pdfPage": 36,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d0feebcde199eb36cf01df090d4ab8f3a0e3ef7c6153e37e37cf6bbd3e8c43cc"
+        },
+        {
+          "pdfPage": 37,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "56048999a696a80309ba53c3b07c9575e1f2aa03494e99742c88398002af19a2"
+        },
+        {
+          "pdfPage": 38,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b2299733b5f7d0f3093518488216fab98ea6c09e1020365179a2b22542a9b007"
+        },
+        {
+          "pdfPage": 39,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "22b91d4f55f232a8fbc0eee908c0c2c8f5687a4d4fc96ac778b2661d11e4fa4d"
+        },
+        {
+          "pdfPage": 40,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c571491509b20e6b3d669cf59969e02ed093714691f92af19a36d98e13335af0"
+        },
+        {
+          "pdfPage": 41,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9c270751b81faaa1be512fca5e39e1d01861527ca686ef2bbf56edf6f8f2666f"
+        },
+        {
+          "pdfPage": 42,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8640029c1e118555ad0e03b34cbde9d87ded2caa664d7508fce4fb9f79100852"
+        },
+        {
+          "pdfPage": 43,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "672c320ed3e644b1b2e016339f9fe0549b309c2510ec2405eb7e3dab5c529f3b"
+        },
+        {
+          "pdfPage": 44,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ee243855e3596b36b96b10e39dd21ee7eb00c142ca47f40da93df65abbef2d57"
+        },
+        {
+          "pdfPage": 45,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ce08f33cd5406bc4695360499a683a9dc0a6ea5a01b08a5b7216138fcc83fd06"
+        },
+        {
+          "pdfPage": 46,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e86e78b357baf915608380bf0b28a6d44bc933ab8d9cc3edeac922f19ecf8f80"
+        },
+        {
+          "pdfPage": 47,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "40ac309e0d9ea99260723be991c12cd8aaf4e2426ed50e153ce750d017670827"
+        },
+        {
+          "pdfPage": 48,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "21fccbfb8fa7640f0bafab520eaaad93a85234ab33cfe5d8a686db1a393dd0e9"
+        },
+        {
+          "pdfPage": 49,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "39208c3605985f505fd8c7014a2601e1a94951ac149d10b9a9e5e5d94d09bf6c"
+        },
+        {
+          "pdfPage": 50,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0d477aa840783e58c8f8df433c84535ee516821d372f94872f17500a5c9c8d83"
+        },
+        {
+          "pdfPage": 51,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "52c9d9bdddf89e16f5cc290132c14aed10d5018898d9b5b5d49986b186084460"
+        },
+        {
+          "pdfPage": 52,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "846a74b45878577def175f013926c870327e72eeaf932e6480f68c629ddbc7d8"
+        },
+        {
+          "pdfPage": 53,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "21331ad728e42ceb43cc82373aff4f32bbd2eb7331d26612bdb89f942a8f0b07"
+        },
+        {
+          "pdfPage": 54,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "882ce0da06b1981d6235829dc14661535c20954a35022eb8faa383387d5040e6"
+        },
+        {
+          "pdfPage": 55,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "264d900efc182988d6a8b15d9f84a605ad77a61ccaf51017d62d33287840f2ef"
+        },
+        {
+          "pdfPage": 56,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f9f994c709b65250a76d548e770764ee4a32e2fa80ab1127740125245f5c2995"
+        },
+        {
+          "pdfPage": 57,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "05a49d0706cb1f591f3cb9cb944d1fa45fc1c40f86347ed949e60a66de3f0a95"
+        },
+        {
+          "pdfPage": 58,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a8acbd05d95c44424f533d798bd37631990759ae8e9ae7dad53047b5974f9761"
+        },
+        {
+          "pdfPage": 59,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "22afa43bf98fba6508ddd741a83c2ead258c47ab1587e5a38c5ab7eeb86b2002"
+        },
+        {
+          "pdfPage": 60,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d1ccb59736e9b2ae29fd490c5ccc773feec6a9425a4c622c1da5654cd39e7a53"
+        },
+        {
+          "pdfPage": 61,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f71d04a1f25369a4511f030c0adf58cc77d12a0d044deaa4d2be3008e2f64f15"
+        },
+        {
+          "pdfPage": 62,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ba0a3fdde5f36f0e1ac128ab361b93daaea476b83ddd7ca242de25bd59351ce3"
+        },
+        {
+          "pdfPage": 63,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d3f61c4cf5256b21625af3e8cbb8a79a6f53893ff14c50dbbba029a26fddf6b0"
+        }
+      ]
+    },
+    {
+      "id": "50/26",
+      "scope": "VVPQ TMA and CTR and charts",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-01",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-50-26-approvedbyCAAV.pdf",
+      "sha256": "ba69c8be5f08944397ef72741d1a6f0570e5d0e700bca71e1f927e975032fbd9",
+      "pages": 6,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 4,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            3
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 4,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d5821e4f8a6385a428f4c78ba6bfed2cbedc4fd9e398c787a562be19985c4bf4"
+        },
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "406b11c5d846f9dca3b2a4ff88f37fa42ac224b1845f28207bfe872ebcad82ef"
+        },
+        {
+          "pdfPage": 6,
+          "width": 149,
+          "height": 218,
+          "renderSHA256": "7c011ccf2cab94169a4f53a2b1bd9adb00bf29a742f0bc496147d55d95da2671"
+        }
+      ]
+    },
+    {
+      "id": "46/26",
+      "scope": "ERC-1 replacement page 2",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-03",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-46-26-approvedbyCAAV.pdf",
+      "sha256": "29362c1e9e7c5b64f3b643e546154454d776f3caa867712682d187b5cccdd391",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 2,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 2,
+          "width": 1012,
+          "height": 716,
+          "renderSHA256": "99f13f76c68bf251f34eed4582fa921b31d5138bed2ea8216a7f61fd56fba56e"
+        }
+      ]
+    },
+    {
+      "id": "42/26",
+      "scope": "VVCI APP contingency airspace",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-03",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-42-26-approvedbycaav.pdf",
+      "sha256": "18d96eb8c4f085ce332f1faa035277240ad0afbfc377b785c985e9543eacabdc",
+      "pages": 4,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "41/26",
+      "scope": "VVCI and VVVD TMA/CTR and charts",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-03",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-41-26-approvedbyCAAV.pdf",
+      "sha256": "4ebb4eef7792daad7ebbc0960f5036e888924b6f09d0533129235bc45d02e063",
+      "pages": 58,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVCI-11-1",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-13",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-17",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-21",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-23",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-3",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-5",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-11-9",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-12-1",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-1",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-23",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-3",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-5",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-14-1",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-8-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-11",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-13",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-15",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-19",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-3",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-5",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-7",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-9-9",
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-11-1",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-11-3",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-11-5",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-12-1",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-1",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-11",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-13",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-15",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-17",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-19",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-21",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-23",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-25",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-27",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-29",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-3",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-31",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-5",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-7",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-13-9",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-14-1",
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-8-1",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-9-1",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-9-3",
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-9-5",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVVD-9-7",
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1
+        }
+      ],
+      "exactReferenceCandidates": [
+        {
+          "basePage": "AD 2-VVCI-11-1",
+          "pdfPage": 20,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RWY 07/25: PHUTA 1H, VANUC 1F, NAH 1C"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-13",
+          "pdfPage": 24,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNAV RWY 07: BATOT 1C, PHUTA 1E"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-17",
+          "pdfPage": 25,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNAV RWY 25: BATOT 1D, NAH 1L"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-21",
+          "pdfPage": 26,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNAV RWY 25: PHUTA 1F, VANUC 1D, VIBAO 1F"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-23",
+          "pdfPage": 27,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNAV RWY 25: PHUTA 1G, VANUC 1E, VIBAO 1H"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-3",
+          "pdfPage": 21,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RWY 07: NOB 1A, NAH 1D"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-5",
+          "pdfPage": 22,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNAV RWY 07: BATOT 1A, NAH 1J"
+        },
+        {
+          "basePage": "AD 2-VVCI-11-9",
+          "pdfPage": 23,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RNAV RWY 07: BATOT 1B, PHUTA 1D"
+        },
+        {
+          "basePage": "AD 2-VVCI-12-1",
+          "pdfPage": 28,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "ATC Surveillance Minimum Altitude Chart"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-1",
+          "pdfPage": 29,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR RWY 25"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-3",
+          "pdfPage": 30,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Y RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-5",
+          "pdfPage": 31,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Z RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-14-1",
+          "pdfPage": 32,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Visual Approach Chart - ICAO"
+        },
+        {
+          "basePage": "AD 2-VVCI-8-1",
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Area Chart – ICAO"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-1",
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) - ICAO - RWY 07: PHUTA 1A, VIBAO 1A, VANUC 1A, LOCHA 1A"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-11",
+          "pdfPage": 16,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNAV RWY 25: TUCHA 1D"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-13",
+          "pdfPage": 17,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNAV RWY 07: LOCHA 1C"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-15",
+          "pdfPage": 18,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNAV RWY 07: GASSO 1A, PHUTA 1C, VIBAO 1C, VIBAO 1D"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-19",
+          "pdfPage": 19,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNAV RWY 25: ADMAM 1A, DOKLA 1A, VANUC 1C, VIBAO 1E"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-3",
+          "pdfPage": 12,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) - ICAO - RWY 25: VIBAO 1B, VANUC 1B, PHUTA 1B, LOCHA 1B"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-5",
+          "pdfPage": 13,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RWY 07: TUCHA 1A"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-7",
+          "pdfPage": 14,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RWY 25: TUCHA 1B"
+        },
+        {
+          "basePage": "AD 2-VVCI-9-9",
+          "pdfPage": 15,
+          "referencePdfPages": [
+            3
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNAV RWY 07: TUCHA 1C"
+        },
+        {
+          "basePage": "AD 2-VVVD-11-1",
+          "pdfPage": 38,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RWY 03/21: BACHE 1C, DOCHU 1C, HALAM 1C"
+        },
+        {
+          "basePage": "AD 2-VVVD-11-3",
+          "pdfPage": 39,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RWY 03: VAMAP 1A, DOCHU 1F, BACHE 1D"
+        },
+        {
+          "basePage": "AD 2-VVVD-11-5",
+          "pdfPage": 40,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Arrival Chart – Instrument (STAR) – ICAO – RWY 21: HALAM 1F, DOCHU 1G, NAKHA 1A"
+        },
+        {
+          "basePage": "AD 2-VVVD-12-1",
+          "pdfPage": 41,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "ATC Surveillance Minimum Altitude Chart – ICAO"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-1",
+          "pdfPage": 42,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Y RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-11",
+          "pdfPage": 47,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Z RWY 03 CAT A, B"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-13",
+          "pdfPage": 48,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Z RWY 03 CAT C, D"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-15",
+          "pdfPage": 49,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Y RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-17",
+          "pdfPage": 50,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-19",
+          "pdfPage": 51,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-21",
+          "pdfPage": 52,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS W RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-23",
+          "pdfPage": 53,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-25",
+          "pdfPage": 54,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 21"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-27",
+          "pdfPage": 55,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 21"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-29",
+          "pdfPage": 56,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS V RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-3",
+          "pdfPage": 43,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Z RWY 03 CAT A, B"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-31",
+          "pdfPage": 57,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS U RWY 03"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-5",
+          "pdfPage": 44,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Z RWY 03 CAT C, D"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-7",
+          "pdfPage": 45,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Z RWY 21 CAT A, B"
+        },
+        {
+          "basePage": "AD 2-VVVD-13-9",
+          "pdfPage": 46,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: VOR Z RWY 21 CAT C, D"
+        },
+        {
+          "basePage": "AD 2-VVVD-14-1",
+          "pdfPage": 58,
+          "referencePdfPages": [
+            6
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Visual Approach Chart – ICAO"
+        },
+        {
+          "basePage": "AD 2-VVVD-8-1",
+          "pdfPage": 33,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Area Chart – ICAO"
+        },
+        {
+          "basePage": "AD 2-VVVD-9-1",
+          "pdfPage": 34,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RWY 03: BACHE 1A, DOCHU 1A, HALAM 1A, CATBA 1A"
+        },
+        {
+          "basePage": "AD 2-VVVD-9-3",
+          "pdfPage": 35,
+          "referencePdfPages": [
+            4
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RWY 21: BACHE 1B, DOCHU 1B, HALAM 1B, CATBA 1B"
+        },
+        {
+          "basePage": "AD 2-VVVD-9-5",
+          "pdfPage": 36,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 03: SAMSU 1A, CATBA 1C, HALAM 1D, DOCHU 1D"
+        },
+        {
+          "basePage": "AD 2-VVVD-9-7",
+          "pdfPage": 37,
+          "referencePdfPages": [
+            5
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Standard Departure Chart – Instrument (SID) – ICAO – RNP RWY 21: CATBA 1D, HALAM 1E, DOCHU 1E"
+        }
+      ],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 9,
+          "referencePdfPages": [
+            2
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "976e5212fec2d3fc804eb44a905e7564b1c1017d5c49d3a1c7f5f54a02c389f1"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "190bb10cfb67fa8894eb2a212d4e70b07d46d0dafa2698ac90f0734228166c7d"
+        },
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b88e53039bcf27dd478693f327b19b9b1a8e2a70ab8b233599508ff523a0f393"
+        },
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ec8abf5833a50343ff279358250ef6d507e094b31f79096f19abc378bbed20fd"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "fabfb44719ba9893648459409c4088e7c8bf365cefc623c580a6894a7c536754"
+        },
+        {
+          "pdfPage": 12,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a5a50a6d43229792de704068f3f13cac1642ebe50792d6bac1cea8822e7ec8f0"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "1923d41f93b636ce43c3419c49a161274e7953f40bbe2840c31168cb0a08c337"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c9f27dd5474c4f88ea3cff702e1160ef7af671325f0620078262995604557bda"
+        },
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "60ba6b493ca71231366b617f16a08f1e9f7f605cd8e3106f4f3ba51d4db994c3"
+        },
+        {
+          "pdfPage": 16,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "fc3ff89ba19944d965dc627f182c24cf24421ff1f6091204d7f2a2b324f80a7d"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0994e11b0b7adbe9b785f8a9ab0b3b478470cd1e8856e2d5e113de3914c42ef3"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3a0edaf956ece34e45c55a81edca2a12a58536b4a3a07eafff3177beb194d6f9"
+        },
+        {
+          "pdfPage": 19,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "bb4a60ca61582feb01bd571fe2490cffd322cfd4afc9bd6cfc232d04a0bafc65"
+        },
+        {
+          "pdfPage": 20,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "00a4a13a71de6d5a8eac0a5404fdf234f5806cffa006295184c80be5427f1e89"
+        },
+        {
+          "pdfPage": 21,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ab3d8ae6745204b5bd3589cfc8c3787f26fbef6304e74bf7489296d98b67a2e5"
+        },
+        {
+          "pdfPage": 22,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "69a3243bbb4325828cd72f618d4089ad942440c41215d431ddb466f205c207f1"
+        },
+        {
+          "pdfPage": 23,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "881a0abc19ff87e8b346509e98d1c052e0d465ae31c088db3c99998876497664"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "20b8b0d43f16a4183650cbbc71d869a02c9e991c9b8684edd32f563fcc8b2538"
+        },
+        {
+          "pdfPage": 25,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a44770af40f23c9d7c9ad80b88c966b295c179a7c2427320dc365057ccc8aa8d"
+        },
+        {
+          "pdfPage": 26,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c2f2590198ef6b2f95c066d13130747f36ea2382d786a71c4a4f85c7d1a02b14"
+        },
+        {
+          "pdfPage": 27,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b834968334203c975152a6d4bacaba8176986dbf33b93ddcd5830e36a66761e7"
+        },
+        {
+          "pdfPage": 28,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3a8ba948e8dcd891de897c046fae436f682962b839cec37acdc37d7c85020bd8"
+        },
+        {
+          "pdfPage": 29,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3a3ca1e477b85929fe02642a43372b3f19bc4c9c723446d0ec7007b97dcca032"
+        },
+        {
+          "pdfPage": 30,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6dd256b7a5484404ae8e5377aa2fde24b1a35d3bf65209cfbe1627a1d4298320"
+        },
+        {
+          "pdfPage": 31,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "65793c7098c5cb8725ccd9ecb73bd3ed82a963602ab54f857cdbac9ead51c397"
+        },
+        {
+          "pdfPage": 32,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a68f25245cac7aded4334db6f60992e84a59a552de0ff13bb46a4565ed269e1f"
+        },
+        {
+          "pdfPage": 33,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "60b94802dbcd329f2c1c373fd1bf16c6ff5c4486b60c72543b6d0fedf3c07024"
+        },
+        {
+          "pdfPage": 34,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "456fae9da9ffd0a1f81d19c58ecdfb63110845d81e6bb91de0b106585977ca4f"
+        },
+        {
+          "pdfPage": 35,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f5c79bbf7b06c7e4333ac799f51f631189465cc1f74c2b078b43ccbf9e5ec3b8"
+        },
+        {
+          "pdfPage": 36,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0b113f13742e2351cf5b57780e1191b4dd6a123e4bc83da17bea20522a10874c"
+        },
+        {
+          "pdfPage": 37,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "617695cfcc1e0ef6cd7157e702ec528d7af2a2d8a6b2018764f9b1f9fc99cfc4"
+        },
+        {
+          "pdfPage": 38,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d55a27583fb2103967ec62dd05e643e94852be505390bb4029bb72f5f7582edd"
+        },
+        {
+          "pdfPage": 39,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ace4f93e6175ca69328bc8897774e485e53565e4b59e50b0441d04f035ad17e5"
+        },
+        {
+          "pdfPage": 40,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e8e33a2118b862a61f4cfa60487bd52fac04fe775edb25b25258546b5b448021"
+        },
+        {
+          "pdfPage": 41,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "78a2f4275c6312d9d6808a57eac5aabb361a1dda728521e8587463a11302525b"
+        },
+        {
+          "pdfPage": 42,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "134bff7b254cd5d4105fb56a93e4c00c63173b26b3dd8d1accb94d6ee3aef684"
+        },
+        {
+          "pdfPage": 43,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e291d88d52b5516ff31231a37a83fd8c0977eeeaacdd561b71d3a331f9bdcb41"
+        },
+        {
+          "pdfPage": 44,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "be880dad1cd913be85fda9f013eaf53f340bf5854d9a2c6da465cc424d20a2b8"
+        },
+        {
+          "pdfPage": 45,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "afb621e772e4c7c13727ca2e12c224c335d25dcbc1996603ba6378fddf60e21f"
+        },
+        {
+          "pdfPage": 46,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "976fea56b4828ddb5435a271dcb9cd4a6570ca7a84c0247d09e70273261c550a"
+        },
+        {
+          "pdfPage": 47,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "faf9292eabca800f48cbecfedf4458e7ca1dec776167fb6f5ee3653b33015695"
+        },
+        {
+          "pdfPage": 48,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "1a0ffd22cb38bc33118b2159ee3e2f9a0f59c51b17f911420d73e6b7c05f3aa4"
+        },
+        {
+          "pdfPage": 49,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2f233d948bb4b6c66ffb1948abb999fbfe5ed183a325828cd629732feb863ecf"
+        },
+        {
+          "pdfPage": 50,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "37cad0600ae8717c9603e0663ed8f971c7b9c870abbf3205302319ce5ba06339"
+        },
+        {
+          "pdfPage": 51,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7a2bb1b7bde4f5ed87d8608066500f97a2516ddd4e9e909e22a9a38befc15090"
+        },
+        {
+          "pdfPage": 52,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8b98e557cfc518a5cf0ed0958c770c09d1a567995ed1fd6d69ab65f62bf1f273"
+        },
+        {
+          "pdfPage": 53,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2c70a77835e6ee03bb9aa3c4d21f4225cc69f538a48bf7361aa50882085d7fd3"
+        },
+        {
+          "pdfPage": 54,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "25b16e854c3ed4314652330b41fadb4f01040dd1b31fddcc081751ce114ab6a8"
+        },
+        {
+          "pdfPage": 55,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "abdaf7b19bbfe6316d293b509b8ee54057f4f3465925d52ea91b56cf9ed2d1dc"
+        },
+        {
+          "pdfPage": 56,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8bd79fadb394ab6f3df06603ecc5fcac4e26681cc1711f6228eac23953262a93"
+        },
+        {
+          "pdfPage": 57,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9e5bc73486bf39471fe33914e45bb896b01a9241e56358008d149198f6d4da7e"
+        },
+        {
+          "pdfPage": 58,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4c5afe5d0cc8eeadff0502c137b2602919cae97bd5e14bfb491ee69609002a22"
+        }
+      ]
+    },
+    {
+      "id": "33/26",
+      "scope": "VVCI stand operations",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-06-30",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-33-26-approvedbycaav.pdf",
+      "sha256": "33547488cd828e8bef62e2d482e9f3303021d086771ff77c14f1667a37e75c2b",
+      "pages": 10,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD2-VVCI-2-1",
+          "referencePdfPages": [
+            8
+          ],
+          "baseCatalogueMatches": 0
+        },
+        {
+          "basePage": "AD2-VVCI-4-1",
+          "referencePdfPages": [
+            8
+          ],
+          "baseCatalogueMatches": 0
+        },
+        {
+          "basePage": "AD2-VVCI-5-1",
+          "referencePdfPages": [
+            8
+          ],
+          "baseCatalogueMatches": 0
+        }
+      ],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "32/26",
+      "scope": "VVPQ surveillance system suspension",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-06-02",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-32-26-approvedbycaav.pdf",
+      "sha256": "4a7f7a6528a42a607c02b7f7d1ced27c3feb3c309bf632b6234edc30b1ea15a3",
+      "pages": 1,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "25/26",
+      "scope": "VVTS crane; printed expiry before target",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-04-09",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/vv-esup-25-26-approvedbycaav.pdf",
+      "sha256": "6245367d69d037298239f27cebaa420465deaa42337b640f206606ad4e507d94",
+      "pages": 1,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "15/26",
+      "scope": "VVCI temporary procedures and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-04-16",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-15-26-approvedbycaav.pdf",
+      "sha256": "f702b8f49e4095029e418a6825fcff327a4be4e8d1d70da4a430d1b648423f8f",
+      "pages": 18,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVCI-13-11",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-13",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-14",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-15",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-16",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-17",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-18",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-19",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-20",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-21",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-22",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-23",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-24",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-7",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-13-9",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVCI-3-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        }
+      ],
+      "exactReferenceCandidates": [
+        {
+          "basePage": "AD 2-VVCI-13-11",
+          "pdfPage": 5,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS V RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-13",
+          "pdfPage": 6,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-14",
+          "pdfPage": 7,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 07 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-15",
+          "pdfPage": 8,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-16",
+          "pdfPage": 9,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 07 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-17",
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-18",
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 07 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-19",
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS W RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-20",
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS W RWY 07 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-21",
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 25"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-22",
+          "pdfPage": 15,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 25 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-23",
+          "pdfPage": 16,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 25"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-24",
+          "pdfPage": 17,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 25 (Procedure coding)"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-7",
+          "pdfPage": 4,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Y RWY 07"
+        },
+        {
+          "basePage": "AD 2-VVCI-13-9",
+          "pdfPage": 3,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Z RWY 07"
+        }
+      ],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 18,
+          "referencePdfPages": [
+            2
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 3,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7dee8d17a0118eb8637c0ab07eeabaac0bc93254164d29fbc248ecd72719ac08"
+        },
+        {
+          "pdfPage": 4,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f92790bc7ccb23fcd3effac7fac112320d4d5cc0a269cfa4a6c4f85cff7163b9"
+        },
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a01d3f532c12684bd24be9d802a442e4dfaecd490fe6e9f0d8e5e7a7bcda475a"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7f9f8398399a1a45f8ed12ceff9206b955ea5fb1600124c2f0222fae4ec605b5"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d8e0a209f904bacfc59cfc02c35f8440d5df1a38403e75f35d05c2c1bcfcc5ce"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "5b2f5fe2c30e81cdb2a1707e00bd1168689ae88315c6c89f9f57e661dac98cb5"
+        },
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "de9eebab11b39ff33c0b1d9d3e7eee7b56dba2ad1edb1a7964f7045df25e3c65"
+        },
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6422bb29af1a38e0e6ae2774bb265e05f4b291ac723b18e7be990334dcefa014"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b7e02aa2395a4daf632bd8e3811e9f8bf1173b35ae1df8f59e3604cf524f5c1b"
+        },
+        {
+          "pdfPage": 12,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d634b76522621ea355318c132777d875096208ccb9b397f61c87d142c927f2ee"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e6fbc28960d3c1104b8089d2fde4a81ea5281d633b814c02ad3fc9999f6733a7"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4779971dd71bab476b8fe143fa335fc28b237bc49e7186afa7449212e300efa8"
+        },
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "86f5c07ecfc7f9e9f7558f930757f519ea9e9b98068116d5daf589a43a1f270d"
+        },
+        {
+          "pdfPage": 16,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "396f761165a3cf0a0945f4ccda4d4a65e958873eb111dda40ee48cdd9e80227d"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "95a4ecda46adefcd176fb4631a08c882c108d44b2cf8bc00ae9dd8b14201059d"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4cf51802fa39d4f31bb214536d9d3d597e77160b29108a04575f8236b8db0acd"
+        }
+      ]
+    },
+    {
+      "id": "14/26",
+      "scope": "VVDH temporary procedures and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-04-16",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-airac-14-26-approvedbycaav.pdf",
+      "sha256": "da14aad1e70ea03d624153309900029b99b89e8ae6108214065ba4b0bd7ce440",
+      "pages": 18,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVDH-13-11",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-13",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-15",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-16",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-17",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-18",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-19",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 3
+        },
+        {
+          "basePage": "AD 2-VVDH-13-20",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-21",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-22",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-5",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-6",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-7",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-13-8",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-3-1",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-3-2",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVDH-9-1",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 2
+        }
+      ],
+      "exactReferenceCandidates": [
+        {
+          "basePage": "AD 2-VVDH-13-15",
+          "pdfPage": 15,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Y RWY 29"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-16",
+          "pdfPage": 16,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS Y RWY 29 (Tabular description)"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-17",
+          "pdfPage": 17,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 29"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-18",
+          "pdfPage": 18,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: ILS X RWY 29 (Tabular description)"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-19",
+          "pdfPage": 9,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 3,
+          "baseChartTitle": null
+        },
+        {
+          "basePage": "AD 2-VVDH-13-20",
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 29 (Tabular description)"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-21",
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 29"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-22",
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 29 (Tabular description)"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-5",
+          "pdfPage": 5,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 11"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-6",
+          "pdfPage": 6,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Z RWY 11 (Tabular description)"
+        },
+        {
+          "basePage": "AD 2-VVDH-13-7",
+          "pdfPage": 7,
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Instrument Approach Chart – ICAO: RNP Y RWY 11"
+        }
+      ],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 3,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 4,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 3,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "781b6827603aa3b009566c144da5776f562e9a8df37b56f9d09cbc54bd05eb87"
+        },
+        {
+          "pdfPage": 4,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "394f1024558471f76cd6ba471bf49e161f46d2827a23e6e314c382223ae825af"
+        },
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "214db50cc9d869d1c7ddda3011329a8f5167947d546466621f978bc337b8e647"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c2c437826297689e1c65f7ae7e29ecf61d53a6131e6809f873e12c48e0f1cdc2"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "49af989442f15f4b261f641665b7b9e3008f46ba9d5ae46706295c7d29cb3f70"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f44556539afe3f93a511c786371ff241025ae57b8a116d2f4d962912f466141b"
+        },
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6af16047dc118a10f891df42898cb4ff7910054c4073aeaa99833791bd23e857"
+        },
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8339afb63f9df7762393892115997ff88a070353be3841332a8bfd6328ec94ce"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3c93f1811bc1b9a887c42211ec57d9a39d204a42596fee0d18de583616022ca3"
+        },
+        {
+          "pdfPage": 12,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ada2673cc5fd381c6cb3ac0d0d56b402763e154893c465a4ba55c664edfe6b1f"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "43c7963109848781892c5c91a040edbf7a4b94a3807091526c6073520f725a3f"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a0de296c544c6043c3b36796cc1917a59cc1e2361c968a406058e18da055c4dd"
+        },
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "cdcb9eb8289d672c8390a2e338e864e1cb99875369f398103e81029304948b34"
+        },
+        {
+          "pdfPage": 16,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "518c869edac4b0ff9606d396ac9f590346a70efadc8c52d499cf987cbf9d9dc0"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "361f53e8598ac65ff43be057a4415f998eb17083914fc9246d588acfe1c03d82"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "03833ea25596b02d7c063a1b018d8f5b497fc113c0933031429a2bb14ead5fc1"
+        }
+      ]
+    },
+    {
+      "id": "11/26",
+      "scope": "VVTS charts and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-02-12",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-11-26-approvedbycaav.pdf",
+      "sha256": "0a67790c94bfd231b95133d756c00d75e417cf3f38a33b4e5effe7dd3b294b96",
+      "pages": 14,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 4,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 4,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "723e93d6a282d59eb25bec20c0807ac1b43eeaa82be42e38c32406c8bcdbda74"
+        }
+      ]
+    },
+    {
+      "id": "01/26",
+      "scope": "VVDH crane",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-01-07",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-01-26-approvedbycaav.pdf",
+      "sha256": "f743861bbbef6cef6d5cd1539039973eee5c1b4a7379df23c09cfbf171a70d43",
+      "pages": 2,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 2,
+          "referencePdfPages": [
+            1
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 2,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4b73bcc36714ff8db6e1c2a12d968724bd3ac334b986ba02cbf2cd4e0375ffac"
+        }
+      ]
+    },
+    {
+      "id": "33/25",
+      "scope": "VVDH stands",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-10-30",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-25-33-approvedbycaav.pdf",
+      "sha256": "70a1a1111e2691e0a5433ebf3b13cae7d4d9231050d53e99141459f744fab5e8",
+      "pages": 3,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "27/25",
+      "scope": "VVTS TMA/CTR and chart replacement",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-11-27",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-27-25-approvedbycaav.pdf",
+      "sha256": "701708270739281f2755abb00c5b353193fefa08ca71f426795b86c989c69a4a",
+      "pages": 114,
+      "staticReviewEligible": true,
+      "basePageMentions": [
+        {
+          "basePage": "AD 2-VVTS-1-23",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 0
+        },
+        {
+          "basePage": "AD 2-VVTS-1-70",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 0
+        },
+        {
+          "basePage": "AD 2-VVTS-1-74",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 0
+        },
+        {
+          "basePage": "AD 2-VVTS-11-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-11-25",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-12-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-13-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-13-44",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-14-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-3-1",
+          "referencePdfPages": [
+            9
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-8-1",
+          "referencePdfPages": [
+            1
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-9-1",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        },
+        {
+          "basePage": "AD 2-VVTS-9-54",
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1
+        }
+      ],
+      "exactReferenceCandidates": [
+        {
+          "basePage": "AD 2-VVTS-12-1",
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "ATC Surveillance Minimum Altitude Chart – ICAO"
+        },
+        {
+          "basePage": "AD 2-VVTS-14-1",
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ],
+          "baseCatalogueMatches": 1,
+          "baseChartTitle": "Visual Approach Chart – ICAO"
+        }
+      ],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 15,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 16,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 17,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 18,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 19,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 20,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 21,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 22,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 23,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 24,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 25,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 26,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 27,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 28,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 29,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 30,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 31,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 32,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 33,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 34,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 35,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 36,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 37,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 38,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 39,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 40,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 41,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 42,
+          "referencePdfPages": [
+            4
+          ]
+        },
+        {
+          "pdfPage": 43,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 44,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 45,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 46,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 47,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 48,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 49,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 50,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 51,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 52,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 53,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 54,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 55,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 56,
+          "referencePdfPages": [
+            5
+          ]
+        },
+        {
+          "pdfPage": 57,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 58,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 59,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 60,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 61,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 62,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 63,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 64,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 65,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 66,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 67,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 68,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 69,
+          "referencePdfPages": [
+            6
+          ]
+        },
+        {
+          "pdfPage": 70,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 71,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 72,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 73,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 74,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 75,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 76,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 77,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 78,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 79,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 80,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 81,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 82,
+          "referencePdfPages": [
+            7
+          ]
+        },
+        {
+          "pdfPage": 83,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 84,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 85,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 86,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 87,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 88,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 89,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 90,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 91,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 92,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 93,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 94,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 95,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 96,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 97,
+          "referencePdfPages": [
+            8
+          ]
+        },
+        {
+          "pdfPage": 98,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 99,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 100,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 101,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 102,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 103,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 104,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 105,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 106,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 107,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 108,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 109,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 110,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 111,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 112,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 113,
+          "referencePdfPages": [
+            9
+          ]
+        },
+        {
+          "pdfPage": 114,
+          "referencePdfPages": [
+            9
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8f27af7d707501206759e05a7e20291fc17f331be17648f3723a123dc4e7181a"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9e8651c6db7086c4a5393408786190e9933114689d0fcd1ea5ff1b6ee0483ea2"
+        },
+        {
+          "pdfPage": 12,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "38f12ab399b4ef5cd6db15087ec5bf31fbc56359d809b4fcc5eb6e1332b70833"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3b8c990df296e872ff0ddd6f1145d2b03673a21290f2b139cd55ac2037f83872"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e75932e5b6aaa077f0e8428f7ab465da67fcaa9475e735cadd4f30ff69e3e4d2"
+        },
+        {
+          "pdfPage": 15,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "1a85ac6b163a222c35783aef15f9fece9aea812ca7370102d47c924ee484c90b"
+        },
+        {
+          "pdfPage": 16,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "80eacf0dd5b4a9c4b6acb34fbebeda2f49bb69d3e0ca7aecb1136a60b27c708c"
+        },
+        {
+          "pdfPage": 17,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b7e36cb567d90eeeb5d5ec2d3370730fe521c9d70617c4c069de2761f0683dbb"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c9917dbc2efcd0d41ae1d13d14bcc3ad29cec0d3dc8ff5eded4bc7477fc67408"
+        },
+        {
+          "pdfPage": 19,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0e69d6fe29bc0e7421d57166d3513e8effacab22c53a901bf24b66406cc47ac5"
+        },
+        {
+          "pdfPage": 20,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "cd634b364653b3e835903098e180dbe5b3a5fb0b0917a8c428e2b83a5c046809"
+        },
+        {
+          "pdfPage": 21,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c1d33f1be9daf27a355ef8bddfe8854fdf074ce0092e52c4c27753f5c980420f"
+        },
+        {
+          "pdfPage": 22,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7864396e4cf4b35787116017288391f2e6249ce29b23e299942fb80ad66d9eb1"
+        },
+        {
+          "pdfPage": 23,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "12e766aa4eb57bb98f8d3055bbb1e778fddfcbb3b9d76dee7a4bbe31f6cd1493"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "64fdfd5a1aa3e972f0ab9dfd67dee7f3c72badfb9b637d93e3e0b261c0b12a31"
+        },
+        {
+          "pdfPage": 25,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "18f08c6c5fb9fa0b96f1b11e24c1561ae7aff5991853879b9f5fbb0cffb2b8aa"
+        },
+        {
+          "pdfPage": 26,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "55a79c64b2ffa53b491848857ed4ecae6d086ad9552d4cf15c42a37cb9fa4caf"
+        },
+        {
+          "pdfPage": 27,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7af64b55d7e124185e0be17f95adf594d2c838a27705836931db9fb9522f20fc"
+        },
+        {
+          "pdfPage": 28,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "200e0f6dfdbbdc16f638997c810cbad4be6cb16a8c16830a6502f9074a3d496d"
+        },
+        {
+          "pdfPage": 29,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b6d2f57601dbbf442bb41e0b21ef0bacfa787aa3927b5288314334afd2c5a767"
+        },
+        {
+          "pdfPage": 30,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "79ed9f9219231db71596bae514c117594c11ab7dbb2731ddc0a50401ccd18bef"
+        },
+        {
+          "pdfPage": 31,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3ce3a1a0babedc9a82fe40c4080078168bdd009c62b56f06f1250763610576d0"
+        },
+        {
+          "pdfPage": 32,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c4a6eb45a696ed2917a9722f24247eecb2220d87122d764d84a8fd47fae32982"
+        },
+        {
+          "pdfPage": 33,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8870bc81d77e7d7e2e66a400c12ccf7c434e42a7897a6c05127ced6b9ce3c7c6"
+        },
+        {
+          "pdfPage": 34,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b870202f05981f4b3e250f1f6bad1e48680046cb90e61380cafecf699c19d1d0"
+        },
+        {
+          "pdfPage": 35,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b6ac14f3be02456ad41590b034c4260cf7092c16bc9a88c65c6c06df57d66170"
+        },
+        {
+          "pdfPage": 36,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9a4a6b92a568ef0fafd35145e2dba0d62cddfa6d7005817b1bce517ff62db00b"
+        },
+        {
+          "pdfPage": 37,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3e0992509e714eb0eff9b086a34c331dcad6f296682c5078ea012d7215ae853b"
+        },
+        {
+          "pdfPage": 38,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "dbcef97438d12b97c0981916d83cff0f8b420a2a5b84933ff18ffe75b99a664f"
+        },
+        {
+          "pdfPage": 39,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "fc05b5251e614e6005ef439d462a309152f356bd36108705c0112e71daa76c1d"
+        },
+        {
+          "pdfPage": 40,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "922d1b0c917f5a123365886b17c6d397b7cf9f7afbaac3bf4e6fda410513f194"
+        },
+        {
+          "pdfPage": 41,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "72dfbf4000692726267f8ebc85540e0d59e2cdebe468d7eb66efa3e919b4267d"
+        },
+        {
+          "pdfPage": 42,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "76dfe7a12878d7d78078abbfcc02cf4536f9000115444a8ff4bc407374cab661"
+        },
+        {
+          "pdfPage": 43,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "d604380d726782f32b3157152184b833af7e94d7750d5a060ba371797b5597ec"
+        },
+        {
+          "pdfPage": 44,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2a2afdaaf279ba8807e1375366b987ff617a9b9c3fcaad18a549b780157c80a1"
+        },
+        {
+          "pdfPage": 45,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ae7b707cbb01ecb4afa0ac10f49bd2a54b1926164e5cb0df60baf2a4d14820ea"
+        },
+        {
+          "pdfPage": 46,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2a82b09cae60f366299f358843ca872a2cd18cf158b558f926f04ebbad671470"
+        },
+        {
+          "pdfPage": 47,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "99e36816960520fc313f70e29d56926ed6d0af79c298157156ba77e9a5c023dc"
+        },
+        {
+          "pdfPage": 48,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ed44c11cbcdb3441d95d96fe163bf0e7c8775ee8062b7bbc2f95a86bdda14815"
+        },
+        {
+          "pdfPage": 49,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "48ba37dd6e5df3bfbf32c92a8e00542a4092c4160c41b3da7861d3c72d95718d"
+        },
+        {
+          "pdfPage": 50,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7cc53c1f8c1e45ffe2a5f8e02c2e92c35d727463d634a4d3f9e679ee8c7971e2"
+        },
+        {
+          "pdfPage": 51,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "9b2d7789a959f3e3ea5db9e0b44aef28b0036ac966d13cfe3092c148ce2f0556"
+        },
+        {
+          "pdfPage": 52,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "14e23970b0d744a574cce4292a81abbf4a2db4119b1ce179dafad966557788f0"
+        },
+        {
+          "pdfPage": 53,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f422d4a7f01c1d53e5656950e4c9517f32aae6453e6d4068ef45d20520b135fc"
+        },
+        {
+          "pdfPage": 54,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8f72402d36edc965d343c1030696f814c8018e6cf8bde397b1e4c9f27188e891"
+        },
+        {
+          "pdfPage": 55,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "5632fba5b8b818c498090f8005c2a2fe1cdd6298bb6a8223748f30d89ea53171"
+        },
+        {
+          "pdfPage": 56,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "62de8e5c83a2b15e029c28efaca0a7e63fad7652d01025d05cd34f2ca5aa2e58"
+        },
+        {
+          "pdfPage": 57,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8de3f915a96342f73aa86c05c87a09c1739913c243ef3df38e7695386434531a"
+        },
+        {
+          "pdfPage": 58,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2d15bf98bfdc2c91069a6bbc02a9900cbcfe047460ea0eaa165f33ed8333260c"
+        },
+        {
+          "pdfPage": 59,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "49764bddac15254b93ac7afdb51187bd5dd4ae9051af7ec922778a7661e3211c"
+        },
+        {
+          "pdfPage": 60,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "74a3165cfe189103a8b5801e927a26e0bde03cc2bac43735f6326c7fb6227566"
+        },
+        {
+          "pdfPage": 61,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7aae2365936e3b8df8d51aec0ef0535f7c10a16bde153e634538ae39b1c6ee0f"
+        },
+        {
+          "pdfPage": 62,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c66b038e098207268cc63494d8f5a5a9bc6d43395ae0e36b79d5fb17f60f1780"
+        },
+        {
+          "pdfPage": 63,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f0c4b302f0b334d949950a820039a9c026a0f98bcb931aff78f27e0bff5fcd49"
+        },
+        {
+          "pdfPage": 64,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e55a0e4037d97a43fa759262b5b9fbd105e59e05adb0d6f474371bc589c0ed75"
+        },
+        {
+          "pdfPage": 65,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "46bb86db177812dae9f14dd12e1675cfc36a6e923a422d7f68dfedddcc1bba99"
+        },
+        {
+          "pdfPage": 66,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4e6499070cc8c7ea9024ef3376593f65ab6b58f957966c48e8d7213adc646617"
+        },
+        {
+          "pdfPage": 67,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "aa51ed3f4329179442939076e1fbee76c3f48a26caf37223df640cf2d86586c3"
+        },
+        {
+          "pdfPage": 68,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c223e8fe5dd5621e31579a92689c68afae624a633f3d8acdc6e0908d5b5006aa"
+        },
+        {
+          "pdfPage": 69,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c96b0952eee04361e3abf3debc15ad688663964ddff1ad73f3c7dddb6b576ad3"
+        },
+        {
+          "pdfPage": 70,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c3ad3454ed3a6a7eaf69c360008645610d9194a8fd6e0f6e336fba16e0f857b5"
+        },
+        {
+          "pdfPage": 71,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f9229a31ef3393eb7cccd8a3a4ba631fd5d711d742c1bf3ad4f93813a4261948"
+        },
+        {
+          "pdfPage": 72,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "cb4fda34b1857b179da051ac55235c84c10ad835fca1e94ff063c19c6ed064be"
+        },
+        {
+          "pdfPage": 73,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "74009bc8825b9f6eb45858ec6fbd86831810cdf57f88e43e91d935c698a44f31"
+        },
+        {
+          "pdfPage": 74,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3493d5e8e4fa0f6821ae32de6930d3f2065abb020674f6020e329236af77eecc"
+        },
+        {
+          "pdfPage": 75,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c37849073b70da6d0df7f0f3fbc5339433200723bd29154eef27b43eba0834e5"
+        },
+        {
+          "pdfPage": 76,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "68cdb1f0a9086c67df0483de27c486e7f288b344c95128c54508f1dc9dd24566"
+        },
+        {
+          "pdfPage": 77,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "dc822ed9eff3414620dcf38bcb1433d11901d4d7e2a25dc41b5fe1a077ae60ca"
+        },
+        {
+          "pdfPage": 78,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "41c53fd20fc0b08e497ebf7516f996beb51d1bbb08e99fdcd9724934ced956a7"
+        },
+        {
+          "pdfPage": 79,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "40b8c4fe33e1efc2f1344d17758e174eccde178d1f23005953ce3354117c0ca9"
+        },
+        {
+          "pdfPage": 80,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3e8d5b2b36e43de038b7510d538d63de08df8ce9db90714a58c559a42bdb0493"
+        },
+        {
+          "pdfPage": 81,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "88db843511db026a1d27faa8a383ab4fb0a7b6687edcbf71418b1f2c9a001497"
+        },
+        {
+          "pdfPage": 82,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "dbe8dedffd6bba67d318bc9946968c6e1d53c0077673b3eafb00d714570ac62d"
+        },
+        {
+          "pdfPage": 83,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7f95e5dcaca0738e14ced4aeb5403b9551c293d2f1a2a5fae6247f1603d2408b"
+        },
+        {
+          "pdfPage": 84,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "13e06cf865a033f258d7deeb339706f067a4f16026aa49a59a7a27711df294bb"
+        },
+        {
+          "pdfPage": 85,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "bdac7286aa92d4fc06f140e581a769afa8d55331e5949f362c5aac713fea651b"
+        },
+        {
+          "pdfPage": 86,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "26021b57d23dd93c3a2227fb15b74ca37791671986107ec8bd22d2586ab49b90"
+        },
+        {
+          "pdfPage": 87,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f1d2e00a211fcb3f478a0e0c459abe3faaf35db34fb3acb37a4e326f90e15044"
+        },
+        {
+          "pdfPage": 88,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4762d592b90d1a4c03a373616fc6e29c6eb366ce4aed280f7f87dc1c1b3dbd3a"
+        },
+        {
+          "pdfPage": 89,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b0f8bd5ef912eb5d33caee2be627790af37df7c089269bc5efd91ce32ec4f49d"
+        },
+        {
+          "pdfPage": 90,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3b7b8a5cb8d985e099f95b6044d76cb4d30122a624998c385c6e317eb11aaa91"
+        },
+        {
+          "pdfPage": 91,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ac3292708ee616e7ee2d3c437487b4c9151a6638cae4115d36fe1ca14a9fdffa"
+        },
+        {
+          "pdfPage": 92,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ce32cd6a5d8918c40fa5e12c2e91fe36cafac59992986ace69c6f3de96148071"
+        },
+        {
+          "pdfPage": 93,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "3ea37baef62c584b3529face4b77cadbe3db158419b417adfe164d57d4ee5c43"
+        },
+        {
+          "pdfPage": 94,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a8b86202b3faef9f7eb20224f71553b874395b8a3148e69d282a825cd1d8981f"
+        },
+        {
+          "pdfPage": 95,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b1ae2edc3637b06c58d39480d5c42f3c57f3de6e35213025d9ce616d622882f7"
+        },
+        {
+          "pdfPage": 96,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "7e218a24ba8ee209dcb029db50ac2a5fad9d6c1af75e190a5c8dcdf1e9cfbef8"
+        },
+        {
+          "pdfPage": 97,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c2443b242c2d64bd53de648251d61bf35af65aca288aa6c7baa2ba879f188dbe"
+        },
+        {
+          "pdfPage": 98,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "2983b44ec0e8456724f7f2f037bf301c40fe32dec7eb592fde1a06224166cf4a"
+        },
+        {
+          "pdfPage": 99,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "91ca4a3f28e7cd92368aa883e244ec8fece40ac2d136709450604081372cf33e"
+        },
+        {
+          "pdfPage": 100,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8df43b975d86e8d0a5eff5054322a657dfe2b5cd3c8872a025c809eebd60218b"
+        },
+        {
+          "pdfPage": 101,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "bc9e39cf7da96a21ce1838b899eb5a09b6c15d42aec38c3d4947a28b9183fe97"
+        },
+        {
+          "pdfPage": 102,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "8584a0b76717fe65dc3d859bbf4f0fecdacf71425b9d1993abf7b428bb8e71ad"
+        },
+        {
+          "pdfPage": 103,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "094a47002c90320c1f2d1a15982a21a016018f3c029c916442c67e130a697acc"
+        },
+        {
+          "pdfPage": 104,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "5564955df0009e87952f24f6e19d4e857cfda94a7fc7a10c5c1df4b94837a2f5"
+        },
+        {
+          "pdfPage": 105,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "988ddea334c3621d55acd8bb8d11b11f6cbf4e79a0bad0540489398345c6486f"
+        },
+        {
+          "pdfPage": 106,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "45c2f36deeeef889d17f727219a8fc432428930c331dccfaa367a739c3293c03"
+        },
+        {
+          "pdfPage": 107,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "528de5e53be6b475ba667bd09b52b06328efbdaa6dfb2d2978d1a0431fe2ce90"
+        },
+        {
+          "pdfPage": 108,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "fc4b73f2c1dc07afe965d564e8cc34c111e3eca0e7ca2a26ba6fcc138584a567"
+        },
+        {
+          "pdfPage": 109,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "61d17547e0f9699c32a81bdd43a93544db7f6a7d4dc7c37549b10c60b6166020"
+        },
+        {
+          "pdfPage": 110,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "315859c5246d4bab0a0f9346f72b1fff7962cf2ebd71ed11088c708ee5ae4123"
+        },
+        {
+          "pdfPage": 111,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "60c09bbb807cfc4c73dc3caa830043b40166f82fc6b60769c9f3ef2f0150a282"
+        },
+        {
+          "pdfPage": 112,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0123e834162f8a0e89269070ddd575ee678109deeeac50eed05c112072c2bcc6"
+        },
+        {
+          "pdfPage": 113,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "02354a475f44e273c62654564fac2b5274a92a6adeb13f1bf93b1d2077e74c3f"
+        },
+        {
+          "pdfPage": 114,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "793256511ea9125f3d27df5b0716ed13388e8841601c76ae7f3b7e1fb9883571"
+        }
+      ]
+    },
+    {
+      "id": "26/25",
+      "scope": "VVTS TMA sectorization, ATS routes and ERC-2 (page 6 replaced by 63/26)",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-11-27",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-26-25-approvedbycaav.pdf",
+      "sha256": "526f680b2d9eaebf1b0f7db504719eb130e34cb124991cf0bd517240f7af974f",
+      "pages": 8,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            2
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 6,
+          "width": 371,
+          "height": 269,
+          "renderSHA256": "df3baf0a7381b81b5b2c820dfb945b3174df64ad74b280f01770e3e56dc5c4d2"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0ef6297e73603032d40ec007cd8e39d2d1619d217d9eb1dee00d68a4629741ea"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f6b14255339762c8937e88fd4674b6e5aa660dba60e90fec564ddda54ab3df49"
+        }
+      ]
+    },
+    {
+      "id": "24/25",
+      "scope": "VVCM closure; printed expiry before target, reopening SUP 64/26",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-10-30",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-25-24-approvedbycaav.pdf",
+      "sha256": "f05dc6760045d9c340904f7079c9f687cd448815b3af1a805bc6d30f4d3daede",
+      "pages": 1,
+      "staticReviewEligible": true,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [],
+      "referencedPageRenderChecks": []
+    },
+    {
+      "id": "62/26",
+      "scope": "VVLT procedures; listing invalid despite target effective date",
+      "listingStatus": "listed-invalid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-62-26-approvedbycaav.pdf",
+      "sha256": "78021d0b7dd6069e2a345418ed372cfab9149c01c27138318aa07680328c3e8f",
+      "pages": 40,
+      "staticReviewEligible": false,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 4,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            1
+          ]
+        },
+        {
+          "pdfPage": 9,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 15,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 16,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 17,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 18,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 19,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 20,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 21,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 22,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 23,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 24,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 25,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 26,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 27,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 28,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 29,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 30,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 31,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 32,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 33,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 34,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 35,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 36,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 37,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 38,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 39,
+          "referencePdfPages": [
+            3
+          ]
+        },
+        {
+          "pdfPage": 40,
+          "referencePdfPages": [
+            3
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 4,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "45fa4c9478af51d79da1a49a55eb516a83ce5a467b329c1d718ecb7ce95d8c57"
+        },
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "a1b938d704ec3e57c022e0d7da587e68fcd4333440531a175a59333304d7efbf"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "5d434b5cda5026e71804bae351774c7d23b1af056b861ff8fd8d42e454419ab7"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "486f897555595cf0391f38662636896cd6e839b83cad20f930c7923aeeac072c"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "63cd860a3d7f30a04a1bbbe6bf968458b9bc48f85c100730bc99aa7e1f447d74"
+        },
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "c3cc5cc4ae1990e17551fcdb73ea52ad39ccd532d41620ddddbe38cbb7ce3316"
+        },
+        {
+          "pdfPage": 10,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "9a1659176e28f3dffc45733d2c201827de547df6b61d47927bf5a4182981a29a"
+        },
+        {
+          "pdfPage": 11,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "d4cc9861658a9c2fbae823cbd2cfa93f75e8a0e7c0645d8345d3416cc4f314b3"
+        },
+        {
+          "pdfPage": 12,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "995d19d62c32655fd8050980b43cc3406899019fd5dcdaa73b10d111b6521b4d"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4b411e4867347c667a03ea6ab98b2ff4448f647aca66bf1b39eca4407695f711"
+        },
+        {
+          "pdfPage": 14,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "880e2b0884fdbfafac87100650d9207de9593cf71e4ad1232b181d1780698dcc"
+        },
+        {
+          "pdfPage": 15,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "5f9a6a5924a7c4a7174754a5ed7abdbf0441461152e48da9c79cf22210337b30"
+        },
+        {
+          "pdfPage": 16,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "d0897c4ee358fc730c69b26e4b4106de1bd193f0a01b16b1688c0c142650aaf6"
+        },
+        {
+          "pdfPage": 17,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "244ec03ccf687fcdfab43bc575053b08c6f77ec4447d04eb2e0338d1e003c149"
+        },
+        {
+          "pdfPage": 18,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6c11d44864ba417ce126a816bbfb5c0c7dfef00755ec1f9bd883ec260275fe8c"
+        },
+        {
+          "pdfPage": 19,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "471f2ffea316df4e0ddc2fb84d8b670f8dd5f9b13dcaecda4e0537908cc43e71"
+        },
+        {
+          "pdfPage": 20,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "1e94443bca126eccdccf438acb38c7b33a2c3c62e8f368ca0b0113593070dcd4"
+        },
+        {
+          "pdfPage": 21,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "74a1e6a4f6c5121b77c5fc245ae6e70691d355b2097ca29c8f7f92d37b9944cd"
+        },
+        {
+          "pdfPage": 22,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "cc37ed7bc5fba83fd189c4becb4679c04e82cc860a7fa62001a4ad0313053534"
+        },
+        {
+          "pdfPage": 23,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "84179f571d8f2ee9d50ac9c7f25f069623f1bc4197024e030d01a129bbada379"
+        },
+        {
+          "pdfPage": 24,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f257cda451e5b51d7e8b00c73347224f77175a7acf958c37bd9f7e58d0db796b"
+        },
+        {
+          "pdfPage": 25,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "964457933b965a467aed2f309e2e0ae64ca29511de2efd988480e38e33a9f1b7"
+        },
+        {
+          "pdfPage": 26,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "046bbfd8236a1bd698973324abe4fb70bc589e4a41928016619c0123257441dd"
+        },
+        {
+          "pdfPage": 27,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "131957d4e840e30917c57aa9e41e5863a98ea81442baca24d741174b98ab56b4"
+        },
+        {
+          "pdfPage": 28,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f725a9915bb48af0390b81e2e2aeb7b15b2776a1e172fdb4b993a15017ae9fa2"
+        },
+        {
+          "pdfPage": 29,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "cad138e491739470a98210d47c7f4626841a5b9edcf1935be2a4df712f19cd7a"
+        },
+        {
+          "pdfPage": 30,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4245ffa2e74baa28e3cba0fd569b3574c4a592ee5d75b189d2bc20ccc41bab5a"
+        },
+        {
+          "pdfPage": 31,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "143c52b8ccdaae7a8823e9d8b4b2af3a79d9b99a903750ccb0a53c9efb7d4d70"
+        },
+        {
+          "pdfPage": 32,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "aed12e09df51f8d30307288eadcb953133a1c52fbee4bb86ce026d2614a570d1"
+        },
+        {
+          "pdfPage": 33,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "0255dc3ddec2656bb29cde38a8a1cc7258a9d1713592eb4f11fb2f41958c0dc8"
+        },
+        {
+          "pdfPage": 34,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "0f3d5dfeff6cd70345717f2edab910b34bb38a3fb9f3b584d35bcec5785217a0"
+        },
+        {
+          "pdfPage": 35,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "03acf6c6492fe74e0132e76b3198d67320e10ea3825a214b1d556898ad192fa4"
+        },
+        {
+          "pdfPage": 36,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b5849f78a2711813dc960c4ce228fe8b2f4d6b761248c2de913bb48d5262c411"
+        },
+        {
+          "pdfPage": 37,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "9c6bdb66a441185829736ae47b1f62c8f2297b5c918620c5b90a33e846cdd15e"
+        },
+        {
+          "pdfPage": 38,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "be6c26a0a2c2a4796e548a5aecf17849318959e1860967bec34b29bfa893218b"
+        },
+        {
+          "pdfPage": 39,
+          "width": 184,
+          "height": 238,
+          "renderSHA256": "f4896cc66ff781eb5182f0f7bdc52cbf3abbeb83b09914d5f7e27c6ee16df6db"
+        },
+        {
+          "pdfPage": 40,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "e068df2923f1aa801de5005e8f92cd2262ae42b6c8661b83498639f1579cf2da"
+        }
+      ]
+    },
+    {
+      "id": "61/26",
+      "scope": "VVLT AD data; listing invalid despite target effective date",
+      "listingStatus": "listed-invalid",
+      "coverEffectiveDate": "2026-12-24",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-61-26-approvedbycaav.pdf",
+      "sha256": "6965ff13d31001618b616a810a1c301a09bd990809061bba9281c92506a027ea",
+      "pages": 28,
+      "staticReviewEligible": false,
+      "basePageMentions": [],
+      "exactReferenceCandidates": [],
+      "otherReferencedPdfPages": [
+        {
+          "pdfPage": 25,
+          "referencePdfPages": [
+            23
+          ]
+        },
+        {
+          "pdfPage": 26,
+          "referencePdfPages": [
+            23
+          ]
+        },
+        {
+          "pdfPage": 27,
+          "referencePdfPages": [
+            23
+          ]
+        },
+        {
+          "pdfPage": 28,
+          "referencePdfPages": [
+            24
+          ]
+        }
+      ],
+      "referencedPageRenderChecks": [
+        {
+          "pdfPage": 25,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "01b26cafde56dedbe9a57d45265f0e74cd7bfbd195b765db75a32413705d2315"
+        },
+        {
+          "pdfPage": 26,
+          "width": 358,
+          "height": 253,
+          "renderSHA256": "3b2490321b2596626261310ecab0e46ba835daabb7bbca36ae1b2ad3a40aa721"
+        },
+        {
+          "pdfPage": 27,
+          "width": 358,
+          "height": 253,
+          "renderSHA256": "98b061df5006eadb166ebcab575768c38f78174dd2f64d8ca387fc868ab4e5d3"
+        },
+        {
+          "pdfPage": 28,
+          "width": 1008,
+          "height": 707,
+          "renderSHA256": "6a6e1313ac5059fe272d4f5d5c0d35bc6f4f9b64854022ae7ed10eac14a89554"
+        }
+      ]
+    }
+  ],
+  "duplicateBasePageCandidates": []
+}
