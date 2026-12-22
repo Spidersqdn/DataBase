@@ -11,8 +11,8 @@
   "amendment": null,
   "editionBase": null,
   "sourceAccess": {
-    "status": "pending",
-    "note": "Official legacy eAIP index labels a 2022 issue as current. The separate DCA amendment page provides newer replacement-page PDFs, not a verified complete consolidated current edition. Public download is not evidence of permission to redistribute or derive charts.",
+    "status": "downloaded-review-pending",
+    "note": "Official 2022 eAIP base, 2024–2026 amendment PDFs and published supplements downloaded from AIS Myanmar. Complete current edition not yet reconciled; public download does not establish rights or operational validity.",
     "redistributionPermission": "owner-confirmed",
     "evidence": [
       {
@@ -82,9 +82,9 @@
       }
     ],
     "missing": [
-      "Complete consolidated AIP or verified base plus all applicable amendments",
-      "Current applicable supplements",
-      "Current authorized chart set"
+      "Manual reconciliation of the complete current edition including applicable replacements against GEN 0.4",
+      "Current applicability and cancellation status of supplements and NOTAM",
+      "Chart identity, alignment and validation"
     ],
     "permissionEvidence": {
       "type": "owner-attestation",
@@ -99,12 +99,39 @@
       "asOf": "2026-12-22",
       "candidateStatus": "future-effective; not active",
       "steps": [
-        "Obtain complete legacy eAIP files, or a consolidated edition.",
-        "Obtain and reconcile 2024 and 2025 amendment pages against GEN 0.4.",
+        "Legacy eAIP base HTML and PDF sections plus linked PDF charts obtained; reconcile official checklist.",
+        "2024 and 2025 amendment PDFs obtained; reconcile replacements against GEN 0.4.",
         "Apply 2026 replacement pages only in separate next-edition staging; verify against its GEN 0.4.",
         "Reconcile applicable supplements and NOTAM; review charts and database before activation."
       ],
-      "downloadStatus": "Direct retrieval unsuccessful (DNS resolution); web-indexed covers and publication index reviewed only."
+      "downloadStatus": "Downloaded 434 official source files (113 HTML sections and 321 PDFs; 1,585 total PDF pages). All files individually SHA-256 verified; all PDF documents open successfully. No consolidated AIP is represented."
+    },
+    "intake": {
+      "asOf": "2026-12-22",
+      "baseEffectiveDate": "2022-02-24",
+      "basePublicationDate": "2022-05-30",
+      "baseHtmlSections": 113,
+      "baseSectionPdfs": 113,
+      "baseChartPdfs": 118,
+      "amendmentPdfsByYear": {
+        "2024": 37,
+        "2025": 24,
+        "2026": 22
+      },
+      "supplementPdfs": 7,
+      "sourceFiles": 434,
+      "pdfPages": 1585,
+      "verifiedBytes": 245993000,
+      "failedDownloadsInFinalManifest": 0,
+      "archiveSha256": "3150016dd3f689976fc4091ca17d377ebc720f7b361eb881b0bc4e6faf17f22c",
+      "pageCheck": {
+        "candidateEdition": "01/2026",
+        "numericChecklistRowsCaptured": 417,
+        "exactMachinePageDateMatches": 376,
+        "unmatched": 41,
+        "chartRowsNotAudited": true,
+        "note": "Preliminary machine matching only; numeric rows captured are not a full checklist. Current supplement status, chart page identity and manual validation outstanding."
+      }
     }
   },
   "mapCoverage": {
@@ -138,9 +165,9 @@
     "ENR 6"
   ],
   "components": {
-    "database": "pending authorised source and human review",
-    "enroute": "pending source, redistribution permission and georeferencing QA",
-    "chart": "pending source, redistribution permission and QA",
+    "database": "source intake complete; consolidation and review pending",
+    "enroute": "base and amendments collected; current chart identity and georeferencing QA pending",
+    "chart": "source charts collected; amendment-chain reconciliation and QA pending",
     "garmin": "pending reviewed database and pack schema validation"
   },
   "publication": {
