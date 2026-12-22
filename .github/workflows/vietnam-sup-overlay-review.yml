@@ -1,0 +1,117 @@
+name: Vietnam supplement overlays and replacement Enroute (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_sup_overlay.py'
+      - 'tools/vietnam_sup_enroute.py'
+      - '.github/workflows/vietnam-sup-overlay-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vn-sup-overlay-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  overlay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 pymupdf==1.26.7 shapely==2.1.2 pyproj==3.7.2 numpy==2.2.6 scipy==1.15.3 pillow==11.3.0 pmtiles==3.4.1
+      - name: Download verified supplement sources
+        run: |
+          PYTHONPATH=tools python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          from vietnam_supplement_inventory import get,MAX_BYTES,listing
+          root=Path(os.environ['RUNNER_TEMP'])/'vn-sup'
+          root.mkdir()
+          m=json.loads(Path('AirNavFlow/packs/VN/supplement-date.review.json').read_text())
+          entries={x['id']:x for x in m['records']}
+          live={x['id']:x for x in listing()[0]}
+          for sid in ('41/26','46/26','50/26','63/26','64/26','65/26','70/26','71/26'):
+              e=entries[sid]
+              assert live[sid]['status']=='listed-valid' and live[sid]['url']==e['pdf']
+              raw=get(e['pdf'],MAX_BYTES)
+              assert hashlib.sha256(raw).hexdigest()==e['sha256']
+              (root/(sid.replace('/','-')+'.pdf')).write_bytes(raw)
+          PY
+      - name: Build current base and references
+        run: |
+          python tools/vietnam_aip_review.py "$RUNNER_TEMP/vn-source"
+          python tools/vietnam_pack_review.py "$RUNNER_TEMP/vn-source" "$RUNNER_TEMP/vn-pack"
+          python tools/vietnam_ats_reference_review.py "$RUNNER_TEMP/vn-refs"
+      - name: Apply checked supplemental database changes
+        run: |
+          python tools/vietnam_sup_overlay.py "$RUNNER_TEMP/vn-sup" AirNavFlow/packs/VN/supplement-date.review.json "$RUNNER_TEMP/vn-pack/database.review.json" "$RUNNER_TEMP/vn-pack/ats-airspace.candidate.json" "$RUNNER_TEMP/vn-refs/ats-source.inventory.json" "$RUNNER_TEMP/vn-overlay"
+      - name: Validate geometry and Garmin candidate
+        run: |
+          PYTHONPATH=tools python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from pyproj import Geod
+          from shapely.geometry import Polygon,Point
+          from build_garmin_pack import convert_database
+          from vietnam_sup_overlay import dms
+          root=Path(os.environ['RUNNER_TEMP'])/'vn-overlay'
+          db=json.loads((root/'database-sup.review.json').read_text())
+          p=db['supplementReview']
+          ap={x[0]:x for x in db['airports']['airports']}
+          g=Geod(ellps='WGS84')
+          for icao,r in p['replacementRunways'].items():
+              a,b=r
+              az,_,dist=g.inv(dms(a[4]),dms(a[3]),dms(b[4]),dms(b[3]))
+              assert abs(dist-int(a[2].split('x')[0]))<5
+              assert abs(az%360-float(a[1]))<.15
+          for z in p['replacementCTR']:
+              if z['shape']=='polygon':
+                  poly=Polygon([(lon,lat) for lat,lon in z['points']])
+                  a=ap[z['id'][:4]]
+                  assert poly.is_valid and poly.covers(Point(a[5],a[4]))
+          assert len(ap)==22 and not db['releaseReady']
+          watch=convert_database(db,date_str='2026-12-24')
+          assert len(watch['ap'])==22 and len(watch['as'])==73
+          watch.update(releaseReady=False,notForNavigation=True,airspaceComplete=False,omittedAirspace=db['omittedAirspace'],runwayClosureReview=p['runwayClosure'])
+          (root/'garmin-sup.review.json').write_text(json.dumps(watch))
+          PY
+      - name: Generate replacement Enroute tiles
+        run: |
+          PYTHONPATH=tools python - <<'PY'
+          import os
+          from pathlib import Path
+          from vietnam_enroute_review import load_sources
+          load_sources(Path(os.environ['RUNNER_TEMP'])/'erc-base.pdf')
+          PY
+          python tools/vietnam_sup_enroute.py "$RUNNER_TEMP/vn-sup" AirNavFlow/packs/VN/supplement-date.review.json "$RUNNER_TEMP/erc-base.pdf" "$RUNNER_TEMP/vn-erc"
+      - name: Check tile container and sample both sheets
+        run: |
+          python - <<'PY'
+          import os,json,math,hashlib,io
+          from pathlib import Path
+          from pmtiles.reader import Reader,MmapSource
+          from PIL import Image
+          root=Path(os.environ['RUNNER_TEMP'])/'vn-erc'
+          path=root/'enroute.review.pmtiles'
+          report=json.loads((root/'enroute-supplement.georef.review.json').read_text())
+          assert not report['releaseReady'] and hashlib.sha256(path.read_bytes()).hexdigest()==report['pmtiles']['sha256']
+          with path.open('rb') as fp:
+              r=Reader(MmapSource(fp)); assert r.header()['min_zoom']==5 and r.header()['max_zoom']==11
+              for lat,lon in [(21.2,105.8),(10.8,106.7)]:
+                  n=512
+                  x=int((lon+180)/360*n)
+                  y=int((1-math.asinh(math.tan(math.radians(lat)))/math.pi)/2*n)
+                  tile=r.get(9,x,y)
+                  assert tile and Image.open(io.BytesIO(tile)).convert('RGBA').getchannel('A').getbbox()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: VN-supplement-corrected-candidates
+          path: |
+            ${{ runner.temp }}/vn-overlay/
+            ${{ runner.temp }}/vn-erc/
+          retention-days: 14
+          if-no-files-found: ignore
