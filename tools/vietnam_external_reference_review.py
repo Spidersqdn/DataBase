@@ -11,7 +11,8 @@ from urllib.request import Request,urlopen
 from pyproj import Geod,CRS,Transformer
 from shapely.geometry import Point,Polygon,LineString,shape,mapping
 from shapely.ops import transform,unary_union,substring
-from shapely import force_2d
+from shapely import force_2d, make_valid
+from shapely.validation import explain_validity
 from vietnam_sup_overlay import dms
 
 GEOD=Geod(ellps="WGS84")
@@ -75,15 +76,20 @@ def build(database,refs,out,patch=None):
     # Historical FIR geometries are not redistributed: only discrepancies.
     firs={}
     try:
-        url=GIS+"?"+urlencode(dict(where="ICAOCODE IN ('VVHN','VVHM','VLVT','VDPP')",outFields="ICAOCODE,FIRname",returnGeometry="true",outSR=4326,f="geojson"))
+        url=GIS+"?"+urlencode(dict(where="ICAOCODE IN ('VVHN','VVHM','VLVT','VDPP') OR UPPER(FIRname) LIKE '%HA NOI%' OR UPPER(FIRname) LIKE '%HANOI%' OR UPPER(FIRname) LIKE '%HO CHI MINH%'",outFields="ICAOCODE,FIRname",returnGeometry="true",outSR=4326,f="geojson"))
         raw=get(url);data=json.loads(raw)
         for f in data["features"]:
             key=f["properties"]["ICAOCODE"]
+            name=re.sub(r"[^A-Z]","",str(f["properties"].get("FIRname","")).upper())
+            if "HANOI" in name:key="VVHN"
+            elif "HOCHIMINH" in name:key="VVHM"
             firs.setdefault(key,[]).append(force_2d(shape(f["geometry"])))
         firs={k:unary_union(v) for k,v in firs.items()}
         report["sources"]["ICAO2020"]=dict(url=GIS,query=url,sha256=sha(raw),edition="2020-12-18",role="historical comparison only; not redistributed")
         for code,row in [("VVHN",sections["ENR-2.1"]["text"].split("HA NOI FIR")[1].split("SECTOR 1")[0]),("VVHM",sections["ENR-2.1"]["text"].split("HO CHI MINH FIR (")[1].split("SECTOR 1")[0])]:
-            if code not in firs:continue
+            if code not in firs:
+                report["errors"][code]="No matching historical FIR geometry; not independently checked"
+                continue
             pts=re.findall(r"(\d{6}N)\s+(\d{7}E)",row)
             results=[]
             for a,b in pts:
@@ -129,8 +135,21 @@ def build(database,refs,out,patch=None):
             if s>t:coords=list(substring(b,s,b.length).coords)+list(substring(b,0,t).coords)
             else:coords=list(substring(b,s,0).coords)+list(substring(b,b.length,t).coords)
         poly=Polygon([fw(*p) for p in pts]+coords)
-        # Do not auto-fix topology or fabricate a line if the candidate fails.
-        if not poly.is_valid or not poly.covers(Point(fw(a[5],a[4]))):raise ValueError("Dien Bien candidate invalid topology")
+        # Diagnose microscopic border/endpoint overlaps, but never accept a
+        # repaired shape as AIP-quality aviation data. Keep only a separately
+        # flagged display approximation if the removed fragments are tiny.
+        arp=Point(fw(a[5],a[4]))
+        if not poly.is_valid:
+            report["checks"]["VVDB"]["topologyIssue"]=explain_validity(poly)
+            repaired=make_valid(poly)
+            parts=[g for g in getattr(repaired,"geoms",[repaired]) if g.geom_type=="Polygon"]
+            hits=[g for g in parts if g.covers(arp)]
+            discarded=sum(g.area for g in parts if g not in hits)
+            report["checks"]["VVDB"]["discardedAreaSqM"]=round(discarded,1)
+            if len(hits)!=1 or discarded>10000:raise ValueError("Dien Bien candidate invalid topology; no trivial repair")
+            poly=hits[0]
+            report["checks"]["VVDB"]["topologyRepair"]="display approximation only; original source endpoints preserved in report"
+        if not poly.covers(arp):raise ValueError("Dien Bien candidate does not cover airport")
         features.append(feature("VVDB CTR approximation",transform(rv,poly),classification="D",verticalText="SFC–FL135",source=sections["VVDB-AD-2.17"]["sourceUrl"],boundarySource=url,boundaryLicense=licence,approximate=True))
     except Exception as ex:report["errors"]["border"]=str(ex)
     # Source-exact geometrical review candidates: preserve vertical limitations.
