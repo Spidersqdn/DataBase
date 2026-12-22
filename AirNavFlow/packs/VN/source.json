@@ -6,12 +6,12 @@
   "issuer": "Vietnam Aeronautical Information Centre (VNAIC) / VATM",
   "portal": "https://english.caa.gov.vn/doc/others/aip-viet-nam.htm",
   "eaipPortal": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
-  "checkedAt": "2026-12-20",
-  "effectiveDate": null,
-  "amendment": null,
-  "editionBase": null,
+  "checkedAt": "2026-12-22",
+  "effectiveDate": "2026-10-29",
+  "amendment": "AIRAC AIP AMDT 04/26",
+  "editionBase": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-10-29-AIRAC/html/index-en-GB.html",
   "sourceAccess": {
-    "status": "pending",
+    "status": "index-verified-content-pending",
     "note": "VATM's official instructions describe electronic AIP and amendments as restricted products accessed with an assigned account. Viewing/downloading permission does not establish public redistribution permission.",
     "redistributionPermission": "unverified",
     "evidence": [
@@ -22,6 +22,14 @@
       {
         "url": "https://aim.vatm.vn/index.php?Itemid=161&id=157%3Ahng-dn-truy-cp-cho-ngi-dung&lang=en&layout=blog&option=com_content&view=category",
         "finding": "Official user access instructions for restricted AIP products."
+      },
+      {
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
+        "finding": "Official publication history identifies AMDT 04/26 and upcoming AMDT 05/26."
+      },
+      {
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-10-29-AIRAC/html/index-en-GB.html",
+        "finding": "Edition landing page reachable; individual sections not verified."
       }
     ]
   },
@@ -64,5 +72,17 @@
   "publication": {
     "allowed": false,
     "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+  },
+  "editionReview": {
+    "historyUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
+    "publicationDate": "2026-10-01",
+    "supersededEffectiveDate": "2026-12-24",
+    "nextEdition": {
+      "effectiveDate": "2026-12-24",
+      "publicationDate": "2026-11-26",
+      "amendment": "AIRAC AIP AMDT 05/26",
+      "indexUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html"
+    },
+    "note": "Official history confirms both issues; individual AIP sections were not retrievable during this check. Recheck effective issue, all applicable supplements and NOTAM before release."
   }
 }
