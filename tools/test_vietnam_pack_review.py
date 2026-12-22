@@ -1,6 +1,6 @@
 import unittest
 from vietnam_aip_review import parse
-from vietnam_pack_review import runways, reciprocal, comms, navigation, expanded_rows
+from vietnam_pack_review import runways, reciprocal, comms, navigation, expanded_rows, ctr_candidates
 from vietnam_charts_review import allowed, inventory, BASE
 
 class Tests(unittest.TestCase):
@@ -27,6 +27,22 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(inventory({"charts":[a,b]},"VVZZ")),1)
         with self.assertRaises(ValueError):inventory({"charts":[a,{**a,"url":BASE+"graphics/124"}]},"VVZZ")
         with self.assertRaises(ValueError):allowed("https://example.org/chart.pdf")
+        variants=inventory({"charts":[a,{**a,"url":BASE+"graphics/124"}]},"VVZZ",allow_conflicts=True)
+        self.assertEqual(len(variants),2)
+        self.assertTrue(all(v["conflicts"]==[a["page"]] for v in variants))
+
+    def test_ctr_geometry(self):
+        ap=[["VVZZ","","Test","",12.0,108.0,0,""]]
+        rows=[["1","Lateral","Test CTR: A circle, radius 30 KM centred at ARP"],["2","Vertical","SFC to 2000 M"],["3","Class","D"]]
+        detail={"VVZZ":{"sourceUrl":BASE,"AD2.19":[]}}
+        a,b=ctr_candidates({"VVZZ":rows},ap,detail)
+        self.assertEqual(b,{})
+        self.assertEqual(a[0]["lat"],12.0)
+        self.assertAlmostEqual(a[0]["radiusNM"],30/1.852,places=5)
+        rows[0][2]+=" (except adjacent CTA)"
+        a,b=ctr_candidates({"VVZZ":rows},ap,detail)
+        self.assertFalse(a)
+        self.assertIn("VVZZ",b)
 
 if __name__=="__main__":
     unittest.main()
