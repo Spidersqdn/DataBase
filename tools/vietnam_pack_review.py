@@ -184,7 +184,7 @@ def ctr_candidates(ats, airports, details):
             centre="AD 2.17"
             if len(coords)==1:
                 lat,lon=coords[0]
-            elif not coords and re.search(r"\bARP\s*$",lateral,re.I):
+            elif not coords and re.search(r"\bARP\s*$",lateral,re.I) and not re.search(r"\b(?:VOR|DVOR|NDB|DME)\b",lateral,re.I):
                 lat,lon=airport[4:6];centre="AD 2.2 ARP"
             elif not coords:
                 ident=re.search(r"(?:D\s*VOR\s*/\s*DME|VOR\s*/\s*DME|NDB)\s*[“\"']?\s*([A-Z]{1,4})\s*[”\"']?\s*$",lateral,re.I)
