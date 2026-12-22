@@ -146,7 +146,7 @@ def navigation(section):
         if len(c)<3:continue
         kind=c[0].upper()
         ident=c[1].upper()
-        if not re.fullmatch(r"[A-Z0-9]{1,5}",ident) or ident=="NIL":continue
+        if not re.fullmatch(r"[A-Z0-9]{1,5}",ident) or ident in ("NIL","ID"):continue
         if "LOC" in kind:key="ILS"
         elif "NDB" in kind:key="NDB"
         elif "DVOR" in kind or "VOR" in kind:key="VOR"
@@ -165,6 +165,46 @@ def navigation(section):
 
 def diagnostic(section):
     return [c for c in rows(section) if c]
+
+def ctr_candidates(ats, airports, details):
+    """Strict simple-circle ATS candidates, separate from P/R/D and Garmin types."""
+    out=[]; omitted={}
+    for airport in airports:
+        icao=airport[0]
+        dat={row[0]:row[2] for row in ats.get(icao,[]) if len(row)==3}
+        lateral,vertical,classification=(dat.get(str(i),"") for i in (1,2,3))
+        try:
+            if re.search(r"except|along|semicircle|responsibility area", lateral+" "+vertical,re.I):
+                raise ValueError("Compound boundary or service exception")
+            rad=re.search(r"\bradius\s+(\d+(?:\.\d+)?)\s*(KM|NM)\b",lateral,re.I)
+            if not rad or not re.search(r"\bcircle\b",lateral,re.I):
+                raise ValueError("Not a simple stated circle")
+            radius=float(rad[1])/(1.852 if rad[2].upper()=="KM" else 1)
+            coords=pairs(lateral)
+            centre="AD 2.17"
+            if len(coords)==1:
+                lat,lon=coords[0]
+            elif not coords and re.search(r"\bARP\s*$",lateral,re.I):
+                lat,lon=airport[4:6];centre="AD 2.2 ARP"
+            elif not coords:
+                ident=re.search(r"(?:D\s*VOR\s*/\s*DME|VOR\s*/\s*DME|NDB)\s*[“\"']?\s*([A-Z]{1,4})\s*[”\"']?\s*$",lateral,re.I)
+                if not ident:raise ValueError("Unresolved centre")
+                matched=[]
+                for row in details[icao].get("AD2.19",[]):
+                    if len(row)>4 and row[1].upper()==ident[1].upper() and ("VOR" in row[0].upper() or "NDB" in row[0].upper()):
+                        matched.extend(pairs(row[4]))
+                if len(matched)!=1:raise ValueError("Ambiguous navaid coordinates")
+                lat,lon=matched[0];centre="AD 2.19 "+ident[1]
+            else:raise ValueError("Multiple coordinates")
+            if not (0<radius<100 and classification in ("C","D")):
+                raise ValueError("Unexpected radius / class")
+            if not re.search(r"\b(?:SFC|GND)\b",vertical,re.I):
+                raise ValueError("Vertical lower limit not explicitly stated")
+            if not re.search(r"\b(?:FL\s*\d+|[\d ]+\s*M)\b",vertical,re.I):
+                raise ValueError("Vertical upper limit not explicitly stated")
+            out.append(dict(id=icao+" CTR",type="CTR",classification=classification,shape="circle",lat=lat,lng=lon,radiusNM=round(radius,6),verticalText=vertical,lateralText=lateral,centreSource=centre,sourceUrl=details[icao]["sourceUrl"].split("#")[0]+"#"+icao+"-AD-2.17",reviewRequired=True))
+        except ValueError as e:omitted[icao]=str(e)
+    return out,omitted
 
 def assemble(source,out):
     out.mkdir(parents=True,exist_ok=False)
@@ -220,6 +260,9 @@ def assemble(source,out):
             ats[key]=diagnostic(section)
         dump(out/"airport-detail.review.json",details)
         dump(out/"ats-airspace.inventory.json",ats)
+        ctr,ctr_omitted=ctr_candidates(ats,airports,details)
+        dump(out/"ats-airspace.candidate.json",dict(reviewRequired=True,releaseReady=False,garminSupported=False,airspace=ctr,omitted=ctr_omitted))
+        report.update(ctrCandidates=len(ctr),ctrOmitted=ctr_omitted,atsScope="Simple AD 2.17 circles only; ENR 2.1 and compound boundaries remain raw inventory")
         valid=[]
         for z in zone_list:
             if z["shape"]=="polygon":
