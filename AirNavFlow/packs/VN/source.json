@@ -11,9 +11,9 @@
   "amendment": "AIRAC AIP AMDT 04/26",
   "editionBase": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-10-29-AIRAC/html/index-en-GB.html",
   "sourceAccess": {
-    "status": "index-verified-content-pending",
+    "status": "target-edition-access-confirmed",
     "note": "VATM's official instructions describe electronic AIP and amendments as restricted products accessed with an assigned account. Viewing/downloading permission does not establish public redistribution permission.",
-    "redistributionPermission": "unverified",
+    "redistributionPermission": "owner-confirmed-2026-12-22; independent permission record not supplied",
     "evidence": [
       {
         "url": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
@@ -30,6 +30,10 @@
       {
         "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-10-29-AIRAC/html/index-en-GB.html",
         "finding": "Edition landing page reachable; individual sections not verified."
+      },
+      {
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html",
+        "finding": "Browser verified cover and AD/ENR contents for effective 24 DEC 2026."
       }
     ]
   },
@@ -64,14 +68,14 @@
     "ENR 6"
   ],
   "components": {
-    "database": "pending authorised source and human review",
+    "database": "AIP intake under development; pending review",
     "enroute": "pending source, redistribution permission and georeferencing QA",
     "chart": "pending source, redistribution permission and QA",
     "garmin": "pending reviewed database and pack schema validation"
   },
   "publication": {
     "allowed": false,
-    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+    "note": "Owner confirms public redistribution rights for target edition. Release still blocked pending complete ingestion, QA and effective date."
   },
   "editionReview": {
     "historyUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
@@ -83,6 +87,16 @@
       "amendment": "AIRAC AIP AMDT 05/26",
       "indexUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html"
     },
-    "note": "Official history confirms both issues; individual AIP sections were not retrievable during this check. Recheck effective issue, all applicable supplements and NOTAM before release."
+    "note": "AMDT 05/26 is the owner's selected target; cover and browseable contents verified on 22 DEC 2026. Do not activate before effective date or before full independent QA.",
+    "targetEdition": {
+      "effectiveDate": "2026-12-24",
+      "publicationDate": "2026-11-26",
+      "amendment": "AIRAC AIP AMDT 05/26",
+      "indexUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html"
+    },
+    "observedCounts": {
+      "AD2": 22,
+      "ENR51": 74
+    }
   }
 }
