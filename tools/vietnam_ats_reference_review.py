@@ -43,12 +43,27 @@ def coordinate_registry(table, coordinate_pairs, source):
             entries.append(entry)
     return registry
 
+def airport_fix_registry(table, coordinate_pairs, source):
+    """AD 2.22 numbered local fix rows; airport-scoped, not global fixes."""
+    registry = {}
+    for row in table:
+        if len(row) < 3 or not row[0].isdigit() or not re.fullmatch(r"[A-Z]{5}", row[1]):
+            continue
+        points = coordinate_pairs(row[2])
+        if len(points) != 1:
+            continue
+        entry = dict(coordinates=points[0], coordinateText=row[2], sourceUrl=source)
+        entries = registry.setdefault(row[1], [])
+        if entry not in entries:
+            entries.append(entry)
+    return registry
+
 def reference_status(registry, names):
     out = {}
     for name in names:
         found = registry.get(name, [])
         count = len({tuple(x["coordinates"]) for x in found})
-        out[name] = dict(status="unique" if count==1 else "ambiguous" if count else "not-in-ENR-4.4",
+        out[name] = dict(status="unique" if count==1 else "ambiguous" if count else "not-in-reviewed-fix-registry",
                          entries=found)
     return out
 
@@ -112,7 +127,13 @@ def build(output):
                         matching.append(dict(section=sec,sourceUrl=record["sourceUrl"],row=row))
             evidence[token]=matching
         unresolved[zone]=dict(status="unresolved",reason=BLOCKERS[zone],referenceMentions=evidence)
-    fix_status=reference_status(registry,REFERENCES["VVPQ"][:-1])
+    local = {icao: airport_fix_registry(raw_sections[icao+"-AD-2.22"]["rows"],pairs,
+                                       raw_sections[icao+"-AD-2.22"]["sourceUrl"])
+             for icao in sorted(airports)}
+    combined = {name:registry.get(name,[])+local["VVPQ"].get(name,[])
+                for name in REFERENCES["VVPQ"][:-1]}
+    fix_status=reference_status(combined,REFERENCES["VVPQ"][:-1])
+    dump("airport-local-fixes.review.json",dict(reviewRequired=True,airports=local))
     dump("ats-source.inventory.json",raw_sections)
     dump("enr44-fixes.review.json",dict(reviewRequired=True,fixes=registry))
     dump("ats-unresolved.review.json",dict(reviewRequired=True,releaseReady=False,areas=unresolved,
@@ -120,6 +141,7 @@ def build(output):
     report=dict(code="VN",effectiveDate=EFFECTIVE,releaseReady=False,notForNavigation=True,
         enrSections=len(SECTIONS),airportSections=len(raw_sections)-len(SECTIONS),
         fixNames=len(registry),ambiguousFixNames=sum(len({tuple(e["coordinates"]) for e in v})>1 for v in registry.values()),
+        localFixNames={icao:len(fixes) for icao,fixes in local.items()},
         sectionRows={k:len(v["rows"]) for k,v in raw_sections.items()},
         unresolvedBoundaryIds=list(unresolved),phuQuocFixStatus={k:v["status"] for k,v in fix_status.items()},
         sources=provenance)
