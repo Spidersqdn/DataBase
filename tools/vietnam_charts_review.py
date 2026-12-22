@@ -79,7 +79,7 @@ def page_fingerprint(page):
     if dpi<24:
         raise ValueError("Page too large to render reliably")
     pix=page.get_pixmap(dpi=dpi,colorspace=pymupdf.csRGB,alpha=False)
-    return (tuple(page.rect),page.get_text("words"),pix.width,pix.height,digest(pix.samples))
+    return (tuple(page.rect),sorted(tuple(w[:5]) for w in page.get_text("words")),pix.width,pix.height,digest(pix.samples))
 
 def bundle(cat, group, out):
     out.mkdir(parents=True, exist_ok=False)
@@ -132,15 +132,48 @@ def bundle(cat, group, out):
         with pymupdf.open(target) as check:
             if len(check)!=len(expected):
                 raise ValueError("Merged page count mismatch")
+            mismatches=[]
             for i,page in enumerate(check):
-                if page_fingerprint(page)!=expected[i]:
-                    raise ValueError(f"Merged page differs from source at page {i+1}")
+                actual=page_fingerprint(page)
+                if actual!=expected[i]:
+                    mismatches.append(dict(page=i+1,rect=actual[0]!=expected[i][0],words=actual[1]!=expected[i][1],pixelDimensions=actual[2:4]!=expected[i][2:4],pixels=actual[4]!=expected[i][4]))
+            report["mergeMismatches"]=mismatches
             if group=="ENR":
                 report["enroutePages"]=[dict(page=i+1,rect=list(p.rect),words=len(p.get_text("words")),drawings=len(p.get_drawings()),gridLabels=[str(w[4]) for w in p.get_text("words") if re.search(r"\d{1,3}[°º]",str(w[4]))][:60]) for i,p in enumerate(check)]
+        if mismatches:
+            # PDF page copying can alter document-level resources (including layers).
+            # Never offer a modified chart which differs. Keep exact VATM source files.
+            target.unlink()
+            entries=[]
+            for number,item in enumerate(items,1):
+                path=paths[item["url"]]
+                name=f"{group}-{number:03d}.pdf"
+                destination=out/name
+                path.replace(destination)
+                source=next(s for s in report["sources"] if s["url"]==item["url"])
+                if digest(destination.read_bytes())!=source["sha256"]:
+                    raise ValueError("Original PDF hash mismatch")
+                entries.append(dict(f=name,k="VN/"+name,title=item["title"] or item["page"],aip=True,bytes=source["bytes"],pages=source["pages"],labels=[item["page"]]*source["pages"],geo=[None]*source["pages"],nts=[None]*source["pages"],reviewRequired=True))
+            report.update(status="original-files-only-candidate",originalFiles=len(entries))
+            (out/"index.json").write_text(json.dumps({"charts":entries},ensure_ascii=False),encoding="utf-8")
+            return
+        if group=="ENR":
+            with pymupdf.open(target) as enroute:
+                # Text positions identify candidate grid labels, not ground control points.
+                # Require independent identification of actual grid intersections/projection.
+                grid=[]
+                for i,p in enumerate(enroute):
+                    words=p.get_text("words")
+                    grid.append(dict(page=i+1,rect=list(p.rect),
+                        gridLabels=[dict(label=w[4],bbox=list(w[:4])) for w in words if re.fullmatch(r"\d{1,3}[°º](?:00['’](?:[EWNS])?)?",str(w[4]))],
+                        projectionLines=[line for line in p.get_text().splitlines() if re.search(r"projection|mercator|lambert|conformal|WGS.?84|scale",line,re.I)]))
+                (out/"enroute.grid-review.json").write_text(json.dumps(dict(sourceSHA256=digest(target.read_bytes()),coordinateSpace="PDF points; origin top left",releaseReady=False,georeferenced=False,pages=grid),ensure_ascii=False,indent=2),encoding="utf-8")
         report.update(index=dict(f=target.name,k="VN/"+target.name,title=group,aip=True,bytes=target.stat().st_size,pages=len(labels),labels=labels,geo=[None]*len(labels),nts=[None]*len(labels),reviewRequired=True),
                       sha256=digest(target.read_bytes()),status="view-only-candidate")
         (out/"index.json").write_text(json.dumps({"charts":[report["index"]]},ensure_ascii=False),encoding="utf-8")
     except Exception as ex:
+        if (out/(group+".pdf")).exists():
+            (out/(group+".pdf")).unlink()
         report["errors"].append(str(ex))
         report["status"]="blocked"
         raise
