@@ -68,6 +68,64 @@ def reference_status(registry, names):
                          entries=found)
     return out
 
+def phuquoc_lateral_candidate(raw_sections, fix_status, coordinate_pairs):
+    """Geodesic lateral outline only. Surface GCU exclusion stays explicit."""
+    from pyproj import Geod
+    import math
+    from shapely.geometry import Polygon
+    sec=raw_sections["VVPQ-AD-2.17"]
+    arp=raw_sections["VVPQ-AD-2.2"]
+    gcu=raw_sections["VVPQ-AD-2.20"]
+    if not re.search(r"aircraft stands to holding points",gcu["text"],re.I):
+        raise ValueError("GCU scope not confirmed by current AD2.20")
+    if not all(fix_status[n]["status"]=="unique" for n in ("NUMDI","OSOTA","TIHAN","HOTUN")):
+        raise ValueError("Named Phu Quoc reference conflict")
+    lateral=next(r[2] for r in sec["rows"] if len(r)==3 and r[0]=="1")
+    vertical=next(r[2] for r in sec["rows"] if len(r)==3 and r[0]=="2")
+    if not re.search(r"NUMDI\s*-\s*OSOTA\s*-\s*TIHAN\s*-\s*HOTUN",lateral) or not re.search(r"radius\s+40\s*KM",lateral,re.I):
+        raise ValueError("Unexpected Phu Quoc CTR route or arc")
+    direct=coordinate_pairs(re.split(r"\(Portion",lateral,flags=re.I)[0])
+    if len(direct)!=3 or direct[0]!=direct[-1]:
+        raise ValueError("Unexpected direct boundary points")
+    centre=[p for r in arp["rows"] if len(r)==3 and r[0]=="1" and "ARP" in r[1] for p in coordinate_pairs(r[2])]
+    if len(centre)!=1:
+        raise ValueError("Phu Quoc ARP not unique")
+    clat,clon=centre[0]
+    pts={k:fix_status[k]["entries"][0]["coordinates"] for k in ("NUMDI","OSOTA","TIHAN","HOTUN")}
+    start,mid,end=pts["TIHAN"],pts["HOTUN"],direct[0]
+    geod=Geod(ellps="WGS84")
+    angle=[]; residual=[]
+    for lat,lon in (start,mid,end):
+        bearing,_,distance=geod.inv(clon,clat,lon,lat)
+        angle.append(bearing%360)
+        residual.append(distance-40000)
+    if max(map(abs,residual))>50:
+        raise ValueError("Published arc point outside 50m consistency check")
+    a,b,c=angle
+    clockwise=(b-a)%360+(c-b)%360
+    anticlockwise=(a-b)%360+(b-c)%360
+    direction=1 if abs(clockwise-180)<abs(anticlockwise-180) else -1
+    sweep=clockwise if direction==1 else anticlockwise
+    if abs(sweep-180)>3:
+        raise ValueError("Published arc inconsistent with semicircle")
+    ring=[direct[0],direct[1],pts["NUMDI"],pts["OSOTA"],start]
+    for first,last,endpoint in ((a,b,mid),(b,c,end)):
+        span=((last-first)*direction)%360
+        steps=max(1,math.ceil(span/2))
+        for i in range(1,steps):
+            lon,lat,_=geod.fwd(clon,clat,first+direction*span*i/steps,40000)
+            ring.append([round(lat,8),round(lon,8)])
+        ring.append(endpoint)
+    poly=Polygon([(lon,lat) for lat,lon in ring])
+    if not poly.is_valid or poly.area<=0:
+        raise ValueError("Invalid Phu Quoc lateral outline topology")
+    return dict(id="VVPQ CTR",classification="D",shape="polygon",points=ring[:-1],
+                lateralOnly=True,releaseReady=False,notForNavigation=True,
+                groundControlExclusion="Current AD 2.20: ground responsibility from aircraft stands to runway holding points; exact surface footprint not represented.",
+                sourceUrls=[sec["sourceUrl"],arp["sourceUrl"],gcu["sourceUrl"],raw_sections["VVPQ-AD-2.22"]["sourceUrl"],raw_sections["ENR-4.4"]["sourceUrl"]],
+                lateralText=lateral,verticalText=vertical,arcRadiusM=40000,
+                arcPointResidualM=[round(r,3) for r in residual],arcSweepDeg=round(sweep,5))
+
 def build(output):
     from vietnam_aip_review import BASE, COVER, MENU, EFFECTIVE, AIRPORT_IDS, clean, parse, rows, pairs
     output.mkdir(parents=True, exist_ok=False)
@@ -111,6 +169,9 @@ def build(output):
         page=fetch(url)
         for sec in ("2.17","2.19","2.22"):
             capture(page,icao+"-AD-"+sec,url)
+        if icao=="VVPQ":
+            for sec in ("2.2","2.20"):
+                capture(page,icao+"-AD-"+sec,url)
     enr44=raw_sections["ENR-4.4"]
     registry=coordinate_registry(enr44["rows"],pairs,enr44["sourceUrl"])
     if not {"NUMDI","OSOTA"} <= registry.keys():
@@ -135,6 +196,11 @@ def build(output):
                 for name in REFERENCES["VVPQ"][:-1]}
     fix_status=reference_status(combined,REFERENCES["VVPQ"][:-1])
     dump("airport-local-fixes.review.json",dict(reviewRequired=True,airports=local))
+    try:
+        lateral=phuquoc_lateral_candidate(raw_sections,fix_status,pairs)
+    except ValueError as exc:
+        lateral=dict(releaseReady=False,notForNavigation=True,issue=str(exc))
+    dump("phuquoc-lateral.review.json",lateral)
     dump("ats-source.inventory.json",raw_sections)
     dump("enr44-fixes.review.json",dict(reviewRequired=True,fixes=registry))
     dump("ats-unresolved.review.json",dict(reviewRequired=True,releaseReady=False,areas=unresolved,
@@ -144,6 +210,7 @@ def build(output):
         fixNames=len(registry),ambiguousFixNames=sum(len({tuple(e["coordinates"]) for e in v})>1 for v in registry.values()),
         localFixNames={icao:len(fixes) for icao,fixes in local.items()},
         sectionRows={k:len(v["rows"]) for k,v in raw_sections.items()},
+        phuQuocLateralOutline="points" in lateral,phuQuocArcResidualM=lateral.get("arcPointResidualM"),phuQuocLateralIssue=lateral.get("issue"),
         unresolvedBoundaryIds=list(unresolved),phuQuocFixStatus={k:v["status"] for k,v in fix_status.items()},
         sources=provenance)
     dump("ats-reference-report.json",report)
