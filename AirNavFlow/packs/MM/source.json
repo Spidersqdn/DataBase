@@ -6,7 +6,7 @@
   "issuer": "Department of Civil Aviation (Myanmar) — AIS",
   "portal": "https://ais.gov.mm/",
   "eaipPortal": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-22",
   "effectiveDate": null,
   "amendment": null,
   "editionBase": null,
@@ -34,6 +34,18 @@
       {
         "url": "https://ais.gov.mm/wp-content/uploads/2025/07/GEN-0.2.pdf",
         "finding": "Official record lists AIRAC amendments 01/2022, 01/2024 and 01/2025 in sequence."
+      },
+      {
+        "url": "https://ais.gov.mm/wp-content/uploads/2025/07/Cover-Page.pdf",
+        "finding": "GEN 0.4 checklist present in amendment cover; use to verify page inventory against the 10 July 2025 edition."
+      },
+      {
+        "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf",
+        "finding": "GEN 0.4 checklist present in amendment cover; next effective date 24 December 2026."
+      },
+      {
+        "url": "https://ais.gov.mm/sups/",
+        "finding": "Official supplement download index observed; validity and cancellation status not yet reconciled."
       }
     ],
     "observedPublications": [
@@ -65,7 +77,7 @@
         "id": "01/2026",
         "publicationDate": "2026-11-11",
         "effectiveDate": "2026-12-24",
-        "status": "future-effective-as-of-2026-12-20",
+        "status": "future-effective-as-of-2026-12-22",
         "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf"
       }
     ],
@@ -80,7 +92,20 @@
       "scope": "AirNavFlow use and publication as confirmed by project owner",
       "note": "No separate licence document independently reviewed."
     },
-    "legacyPackageUrl": "https://www.ais.gov.mm/eAIP/2022-05-30/html/index-en-GB.html"
+    "legacyPackageUrl": "https://www.ais.gov.mm/eAIP/2022-05-30/html/index-en-GB.html",
+    "reviewPlan": {
+      "candidateAmendment": "01/2026",
+      "candidateEffectiveDate": "2026-12-24",
+      "asOf": "2026-12-22",
+      "candidateStatus": "future-effective; not active",
+      "steps": [
+        "Obtain complete legacy eAIP files, or a consolidated edition.",
+        "Obtain and reconcile 2024 and 2025 amendment pages against GEN 0.4.",
+        "Apply 2026 replacement pages only in separate next-edition staging; verify against its GEN 0.4.",
+        "Reconcile applicable supplements and NOTAM; review charts and database before activation."
+      ],
+      "downloadStatus": "Direct retrieval unsuccessful (DNS resolution); web-indexed covers and publication index reviewed only."
+    }
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
