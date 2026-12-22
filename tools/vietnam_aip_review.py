@@ -24,7 +24,7 @@ def clean(el):
 
 def parse(raw):
     soup = BeautifulSoup(raw, "html.parser")
-    for el in soup.select("del, script, style, .Deleted, .deleted"):
+    for el in soup.select("del, script, style, .Deleted, .deleted, .sdParams"):
         el.decompose()
     return soup
 
