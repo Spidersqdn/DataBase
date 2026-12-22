@@ -127,8 +127,8 @@
       "pageCheck": {
         "candidateEdition": "01/2026",
         "numericChecklistRowsCaptured": 417,
-        "exactMachinePageDateMatches": 376,
-        "unmatched": 41,
+        "exactMachinePageDateMatches": 400,
+        "unmatched": 17,
         "chartRowsNotAudited": true,
         "note": "Preliminary machine matching only; numeric rows captured are not a full checklist. Current supplement status, chart page identity and manual validation outstanding."
       }
@@ -165,10 +165,10 @@
     "ENR 6"
   ],
   "components": {
-    "database": "source intake complete; consolidation and review pending",
-    "enroute": "base and amendments collected; current chart identity and georeferencing QA pending",
-    "chart": "source charts collected; amendment-chain reconciliation and QA pending",
-    "garmin": "pending reviewed database and pack schema validation"
+    "database": "Draft candidate: 34 aerodromes (30 matched AD page 1), 22 closed polygons; ENR 5.1 table identifier inventory 52; no activation",
+    "enroute": "Pending route and chart reconciliation and georeferencing",
+    "chart": "188 source inventory entries for review (not 188 unique current charts)",
+    "garmin": "Review-only converter output validates 34 airport and 22 airspace rows; never expose to watch sync before release"
   },
   "publication": {
     "allowed": false,

@@ -1,0 +1,1538 @@
+{
+  "code": "MM",
+  "name": "ANF-Myanmar",
+  "effectiveDate": "2026-12-24",
+  "publicationDate": "2026-11-11",
+  "source": "Myanmar DCA AIS",
+  "sourceUrl": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "status": "future-effective-machine-review",
+  "provinces": {
+    "type": "FeatureCollection",
+    "features": []
+  },
+  "airports": {
+    "airports": [
+      [
+        "VYAN",
+        "",
+        "ANN",
+        "",
+        19.76926944,
+        94.026225,
+        53.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYAS",
+        "",
+        "ANISAKAN",
+        "",
+        21.95596667,
+        96.40634722,
+        3130.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYBG",
+        "",
+        "BAGAN",
+        "",
+        21.17896667,
+        94.93035278,
+        358.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYBM",
+        "",
+        "BANMAW",
+        "",
+        24.27083056,
+        97.24727778,
+        378.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYBP",
+        "",
+        "BOKPYINN",
+        "",
+        11.14932222,
+        98.73621389,
+        86.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYDW",
+        "",
+        "DAWEI/DAWEI",
+        "",
+        14.097375,
+        98.20671667,
+        84.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYFS",
+        "",
+        "SURBUNG",
+        "",
+        22.93911389,
+        93.61533056,
+        6012.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYHH",
+        "",
+        "HEHO",
+        "",
+        20.74704444,
+        96.79202222,
+        3935.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYHL",
+        "",
+        "HOMMALINN",
+        "",
+        24.89885556,
+        94.91424722,
+        546.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYKG",
+        "",
+        "KENGTUNG",
+        "",
+        21.30165,
+        99.63576389,
+        2705.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYKI",
+        "",
+        "KANTI",
+        "",
+        25.98874722,
+        95.67468889,
+        672.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYKL",
+        "",
+        "KALAY",
+        "",
+        23.18879722,
+        94.05112222,
+        439.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYKP",
+        "",
+        "KYAUKPYU",
+        "",
+        19.42654722,
+        93.53468333,
+        13.45,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYKT",
+        "",
+        "KAWTHOUNG",
+        "",
+        10.04959444,
+        98.538125,
+        41.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYKU",
+        "",
+        "KYAUKTU",
+        "",
+        21.4,
+        94.13333333,
+        1249.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYLK",
+        "",
+        "LOIKAW",
+        "",
+        19.69175556,
+        97.21488333,
+        2932.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYLS",
+        "",
+        "LASHIO",
+        "",
+        22.97763611,
+        97.75241111,
+        2516.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMD",
+        "",
+        "1",
+        "",
+        21.70107222,
+        95.97745556,
+        301.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYME",
+        "",
+        "MYEIK",
+        "",
+        12.44009444,
+        98.62110833,
+        62.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMK",
+        "",
+        "MYITKYINA",
+        "",
+        25.38278889,
+        97.35266667,
+        483.9,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMM",
+        "",
+        "MAWLAMYINE",
+        "",
+        16.44485278,
+        97.66083611,
+        78.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMN",
+        "",
+        "MANAUNG",
+        "",
+        18.84433611,
+        93.684275,
+        45.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMS",
+        "",
+        "MONG-HSAT",
+        "",
+        20.51809167,
+        99.25838889,
+        1898.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMW",
+        "",
+        "MAGWAY",
+        "",
+        20.15358333,
+        94.96858611,
+        298.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYMY",
+        "",
+        "MONYWAR",
+        "",
+        22.22438056,
+        95.09344722,
+        263.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYNT",
+        "",
+        "NAYPYITAW INTERNATIONAL",
+        "",
+        19.62355,
+        96.201,
+        295.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYPA",
+        "",
+        "HPA-AN",
+        "",
+        16.89396944,
+        97.67503611,
+        41.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYPN",
+        "",
+        "PATHEIN",
+        "",
+        16.81210278,
+        94.77386111,
+        13.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYPT",
+        "",
+        "PUTAO",
+        "",
+        27.330025,
+        97.42615556,
+        1524.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYPU",
+        "",
+        "PAKHOKKU",
+        "",
+        21.40541111,
+        95.11127778,
+        350.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYSW",
+        "",
+        "SITTWE",
+        "",
+        20.13277222,
+        92.87264722,
+        39.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYTD",
+        "",
+        "THANDWE",
+        "",
+        18.46065278,
+        94.29970556,
+        47.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYTL",
+        "",
+        "TACHILEIK",
+        "",
+        20.48481111,
+        99.93480556,
+        1275.0,
+        "DCA AD 2.2 — unverified"
+      ],
+      [
+        "VYYY",
+        "",
+        "YANGON / YANGON INTERNATIONAL",
+        "",
+        16.90726667,
+        96.13323889,
+        110.0,
+        "DCA AD 2.2 — unverified"
+      ]
+    ]
+  },
+  "airspace": {
+    "airspace": [
+      {
+        "id": "VYP31",
+        "type": "P",
+        "color": "#ff1a1a",
+        "limits": "FL 240 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            19.78705556,
+            96.09094444
+          ],
+          [
+            19.78705556,
+            96.12391667
+          ],
+          [
+            19.76125,
+            96.12391667
+          ],
+          [
+            19.76125,
+            96.09094444
+          ]
+        ]
+      },
+      {
+        "id": "VYP5",
+        "type": "P",
+        "color": "#ff1a1a",
+        "limits": "FL 240 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            16.82222222,
+            96.11916667
+          ],
+          [
+            16.82305556,
+            96.18472222
+          ],
+          [
+            16.77805556,
+            96.18527778
+          ],
+          [
+            16.77722222,
+            96.11972222
+          ]
+        ]
+      },
+      {
+        "id": "VYR41",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 360 STD / FL 090 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            17.28333333,
+            95.15
+          ],
+          [
+            18.08333333,
+            93.68333333
+          ],
+          [
+            18.4,
+            93.86666667
+          ],
+          [
+            17.61666667,
+            95.31666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR16",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "UNL / FL 330 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            19.33444444,
+            95.36322222
+          ],
+          [
+            21.15097222,
+            95.36316667
+          ],
+          [
+            21.151,
+            95.99644444
+          ],
+          [
+            19.33447222,
+            95.99647222
+          ]
+        ]
+      },
+      {
+        "id": "VYR37A",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 120 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            20.08333333,
+            95.71666667
+          ],
+          [
+            19.70833333,
+            95.725
+          ],
+          [
+            19.70833333,
+            95.46666667
+          ],
+          [
+            20.08333333,
+            95.46666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR37B",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL120 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            19.70833333,
+            95.725
+          ],
+          [
+            19.33333333,
+            95.725
+          ],
+          [
+            19.33333333,
+            95.46666667
+          ],
+          [
+            19.70833333,
+            95.46666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR37C",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL120 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            20.08333333,
+            95.46666667
+          ],
+          [
+            19.70833333,
+            95.46666667
+          ],
+          [
+            19.70833333,
+            95.16666667
+          ],
+          [
+            20.08333333,
+            95.16666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR37D",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL140 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            19.70833333,
+            95.46666667
+          ],
+          [
+            19.0,
+            95.46666667
+          ],
+          [
+            19.0,
+            95.16666667
+          ],
+          [
+            19.70833333,
+            95.16666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR46A",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 150 STD / GND",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            19.0,
+            97.31666667
+          ],
+          [
+            20.0,
+            97.31666667
+          ],
+          [
+            20.0,
+            97.61666667
+          ],
+          [
+            19.0,
+            97.61666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR46B",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 660 STD / FL 220 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            19.0,
+            97.31666667
+          ],
+          [
+            20.0,
+            97.31666667
+          ],
+          [
+            20.0,
+            97.61666667
+          ],
+          [
+            19.0,
+            97.61666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR48",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL150 STD / 2000 FT AGL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            21.21666667,
+            97.31666667
+          ],
+          [
+            21.68333333,
+            97.95
+          ],
+          [
+            21.21666667,
+            97.95
+          ],
+          [
+            21.68333333,
+            97.31666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR49",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL150 STD / 2000 FT AGL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            20.15,
+            97.76666667
+          ],
+          [
+            20.63333333,
+            98.4
+          ],
+          [
+            20.15,
+            98.4
+          ],
+          [
+            20.63333333,
+            97.76666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR50A",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 150 STD / 3300 FT AMSL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            21.7,
+            94.66666667
+          ],
+          [
+            21.7,
+            95.41666667
+          ],
+          [
+            22.13333333,
+            94.66666667
+          ],
+          [
+            22.13333333,
+            95.41666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR50B",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 150 STD / 3300 FT AMSL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            22.01666667,
+            95.41666667
+          ],
+          [
+            22.01666667,
+            95.93333333
+          ],
+          [
+            22.6,
+            95.93333333
+          ],
+          [
+            22.6,
+            95.41666667
+          ]
+        ]
+      },
+      {
+        "id": "VYR51A",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 140 STD / 3300 FT AGL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            26.0,
+            97.08333333
+          ],
+          [
+            26.0,
+            97.95
+          ],
+          [
+            25.5,
+            97.08333333
+          ],
+          [
+            25.5,
+            97.75
+          ]
+        ]
+      },
+      {
+        "id": "VYR51B",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 140 STD / 3300 FT AGL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            25.1,
+            97.08333333
+          ],
+          [
+            25.1,
+            97.63333333
+          ],
+          [
+            24.66666667,
+            97.08333333
+          ],
+          [
+            24.66666667,
+            97.5
+          ]
+        ]
+      },
+      {
+        "id": "VYR51C",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 230 STD / 3300 FT AGL",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            25.33333333,
+            96.5
+          ],
+          [
+            25.33333333,
+            97.08333333
+          ],
+          [
+            24.66666667,
+            96.5
+          ],
+          [
+            24.66666667,
+            97.08333333
+          ]
+        ]
+      },
+      {
+        "id": "VYR19A",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 150 STD / FL 090 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            18.8,
+            96.58333333
+          ],
+          [
+            19.3,
+            96.58333333
+          ],
+          [
+            19.3,
+            97.23333333
+          ],
+          [
+            18.8,
+            97.23333333
+          ]
+        ]
+      },
+      {
+        "id": "VYR19B",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL150 STD / FL 090 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            18.3,
+            96.58333333
+          ],
+          [
+            18.8,
+            96.58333333
+          ],
+          [
+            18.8,
+            97.23333333
+          ],
+          [
+            18.3,
+            97.23333333
+          ]
+        ]
+      },
+      {
+        "id": "VYR19C",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 150 STD / FL 090 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            18.3,
+            95.56666667
+          ],
+          [
+            18.8,
+            95.56666667
+          ],
+          [
+            18.8,
+            96.23333333
+          ],
+          [
+            18.3,
+            96.23333333
+          ]
+        ]
+      },
+      {
+        "id": "VYR19D",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 150 STD / FL 090 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            18.8,
+            95.56666667
+          ],
+          [
+            19.3,
+            95.56666667
+          ],
+          [
+            19.3,
+            96.23333333
+          ],
+          [
+            18.8,
+            96.23333333
+          ]
+        ]
+      },
+      {
+        "id": "VYR52",
+        "type": "R",
+        "color": "#ff8800",
+        "limits": "FL 330 STD / FL 090 STD",
+        "activity": "Verify current AIP and NOTAM",
+        "desc": "Machine-extracted closed polygon; not verified.",
+        "shape": "polygon",
+        "points": [
+          [
+            18.18333333,
+            96.83333333
+          ],
+          [
+            19.81666667,
+            97.15
+          ],
+          [
+            19.75,
+            97.48333333
+          ],
+          [
+            18.125,
+            97.18333333
+          ]
+        ]
+      }
+    ]
+  },
+  "omittedAirspace": [
+    {
+      "id": "VYP33",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 1
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR11",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 2
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR12",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 2
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR13",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 3
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR14",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 3
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR15",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 3
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR42",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 5
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR43",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 5
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR44",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 6
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR45A",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 6
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR45B",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 6
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR47",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 8
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR17",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 10
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR51D",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 11
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR39A",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR39B",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR26",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD25",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD24",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR20",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 14
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR29",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 15
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR30",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 15
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR53",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 16
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYR54",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 17
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD1",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD10",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD21",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD23A",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD23B",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD24",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD25",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD9",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Geometry or vertical limits not unambiguously machine-readable"
+    },
+    {
+      "id": "VYD25",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Multiple source entries require layer review"
+    },
+    {
+      "id": "VYD24",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 13
+      },
+      "reason": "Multiple source entries require layer review"
+    },
+    {
+      "id": "VYD24",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Multiple source entries require layer review"
+    },
+    {
+      "id": "VYD25",
+      "source": {
+        "file": "amdt/2025/ENR-5.1.pdf",
+        "page": 18
+      },
+      "reason": "Multiple source entries require layer review"
+    },
+    {
+      "id": "ENR 2 ATS airspace",
+      "reason": "Not yet consolidated/validated"
+    },
+    {
+      "id": "ENR 5.2 military exercise/training",
+      "reason": "Not yet consolidated/validated"
+    },
+    {
+      "id": "AIP SUP / NOTAM",
+      "reason": "Not yet consolidated/validated"
+    }
+  ],
+  "airportSourceReview": [
+    {
+      "icao": "VYAN",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYAN.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYAS",
+      "source": {
+        "file": "amdt/2026/AD-2.VYAS_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYBG",
+      "source": {
+        "file": "amdt/2026/AD-2.VYBG_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYBM",
+      "source": {
+        "file": "amdt/2024/AD-2.VYBM_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYBP",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYBP.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYDW",
+      "source": {
+        "file": "amdt/2025/AD-2.VYDW_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYFS",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYFS.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYHH",
+      "source": {
+        "file": "amdt/2024/AD-2.VYHH_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYHL",
+      "source": {
+        "file": "amdt/2026/AD-2.VYHL_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYKG",
+      "source": {
+        "file": "amdt/2025/AD-2.VYKG_.pdf",
+        "page": 1
+      },
+      "checklistMatch": false
+    },
+    {
+      "icao": "VYKI",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYKI.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYKL",
+      "source": {
+        "file": "amdt/2026/AD-2.VYKL_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYKP",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYKP.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYKT",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYKT.pdf",
+        "page": 1
+      },
+      "checklistMatch": false
+    },
+    {
+      "icao": "VYKU",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYKU.pdf",
+        "page": 1
+      },
+      "checklistMatch": false
+    },
+    {
+      "icao": "VYLK",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYLK.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYLS",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYLS.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMD",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMD_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYME",
+      "source": {
+        "file": "amdt/2025/AD-2.VYME_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMK",
+      "source": {
+        "file": "amdt/2025/AD-2.VYMK_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMM",
+      "source": {
+        "file": "amdt/2024/AD-2.VYMM_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMN",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYMN.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMS",
+      "source": {
+        "file": "amdt/2026/AD-2.VYMS_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMW",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYMW.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYMY",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYMY.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYNT",
+      "source": {
+        "file": "amdt/2026/AD-2.VYNT_.pdf",
+        "page": 1
+      },
+      "checklistMatch": false
+    },
+    {
+      "icao": "VYPA",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYPA.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYPN",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYPN.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYPT",
+      "source": {
+        "file": "base-section-pdf/AD-2.VYPT.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYPU",
+      "source": {
+        "file": "amdt/2024/AD-2.VYPU_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYSW",
+      "source": {
+        "file": "amdt/2024/AD-2.VYSW_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYTD",
+      "source": {
+        "file": "amdt/2024/AD-2.VYTD_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYTL",
+      "source": {
+        "file": "amdt/2026/AD-2.VYTL_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    },
+    {
+      "icao": "VYYY",
+      "source": {
+        "file": "amdt/2026/AD-2.VYYY_.pdf",
+        "page": 1
+      },
+      "checklistMatch": true
+    }
+  ],
+  "omittedAirports": [],
+  "limitations": [
+    "Do not import as a live pack. No current NOTAM reconciliation, runway/frequency audit, provincial geometry, or chart georeferencing.",
+    "Aerodrome list and restricted area geometry are candidate-only. Other airspace deliberately excluded."
+  ]
+}

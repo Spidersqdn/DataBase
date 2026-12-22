@@ -1,0 +1,46 @@
+{
+  "code": "MM",
+  "name": "ANF-Myanmar",
+  "effectiveDate": "2026-12-24",
+  "publicationDate": "2026-11-11",
+  "source": "Myanmar DCA AIS",
+  "sourceUrl": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "status": "future-effective-machine-review",
+  "numericChecklist": {
+    "captured": 417,
+    "matched": 400,
+    "unmatched": {
+      "GEN0.1-3": "2015-01-01",
+      "GEN0.4-2": "2026-12-24",
+      "GEN0.6-2": "2025-07-10",
+      "GEN3.1-2": "2022-02-24",
+      "GEN3.5-3": "2013-01-01",
+      "ENR5.2-16": "2025-07-10",
+      "ENR5.2-17": "2025-07-10",
+      "AD0.6-2": "2019-06-20",
+      "AD0.6-3": "2019-06-20",
+      "AD0.6-4": "2022-02-24",
+      "AD0.6-6": "2020-10-08",
+      "AD0.6-8": "2020-10-08",
+      "AD0.6-9": "2020-10-08",
+      "AD0.6-11": "2020-10-08",
+      "AD0.6-13": "2020-10-08",
+      "AD0.6-14": "2020-10-08",
+      "AD2.VYNT-9": "2025-07-10"
+    }
+  },
+  "aerodromes": 34,
+  "aerodromesOmitted": 0,
+  "aerodromesChecklistMatched": 30,
+  "enr51Identifiers": 52,
+  "candidatePolygons": 22,
+  "chartCandidates": 188,
+  "unresolved": [
+    "Confirm VYFS SURBUNG (2026 cover announcement) and AD index",
+    "Reconcile chart identifiers including scanned pages",
+    "Complete ENR geometry and route chart, current SUP/NOTAM, province features",
+    "Independent verification and preflight"
+  ]
+}
