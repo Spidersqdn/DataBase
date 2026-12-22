@@ -6,7 +6,7 @@
   "issuer": "Vietnam Aeronautical Information Centre (VNAIC) / VATM",
   "portal": "https://english.caa.gov.vn/doc/others/aip-viet-nam.htm",
   "eaipPortal": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-23",
   "effectiveDate": "2026-12-24",
   "amendment": "AIRAC AIP AMDT 05/26",
   "editionBase": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html",
@@ -68,10 +68,10 @@
     "ENR 6"
   ],
   "components": {
-    "database": "22 airports, 54 runway ends, 34 provinces; review-only candidate verified; 73/74 PRD geometries, 15/22 CTR geometries",
-    "enroute": "Base AIP PMTiles technical QA passed; chart SUP 46/26 and 63/26 applicability unresolved; not release-ready",
+    "database": "22 airports, 54 runway ends, 206 AD rows and 34 provinces; corrected supplement candidate passed CI; 73/74 PRD, 16 simple CTR and 1 compound CTR review geometry",
+    "enroute": "SUP 46/26 and 63/26 replacement chart PMTiles passed CI run 51085087526; review-only, no operational release",
     "chart": "23 base AIP chart groups passed technical QA; current SUP overlays and cancellations pending; not release-ready",
-    "garmin": "22 airports and 73 PRD geometries; compatibility candidates only; incomplete airspace; no activation",
+    "garmin": "Corrected 22-airport/73-PRD candidate passed CI run 51085087526; not a complete operational airspace database",
     "atsReferences": "ENR 2–5 (19 sections), AD 2.17/2.19/2.22 (66 sections), 151 unique ENR fixes, airport-scoped local reference registry; eight named geometry blockers and ATS enroute geometry incomplete; Phu Quoc lateral arc review validated, ground exception remains explicit"
   },
   "publication": {
@@ -104,20 +104,39 @@
     }
   },
   "supplementReview": {
-    "status": "blocked-applicability-conflict",
+    "status": "vvlt-excluded-listed-invalid-corroborated",
     "effectiveDate": "2026-12-24",
     "airport": "VVLT",
     "sources": [
       "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-61-26-approvedbycaav.pdf",
       "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-62-26-approvedbycaav.pdf"
     ],
-    "scope": "Long Thanh aerodrome data and procedure charts; full effective supplement and NOTAM review pending",
+    "scope": "AIP and applicable AIP SUP; NOTAM ingestion excluded by owner",
     "portal": "https://aim.vatm.vn/index.php?option=com_content&view=category&id=71%3Aaip-sup&layout=blog&Itemid=156&lang=en",
     "portalObserved": {
       "listedValid": 29,
       "listedInvalid": 18,
-      "vvlt61and62": "listed-invalid despite PDF cover effective date 2026-12-24; no activation until official clarification",
-      "enroute": "ERC-1 SUP 46/26 and ERC-2 SUP 63/26 listed valid; base PMTiles not current until reviewed"
-    }
+      "vvlt61and62": "Listed-invalid; exclude from this static pack. Construction Ministry reported proposed postponement to October 2027, corroborating omission; not a determination of every non-commercial operation.",
+      "enroute": "SUP 46/26 and 63/26 corrected PMTiles passed source/geometry/container QA (run 51085087526)"
+    },
+    "vvltCorroboration": [
+      {
+        "url": "https://cms.baochinhphu.vn/bo-xay-dung-noi-ve-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-sang-nam-2027-102261218185431799.htm",
+        "publicationDate": "2026-12-18",
+        "finding": "Government portal reports ministry assessment of proposal to postpone airport opening to October 2027."
+      },
+      {
+        "url": "https://vietnam.vnanet.vn/english/tin-tuc/long-thanh-airport-opening-delayed-until-2027-construction-ministry-482908.html",
+        "publicationDate": "2026-12-19",
+        "finding": "Vietnam News Agency reports ministry revised commercial-opening plan."
+      }
+    ]
+  },
+  "scope": {
+    "aip": true,
+    "applicableAipSup": true,
+    "notam": false,
+    "notForNavigation": true,
+    "thirdPartyDataRole": "independent comparison; external geographic boundary approximations isolated from active data tables"
   }
 }
