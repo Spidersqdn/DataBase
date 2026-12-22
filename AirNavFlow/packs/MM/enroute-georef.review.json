@@ -1,0 +1,78 @@
+{
+  "code": "MM",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "source": "amdt/2026/ENR-3.1.pdf",
+  "sourceSha256": "22cc544de194c46e5e068a2da349e4e2e81966cea0d0d6e8bc24cb970806761a",
+  "method": "Visual chart inspection and black tick sampling at 4x PDF rendering; measured PDF points, not approved ground control points.",
+  "charts": [
+    {
+      "page": 55,
+      "label": "ENR 3.1-INTL",
+      "printedDate": "2019-01-03",
+      "bottomLongitudeTicks": [
+        [
+          90,
+          135.75
+        ],
+        [
+          92,
+          208.75
+        ],
+        [
+          94,
+          282.0
+        ],
+        [
+          96,
+          355.0
+        ],
+        [
+          98,
+          428.375
+        ],
+        [
+          100,
+          501.875
+        ]
+      ],
+      "topTickSpacingPtApprox": 32.5,
+      "bottomTickSpacingPtApprox": 36.6
+    },
+    {
+      "page": 57,
+      "label": "ENR 3.1-DOM",
+      "printedDate": "2020-10-08",
+      "bottomLongitudeTicks": [
+        [
+          92,
+          142.375
+        ],
+        [
+          94,
+          221.875
+        ],
+        [
+          96,
+          301.375
+        ],
+        [
+          98,
+          381.125
+        ],
+        [
+          100,
+          461.125
+        ],
+        [
+          102,
+          541.625
+        ]
+      ],
+      "topTickSpacingPtApprox": 35.5,
+      "bottomTickSpacingPtApprox": 39.9
+    }
+  ],
+  "finding": "Meridian ticks converge toward the top of both charts; a simple axis-aligned lon/lat image transform is not valid. Projection definition and independent GCP validation are needed before tiling. No ENR tiles produced."
+}

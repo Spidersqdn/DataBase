@@ -44,3 +44,13 @@ Requires PyMuPDF. Chart review archive is private only. Do not rename review fil
 - Obtain current SUP/NOTAM and PIB from the official Pilot Portal, reconcile with current edition when in effect.
 - Independent chart/route/airport/airspace check, validated geographic fields, chart georeferencing and ENR tiles, complete preflight and actual app and Garmin tests. Do not set releaseReady or publish until gates pass.
 
+
+## ENR PDF calibration and private static bundle
+
+Visual and pixel measurements of ENR 3.1-INTL and ENR 3.1-DOM show converging meridians. The bottom and top longitude tick spacing differs; do not stretch these charts as simple axis-aligned WGS84 rasters. The dated source pages and measurements are recorded in enroute-georef.review.json. Projection identification and independent control-point validation remain necessary.
+
+The private bundle assembler combines reviewed JSON, all 15 original geographic boundary geometries, 100 captured AD chart pages and 2 ENR chart pages. It checks source hashes, ZIP integrity and single-page PDF readability. It deliberately creates a ZIP, not an AirNavFlow country pack; no app/Watch sync, no operational activation.
+
+```
+python tools/assemble_mm_static_review.py /path/to/mm-source AirNavFlow/packs/MM /path/to/MM/reference.json /tmp/ANF-Myanmar-static-AIP-review.zip
+```
