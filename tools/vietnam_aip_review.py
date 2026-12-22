@@ -24,8 +24,11 @@ def clean(el):
 
 def parse(raw):
     soup = BeautifulSoup(raw, "html.parser")
-    for el in soup.select("del, script, style, .Deleted, .deleted, .sdParams"):
-        el.decompose()
+    # The eAIP browser hides these historical amendment rows when "Show
+    # Amendments" is unchecked. They are not current published data.
+    for el in soup.select("del, script, style, .Deleted, .deleted, .sdParams, .AmdtDeletedAIRAC, .AmdtDeletedNon-AIRAC"):
+        if el.parent is not None:
+            el.decompose()
     return soup
 
 def dms(v):
