@@ -52,7 +52,7 @@ def digest(raw):
 def sort_key(row):
     return [int(n) for n in re.findall(r"\d+",row["page"])] or [0]
 
-def inventory(data, group):
+def inventory(data, group, allow_conflicts=False):
     by_url={}
     ref_urls={}
     for c in data["charts"]:
@@ -67,8 +67,10 @@ def inventory(data, group):
         if ref not in item["refs"]:
             item["refs"].append(ref)
     issues=[ref for ref,urls in ref_urls.items() if len(urls)>1]
-    if issues:
+    if issues and not allow_conflicts:
         raise ValueError("Conflicting chart reference(s): "+", ".join(issues))
+    for item in by_url.values():
+        item['conflicts']=[ref for ref in item['refs'] if ref in issues]
     if not by_url:
         raise ValueError("No charts for "+group)
     return sorted(by_url.values(),key=sort_key)
@@ -87,7 +89,8 @@ def bundle(cat, group, out):
     tmp=out/"raw"
     tmp.mkdir()
     try:
-        items=inventory(cat,group)
+        items=inventory(cat,group,allow_conflicts=True)
+        report['conflictingRefs']=sorted({ref for item in items for ref in item['conflicts']})
         report["sourceCount"]=len(items)
         def one(row):
             content=fetch(row["url"])
@@ -111,6 +114,21 @@ def bundle(cat, group, out):
                     report["errors"].append(dict(url=row["url"],error=str(e)))
         if report["errors"]:
             raise ValueError("One or more chart sources could not be validated")
+        if report['conflictingRefs']:
+            # Never choose a chart revision by URL order or numeric ID. Retain both
+            # source files and flag the unresolved reference; no merged index.
+            entries=[]
+            for number,item in enumerate(items,1):
+                source=next(s for s in report['sources'] if s['url']==item['url'])
+                name=f"{group}-{number:03d}.pdf"
+                destination=out/name
+                paths[item['url']].replace(destination)
+                if digest(destination.read_bytes())!=source['sha256']:
+                    raise ValueError("Original PDF hash mismatch")
+                entries.append(dict(file=name,refs=item['refs'],title=item['title'],source=item['url'],sha256=source['sha256'],pages=source['pages'],conflictingRefs=item['conflicts']))
+            (out/'originals.review.json').write_text(json.dumps(entries,ensure_ascii=False,indent=2),encoding='utf-8')
+            report.update(status='conflicting-revisions-review-only',originalFiles=len(entries))
+            return
         labels=[]
         toc=[]
         expected=[]
