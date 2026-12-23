@@ -175,6 +175,23 @@
   },
   "publication": {
     "allowed": false,
-    "note": "Owner confirmed publication permission. Keep draft until complete current consolidated aviation source, charts and QA are available."
+    "note": "Owner authorized repository merge of dated review records. Review-only metadata; operational publication remains disabled pending source clarification, independent QA and app/device validation."
+  },
+  "notForNavigation": true,
+  "lastReview": {
+    "lastReviewedAt": "2026-12-23",
+    "candidateEditionEffectiveDate": "2026-12-24",
+    "sourcePageDates": {
+      "enr51Enr52": "2025-07-10",
+      "enr21": [
+        "2018-01-04",
+        "2018-09-13",
+        "2020-10-08",
+        "2022-02-24"
+      ],
+      "enrInternationalChart": "2019-01-03",
+      "enrDomesticChart": "2020-10-08"
+    },
+    "remark": "Source printed dates are not the date of independent verification or operational approval. No newer corroboration for the withheld items was found in the sources checked. Merged to repository for review only; no production activation."
   }
 }

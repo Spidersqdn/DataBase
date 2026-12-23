@@ -29,7 +29,10 @@
       ],
       "status": "withheld",
       "reason": "ENR 5.2 clarifies NM and DELTA chart confirms rounded outline; exact joins and arc construction not specified.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD10",
@@ -41,7 +44,10 @@
       ],
       "status": "withheld",
       "reason": "Explicit vertices conflict with ideal radial description; 1.7736 NM maximum calculated boundary residual (spherical), no silent choice.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD21",
@@ -55,7 +61,9 @@
       "newRecords": 1,
       "candidateRecords": [
         "VYD21"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYD23A",
@@ -68,7 +76,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYD23A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYD23B",
@@ -81,7 +91,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYD23B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYD24",
@@ -95,7 +107,10 @@
       ],
       "status": "withheld",
       "reason": "Duplicate entries in both sections have different upper limits.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD25",
@@ -109,7 +124,10 @@
       ],
       "status": "withheld",
       "reason": "Duplicate entries in both sections have different upper limits and end bearings.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD9",
@@ -121,7 +139,10 @@
       ],
       "status": "withheld",
       "reason": "Lateral circle explicit; heights NOTAM-defined, no static vertical limits.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYP31",
@@ -132,7 +153,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYP31"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYP33",
@@ -143,7 +166,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYP33"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYP5",
@@ -154,7 +179,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYP5"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR11",
@@ -167,7 +194,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR11"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR12",
@@ -180,7 +209,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR12"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR13",
@@ -200,7 +231,9 @@
         "VYR13-S6",
         "VYR13-S7",
         "VYR13-S8"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR14",
@@ -214,7 +247,9 @@
       "newRecords": 1,
       "candidateRecords": [
         "VYR14"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR15",
@@ -232,7 +267,9 @@
         "VYR15-S3",
         "VYR15-S4",
         "VYR15-S5"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR16",
@@ -245,7 +282,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR16"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR17",
@@ -264,7 +303,9 @@
         "VYR17-S5",
         "VYR17-S6",
         "VYR17-S7"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR18",
@@ -284,7 +325,9 @@
         "VYR18-S6",
         "VYR18-S7",
         "VYR18-S8"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR19A",
@@ -297,7 +340,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR19A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR19B",
@@ -310,7 +355,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR19B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR19C",
@@ -323,7 +370,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR19C"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR19D",
@@ -336,7 +385,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR19D"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR20",
@@ -356,7 +407,9 @@
         "VYR20-S6",
         "VYR20-S7",
         "VYR20-S8"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR26",
@@ -369,7 +422,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR26"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR29",
@@ -386,7 +441,9 @@
         "VYR29-S2",
         "VYR29-S3",
         "VYR29-S4"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR30",
@@ -403,7 +460,9 @@
         "VYR30-S6",
         "VYR30-S7",
         "VYR30-S8"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR37A",
@@ -416,7 +475,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR37A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR37B",
@@ -429,7 +490,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR37B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR37C",
@@ -442,7 +505,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR37C"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR37D",
@@ -455,7 +520,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR37D"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR39A",
@@ -468,7 +535,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR39A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR39B",
@@ -482,7 +551,9 @@
       "newRecords": 1,
       "candidateRecords": [
         "VYR39B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR40A",
@@ -494,7 +565,9 @@
       "newRecords": 1,
       "candidateRecords": [
         "VYR40A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR40B",
@@ -506,7 +579,9 @@
       "newRecords": 1,
       "candidateRecords": [
         "VYR40B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR41",
@@ -519,7 +594,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR41"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR42",
@@ -539,7 +616,9 @@
         "VYR42-S6",
         "VYR42-S7",
         "VYR42-S8"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR43",
@@ -552,7 +631,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR43"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR44",
@@ -565,7 +646,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR44"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR45A",
@@ -578,7 +661,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR45A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR45B",
@@ -591,7 +676,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR45B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR46A",
@@ -604,7 +691,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR46A"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR46B",
@@ -617,7 +706,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR46B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR47",
@@ -637,7 +728,9 @@
         "VYR47-S6",
         "VYR47-S7",
         "VYR47-S8"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR48",
@@ -649,7 +742,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR49",
@@ -661,7 +757,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR50A",
@@ -673,7 +772,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR50B",
@@ -686,7 +788,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR50B"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR51A",
@@ -698,7 +802,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51B",
@@ -710,7 +817,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51C",
@@ -722,7 +832,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51D",
@@ -734,7 +847,10 @@
       ],
       "status": "withheld",
       "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
-      "candidateRecords": []
+      "candidateRecords": [],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR52",
@@ -747,7 +863,9 @@
       "status": "candidate",
       "candidateRecords": [
         "VYR52"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR53",
@@ -761,7 +879,9 @@
       "newRecords": 1,
       "candidateRecords": [
         "VYR53"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     },
     {
       "id": "VYR54",
@@ -779,7 +899,9 @@
         "VYR54-S3",
         "VYR54-S4",
         "VYR54-S5"
-      ]
+      ],
+      "sourcePrintedDate": "2025-07-10",
+      "lastReviewedAt": "2026-12-23"
     }
   ],
   "continuations": {
@@ -1243,5 +1365,6 @@
       "file": "amdt/2025/ENR-5.1.pdf",
       "page": 18
     }
-  }
+  },
+  "lastReviewedAt": "2026-12-23"
 }

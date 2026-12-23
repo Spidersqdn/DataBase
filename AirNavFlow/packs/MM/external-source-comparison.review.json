@@ -461,7 +461,10 @@
       "VYD25"
     ],
     "remaining": 12,
-    "decision": "No current authoritative alternate source found sufficient to resolve these issues; keep all withheld."
+    "decision": "No current authoritative alternate source found sufficient to resolve these issues; keep all withheld.",
+    "sourcePrintedDate": "2025-07-10",
+    "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
   },
-  "outcome": "No production navigation data changed; preserve draft, all release gates and separate NOTAM checking. Further direct AIS clarification and licensed/validated dataset may help."
+  "outcome": "No production navigation data changed; preserve draft, all release gates and separate NOTAM checking. Further direct AIS clarification and licensed/validated dataset may help.",
+  "lastReviewedAt": "2026-12-23"
 }

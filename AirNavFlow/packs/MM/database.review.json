@@ -8031,7 +8031,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 19
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD10",
@@ -8045,7 +8048,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 19
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD24",
@@ -8067,7 +8073,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 19
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD25",
@@ -8089,7 +8098,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 19
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYD9",
@@ -8103,7 +8115,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 19
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR48",
@@ -8117,7 +8132,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 8
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR49",
@@ -8131,7 +8149,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 8
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR50A",
@@ -8145,7 +8166,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 9
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51A",
@@ -8159,7 +8183,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 10
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51B",
@@ -8173,7 +8200,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 11
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51C",
@@ -8187,7 +8217,10 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 11
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "VYR51D",
@@ -8201,11 +8234,22 @@
           "file": "amdt/2025/ENR-5.2.pdf",
           "page": 11
         }
-      ]
+      ],
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDate": "2025-07-10",
+      "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
     },
     {
       "id": "ENR 2 ATS airspace",
-      "reason": "Inventoried, not yet consolidated/validated against AD 2.17"
+      "reason": "Inventoried, not yet consolidated/validated against AD 2.17",
+      "lastReviewedAt": "2026-12-23",
+      "sourcePrintedDates": [
+        "2018-01-04",
+        "2018-09-13",
+        "2020-10-08",
+        "2022-02-24"
+      ],
+      "remark": "ENR2 FIR and ATS sector reconciliation incomplete; no verified current boundary. Last checked 23 Dec 2026."
     }
   ],
   "airportSourceReview": [
@@ -8645,5 +8689,21 @@
     "withheld": 12,
     "records": 98,
     "new": 24
+  },
+  "lastReview": {
+    "lastReviewedAt": "2026-12-23",
+    "candidateEditionEffectiveDate": "2026-12-24",
+    "sourcePageDates": {
+      "enr51Enr52": "2025-07-10",
+      "enr21": [
+        "2018-01-04",
+        "2018-09-13",
+        "2020-10-08",
+        "2022-02-24"
+      ],
+      "enrInternationalChart": "2019-01-03",
+      "enrDomesticChart": "2020-10-08"
+    },
+    "remark": "Source printed dates are not the date of independent verification or operational approval. No newer corroboration for the withheld items was found in the sources checked. Merged to repository for review only; no production activation."
   }
 }

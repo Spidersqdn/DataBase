@@ -76,6 +76,26 @@ class ReviewTests(unittest.TestCase):
   self.assertTrue(all(x['reason'] and not x['candidateRecords'] for x in rows if x['status']=='withheld'))
   self.assertIsNone(d['vyd9LateralOnly']['verticalLimits'])
   self.assertGreater(d['boundaryEvidence']['VYD10']['maxBoundaryResidualNM'],1)
+ def test_dated_withheld_remarks(self):
+  d=self.read('airspace-cross-section-findings.review.json')
+  db=self.read('database.review.json')
+  ats=self.read('ats-airspace.review.json')
+  src=self.read('source.json')
+  self.assertIs(src['releaseReady'],False)
+  self.assertIs(src['publication']['allowed'],False)
+  self.assertEqual(src['lastReview']['lastReviewedAt'],'2026-12-23')
+  withheld=[x for x in d['inventory'] if x['status']=='withheld']
+  self.assertEqual(len(withheld),12)
+  for x in withheld:
+   self.assertEqual(x['sourcePrintedDate'],'2025-07-10')
+   self.assertEqual(x['lastReviewedAt'],'2026-12-23')
+   self.assertTrue(x['remark'])
+   self.assertTrue(any(z['id']==x['id'] and z.get('remark') for z in db['omittedAirspace']))
+  k=[x for x in ats['entries'] if x['icao']=='VYKI' and x['row'][0].startswith('KANTI ATZ')]
+  self.assertEqual(len(k),1)
+  self.assertTrue(k[0]['withheld'])
+  self.assertEqual(k[0]['sourcePrintedDate'],'2017-09-14')
+  self.assertEqual(k[0]['lastReviewedAt'],'2026-12-23')
  def test_release_block(self):
   d=self.read('coverage.review.json')
   self.assertTrue(d['unresolved']);self.assertTrue(d['numericChecklist']['unmatched'])
