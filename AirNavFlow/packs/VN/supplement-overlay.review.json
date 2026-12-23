@@ -34,6 +34,11 @@
       "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-41-26-approvedbyCAAV.pdf",
       "sha256": "4ebb4eef7792daad7ebbc0960f5036e888924b6f09d0533129235bc45d02e063",
       "effective": "2026-09-03"
+    },
+    "27/25": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-27-25-approvedbycaav.pdf",
+      "sha256": "701708270739281f2755abb00c5b353193fefa08ca71f426795b86c989c69a4a",
+      "effective": "2025-11-27"
     }
   },
   "airportARP": {
@@ -216,6 +221,34 @@
       "reviewRequired": true
     },
     {
+      "id": "VVTS CTR",
+      "type": "CTR",
+      "classification": "C",
+      "shape": "polygon",
+      "points": [
+        [
+          10.73361111,
+          106.54944444
+        ],
+        [
+          10.82916667,
+          106.8025
+        ],
+        [
+          10.90722222,
+          106.77222222
+        ],
+        [
+          10.81166667,
+          106.51916667
+        ]
+      ],
+      "verticalText": "GND/water–2500 FT inclusive",
+      "activationHours": "H24",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-27-25-approvedbycaav.pdf#page=1",
+      "reviewRequired": true
+    },
+    {
       "id": "VVVD CTR",
       "type": "CTR",
       "classification": "D",
@@ -272,9 +305,9 @@
   },
   "pending": [
     "Confirm VVPQ new ARP and radio aid antenna coordinates if required; procedure chart frequencies verified and replaced",
-    "Check NOTAM and date-specific applicability",
+    "Confirm AIP SUP date-specific applicability (NOTAM ingestion excluded by owner)",
     "Complete missing ATS/PRD geometries",
     "Publish corrected charts and enroute",
-    "Confirm VVLT listing conflict"
+    "Exclude VVLT SUP 61/26 and 62/26 (listed-invalid)"
   ]
 }
