@@ -1,7 +1,7 @@
 """Create isolated official SUP chart pages with explicit withdrawal and comparison metadata.
 No production index changes; possible incorporation matches are not approval.
 """
-import argparse, json, re, hashlib
+import argparse, json, re, hashlib, shutil
 from pathlib import Path
 from collections import defaultdict
 import fitz
@@ -83,7 +83,10 @@ def main():
                         # Original PDF with exact page reference remains available;
                         # do not deliver a materially mismatched extracted chart.
                         out.unlink()
-                        item['pages'].append(dict(pdfPage=n,sourceOnly=True,baseReferences=ref,renderCheck=check))
+                        original=a.out/f'SUP-{fmt(id)}-original.pdf'
+                        if not original.exists():shutil.copyfile(f,original)
+                        if sha(original)!=doc['sha256']:raise ValueError('original copy digest differs')
+                        item['pages'].append(dict(pdfPage=n,sourceOnly=True,file=original.name,sha256=doc['sha256'],baseReferences=ref,renderCheck=check))
                         continue
                 item['pages'].append(dict(pdfPage=n,file=filename,sha256=sha(out),baseReferences=ref,renderCheck=check))
                 g=group['airport'] if group else (ref[0].split('-')[1] if ref else None)
