@@ -1,0 +1,34 @@
+name: Vietnam AIRAC intake (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_aip_review.py'
+      - 'tools/test_vietnam_aip_review.py'
+      - '.github/workflows/vietnam-aip-review.yml'
+      - 'AirNavFlow/packs/VN/source.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4
+      - run: python -m unittest discover -s tools -p test_vietnam_aip_review.py
+      - name: Build pinned AIRAC 05/26 candidates
+        run: |
+          set -o pipefail
+          python tools/vietnam_aip_review.py "$RUNNER_TEMP/vn-airac-review" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Retain candidate and source hashes for independent review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: VN-AIRAC-2026-12-24-review
+          path: ${{ runner.temp }}/vn-airac-review/
+          retention-days: 14
+          if-no-files-found: ignore

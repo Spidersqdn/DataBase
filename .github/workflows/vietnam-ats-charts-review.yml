@@ -1,0 +1,36 @@
+name: Vietnam ATS and PRD source charts (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_ats_chart_catalogue.py'
+      - 'tools/vietnam_ats_chart_download.py'
+      - 'tools/vietnam_acc_sector_review.py'
+      - '.github/workflows/vietnam-ats-charts-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 pymupdf==1.26.7 shapely pyproj
+      - run: python tools/vietnam_ats_reference_review.py "$RUNNER_TEMP/vn-refs"
+      - run: python tools/vietnam_ats_chart_catalogue.py "$RUNNER_TEMP/vn-refs/ats-source.inventory.json" "$RUNNER_TEMP/vn-ats-chart-catalogue.json"
+      - name: Download source charts and preserve labelled historical fallback
+        run: python tools/vietnam_ats_chart_download.py "$RUNNER_TEMP/vn-ats-chart-catalogue.json" "$RUNNER_TEMP/vn-ats-charts"
+      - name: Extract official chart coordinate references for ACC review
+        run: python tools/vietnam_acc_sector_review.py "$RUNNER_TEMP/vn-ats-charts" "$RUNNER_TEMP/vn-refs/ats-source.inventory.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: VN-ATS-PRD-charts-review
+          path: |
+            ${{ runner.temp }}/vn-ats-charts/*.pdf
+            ${{ runner.temp }}/vn-ats-charts/*.json
+            ${{ runner.temp }}/vn-ats-chart-catalogue.json
+          retention-days: 14

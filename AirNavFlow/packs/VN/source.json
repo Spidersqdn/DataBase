@@ -1,19 +1,19 @@
 {
   "name": "ANF-Vietnam",
   "code": "VN",
-  "status": "draft",
+  "status": "owner-approved-static-reference",
   "releaseReady": false,
   "issuer": "Vietnam Aeronautical Information Centre (VNAIC) / VATM",
   "portal": "https://english.caa.gov.vn/doc/others/aip-viet-nam.htm",
   "eaipPortal": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
-  "checkedAt": "2026-12-20",
-  "effectiveDate": null,
-  "amendment": null,
-  "editionBase": null,
+  "checkedAt": "2026-12-23",
+  "effectiveDate": "2026-12-24",
+  "amendment": "AIRAC AIP AMDT 05/26",
+  "editionBase": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html",
   "sourceAccess": {
-    "status": "pending",
+    "status": "target-edition-access-confirmed",
     "note": "VATM's official instructions describe electronic AIP and amendments as restricted products accessed with an assigned account. Viewing/downloading permission does not establish public redistribution permission.",
-    "redistributionPermission": "unverified",
+    "redistributionPermission": "owner-confirmed-2026-12-22; independent permission record not supplied",
     "evidence": [
       {
         "url": "https://aim.vatm.vn/index.php?id=53&lang=en&option=com_content&view=category",
@@ -22,6 +22,18 @@
       {
         "url": "https://aim.vatm.vn/index.php?Itemid=161&id=157%3Ahng-dn-truy-cp-cho-ngi-dung&lang=en&layout=blog&option=com_content&view=category",
         "finding": "Official user access instructions for restricted AIP products."
+      },
+      {
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
+        "finding": "Official publication history identifies AMDT 04/26 and upcoming AMDT 05/26."
+      },
+      {
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-10-29-AIRAC/html/index-en-GB.html",
+        "finding": "Edition landing page reachable; individual sections not verified."
+      },
+      {
+        "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html",
+        "finding": "Browser verified cover and AD/ENR contents for effective 24 DEC 2026."
       }
     ]
   },
@@ -56,13 +68,99 @@
     "ENR 6"
   ],
   "components": {
-    "database": "pending authorised source and human review",
-    "enroute": "pending source, redistribution permission and georeferencing QA",
-    "chart": "pending source, redistribution permission and QA",
-    "garmin": "pending reviewed database and pack schema validation"
+    "database": "Corrected static candidate: 22 airports, 54 runway ends, 206 AD rows; 73/74 PRD geometries; verified review head 3cd9624c.",
+    "enroute": "SUP 46/26 and 63/26 replacement chart PMTiles passed CI run 51085087526; review-only, no operational release",
+    "chart": "23 successful base chart groups, 1,243 PDF references; separate SUP chart bundle; 12 current ATS graphics + 2 historical fallback source references. No consolidated current chart selection.",
+    "garmin": "22 airports and 73 PRD reference geometries; no operational sync.",
+    "atsReferences": "Independent rerun confirmed 22 airport matches; seven lateral comparison geometries, including display-only Dien Bien repair (63.9 m² discarded); Ho Chi Minh FIR historical independent reference missing. Seven source-defined ATS envelope/radial candidates recorded separately; unresolved TMA exclusions, ACC sector definitions, FIR closure and VVR19 remain."
   },
   "publication": {
     "allowed": false,
-    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+    "scope": "static-reference-only",
+    "operationalActivationAllowed": false,
+    "approvedAt": "2026-12-23",
+    "releaseTag": "vn-static-2026-12-24",
+    "manifest": "static-release-artifacts.json",
+    "notes": "STATIC-REFERENCE.md",
+    "note": "Operational publication remains disabled. Owner approved limited static reference publication, including pre-effective-date archive access; not authorization for current operational use or app sync. Static prerelease is conditional on artifact verification.",
+    "staticReferenceAllowed": true
+  },
+  "editionReview": {
+    "historyUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
+    "nextEdition": {
+      "effectiveDate": "2026-12-24",
+      "publicationDate": "2026-11-26",
+      "amendment": "AIRAC AIP AMDT 05/26",
+      "indexUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html"
+    },
+    "note": "AMDT 05/26 is the owner's selected target; cover and browseable contents verified on 22 DEC 2026. Do not activate before effective date or before full independent QA.",
+    "targetEdition": {
+      "effectiveDate": "2026-12-24",
+      "publicationDate": "2026-11-26",
+      "amendment": "AIRAC AIP AMDT 05/26",
+      "indexUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/index-en-GB.html"
+    },
+    "observedCounts": {
+      "AD2": 22,
+      "ENR51": 74
+    },
+    "previousEdition": {
+      "effectiveDate": "2026-10-29",
+      "amendment": "AIRAC AIP AMDT 04/26",
+      "publicationDate": "2026-10-01"
+    }
+  },
+  "supplementReview": {
+    "status": "vvlt-excluded-listed-invalid-corroborated",
+    "effectiveDate": "2026-12-24",
+    "airport": "VVLT",
+    "sources": [
+      "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-61-26-approvedbycaav.pdf",
+      "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-62-26-approvedbycaav.pdf"
+    ],
+    "scope": "AIP and applicable AIP SUP; NOTAM ingestion excluded by owner",
+    "portal": "https://aim.vatm.vn/index.php?option=com_content&view=category&id=71%3Aaip-sup&layout=blog&Itemid=156&lang=en",
+    "portalObserved": {
+      "listedValid": 29,
+      "listedInvalid": 18,
+      "vvlt61and62": "Listed-invalid; exclude from this static pack. Construction Ministry reported proposed postponement to October 2027, corroborating omission; not a determination of every non-commercial operation.",
+      "enroute": "SUP 46/26 and 63/26 corrected PMTiles passed source/geometry/container QA (run 51085087526)"
+    },
+    "vvltCorroboration": [
+      {
+        "url": "https://cms.baochinhphu.vn/bo-xay-dung-noi-ve-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-sang-nam-2027-102261218185431799.htm",
+        "publicationDate": "2026-12-18",
+        "finding": "Government portal reports ministry assessment of proposal to postpone airport opening to October 2027."
+      },
+      {
+        "url": "https://vietnam.vnanet.vn/english/tin-tuc/long-thanh-airport-opening-delayed-until-2027-construction-ministry-482908.html",
+        "publicationDate": "2026-12-19",
+        "finding": "Vietnam News Agency reports ministry revised commercial-opening plan."
+      }
+    ],
+    "currentSupplementCorrections": [
+      "64/26",
+      "65/26",
+      "50/26",
+      "70/26",
+      "71/26",
+      "41/26",
+      "27/25",
+      "46/26",
+      "63/26"
+    ],
+    "chartBundleReview": {
+      "sourceCatalogue": "supplement-chart.review.json",
+      "atsChartCatalogue": "ats-chart-catalogue.review.json",
+      "status": "verified-reference-archives-not-consolidated"
+    }
+  },
+  "scope": {
+    "aip": true,
+    "applicableAipSup": true,
+    "notam": false,
+    "notForNavigation": true,
+    "thirdPartyDataRole": "independent comparison; external geographic boundary approximations isolated from active data tables",
+    "airspaceComplete": false
   }
 }

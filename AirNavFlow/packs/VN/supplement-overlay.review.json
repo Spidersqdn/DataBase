@@ -1,0 +1,313 @@
+{
+  "code": "VN",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "applicabilityVerified": false,
+  "sources": {
+    "64": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-64-26-approvedbycaav.pdf",
+      "sha256": "a73e09f77e66fee3edbf928743b9a98af655563f529d39d29e55c6154360b145",
+      "effective": "2026-12-24"
+    },
+    "70": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-70-26-approvedbycaav.pdf",
+      "sha256": "aeceaaf92767c8aeb14c1423db6cf2c95f9d4739df55b71cca8455a112eb4298",
+      "effective": "2026-12-13"
+    },
+    "65": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-65-26-approvedbycaav.pdf",
+      "sha256": "6729bc7e72c9047e8bcee30a9ee9f84232bed0805667fea7d50b4141caba5ff8",
+      "effective": "2026-12-24"
+    },
+    "71": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf",
+      "sha256": "f8433fe760cf65e95d4926ed0cf265c89a18a328bffedcc57d262597b6c014ce",
+      "effective": "2026-12-13"
+    },
+    "50": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-50-26-approvedbyCAAV.pdf",
+      "sha256": "ba69c8be5f08944397ef72741d1a6f0570e5d0e700bca71e1f927e975032fbd9",
+      "effective": "2026-10-01"
+    },
+    "41": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-41-26-approvedbyCAAV.pdf",
+      "sha256": "4ebb4eef7792daad7ebbc0960f5036e888924b6f09d0533129235bc45d02e063",
+      "effective": "2026-09-03"
+    },
+    "27/25": {
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-27-25-approvedbycaav.pdf",
+      "sha256": "701708270739281f2755abb00c5b353193fefa08ca71f426795b86c989c69a4a",
+      "effective": "2025-11-27"
+    }
+  },
+  "airportARP": {
+    "VVCM": {
+      "coordinates": [
+        9.17722222,
+        105.19166667
+      ],
+      "elevationM": 3,
+      "source": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-64-26-approvedbycaav.pdf#page=1"
+    }
+  },
+  "manualChartVerification": {
+    "VVPQ": {
+      "elevationFt": 27,
+      "RWY10L": {
+        "locMHz": 110.7,
+        "gpMHz": 330.2,
+        "dmeChannel": "44X",
+        "identifier": "IQC",
+        "sourcePages": [
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=24",
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=26"
+        ]
+      },
+      "RWY28R": {
+        "locMHz": 109.5,
+        "gpMHz": 332.6,
+        "dmeChannel": "32X",
+        "identifier": "IQU",
+        "sourcePages": [
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=27",
+          "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf#page=29"
+        ]
+      },
+      "method": "Independent visual transcription across Y and Z charts, original SUP 71 SHA256 pinned; not a positional antenna survey."
+    }
+  },
+  "replacementRunways": {
+    "VVCM": [
+      [
+        "09",
+        "091.55",
+        "2400x45",
+        "091038.84N",
+        "1051051.12E"
+      ],
+      [
+        "27",
+        "271.54",
+        "2400x45",
+        "091036.73N",
+        "1051209.71E"
+      ]
+    ],
+    "VVPQ": [
+      [
+        "10L",
+        "095.71",
+        "3300x45",
+        "101027.95N",
+        "1035847.24E"
+      ],
+      [
+        "28R",
+        "275.71",
+        "3300x45",
+        "101017.26N",
+        "1040035.12E"
+      ]
+    ]
+  },
+  "withdrawnBaseRunwayRows": [
+    "VVCM | 09 | 091.54 | 1500x30 | 091039.54N | 1051015.78E",
+    "VVCM | 27 | 271.54 | 1500x30 | 091038.22N | 1051104.89E",
+    "VVPQ | 10 | 096 | 3000x45 | 101016.28N | 1035846.07E",
+    "VVPQ | 28 | 276 | 3000x45 | 101006.57N | 1040024.14E"
+  ],
+  "runwayClosure": {
+    "VVPQ": {
+      "closed": [
+        "10R",
+        "28L"
+      ],
+      "estimatedUntilUTC": "2027-06-09T23:59:00Z",
+      "source": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-70-26-approvedbycaav.pdf#page=1",
+      "associatedProceduresSuspended": true
+    }
+  },
+  "withheldADRows": [
+    "VVCI | APP | 125.100 / 121.000 / 121.500",
+    "VVCM | NDB | 305 KHZ [QL]",
+    "VVCM | MORSE | QL",
+    "VVPQ | DME | CH 24X [IPH]",
+    "VVPQ | ILS | 108.700 MHZ [IPH]",
+    "VVPQ | DME | CH 18X [IPQ]",
+    "VVPQ | ILS | 108.100 MHZ [IPQ]",
+    "VVPQ | MORSE | PQU IPH IPQ",
+    "VVVD | APP | 125.100 / 121.000 / 121.500"
+  ],
+  "newADRows": [
+    "VVCM | VOR | 112.200 MHZ [CMA]",
+    "VVCM | ILS | 108.900 MHZ [ICM]",
+    "VVCM | GP | 329.300 MHZ [ICM]",
+    "VVCM | MORSE | CMA ICM",
+    "VVCI | APP | 126.525 / 124.825 / 121.500",
+    "VVVD | APP | 126.525 / 124.825 / 121.500",
+    "VVPQ | APP | 120.375 / 119.575 / 121.500",
+    "VVPQ | ILS | 110.700 MHZ [IQC]",
+    "VVPQ | GP | 330.200 MHZ [IQC]",
+    "VVPQ | DME | CH 44X [IQC]",
+    "VVPQ | ILS | 109.500 MHZ [IQU]",
+    "VVPQ | GP | 332.600 MHZ [IQU]",
+    "VVPQ | DME | CH 32X [IQU]",
+    "VVPQ | MORSE | PQU IQC IQU"
+  ],
+  "replacementCTR": [
+    {
+      "id": "VVCM CTR",
+      "type": "CTR",
+      "classification": "D",
+      "shape": "polygon",
+      "points": [
+        [
+          9.50666667,
+          104.87277778
+        ],
+        [
+          9.49944444,
+          105.4975
+        ],
+        [
+          9.08916667,
+          105.52472222
+        ],
+        [
+          8.85,
+          105.33333333
+        ],
+        [
+          8.85333333,
+          105.0225
+        ],
+        [
+          8.97222222,
+          104.90055556
+        ]
+      ],
+      "verticalText": "GND/water–6500 FT inclusive",
+      "activationHours": "2300–1100",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-65-26-approvedbycaav.pdf#page=2",
+      "reviewRequired": true
+    },
+    {
+      "id": "VVPQ CTR",
+      "type": "CTR",
+      "classification": "D",
+      "shape": "polygon",
+      "points": [
+        [
+          10.22777778,
+          103.86444444
+        ],
+        [
+          10.20138889,
+          104.13166667
+        ],
+        [
+          10.115,
+          104.12305556
+        ],
+        [
+          10.14138889,
+          103.85583333
+        ]
+      ],
+      "verticalText": "GND/water–2500 FT inclusive",
+      "activationHours": "H24",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-50-26-approvedbyCAAV.pdf#page=2",
+      "reviewRequired": true
+    },
+    {
+      "id": "VVTS CTR",
+      "type": "CTR",
+      "classification": "C",
+      "shape": "polygon",
+      "points": [
+        [
+          10.73361111,
+          106.54944444
+        ],
+        [
+          10.82916667,
+          106.8025
+        ],
+        [
+          10.90722222,
+          106.77222222
+        ],
+        [
+          10.81166667,
+          106.51916667
+        ]
+      ],
+      "verticalText": "GND/water–2500 FT inclusive",
+      "activationHours": "H24",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-27-25-approvedbycaav.pdf#page=1",
+      "reviewRequired": true
+    },
+    {
+      "id": "VVVD CTR",
+      "type": "CTR",
+      "classification": "D",
+      "shape": "circle",
+      "lat": 21.07330556,
+      "lng": 107.38994444,
+      "radiusNM": 5.399568034557236,
+      "verticalText": "GND/water–600 M AMSL",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-41-26-approvedbyCAAV.pdf#page=1",
+      "centreSource": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-AD-2.VVVD-en-GB.html#VVVD-AD-2.19",
+      "publishedRadiusText": "10 KM (5 NM)",
+      "reviewRequired": true
+    }
+  ],
+  "compoundCTR": {
+    "id": "VVCI CTR",
+    "type": "CTR",
+    "classification": "D",
+    "shape": "circle-minus-polygon",
+    "lat": 20.81694444,
+    "lng": 106.72305556,
+    "radiusM": 10000,
+    "excludedAirspace": {
+      "id": "VVP2",
+      "type": "P",
+      "limits": "1500 M / GND",
+      "color": "#ff1a1a",
+      "activity": "Consult current AIP/SUP/NOTAM",
+      "shape": "polygon",
+      "points": [
+        [
+          20.89666667,
+          106.68472222
+        ],
+        [
+          20.88333333,
+          106.73611111
+        ],
+        [
+          20.82638889,
+          106.67222222
+        ],
+        [
+          20.84166667,
+          106.66388889
+        ]
+      ],
+      "reviewRequired": true
+    },
+    "verticalText": "GND/water–600 M AMSL",
+    "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-41-26-approvedbyCAAV.pdf#page=1",
+    "publishedRadiusText": "10 KM (5 NM)",
+    "reviewRequired": true
+  },
+  "pending": [
+    "Confirm VVPQ new ARP and radio aid antenna coordinates if required; procedure chart frequencies verified and replaced",
+    "Confirm AIP SUP date-specific applicability (NOTAM ingestion excluded by owner)",
+    "Complete missing ATS/PRD geometries",
+    "Publish corrected charts and enroute",
+    "Exclude VVLT SUP 61/26 and 62/26 (listed-invalid)"
+  ]
+}

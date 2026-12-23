@@ -1,0 +1,54 @@
+name: Vietnam supplemental chart page bundles (review only)
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_sup_chart_bundle.py'
+      - '.github/workflows/vietnam-sup-chart-bundle-review.yml'
+  workflow_dispatch:
+    inputs:
+      base_chart_run:
+        description: 'Successful matching edition base chart run ID'
+        required: true
+        default: '51201484320'
+      inventory_run:
+        description: 'Successful matching edition official SUP inventory run ID'
+        required: true
+        default: '51201484414'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pymupdf==1.26.7 numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.inventory_run || '51201484414' }}
+          name: VN-official-SUP-inventory-review
+          path: ${{ runner.temp }}/sup
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.base_chart_run || '51201484320' }}
+          pattern: VN-chart*
+          path: ${{ runner.temp }}/base
+      - name: Prepare pinned AIP base and compare official SUP pages
+        run: |
+          set -euo pipefail
+          for g in VVTS VVPC VVCM VVPQ VVCI VVDH VVVD VVCT; do
+            mv "$RUNNER_TEMP/base/VN-charts-$g" "$RUNNER_TEMP/base/$g"
+          done
+          python tools/vietnam_sup_chart_review.py --inventory "$RUNNER_TEMP/sup" --dates AirNavFlow/packs/VN/supplement-date.review.json --catalogue "$RUNNER_TEMP/base/VN-chart-catalogue/chart.catalogue.json" --output "$RUNNER_TEMP/sup-chart-review.json"
+          python tools/vietnam_sup_chart_bundle.py --inventory "$RUNNER_TEMP/sup" --review "$RUNNER_TEMP/sup-chart-review.json" --dates AirNavFlow/packs/VN/supplement-date.review.json --base "$RUNNER_TEMP/base" --out "$RUNNER_TEMP/vn-sup-charts"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VN-SUP-chart-page-candidates
+          path: ${{ runner.temp }}/vn-sup-charts/
+          retention-days: 14

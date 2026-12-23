@@ -1,0 +1,353 @@
+{
+  "code": "VN",
+  "targetDate": "2026-12-24",
+  "reviewedSnapshot": "2026-12-22",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "portal": "https://aim.vatm.vn/index.php?option=com_content&view=category&id=71%3Aaip-sup&layout=blog&Itemid=156&lang=en",
+  "portalSHA256": "e5d6b579233e0f5a2e853bde2c0dd27a5b692c60425dc70f1f9c6cefc3bc823a",
+  "artifactRun": 51075616220,
+  "artifactID": 17554815971,
+  "listedValid": 29,
+  "listedInvalid": 18,
+  "archivedCount": 31,
+  "applicabilityVerified": false,
+  "records": [
+    {
+      "id": "71/26",
+      "scope": "VVPQ procedure chart replacements and suspensions",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-13",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-71-26-approvedbycaav.pdf",
+      "sha256": "f8433fe760cf65e95d4926ed0cf265c89a18a328bffedcc57d262597b6c014ce",
+      "pages": 30
+    },
+    {
+      "id": "70/26",
+      "scope": "VVPQ runway closure and aerodrome charts",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-13",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-70-26-approvedbycaav.pdf",
+      "sha256": "aeceaaf92767c8aeb14c1423db6cf2c95f9d4739df55b71cca8455a112eb4298",
+      "pages": 26
+    },
+    {
+      "id": "69/26",
+      "scope": "VVRG stands and runway loading",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-08",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-69-26-approvedbycaav.pdf",
+      "sha256": "82c6d2b9b18569b6eaeb3986d641b97363a85bd322f0d6aa4996d744688a361c",
+      "pages": 2
+    },
+    {
+      "id": "68/26",
+      "scope": "VVDN runway works and restrictions",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-03",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-68-26-approvedbycaav.pdf",
+      "sha256": "ec4d05ef6e4cac9a14f35b4efb8fa3ac69e2d327331c1e8e250792a0bfb3ba9b",
+      "pages": 3
+    },
+    {
+      "id": "67/26",
+      "scope": "VVCM obstacles",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-67-26-approvedbycaav.pdf",
+      "sha256": "2f066ce7407c30c1ef7bdf64839291ed8278f5d2834ead93c199297072df6fd5",
+      "pages": 2
+    },
+    {
+      "id": "66/26",
+      "scope": "VVCT procedure charts and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-66-26-approvedbycaav.pdf",
+      "sha256": "c1f805bbc5274169f3c559b02fdb13f1b82d1abdeb57a4d510cae92a1fa6ff4c",
+      "pages": 32
+    },
+    {
+      "id": "65/26",
+      "scope": "VVCM CTR, W18, NDB withdrawal and chart replacements",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-65-26-approvedbycaav.pdf",
+      "sha256": "6729bc7e72c9047e8bcee30a9ee9f84232bed0805667fea7d50b4141caba5ff8",
+      "pages": 24
+    },
+    {
+      "id": "64/26",
+      "scope": "VVCM reopening, ARP, runway and aerodrome data",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-64-26-approvedbycaav.pdf",
+      "sha256": "a73e09f77e66fee3edbf928743b9a98af655563f529d39d29e55c6154360b145",
+      "pages": 11
+    },
+    {
+      "id": "63/26",
+      "scope": "ERC-2 replacement page 2",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-63-26-approvedbycaav.pdf",
+      "sha256": "829675d92f849de5cc70d2bff98d4a57fefd77191a2316e5958750a59cc30ae9",
+      "pages": 2
+    },
+    {
+      "id": "58/26",
+      "scope": "VVDN stand and ground chart corrections",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-29",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-58-26-approvedbycaav.pdf",
+      "sha256": "79e0eb4223e7ff62388bbbe91b01722d816aef6cc21c908bf45961f61d279a05",
+      "pages": 8
+    },
+    {
+      "id": "57/26",
+      "scope": "VVPQ obstacles",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-20",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-57-26-approvedbycaav.pdf",
+      "sha256": "9cfcbe0cdd71b97bf44e7c222982943cc5e3a7f9d4f954b0925e051335a4428e",
+      "pages": 2
+    },
+    {
+      "id": "56/26",
+      "scope": "VVPQ surveillance chart replacement",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-11-26",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-56-26-approvedbycaav.pdf",
+      "sha256": "622f039dd0531614a9db69c16a8b479ba647049d009595a4cf984803352591bd",
+      "pages": 2
+    },
+    {
+      "id": "53/26",
+      "scope": "VVTS crane obstacles",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-25",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-53-26-approvedbycaav.pdf",
+      "sha256": "be078c1d98df5bf65a0cf9b880be2bc9d06ecbb6fb0f36836ea18de00f50049a",
+      "pages": 3
+    },
+    {
+      "id": "52/26",
+      "scope": "VVPC parallel runway data and procedures",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-29",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-52-26-approvedbycaav.pdf",
+      "sha256": "231b30bbdd9b505652ae3ef555d2a8eebacbb7210897cc0deffe506624a22929",
+      "pages": 63
+    },
+    {
+      "id": "50/26",
+      "scope": "VVPQ TMA and CTR and charts",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-10-01",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-50-26-approvedbyCAAV.pdf",
+      "sha256": "ba69c8be5f08944397ef72741d1a6f0570e5d0e700bca71e1f927e975032fbd9",
+      "pages": 6
+    },
+    {
+      "id": "46/26",
+      "scope": "ERC-1 replacement page 2",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-03",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-46-26-approvedbyCAAV.pdf",
+      "sha256": "29362c1e9e7c5b64f3b643e546154454d776f3caa867712682d187b5cccdd391",
+      "pages": 2
+    },
+    {
+      "id": "42/26",
+      "scope": "VVCI APP contingency airspace",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-03",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-42-26-approvedbycaav.pdf",
+      "sha256": "18d96eb8c4f085ce332f1faa035277240ad0afbfc377b785c985e9543eacabdc",
+      "pages": 4
+    },
+    {
+      "id": "41/26",
+      "scope": "VVCI and VVVD TMA/CTR and charts",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-09-03",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/VV-eSUP-41-26-approvedbyCAAV.pdf",
+      "sha256": "4ebb4eef7792daad7ebbc0960f5036e888924b6f09d0533129235bc45d02e063",
+      "pages": 58
+    },
+    {
+      "id": "33/26",
+      "scope": "VVCI stand operations",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-06-30",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-33-26-approvedbycaav.pdf",
+      "sha256": "33547488cd828e8bef62e2d482e9f3303021d086771ff77c14f1667a37e75c2b",
+      "pages": 10
+    },
+    {
+      "id": "32/26",
+      "scope": "VVPQ surveillance system suspension",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-06-02",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-32-26-approvedbycaav.pdf",
+      "sha256": "4a7f7a6528a42a607c02b7f7d1ced27c3feb3c309bf632b6234edc30b1ea15a3",
+      "pages": 1
+    },
+    {
+      "id": "25/26",
+      "scope": "VVTS crane; printed expiry before target",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-04-09",
+      "reviewStatus": "printed-end-before-target-check-extension-or-supersession",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/vv-esup-25-26-approvedbycaav.pdf",
+      "sha256": "6245367d69d037298239f27cebaa420465deaa42337b640f206606ad4e507d94",
+      "pages": 1
+    },
+    {
+      "id": "15/26",
+      "scope": "VVCI temporary procedures and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-04-16",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-15-26-approvedbycaav.pdf",
+      "sha256": "f702b8f49e4095029e418a6825fcff327a4be4e8d1d70da4a430d1b648423f8f",
+      "pages": 18
+    },
+    {
+      "id": "14/26",
+      "scope": "VVDH temporary procedures and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-04-16",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-airac-14-26-approvedbycaav.pdf",
+      "sha256": "da14aad1e70ea03d624153309900029b99b89e8ae6108214065ba4b0bd7ce440",
+      "pages": 18
+    },
+    {
+      "id": "11/26",
+      "scope": "VVTS charts and minima",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-02-12",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-11-26-approvedbycaav.pdf",
+      "sha256": "0a67790c94bfd231b95133d756c00d75e417cf3f38a33b4e5effe7dd3b294b96",
+      "pages": 14
+    },
+    {
+      "id": "01/26",
+      "scope": "VVDH crane",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2026-01-07",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-01-26-approvedbycaav.pdf",
+      "sha256": "f743861bbbef6cef6d5cd1539039973eee5c1b4a7379df23c09cfbf171a70d43",
+      "pages": 2
+    },
+    {
+      "id": "33/25",
+      "scope": "VVDH stands",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-10-30",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-25-33-approvedbycaav.pdf",
+      "sha256": "70a1a1111e2691e0a5433ebf3b13cae7d4d9231050d53e99141459f744fab5e8",
+      "pages": 3
+    },
+    {
+      "id": "27/25",
+      "scope": "VVTS TMA/CTR and chart replacement",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-11-27",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-27-25-approvedbycaav.pdf",
+      "sha256": "701708270739281f2755abb00c5b353193fefa08ca71f426795b86c989c69a4a",
+      "pages": 114
+    },
+    {
+      "id": "26/25",
+      "scope": "VVTS TMA sectorization, ATS routes and ERC-2 (page 6 replaced by 63/26)",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-11-27",
+      "reviewStatus": "start-date-reached-confirm-end-incorporation-notam",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-26-25-approvedbycaav.pdf",
+      "sha256": "526f680b2d9eaebf1b0f7db504719eb130e34cb124991cf0bd517240f7af974f",
+      "pages": 8
+    },
+    {
+      "id": "24/25",
+      "scope": "VVCM closure; printed expiry before target, reopening SUP 64/26",
+      "listingStatus": "listed-valid",
+      "coverEffectiveDate": "2025-10-30",
+      "reviewStatus": "printed-end-before-target-check-extension-or-supersession",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/vv-esup-25-24-approvedbycaav.pdf",
+      "sha256": "f05dc6760045d9c340904f7079c9f687cd448815b3af1a805bc6d30f4d3daede",
+      "pages": 1
+    },
+    {
+      "id": "62/26",
+      "scope": "VVLT procedures; listing invalid despite target effective date",
+      "listingStatus": "listed-invalid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "listing-invalid-cover-conflict-do-not-activate",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-62-26-approvedbycaav.pdf",
+      "sha256": "78021d0b7dd6069e2a345418ed372cfab9149c01c27138318aa07680328c3e8f",
+      "pages": 40
+    },
+    {
+      "id": "61/26",
+      "scope": "VVLT AD data; listing invalid despite target effective date",
+      "listingStatus": "listed-invalid",
+      "coverEffectiveDate": "2026-12-24",
+      "reviewStatus": "listing-invalid-cover-conflict-do-not-activate",
+      "pdf": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIP-SUP/17-11/2026/vv-esup-61-26-approvedbycaav.pdf",
+      "sha256": "6965ff13d31001618b616a810a1c301a09bd990809061bba9281c92506a027ea",
+      "pages": 28
+    }
+  ],
+  "confirmedBaseMismatch": [
+    {
+      "id": "64/26",
+      "reason": "AIP base airport ARP and runway geometry differ from supplement; replace only after applicable-source reconciliation."
+    },
+    {
+      "id": "65/26",
+      "reason": "Base VVCM CTR uses withdrawn QL NDB; supplement replaces it with named six-vertex polygon and updates W18."
+    },
+    {
+      "id": "46/26",
+      "reason": "ERC-1 must use SUP chart page 2, not base chart."
+    },
+    {
+      "id": "63/26",
+      "reason": "ERC-2 replaces SUP 26/25 page 6; base chart PMTiles invalid as latest-cycle product."
+    },
+    {
+      "id": "41/26",
+      "reason": "VVCI/VVVD TMA and CTR descriptions and associated charts need reconciliation."
+    },
+    {
+      "id": "70/26",
+      "reason": "VVPQ runway closure must not be lost in Garmin schema."
+    }
+  ]
+}

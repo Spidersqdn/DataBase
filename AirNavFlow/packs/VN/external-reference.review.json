@@ -1,0 +1,281 @@
+{
+  "code": "VN",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "sources": {
+    "OurAirports": {
+      "url": "https://ourairports.com/data/airports.csv",
+      "sha256": "8de02b2b84e2188775173fc6b12e6efcc0a9f0266101df4171c5a2078d452f96",
+      "role": "independent airport cross-check; not authority for current AIRAC"
+    },
+    "ICAO2020": {
+      "url": "https://services5.arcgis.com/62o2qANhRqripAuB/ArcGIS/rest/services/ICAO_Flight_Information_Region/FeatureServer/12/query",
+      "query": "https://services5.arcgis.com/62o2qANhRqripAuB/ArcGIS/rest/services/ICAO_Flight_Information_Region/FeatureServer/12/query?where=ICAOCODE+IN+%28%27VVHN%27%2C%27VVHM%27%2C%27VLVT%27%2C%27VDPP%27%29+OR+UPPER%28FIRname%29+LIKE+%27%25HA+NOI%25%27+OR+UPPER%28FIRname%29+LIKE+%27%25HANOI%25%27+OR+UPPER%28FIRname%29+LIKE+%27%25HO+CHI+MINH%25%27&outFields=ICAOCODE%2CFIRname&returnGeometry=true&outSR=4326&f=geojson",
+      "sha256": "cd8707cf56c5f7e504e4508a23e47cd737e0848743bf8ecea9e6e5812325b7f5",
+      "edition": "2020-12-18",
+      "role": "historical comparison only; not redistributed"
+    },
+    "geoBoundariesLAO": {
+      "metadata": "https://www.geoboundaries.org/api/current/gbOpen/LAO/ADM0/",
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LAO/ADM0/geoBoundaries-LAO-ADM0.geojson",
+      "sha256": "b36d099ca399acbe70778e55fa2aae4796f569db51fec0beed8c1aef8351bd5c",
+      "metadataSHA256": "95cb40753d793bca68edeb1221d268e17b4d6dd56a797de273cde894076462ed",
+      "boundaryID": "LAO-ADM0-69401296",
+      "year": "2017",
+      "license": "Open Data Commons Open Database License 1.0",
+      "source": "OpenStreetMap, Wambacher",
+      "attribution": "© OpenStreetMap contributors; via geoBoundaries",
+      "role": "approximate land border display geometry only"
+    }
+  },
+  "checks": {
+    "airports": [
+      {
+        "icao": "VVBM",
+        "status": "cross-check-only",
+        "distanceM": 362.4,
+        "elevationDifferenceFt": -7.0,
+        "sourceType": "medium_airport",
+        "iata": "BMV"
+      },
+      {
+        "icao": "VVCA",
+        "status": "cross-check-only",
+        "distanceM": 311.6,
+        "elevationDifferenceFt": -16.0,
+        "sourceType": "small_airport",
+        "iata": "VCL"
+      },
+      {
+        "icao": "VVCI",
+        "status": "cross-check-only",
+        "distanceM": 141.6,
+        "elevationDifferenceFt": -4.0,
+        "sourceType": "large_airport",
+        "iata": "HPH"
+      },
+      {
+        "icao": "VVCM",
+        "status": "cross-check-only",
+        "distanceM": 1527.2,
+        "elevationDifferenceFt": -4.0,
+        "sourceType": "medium_airport",
+        "iata": "CAH"
+      },
+      {
+        "icao": "VVCR",
+        "status": "cross-check-only",
+        "distanceM": 301.5,
+        "elevationDifferenceFt": -6.0,
+        "sourceType": "large_airport",
+        "iata": "CXR"
+      },
+      {
+        "icao": "VVCS",
+        "status": "cross-check-only",
+        "distanceM": 385.6,
+        "elevationDifferenceFt": 0.0,
+        "sourceType": "medium_airport",
+        "iata": "VCS"
+      },
+      {
+        "icao": "VVCT",
+        "status": "cross-check-only",
+        "distanceM": 87.8,
+        "elevationDifferenceFt": -1.0,
+        "sourceType": "large_airport",
+        "iata": "VCA"
+      },
+      {
+        "icao": "VVDB",
+        "status": "cross-check-only",
+        "distanceM": 932.7,
+        "elevationDifferenceFt": 20.0,
+        "sourceType": "medium_airport",
+        "iata": "DIN"
+      },
+      {
+        "icao": "VVDH",
+        "status": "cross-check-only",
+        "distanceM": 42.6,
+        "elevationDifferenceFt": 0.0,
+        "sourceType": "medium_airport",
+        "iata": "VDH"
+      },
+      {
+        "icao": "VVDL",
+        "status": "cross-check-only",
+        "distanceM": 328.2,
+        "elevationDifferenceFt": 0.0,
+        "sourceType": "medium_airport",
+        "iata": "DLI"
+      },
+      {
+        "icao": "VVDN",
+        "status": "cross-check-only",
+        "distanceM": 137.1,
+        "elevationDifferenceFt": 3.0,
+        "sourceType": "large_airport",
+        "iata": "DAD"
+      },
+      {
+        "icao": "VVNB",
+        "status": "cross-check-only",
+        "distanceM": 158.5,
+        "elevationDifferenceFt": -4.0,
+        "sourceType": "large_airport",
+        "iata": "HAN"
+      },
+      {
+        "icao": "VVPB",
+        "status": "cross-check-only",
+        "distanceM": 171.2,
+        "elevationDifferenceFt": -1.0,
+        "sourceType": "large_airport",
+        "iata": "HUI"
+      },
+      {
+        "icao": "VVPC",
+        "status": "cross-check-only",
+        "distanceM": 783.5,
+        "elevationDifferenceFt": -18.0,
+        "sourceType": "medium_airport",
+        "iata": "UIH"
+      },
+      {
+        "icao": "VVPK",
+        "status": "cross-check-only",
+        "distanceM": 294.3,
+        "elevationDifferenceFt": -7.0,
+        "sourceType": "medium_airport",
+        "iata": "PXU"
+      },
+      {
+        "icao": "VVPQ",
+        "status": "cross-check-only",
+        "distanceM": 52.4,
+        "elevationDifferenceFt": 10.0,
+        "sourceType": "large_airport",
+        "iata": "PQC"
+      },
+      {
+        "icao": "VVRG",
+        "status": "cross-check-only",
+        "distanceM": 206.2,
+        "elevationDifferenceFt": 0.0,
+        "sourceType": "medium_airport",
+        "iata": "VKG"
+      },
+      {
+        "icao": "VVTH",
+        "status": "cross-check-only",
+        "distanceM": 910.6,
+        "elevationDifferenceFt": -6.0,
+        "sourceType": "medium_airport",
+        "iata": "TBB"
+      },
+      {
+        "icao": "VVTS",
+        "status": "cross-check-only",
+        "distanceM": 985.3,
+        "elevationDifferenceFt": 0.0,
+        "sourceType": "large_airport",
+        "iata": "SGN"
+      },
+      {
+        "icao": "VVTX",
+        "status": "cross-check-only",
+        "distanceM": 172.2,
+        "elevationDifferenceFt": -3.0,
+        "sourceType": "small_airport",
+        "iata": "THD"
+      },
+      {
+        "icao": "VVVD",
+        "status": "cross-check-only",
+        "distanceM": 318.5,
+        "elevationDifferenceFt": -2.0,
+        "sourceType": "medium_airport",
+        "iata": "VDO"
+      },
+      {
+        "icao": "VVVH",
+        "status": "cross-check-only",
+        "distanceM": 844.2,
+        "elevationDifferenceFt": 3.0,
+        "sourceType": "medium_airport",
+        "iata": "VII"
+      }
+    ],
+    "VVHN": [
+      {
+        "published": [
+          "213200N",
+          "1080000E"
+        ],
+        "distanceFromHistoricalBoundaryM": 360.4
+      },
+      {
+        "published": [
+          "213200N",
+          "1080000E"
+        ],
+        "distanceFromHistoricalBoundaryM": 360.4
+      },
+      {
+        "published": [
+          "170000N",
+          "1062400E"
+        ],
+        "distanceFromHistoricalBoundaryM": 3833.1
+      },
+      {
+        "published": [
+          "170000N",
+          "1071800E"
+        ],
+        "distanceFromHistoricalBoundaryM": 12144.6
+      },
+      {
+        "published": [
+          "171300N",
+          "1080000E"
+        ],
+        "distanceFromHistoricalBoundaryM": 0.2
+      },
+      {
+        "published": [
+          "213200N",
+          "1075800E"
+        ],
+        "distanceFromHistoricalBoundaryM": 247.5
+      }
+    ],
+    "VVDH": {
+      "excludedSqKm": 615.87,
+      "excludedAreaDifferenceVsHistoricalFIRSqKm": 50.61
+    },
+    "VVDB": {
+      "p1DistanceM": 13.5,
+      "p5DistanceM": 3.8,
+      "topologyIssue": "Self-intersection[8757.33944631371 -48990.9964076022]",
+      "discardedAreaSqM": 63.9,
+      "topologyRepair": "display approximation only; original source endpoints preserved in report"
+    },
+    "VVPK": {
+      "excludedSqKm": 1549.77,
+      "outerRadiusM": 50000,
+      "innerRadiusM": 30000,
+      "radialStart": 45,
+      "radialEnd": 156
+    },
+    "VVDN_VVPB": {
+      "overlapSqKm": 950.39,
+      "publishedOverlapLimitM": 1550
+    }
+  },
+  "errors": {
+    "VVHM": "No matching historical FIR geometry; not independently checked"
+  }
+}

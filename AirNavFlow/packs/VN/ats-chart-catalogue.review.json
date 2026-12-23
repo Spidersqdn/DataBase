@@ -1,0 +1,134 @@
+{
+  "code": "VN",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "charts": [
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-19",
+      "title": "Sectorization of Ha Noi ACC and Ho Chi Minh ACC",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/51902",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 107,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-21",
+      "title": "Responsibility Area of DAN TWR, APP, CTL and TWRs at Middle Region (Plan view)",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9116",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 108,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-23",
+      "title": "Responsibility Area of DAN TWR, APP, CTL and TWRs at Middle Region (Profile view)",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9117",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 109,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-25",
+      "title": "Noi Bai TMA Sectorization Chart – RWY 11L/R",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/130799",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 110,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-27",
+      "title": "Noi Bai TMA Sectorization Chart – RWY 29L/R",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/130798",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 111,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-29",
+      "title": "Tan Son Nhat TMA Sectorization Chart – Point Merge System – RWY 07L/R",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9431",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 112,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-31",
+      "title": "Tan Son Nhat TMA Sectorization Chart – Point Merge System – RWY 25L/R",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9125",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 113,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-33",
+      "title": "Responsibility Area of Cam Ranh APP (Plan view)",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9144",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 114,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 2.1-35",
+      "title": "Responsibility Area of Cam Ranh TWR/ APP (Profile view)",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9127",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-2.1-en-GB.html#ENR-2.1",
+      "figureNumber": 115,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 3.6-6",
+      "title": "EN-ROUTE HOLDING CHART 1",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/56131",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-3.6-en-GB.html#ENR-3.6",
+      "figureNumber": 115,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 3.6-7",
+      "title": "EN-ROUTE HOLDING CHART 2",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/56132",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-3.6-en-GB.html#ENR-3.6",
+      "figureNumber": 116,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 5.1-11",
+      "title": "Prohibited, Restricted and Danger areas chart Northern Region",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9130",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-5.1-en-GB.html#ENR-5.1",
+      "figureNumber": 116,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 5.1-13",
+      "title": "Prohibited, Restricted and Danger areas chart Middle Region",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9131",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-5.1-en-GB.html#ENR-5.1",
+      "figureNumber": 117,
+      "reviewRequired": true
+    },
+    {
+      "group": "ENR-ATS",
+      "page": "ENR 5.1-15",
+      "title": "Prohibited, Restricted and Danger areas chart Southern Region",
+      "url": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/graphics/9132",
+      "sourceUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/2026-12-24-AIRAC/html/eAIP/VV-ENR-5.1-en-GB.html#ENR-5.1",
+      "figureNumber": 118,
+      "reviewRequired": true
+    }
+  ]
+}
