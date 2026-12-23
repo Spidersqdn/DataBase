@@ -2,6 +2,7 @@
 import argparse,json,re
 from pathlib import Path
 from urllib.parse import urljoin
+
 EXPECTED={'ENR-2.1':9,'ENR-3.6':2,'ENR-5.1':3}
 def build(refs):
     x=json.loads(refs.read_text());charts=[]
@@ -18,7 +19,7 @@ def build(refs):
             elif sec=='ENR-3.6':
                 assert row[0].split()[-1]==title.split()[-1]
             else:assert name.casefold()==title.casefold(),(name,title)
-            charts.append(dict(group='ENR-ATS',page=row[1],title=title,url=urljoin(s['sourceUrl'],'../graphics/'+graphic),sourceUrl=s['sourceUrl'],figureNumber=int(num),reviewRequired=True))
+            charts.append(dict(group='ENR-ATS',page=row[1],title=title,url=s['sourceUrl'].split('/html/',1)[0]+'/graphics/'+graphic,sourceUrl=s['sourceUrl'],figureNumber=int(num),reviewRequired=True))
     return dict(code='VN',effectiveDate='2026-12-24',releaseReady=False,notForNavigation=True,charts=charts)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('refs',type=Path);p.add_argument('out',type=Path);a=p.parse_args();result=build(a.refs);a.out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print(len(result['charts']))
