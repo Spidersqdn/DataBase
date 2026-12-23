@@ -6,13 +6,13 @@
   "issuer": "Department of Civil Aviation (Myanmar) — AIS",
   "portal": "https://ais.gov.mm/",
   "eaipPortal": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
-  "checkedAt": "2026-12-20",
+  "checkedAt": "2026-12-22",
   "effectiveDate": null,
   "amendment": null,
   "editionBase": null,
   "sourceAccess": {
-    "status": "pending",
-    "note": "Official legacy eAIP index labels a 2022 issue as current. The separate DCA amendment page provides newer replacement-page PDFs, not a verified complete consolidated current edition. Public download is not evidence of permission to redistribute or derive charts.",
+    "status": "downloaded-review-pending",
+    "note": "Official 2022 eAIP base, 2024–2026 amendment PDFs and published supplements downloaded from AIS Myanmar. Complete current edition not yet reconciled; public download does not establish rights or operational validity.",
     "redistributionPermission": "owner-confirmed",
     "evidence": [
       {
@@ -34,6 +34,18 @@
       {
         "url": "https://ais.gov.mm/wp-content/uploads/2025/07/GEN-0.2.pdf",
         "finding": "Official record lists AIRAC amendments 01/2022, 01/2024 and 01/2025 in sequence."
+      },
+      {
+        "url": "https://ais.gov.mm/wp-content/uploads/2025/07/Cover-Page.pdf",
+        "finding": "GEN 0.4 checklist present in amendment cover; use to verify page inventory against the 10 July 2025 edition."
+      },
+      {
+        "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf",
+        "finding": "GEN 0.4 checklist present in amendment cover; next effective date 24 December 2026."
+      },
+      {
+        "url": "https://ais.gov.mm/sups/",
+        "finding": "Official supplement download index observed; validity and cancellation status not yet reconciled."
       }
     ],
     "observedPublications": [
@@ -65,14 +77,15 @@
         "id": "01/2026",
         "publicationDate": "2026-11-11",
         "effectiveDate": "2026-12-24",
-        "status": "future-effective-as-of-2026-12-20",
+        "status": "future-effective-as-of-2026-12-22",
         "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf"
       }
     ],
     "missing": [
-      "Complete consolidated AIP or verified base plus all applicable amendments",
-      "Current applicable supplements",
-      "Current authorized chart set"
+      "Official clarification of GEN 0.6-2 and source self-intersecting airspace polygons; full checklist reconciliation",
+      "Current SUP/NOTAM and PIB from official AIS Pilot Portal; no account or verified export",
+      "Independent chart identity/georeferencing and remaining airspace, ENR geometry and complete validated province coverage",
+      "AIRAC 01/2026 is future-effective on 2026-12-22; actual effective edition and deployment tests pending"
     ],
     "permissionEvidence": {
       "type": "owner-attestation",
@@ -80,7 +93,49 @@
       "scope": "AirNavFlow use and publication as confirmed by project owner",
       "note": "No separate licence document independently reviewed."
     },
-    "legacyPackageUrl": "https://www.ais.gov.mm/eAIP/2022-05-30/html/index-en-GB.html"
+    "legacyPackageUrl": "https://www.ais.gov.mm/eAIP/2022-05-30/html/index-en-GB.html",
+    "reviewPlan": {
+      "candidateAmendment": "01/2026",
+      "candidateEffectiveDate": "2026-12-24",
+      "asOf": "2026-12-22",
+      "candidateStatus": "future-effective; not active",
+      "steps": [
+        "Legacy eAIP base HTML and PDF sections plus linked PDF charts obtained; reconcile official checklist.",
+        "2024 and 2025 amendment PDFs obtained; reconcile replacements against GEN 0.4.",
+        "Apply 2026 replacement pages only in separate next-edition staging; verify against its GEN 0.4.",
+        "Reconcile applicable supplements and NOTAM; review charts and database before activation."
+      ],
+      "downloadStatus": "Downloaded 434 official source files (113 HTML sections and 321 PDFs; 1,585 total PDF pages). All files individually SHA-256 verified; all PDF documents open successfully. No consolidated AIP is represented."
+    },
+    "intake": {
+      "asOf": "2026-12-22",
+      "baseEffectiveDate": "2022-02-24",
+      "basePublicationDate": "2022-05-30",
+      "baseHtmlSections": 113,
+      "baseSectionPdfs": 113,
+      "baseChartPdfs": 118,
+      "amendmentPdfsByYear": {
+        "2024": 37,
+        "2025": 24,
+        "2026": 22
+      },
+      "supplementPdfs": 7,
+      "sourceFiles": 434,
+      "pdfPages": 1585,
+      "verifiedBytes": 245993000,
+      "failedDownloadsInFinalManifest": 0,
+      "archiveSha256": "3150016dd3f689976fc4091ca17d377ebc720f7b361eb881b0bc4e6faf17f22c",
+      "pageCheck": {
+        "candidateEdition": "01/2026",
+        "numericChecklistRowsCaptured": 449,
+        "exactMachinePageDateMatches": 400,
+        "unmatched": 1,
+        "chartRowsNotAudited": true,
+        "note": "Captured subset only. 448 matched after OCR/visual/manual reconciliation; GEN 0.6-2 date conflict. 100 captured AD chart labels/date candidates matched; current edition, irregular rows and georeferencing not certified.",
+        "additionalOcrAndManualMatches": 48,
+        "totalPageDateMatches": 448
+      }
+    }
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
@@ -113,13 +168,30 @@
     "ENR 6"
   ],
   "components": {
-    "database": "pending authorised source and human review",
-    "enroute": "pending source, redistribution permission and georeferencing QA",
-    "chart": "pending source, redistribution permission and QA",
-    "garmin": "pending reviewed database and pack schema validation"
+    "database": "Review-only: 34 aerodromes, 98 candidate geometry records covering 43 of 55 unique table identifiers across ENR5.1 and ENR5.2. All accounted for, 12 withheld; ENR2 inventory only. No activation.",
+    "enroute": "67 route candidate records, 60 page-local waypoint sequences (166 rows); no validated connectivity. Two georeferenced review-only PMTiles built and checked; publisher CRS not independently certified. No operational deployment.",
+    "chart": "100 captured AD chart rows matched (94 text/OCR, 6 manual). Local 100-page review ZIP extracted and checked; index and hashes committed, no PDFs or PMTiles committed. Georeferencing, full coverage and SUP/NOTAM pending.",
+    "garmin": "Review-only: 34 airports, 98 candidate airspace records; structural QA only, no app/watch tests."
   },
   "publication": {
     "allowed": false,
-    "note": "Owner confirmed publication permission. Keep draft until complete current consolidated aviation source, charts and QA are available."
+    "note": "Owner authorized repository merge of dated review records. Review-only metadata; operational publication remains disabled pending source clarification, independent QA and app/device validation."
+  },
+  "notForNavigation": true,
+  "lastReview": {
+    "lastReviewedAt": "2026-12-23",
+    "candidateEditionEffectiveDate": "2026-12-24",
+    "sourcePageDates": {
+      "enr51Enr52": "2025-07-10",
+      "enr21": [
+        "2018-01-04",
+        "2018-09-13",
+        "2020-10-08",
+        "2022-02-24"
+      ],
+      "enrInternationalChart": "2019-01-03",
+      "enrDomesticChart": "2020-10-08"
+    },
+    "remark": "Source printed dates are not the date of independent verification or operational approval. No newer corroboration for the withheld items was found in the sources checked. Merged to repository for review only; no production activation."
   }
 }

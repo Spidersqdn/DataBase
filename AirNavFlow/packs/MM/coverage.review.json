@@ -1,0 +1,98 @@
+{
+  "code": "MM",
+  "name": "ANF-Myanmar",
+  "effectiveDate": "2026-12-24",
+  "publicationDate": "2026-11-11",
+  "source": "Myanmar DCA AIS",
+  "sourceUrl": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "status": "future-effective-machine-review",
+  "numericChecklist": {
+    "captured": 449,
+    "matched": 448,
+    "unmatched": {
+      "GEN0.6-2": "checklist 10 JUL 2025; source page printed 01 JUL 2025"
+    },
+    "method": "exact machine label/date + visual checklist/OCR + manual checks; not complete checklist"
+  },
+  "aerodromes": 34,
+  "aerodromesOmitted": 0,
+  "aerodromesChecklistMatched": 34,
+  "enr51Identifiers": 53,
+  "candidateGeometries": 98,
+  "chartCandidates": 188,
+  "unresolved": [
+    "GEN 0.6-2 date conflict and irregular checklist rows",
+    "12 ENR5.1/5.2 identifiers withheld due to unresolved source geometry/vertical limitations; eight PTN sectors are radial-model candidates with residuals; ENR2 remains unconsolidated.",
+    "Static offline scope excludes NOTAM integration; verify current official AIP/SUP/NOTAM separately before flight.",
+    "Complete independent AD chart identity/georeferencing and ENR tile visual/aeronautical review",
+    "Validated province features in full aviation database, route coverage, schema/preflight and app/device testing",
+    "AIRAC 01/2026 effective 24 Dec 2026; not yet current"
+  ],
+  "coveredAirspaceIdentifiers": 41,
+  "airspaceSourceInvalidPolygons": [
+    "VYR48",
+    "VYR49",
+    "VYR50A",
+    "VYR51A",
+    "VYR51B",
+    "VYR51C",
+    "VYR51D"
+  ],
+  "airportTableReview": {
+    "airportsWithDetectedTables": 34,
+    "rowsBySection": {
+      "runway": 68,
+      "atsAirspace": 35,
+      "communication": 62,
+      "navigationAid": 48
+    }
+  },
+  "routeIndexCandidates": 67,
+  "routeWaypointSequenceCandidates": 60,
+  "routeWaypointRows": 166,
+  "capturedADChartRowsMatched": 100,
+  "chartReviewArchiveVerifiedPages": 100,
+  "supplementFilesReviewed": 7,
+  "geographicReferenceArtifact": {
+    "workflowRun": 50622722654,
+    "artifactId": 17364847104,
+    "scope": "geographic only",
+    "status": "successful existing workflow, not aviation pack"
+  },
+  "enrouteRasterReview": {
+    "charts": 2,
+    "edgeObservations": 264,
+    "interiorChecks": 14,
+    "tiles": 6410,
+    "minZoom": 5,
+    "maxZoom": 10,
+    "status": "private review; no navigation or deployment"
+  },
+  "enrCrossSectionReview": {
+    "enr51": 53,
+    "enr52": 52,
+    "union": 55,
+    "covered": 43,
+    "withheld": 12,
+    "records": 98,
+    "new": 24
+  },
+  "lastReview": {
+    "lastReviewedAt": "2026-12-23",
+    "candidateEditionEffectiveDate": "2026-12-24",
+    "sourcePageDates": {
+      "enr51Enr52": "2025-07-10",
+      "enr21": [
+        "2018-01-04",
+        "2018-09-13",
+        "2020-10-08",
+        "2022-02-24"
+      ],
+      "enrInternationalChart": "2019-01-03",
+      "enrDomesticChart": "2020-10-08"
+    },
+    "remark": "Source printed dates are not the date of independent verification or operational approval. No newer corroboration for the withheld items was found in the sources checked. Merged to repository for review only; no production activation."
+  }
+}

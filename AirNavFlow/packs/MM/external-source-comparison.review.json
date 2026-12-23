@@ -1,0 +1,470 @@
+{
+  "code": "MM",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "checkedAt": "2026-12-23",
+  "scope": "External and historical comparison only, not operational validation",
+  "sources": [
+    {
+      "url": "https://www.icao.int/APAC/APAC%20eANP/APAC%20ANP%20Volume%20I_Updated_May%202025.pdf#page=49",
+      "result": "Published ANP does not contain final Yangon FIR description; entry pending incorporation."
+    },
+    {
+      "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2026/SAIOSEACG5/Papers/A4%20WP09_Regional-Air-Navigation-Plan-Update-Secretariat-Rev.1.pdf#page=73",
+      "result": "Working paper gives draft boundary description but explicitly requires Bangladesh and Thailand coordination for realignment; not an adopted FIR boundary."
+    },
+    {
+      "url": "https://www.icao.int/sites/default/files/APAC/Meetings/2022/2022%20ATM-SG-10/3-Working%20Papers/WP12-Bangladesh-Efforts-on-FIR-Amendment-Process-and-the-Impact-of-the-Delay-on-the-Finalization-of-Dhaka-FIR-Description.pdf#page=1",
+      "result": "Bangladesh documented a gap between the published descriptions; no claim that it is currently unresolved beyond the 2026 working paper."
+    },
+    {
+      "url": "https://aim-india.aai.aero.in/eAIP_Archive/02-11-2023/eAIP/IN-ENR%202.1-en-GB.html",
+      "result": "Kolkata FIR historical shared western meridian is consistent with Myanmar ENR2.1; not a complete independent polygon."
+    },
+    {
+      "url": "https://aip.caat.or.th/2026-09-03-AIRAC/html/eAIP/VT-ENR-2.1-en-GB.html",
+      "result": "Bangkok FIR description confirms eastern national-border relationship; not a complete boundary or sector reconciliation."
+    },
+    {
+      "url": "https://swim-eurocontrol.atlassian.net/wiki/spaces/AIX/pages/243798405/Myanmar",
+      "result": "2016 Myanmar AIXM sample, explicitly non-operational; not current independent evidence."
+    },
+    {
+      "url": "https://www.icao.int/aeronautical-geospatial-data-services",
+      "result": "ICAO offers FIR GIS source for purchase; data not obtained."
+    },
+    {
+      "url": "https://storage.openaip.net/openaip-system-exports/mm_asp.geojson",
+      "result": "Attempted public export endpoint based on third-party OpenAIP export documentation; retrieval unsuccessful; no coverage conclusion."
+    },
+    {
+      "url": "https://www.indoavis.co.id/main/search.php?obj=ad&rSearch=AIRSPC&sid=&tKeyword=VYYF",
+      "result": "Indexed search evidence corroborates SURBUNG CTR and ACC sector information, but direct page access failed. No date/version verified."
+    },
+    {
+      "url": "https://indoavis.co.id/main/search.php?obj=ad&rSearch=AIRSPC&sid=&tKeyword=VYKI",
+      "result": "Indexed provider result represents KANTI ATZ upper as 1500 FT STD, while official AD prints FL 1500 STD. This is a suspected source notation issue, not an authorized correction; withhold until clarified."
+    },
+    {
+      "url": "https://ais.gov.mm/wp-content/uploads/2024/09/AD-2.VYKI_.pdf#page=2",
+      "result": "Official AD table contains anomalous FL 1500 STD; earlier official 2016 AD confirms this persisted."
+    },
+    {
+      "url": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-5.1-en-GB.html",
+      "result": "Historical VYD1, VYD10 descriptions reproduce ambiguity; historical VYD24/25 upper values agree with one of two current alternatives, not proof of which current record supersedes; VYD9 still dynamic; VYR48 not found."
+    },
+    {
+      "url": "https://ais.gov.mm/wp-content/uploads/2026/11/Cover-Page.pdf#page=4",
+      "result": "Future-effective checklist retains 2025 ENR5.1/5.2 and ENR2.1 pages dated 2018, 2020 and 2022."
+    }
+  ],
+  "atsComparison": {
+    "totalAdRows": 35,
+    "compared": 25,
+    "matched": 25,
+    "method": "Manually identified historical official ENR2.1 names, radius, center, numeric vertical limits and class; compared to existing AD2.17 extracted rows. Rounded whole-second coordinates permitted up to 0.03 NM. Numeric altitude comparison alone does not establish a common altitude datum or current operational validity. Historical ENR pages and AD rows are from the same AIS, not independent human review.",
+    "maxCenterDifferenceNM": 0.01013,
+    "rows": [
+      {
+        "icao": "VYAN",
+        "name": "ANN CTR",
+        "adRowIndex": 0,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 10,
+        "centerDifferenceNM": 0.00891,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYBG",
+        "name": "BAGAN CTR",
+        "adRowIndex": 2,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 30,
+        "centerDifferenceNM": 0.00628,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYBM",
+        "name": "BANMAW CTR",
+        "adRowIndex": 3,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.00304,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYBP",
+        "name": "BOKPYINN CTR",
+        "adRowIndex": 4,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 10,
+        "centerDifferenceNM": 0.00951,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYDW",
+        "name": "DAWEI CTR",
+        "adRowIndex": 5,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 30,
+        "centerDifferenceNM": 0.00804,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYFS",
+        "name": "SURBUNG CTR",
+        "adRowIndex": 7,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2022-05-30/pdf/amdt.pdf#page=32",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.0043,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYHH",
+        "name": "HEHO CTR",
+        "adRowIndex": 8,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 35,
+        "centerDifferenceNM": 0.00742,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYHL",
+        "name": "HOMMALINN CTR",
+        "adRowIndex": 10,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 25,
+        "centerDifferenceNM": 0.00482,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYKG",
+        "name": "KENGTUNG CTR",
+        "adRowIndex": 11,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.00401,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYKI",
+        "name": "KANTI CTR",
+        "adRowIndex": 13,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.00836,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYKL",
+        "name": "KALAY CTR",
+        "adRowIndex": 15,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.00436,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYKP",
+        "name": "KYAUKPYU CTR",
+        "adRowIndex": 17,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.0075,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYKT",
+        "name": "KAWTHOUNG CTR",
+        "adRowIndex": 18,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.00855,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYLK",
+        "name": "LOIKAW CTR",
+        "adRowIndex": 19,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.00848,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYMD",
+        "name": "MANDALAY CTR",
+        "adRowIndex": 21,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 35,
+        "centerDifferenceNM": 0.0034,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYMD",
+        "name": "MANDALAY TMA",
+        "adRowIndex": 22,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 60,
+        "centerDifferenceNM": 0,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYMS",
+        "name": "MONG-HSAT CTR",
+        "adRowIndex": 25,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.0038,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYMY",
+        "name": "MONYWAR CTR",
+        "adRowIndex": 26,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 10,
+        "centerDifferenceNM": 0.0074,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYNT",
+        "name": "NAYPYITAW TMA",
+        "adRowIndex": 27,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 60,
+        "centerDifferenceNM": 0,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYPA",
+        "name": "HPA-AN CTR",
+        "adRowIndex": 28,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 10,
+        "centerDifferenceNM": 0.00526,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYPU",
+        "name": "PAKHOKKU CTR",
+        "adRowIndex": 29,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 10,
+        "centerDifferenceNM": 0.01013,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYTD",
+        "name": "THANDWE CTR",
+        "adRowIndex": 30,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2020-12-22/pdf/amdt.pdf#page=33",
+        "historicalRadiusNM": 35,
+        "centerDifferenceNM": 0.00591,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYTL",
+        "name": "TACHILEIK CTR",
+        "adRowIndex": 31,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 20,
+        "centerDifferenceNM": 0.0071,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYYY",
+        "name": "MINGALADON CTR",
+        "adRowIndex": 33,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 40,
+        "centerDifferenceNM": 0,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      },
+      {
+        "icao": "VYYY",
+        "name": "MINGALADON TMA",
+        "adRowIndex": 34,
+        "historicalSource": "https://www.ais.gov.mm/eAIP/2018-11-22-AIRAC/html/eAIP/ENR-2.1-en-GB.html",
+        "historicalRadiusNM": 60,
+        "centerDifferenceNM": 0,
+        "radiusMatch": true,
+        "numericVerticalMatch": true,
+        "classMatch": true,
+        "matched": true,
+        "reviewRequired": true
+      }
+    ],
+    "notCompared": [
+      {
+        "adRowIndex": 1,
+        "icao": "VYBG",
+        "name": "NYAUNG U ATZ"
+      },
+      {
+        "adRowIndex": 6,
+        "icao": "VYFS",
+        "name": "SURBUNG ATZ"
+      },
+      {
+        "adRowIndex": 9,
+        "icao": "VYHL",
+        "name": "HOMMALINN ATZ"
+      },
+      {
+        "adRowIndex": 12,
+        "icao": "VYKI",
+        "name": "KANTI ATZ"
+      },
+      {
+        "adRowIndex": 14,
+        "icao": "VYKL",
+        "name": "KALAY ATZ"
+      },
+      {
+        "adRowIndex": 16,
+        "icao": "VYKP",
+        "name": "KYAUKPYU ATZ"
+      },
+      {
+        "adRowIndex": 20,
+        "icao": "VYMD",
+        "name": "MANDALAY ATZ"
+      },
+      {
+        "adRowIndex": 23,
+        "icao": "VYMN",
+        "name": "MANAUNG CTR"
+      },
+      {
+        "adRowIndex": 24,
+        "icao": "VYMS",
+        "name": "MONG-HSAT ATZ"
+      },
+      {
+        "adRowIndex": 32,
+        "icao": "VYYY",
+        "name": "MINGALADON ATZ"
+      }
+    ]
+  },
+  "withheldStatus": {
+    "ids": [
+      "VYR48",
+      "VYR49",
+      "VYR50A",
+      "VYR51A",
+      "VYR51B",
+      "VYR51C",
+      "VYR51D",
+      "VYD1",
+      "VYD9",
+      "VYD10",
+      "VYD24",
+      "VYD25"
+    ],
+    "remaining": 12,
+    "decision": "No current authoritative alternate source found sufficient to resolve these issues; keep all withheld.",
+    "sourcePrintedDate": "2025-07-10",
+    "remark": "Last checked 23 Dec 2026. No newer authoritative resolution was found in the sources checked; original values are not treated as confirmed current. Withheld from navigation and operational publication."
+  },
+  "outcome": "No production navigation data changed; preserve draft, all release gates and separate NOTAM checking. Further direct AIS clarification and licensed/validated dataset may help.",
+  "lastReviewedAt": "2026-12-23"
+}

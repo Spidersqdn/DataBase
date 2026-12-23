@@ -1,0 +1,956 @@
+{
+  "code": "MM",
+  "name": "ANF-Myanmar",
+  "effectiveDate": "2026-12-24",
+  "publicationDate": "2026-11-11",
+  "source": "Myanmar DCA AIS",
+  "sourceUrl": "https://www.ais.gov.mm/eAIP/history-en-GB.html",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "status": "future-effective-machine-review",
+  "entries": [
+    {
+      "file": "base-pdf/AD%202.VYBP-VAC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/AD1.3-ADIndex-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/Contents-of-the-Initial-Notification.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR%201.6-RCAGCov.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR,P205.1-VYR20.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR-1.6-RadarCov.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR-5.1-DELTA-AIRAC-2018-2.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR1.1-VFRROUTES-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR3.1-DOM-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR3.1-INTL-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR3.5-Contigency-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR5.1-SHANTE-NON-AIRAC-15-MAR-2017-02-2017.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/ENR5.1-TRNG-AIRAC-2018-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/GEN-0.1-3.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/GEN-3.5-reporting-points.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/GEN2.5-Radio-Facility-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/GEN3-4-TELEGRAPH-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/GEN3-4-TELEPHONE-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/GEN3.6-SAR-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYAN-ADC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYAN-VAC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBG-ADC-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBG-NDB18-AIRAC-AMDT-2018-04-COR.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBG-NDB36-AIRAC-AMDT-2018-04-COR.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBG-VORDME18-AIRAC-2018-01.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBG-VORDME36-AIRAC-2018-01.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBM-ADC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBM-IAC-15.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBM-IAC-33.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYBP-ADC-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYDW-ADC-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYDW-IAC-NDB-16.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYDW-VOR16-AIRAC-AMDT-02-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYFS-ADC-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYFS-VOR18-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYHH-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYHH-VOR-DME36-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYHL-ADC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYHL-IAC-16.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYHL-IAC-34.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKG-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKG-IAC-30.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKG-NDB12-AIRAC-AMDT-02-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKI-ADC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKI-IAC-NDB-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKL-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKL-NDB28-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKP-ADC-AIRAC-2018.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKP-IAC-18.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKP-IAC-36.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYKT-IAC-NDB-27.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYLK-ADC-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYLK-IAC-NDB-19.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYLS-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYLS-VAC-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-ADC-AIRAC-AMDT-01-2022.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-ADC-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-IMIA-ILS-DME-RWY17-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-NDB-DME-RWY17-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-NDB-DME-RWY35-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-VOR-DME-RWY17-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-VOR-DME-RWY35-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMD-feeder.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYME-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYME-NDB18-AIRAC-2018-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYME-NDB36-AIRAC-2018-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMK-ADC-AIRAC-2018-2.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMK-IAC-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMK-IAC-22.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMK-VORDME04-AIRAC-2018-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMK-VORDME22-AIRAC-2018-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMM-ADC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMM-IAC-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMM-IAC-22.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMN-NDB16-AIRAC-AMDT-02-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMN-NDB34-AIRAC-AMDT-02-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMS-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMS-IAC-NDB-12.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMW-ADC.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMW-IAC-01.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMW-IAC-19.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYMY-AD-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYNT-ADC-AMDT-2019-01.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYNT-DVORDME16-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYNT-DVORDME34-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYNT-ILSDME16-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYNT-NDB16-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYNT-NDB34-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPN-ADC-AIRAC-2018-03.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPN-NDB06-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPN-NDB24-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPN-VORDME06-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPN-VORDME24-AIRAC-2016-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPT-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPT-IAC-17.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYPT-IAC-35.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYSW-ADC-AIRAC-2018-2.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYSW-VOR29-AIRAC-AMDT-02-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYSW-VORDME11-AIRAC-2018-01.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTD-ADC-AIRAC-AMDT-01-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTD-IAC-02.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTD-IAC-20.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTD-VORDME02-AIRAC-2018-01-CorVersion.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTL-ADC-AIRAC-2018-01-CorVersion.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTL-IAC-NDB-22.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYTL-VORDME22-AIRAC-2018-01.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-AD-LAYOUT-AIRAC-AMDT-01-2022.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-AD-LAYOUT-AIRAC-AMDT-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-ADC-02-2020.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-ILSY-RWY21-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-ILSY-RWY21-AIRAC-AMDT-2022.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-ILSZ-RWY21-AIRAC-AMDT-01-2019.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-NDBDME03-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-TMA-AIRAC-2018-2.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-VFR-PRO-AIRAC-2018-2.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "base-pdf/VYYY-VORDME21-AIRAC-AMDT-2018-04.pdf",
+      "pages": 1,
+      "status": "base-graphic-candidate; check supersession"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYAN_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYAN_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYBG_.pdf",
+      "page": 4,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYBG_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYDW_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYDW_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYFS_.pdf",
+      "page": 4,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYFS_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYHH_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYHH_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKG_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKG_.pdf",
+      "page": 4,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKG_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKL_.pdf",
+      "page": 4,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKL_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKT_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYKT_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYLS_.pdf",
+      "page": 2,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYLS_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMD_.pdf",
+      "page": 6,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMD_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYME_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMK_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMK_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMM_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMS_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYMS_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYNT_.pdf",
+      "page": 9,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYNT_.pdf",
+      "page": 11,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYPN_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYPN_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYPT_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYPT_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYTL_.pdf",
+      "page": 3,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYTL_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2024/AD-2.VYYY_.pdf",
+      "page": 11,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYBG_.pdf",
+      "page": 6,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYBG_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYDW_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYDW_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYKG_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYKG_.pdf",
+      "page": 6,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYKG_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYMD_.pdf",
+      "page": 8,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYMD_.pdf",
+      "page": 11,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYME_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYME_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYMK_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYMK_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYNT_.pdf",
+      "page": 9,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYNT_.pdf",
+      "page": 11,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYTL_.pdf",
+      "page": 5,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYTL_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYYY_.pdf",
+      "page": 13,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2025/AD-2.VYYY_.pdf",
+      "page": 17,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYAS_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYBG_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYHL_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYKL_.pdf",
+      "page": 6,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYKL_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYMD_.pdf",
+      "page": 13,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYMS_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYNT_.pdf",
+      "page": 11,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYTL_.pdf",
+      "page": 7,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "amdt/2026/AD-2.VYYY_.pdf",
+      "page": 17,
+      "status": "amendment-chart-title candidate; checklist/visual audit needed"
+    },
+    {
+      "file": "sup/AIRAC-AIP-SUP-FOR-ANISAKANVYASVOR-PROCEDURE.pdf",
+      "pages": 2,
+      "status": "supplement candidate; applicability not reconciled"
+    },
+    {
+      "file": "sup/AIRAC-AIP-SUP-FOR-MYEIKVYME-PBN-PROCEDURE-NEW.pdf",
+      "pages": 2,
+      "status": "supplement candidate; applicability not reconciled"
+    },
+    {
+      "file": "sup/AIRAC-AIP-SUP-FOR-MYEIKVYME-PBN-PROCEDURE.pdf",
+      "pages": 4,
+      "status": "supplement candidate; applicability not reconciled"
+    },
+    {
+      "file": "sup/AIRAC-AIP-SUP-FOR-MYEIKVYME-PBN-SIDs-and-STARs-PROCEDURE.pdf",
+      "pages": 12,
+      "status": "supplement candidate; applicability not reconciled"
+    },
+    {
+      "file": "sup/AIRAC-AIP-SUP_VYME-RNP1-SID-STAR_Operating-Procedure.pdf",
+      "pages": 6,
+      "status": "supplement candidate; applicability not reconciled"
+    },
+    {
+      "file": "sup/SUP-04-2023-ATFM_YGN.pdf",
+      "pages": 4,
+      "status": "supplement candidate; applicability not reconciled"
+    },
+    {
+      "file": "sup/VYME_PBN-APP-CHARTS.pdf",
+      "pages": 2,
+      "status": "supplement candidate; applicability not reconciled"
+    }
+  ],
+  "limitations": [
+    "Candidate inventory, not unique current charts. Some image-only charts may be missed. No georeferencing or PMTiles."
+  ]
+}

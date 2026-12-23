@@ -1,0 +1,3906 @@
+{
+  "code": "MM",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "airports": {
+    "VYAN": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "181°",
+            "2591 M x 30 M",
+            "60,781 KG Concrete",
+            "194649.09N 0940135.80E",
+            "16.0M"
+          ],
+          [
+            "36",
+            "001°",
+            null,
+            null,
+            "194529.65N 0940133.03E",
+            "15.7M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "ANN CTR Circle: radius 10 NM, 2000 FT AMSL centred at GND 194609.37N 0940134.41E ARP D",
+            "ANN TOWER",
+            "ANN TOWER: EN HO",
+            "7000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "ANN TOWER",
+            "ANN TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYAN_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "AN",
+            "385 kHz",
+            "HO",
+            "194647.64N0940141.34E",
+            "Not applicable",
+            "Coverage: 80 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYAS": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "03",
+            "026°",
+            "3048 M x 61 M",
+            "395,987 KG Concrete",
+            "215636.51N0962400.59E",
+            "947.9M"
+          ],
+          [
+            "21",
+            "206°",
+            null,
+            null,
+            "215806.46N0962445.14E",
+            "953.9M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "ANISAKANCONTROLTOWER",
+            "ANISAKAN TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYAS_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "AS",
+            "345 kHz",
+            "HO",
+            "215715.66N 0962409.59E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ],
+          [
+            "DVOR/DME",
+            "ASN",
+            "112.7 MHz / 74X",
+            "HO",
+            "215715.67N 0962409.39E",
+            "959.7m",
+            "Coverage: 50 NM Em: A9W"
+          ],
+          [
+            "ILS/DME/GP",
+            "IASN",
+            "CH 40X/ 335 MHZ",
+            "O H",
+            "215759.22N 0962436.90E",
+            "959 m",
+            "Coverage: 10 NM Glide slope:3.3° Em: A3E RWY 21"
+          ],
+          [
+            "ILS/LLZ",
+            "IASN",
+            "110.3 MHz",
+            "O H",
+            "215631.57N 0962358.24E",
+            "Not applicable",
+            "Coverage: 12 NM Em: A3E RWY 21"
+          ]
+        ]
+      }
+    ],
+    "VYBG": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "180°",
+            "2590 M x 45 M",
+            "75500 KG Asphalt Concrete",
+            "THR: 211126.45N 0945549.63E",
+            "THR: 96.2M"
+          ],
+          [
+            "36",
+            "000°",
+            null,
+            null,
+            "THR: 211002.11N 0945548.91E",
+            "THR: 109.3M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2020-10-08",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NYAUNG U ATZ Circle: radius 10 NM, 4000 FT AMSL centred at GND 211044.28N 0945549.27E ARP C",
+            "BAGAN TOWER",
+            "NYAUNG U TOWER: EN HO",
+            "8000 FT",
+            "Nil"
+          ],
+          [
+            "NYAUNG U CTR Circle: radius 30 NM, FL 170 STD centred at GND 211044.28N 0945549.27E ARP B",
+            "BAGAN APPROACH CONTROL OFFICE",
+            "NYAUNG U APPROACH: EN HO",
+            "8000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2020-10-08",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "BAGAN APPROACH CONTROL OFFICE",
+            "NYAUNG U APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "BAGAN TOWER",
+            "NYAUNG U TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2020-10-08",
+          "file": "amdt/2026/AD-2.VYBG_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "BGN",
+            "114.9 MHz CH 96X",
+            "HO",
+            "211010.33N 0945541.35E",
+            "64 M",
+            "Coverage 70 NM Em: A9WNON"
+          ],
+          [
+            "NDB",
+            "BGN",
+            "335 kHz",
+            "HO",
+            "211035.50N 0945543.30E",
+            "Not applicable",
+            "Coverage 100 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYBM": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-07-16",
+          "file": "amdt/2024/AD-2.VYBM_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "15",
+            "149°",
+            "2286 M x 30 M",
+            "33,112 kg Concrete and asphalt",
+            "241646.55N 0971428.84E",
+            "114.3M"
+          ],
+          [
+            "33",
+            "329°",
+            null,
+            null,
+            "241543.43N 0971511.56E",
+            "115.3M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBM.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "BANMAW CTR Circle: radius 20 NM, FL 130 STD centred at GND 241614.99N 0971450.20E ARP C",
+            "BANMAW APPROACH CONTROL",
+            "BANMAW APPROACH: EN HO",
+            "10000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBM.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "BANMAW APPROACH CONTROL",
+            "BANMAW APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "BANMAW TOWER",
+            "BANMAW TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYBM.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "BM",
+            "320 kHz",
+            "HO",
+            "241609.58N 0971454.59E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYBP": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYBP_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "17",
+            "166°",
+            "3048 M x 30 M",
+            "395,987 KG Concrete",
+            "110945.62N 0984358.10E",
+            "13.3M"
+          ],
+          [
+            "35",
+            "346°",
+            null,
+            null,
+            "110809.44N 0984422.65E",
+            "26.1M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYBP_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "BOKPYINN CTR Circle: radius 10 NM, 2000 FT AMSL centred at GND 110857.56N 0984410.37E ARP E",
+            "BOKPYINN TOWER",
+            "BOKPYINNTOWER: EN HO",
+            "7000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYBP_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "BOKPYINN TOWER",
+            "BOKPYINN TOWER: EN",
+            "Primary: 118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      }
+    ],
+    "VYDW": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "16",
+            "157.00°",
+            "3657 M x 30 M",
+            "53/R/C/W/T Concrete",
+            "140632.71N 0981205.61E",
+            "22.3M"
+          ],
+          [
+            "34",
+            "337.00°",
+            null,
+            null,
+            "140455.87N 0981248.26E",
+            "25.6M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DAWEI CTR Circle: radius 30 NM, FL 130 STD centred at GND 140550.55N 0981224.18E ARP C",
+            "DAWEI APPROACH CONTROL",
+            "DAWEI APP: EN HO",
+            "6000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DAWEIAPPROACHCONTROL",
+            "DAWEI APP: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "DAWEI TOWER",
+            "DAWEI TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYDW_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "DWI",
+            "CH 57X 112 MHz",
+            "H24",
+            "140602.02N 0981224.49E",
+            "98 FT",
+            "Coverage: 180 NM Em:"
+          ]
+        ]
+      }
+    ],
+    "VYFS": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "177.00° TRUE Nil MAG",
+            "1829 M x 30 M",
+            "44/F/C/Y/T Asphalt Concrete",
+            "THR: 225650.47N 0933653.10E Nil",
+            "THR: 1832.3M"
+          ],
+          [
+            "36",
+            "357.00° TRUE Nil MAG",
+            null,
+            null,
+            "THR: 225551.16N 0933657.28E Nil",
+            "THR: 1817.9M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2022-02-24",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "SURBUNG ATZ Circle: radius 5 NM, centred 8000 FT AMSL at GND 225620.81N 0933655.19E ARP C",
+            "SURBUNG TOWER",
+            "SURBUNGTWR:EN HO",
+            "13000 FT",
+            "Nil"
+          ],
+          [
+            "SURBUNG CTR Circle: radius 20 NM, FL 150 STD centred at GND 225620.81N 0933655.19E ARP C",
+            "SURBUNG APPROACH CONTROL",
+            "SURBUNG APPROACH CONTROL: EN",
+            "13000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2022-02-24",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "SURBUNG APPROACH CONTROL",
+            "SURBUNG APPROACH CONTROL: EN",
+            "119.700 MHz",
+            "",
+            "Nil"
+          ],
+          [
+            "SURBUNG TOWER",
+            "SURBUNG TWR: EN",
+            "118.100 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2022-02-24",
+          "file": "amdt/2024/AD-2.VYFS_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "SBG",
+            "CH 94X 114.7 MHz",
+            "HO",
+            "225512.83N 0933659.99E",
+            "6134 FT",
+            "Coverage: 50 NM Em: A9W"
+          ]
+        ]
+      }
+    ],
+    "VYHH": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "181.00°",
+            "2591 M x 46 M",
+            "68,039 KG Bitumen",
+            "204531.40N 0964731.46E",
+            "1199.4M"
+          ],
+          [
+            "36",
+            "001.00°",
+            null,
+            null,
+            "204407.33N 0964731.09E",
+            "1171.5M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "HEHO CTR Circle: radius 35 NM, FL 130 STD centred at GND 204449.36N 0964731.28E ARP C",
+            "HEHO APPROACH CONTROL",
+            "HEHO APPROACH: EN HO",
+            "11000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "HEHO APPROACH CONTROL",
+            "HEHO APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "HEHO TOWER",
+            "HEHO TOWER: EN",
+            "118.100 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYHH_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "HHO",
+            "113.2 MHz CH 79X",
+            "HO",
+            "204452.90N 0964723.74E",
+            "Not applicable",
+            "Coverage: 70 NM Em: A9WN0N"
+          ]
+        ]
+      }
+    ],
+    "VYHL": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-07-16",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "16",
+            "160°",
+            "3657 M x 61 M",
+            "395,987 KG Concrete",
+            "245451.91N 0945429.67E",
+            "166.5M"
+          ],
+          [
+            "34",
+            "340°",
+            null,
+            null,
+            "245259.85N 0945512.91E",
+            "162.5M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "HOMMALINN ATZ Circle: radius 5 NM, centred 2500 FT AMSL at GND 245355.88N 0945451.29E ARP C",
+            "HOMMALINN TOWER",
+            "HOMMALINN TOWER: EN HO",
+            "13000 FT",
+            "Nil"
+          ],
+          [
+            "HOMMALINN CTR Circle: radius 25 NM, FL 130 STD centred at GND 245355.88N 0945451.29E ARP C",
+            "HOMMALIN APPROACH",
+            "HOMMALINN APPROACH: EN HO",
+            "13000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "HOMMALIN APPROACH",
+            "HOMMALINN APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "HOMMALINN TOWER",
+            "HOMMALINN TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYHL_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "HL",
+            "255 kHz",
+            "HO",
+            "245342.09N0945447.53E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYKG": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "12",
+            "122.00°",
+            "2438 M x 46 M",
+            "60,781 KG Asphalt Concrete",
+            "211826.45N 0993732.42E",
+            "824.4M"
+          ],
+          [
+            "30",
+            "302.00°",
+            null,
+            null,
+            "211745.64N 0993845.29E",
+            "824.5M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KENGTUNG CTR Circle: radius 20 NM, FL 130 STD centred at GND 211805.94N 0993808.75E ARP C",
+            "KENGTUNG APPROACH CONTROL",
+            "KENGTUNG APPROACH: EN HO",
+            "11000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KENGTUNG APPROACH CONTROL",
+            "KENGTUNG APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KENGTUNG TOWER",
+            "KENGTUNG TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYKG_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KG",
+            "400 kHz",
+            "HO",
+            "211809.84N 0993750.01E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ],
+          [
+            "DVOR/DME",
+            "KTG",
+            "CH 103X 115.6 MHz",
+            "HO",
+            "211823.34N 0993748.00E",
+            "2736 FT",
+            "Coverage: 50 NM Em: A9W"
+          ]
+        ]
+      }
+    ],
+    "VYKI": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKI_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "03",
+            "035.00°",
+            "1829 M x 30 M",
+            "23,000 KG Bitumen",
+            "255855.57N 0954011.10E",
+            "203.9M"
+          ],
+          [
+            "21",
+            "215.00°",
+            null,
+            null,
+            "255941.62N 0954045.44E",
+            "204.7M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYKI_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KANTI ATZ Circle: radius 15 NM, FL 1500 STD centred at GND 255919.49N 0954028.88E ARP C",
+            "KANTI TOWER",
+            "KANTI TWR: EN HO",
+            "13000 FT",
+            "Nil"
+          ],
+          [
+            "KANTI CTR Circle: radius 20 NM, FL 130 STD centred at GND 255919.49N 0954028.88E ARP C",
+            "KANTI APPROACH CONTROAL OFFICE",
+            "KANTI APP: EN HO",
+            "13000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYKI_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KANTI APPROACH CONTROAL OFFICE",
+            "KANTI APP: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KANTI TOWER",
+            "KANTI TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYKI_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KI",
+            "230 kHz",
+            "HO",
+            "255925.82N 0954042.23E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYKL": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-10-08",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "10",
+            "098.00°",
+            "2133 M x 30 M",
+            "33,112 KG Bitumen",
+            "231124.86N 0940218.75E",
+            "133.8M"
+          ],
+          [
+            "28",
+            "278.00°",
+            null,
+            null,
+            "231116.35N 0940333.26E",
+            "123.1M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KALAY ATZ Circle: radius 5 NM, centred 2000 FT AMSL at GND 231119.79N 0940303.17E ARP C",
+            "KALAY TOWER",
+            "KALAY TOWER: EN HO",
+            "12000 FT",
+            "Nil"
+          ],
+          [
+            "KALAY CTR Circle: radius 20 NM, FL 130 STD centred at GND 231119.79N 0940303.17E ARP C",
+            "KALAY APPROACH CONTROL",
+            "KALAY APPROACH: EN HO",
+            "12000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KALAY APPROACH CONTROL",
+            "KALAY APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KALAY TOWER",
+            "KALAY TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYKL_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KL",
+            "225 kHz",
+            "HO",
+            "231119.44N 0940330.61E",
+            "Not applicable",
+            "Coverage 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYKP": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-07-16",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "180°",
+            "2286 M x 30 M",
+            "33,112 KG Bitumen",
+            "192558.43N 0933204.84E",
+            "2.8M"
+          ],
+          [
+            "36",
+            "360°",
+            null,
+            null,
+            "192444.30N 0933204.90E",
+            "2.7M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KYAUKPYU ATZ Circle: radius 5 NM, centred 2000 FT AMSL at GND 192535.57N 0933204.86E ARP C",
+            "KYAUKPYU TOWER",
+            "KYAUKPYU TOWER: EN HO",
+            "5000 FT",
+            "Nil"
+          ],
+          [
+            "KYAUKPYU CTR Circle: radius 20 NM, FL 130 STD centred at GND 192535.57N 0933204.86E ARP C",
+            "KYAUKPYU APPROACH",
+            "KYAUKPYU APPROACH: EN HO",
+            "5000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2018-01-04",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KYAUKPYU APPROACH",
+            "KYAUKPYU APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KYAUKPYU TOWER",
+            "KYAUKPYU TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYKP.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KP",
+            "250 kHz",
+            "HO",
+            "192545.10N 0933211.90E",
+            "Not applicable",
+            "Coverage 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYKT": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "02",
+            "018°",
+            "1829 M x 46 M",
+            "60,781 KG Concrete and asphalt",
+            "100229.43N 0983207.74E",
+            "10.3M"
+          ],
+          [
+            "20",
+            "198°",
+            null,
+            null,
+            "100325.84N 0983226.14E",
+            "12.4M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KAWTHOUNG CTR Circle: radius 20 NM, FL 130 STD centred at GND 100258.55N 0983217.25E C",
+            "KAWTHOUNG APPROACH CONTROL",
+            "KAWTHOUNG APPROACH: EN HO",
+            "4000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "KAWTHOUNG APPROACH CONTROL",
+            "KAWTHOUNG APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "KAWTHOUNG TOWER",
+            "KAWTHOUNG TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYKT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "KT",
+            "290 kHz",
+            "HO",
+            "100300.03N0983224.25E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYKU": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYKU.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "04",
+            "040°",
+            "3048 M x 30 M",
+            "395,987 KG Concrete",
+            "-",
+            "-"
+          ],
+          [
+            "22",
+            "220°",
+            null,
+            null,
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "VYLK": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "01",
+            "005.00°",
+            "2133 M x 23 M",
+            "22,727 KG Bitumen",
+            "194104.66N 0971251.64E",
+            "893.4M"
+          ],
+          [
+            "19",
+            "185.00°",
+            null,
+            null,
+            "194214.04N 0971256.88E",
+            "893.8M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "LOIKAW CTR Circle: radius 20 NM, FL 130 STD centred at GND 194130.32N 0971253.58E ARP C",
+            "LOIKAW APPROACH CONTROL",
+            "LOIKAW APPROACH: EN HO",
+            "10000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "LOIKAW APPROACH CONTROL",
+            "LOIKAW APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "LOIKAW TOWER",
+            "LOIKAW TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2018-09-13",
+          "file": "base-section-pdf/AD-2.VYLK.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "LK",
+            "295 kHz",
+            "HO",
+            "194125.64N0971247.79E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYLS": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-10-08",
+          "file": "base-section-pdf/AD-2.VYLS.pdf",
+          "page": 4
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "01",
+            "005°",
+            "1600 M x 30 M",
+            "22,727 KG Bitumen",
+            "225813.90N 0974506.47E",
+            "766.9M"
+          ],
+          [
+            "19",
+            "185°",
+            null,
+            null,
+            "225905.86N 0974510.96E",
+            "760.3M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYLS_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "LASHIO TOWER",
+            "LASHIO TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYLS_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "LSO",
+            "370 kHz",
+            "HO",
+            "225839.46N 0974519.43E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ],
+          [
+            "DVOR/DME",
+            "LSO",
+            "116.8 MHz CH 115X",
+            "H24",
+            "225851.47N 0974515.19E",
+            "2545 FT",
+            "Coverage: 100 NM Em:"
+          ]
+        ]
+      }
+    ],
+    "VYMD": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "17",
+            "171°",
+            "4267 M x 61 M",
+            "PCR 545 /R/B/W/T Concrete",
+            "214312.21N 0955826.44E",
+            "87.3M"
+          ],
+          [
+            "35",
+            "351°",
+            null,
+            null,
+            "214055.32N 0955850.68E",
+            "91.6M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MANDALAY ATZ Circle: radius 5 NM, centred 3000 FT AMSL at GND 214203.86N 0955838.84E ARP B",
+            "AERODROME CONTROL SERVICE",
+            "MANDALAY TOWER: EN H24",
+            "6000 FT",
+            "Nil"
+          ],
+          [
+            "MANDALAY CTR Circle: radius 35 NM, FL 100 STD centred at GND 214203.86N 0955838.84E ARP B",
+            "MANDALAY APPROACH",
+            "MANDALAY APPROACH: EN H24",
+            "6000 FT",
+            "Nil"
+          ],
+          [
+            "MANDALAY TMA TMA cricle radius of 60 NM FL 200 STD centred on Mandalay FL 100 STD International Airport 214203.86N 0955838.84E ARP B",
+            "MANDALAY APPROACH",
+            "MANDALAY APPROACH: EN H24",
+            "6000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MANDALAY APPROACH",
+            "MANDALAY APPROACH: EN",
+            "119.200 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "AERODROME CONTROL SERVICE",
+            "MANDALAY TOWER: EN",
+            "118.600 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "ATIS",
+            "MANDALAY INTERNATIONAL AIRPORT INFORMATION: EN",
+            "128.500 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "GROUND MOVEMENT CONTROL SERVICE",
+            "MANDALAY GROUND CONTROL: EN",
+            "121.850 MHz",
+            "H24",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMD_.pdf",
+          "page": 7
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MIA",
+            "259 kHz",
+            "HO",
+            "214117.33N 0955912.69E",
+            "Not applicable",
+            "Coverage 50 NM Em: NON/A2A"
+          ],
+          [
+            "VOR/DME",
+            "MIA",
+            "116.3 MHz CH 110X",
+            "HO",
+            "214241.30N 0955844.45E",
+            "98 M",
+            "Coverage 100 NM Em: A9W"
+          ],
+          [
+            "ILS/GP/DME CAT I",
+            "IMIA",
+            "329.6 MHz CH 42X",
+            "HO",
+            "214303.42N 0955833.57E",
+            "Nil",
+            "Glide slope: 3° Coverage 10 NM Em: R3E RWY 17"
+          ],
+          [
+            "ILS/LLZ CAT I",
+            "IMIA",
+            "110.5 MHz",
+            "HO",
+            "214045.00N 0955852.72E",
+            "Not applicable",
+            "Coverage 12 NM Em: R3E RWY 17"
+          ]
+        ]
+      }
+    ],
+    "VYME": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "183.00°",
+            "2743 M x 61 M",
+            "57,500Kg Asphalt Concrete",
+            "122708.46N 0983718.10E",
+            "18.9M"
+          ],
+          [
+            "36",
+            "003.00°",
+            null,
+            null,
+            "122540.00N 0983713.86E",
+            "9.6M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MYEIK APPROACH CONTROL OFFICE",
+            "MYEIK APPROACH: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "MYEIK TOWER",
+            "MYEIK TOWER: EN",
+            "118.100 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYME_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "ME",
+            "300 kHz",
+            "HO",
+            "122700.24N 0983710.87E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYMK": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2025-07-10",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "04",
+            "037.00°",
+            "2133 M x 46 M",
+            "33,112 KG Asphalt Concrete",
+            "252233.69N 0972050.22E",
+            "144.0M"
+          ],
+          [
+            "22",
+            "217.00°",
+            null,
+            null,
+            "252329.82N 0972135.05E",
+            "147.5M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MYITKYINA APPROACH CONTROL",
+            "MYITKYINA APP: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "MYITKYINA TOWER",
+            "PAMTI TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2025/AD-2.VYMK_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MK",
+            "275 kHz",
+            "HO",
+            "252301.15N 0972125.54E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ],
+          [
+            "DVOR/DME",
+            "MKN",
+            "CH 104X 115.7 MHz",
+            "HO",
+            "252315.54N 0972130.31E",
+            "Not applicable",
+            "Coverage: 50 NM Em: A9WNON"
+          ]
+        ]
+      }
+    ],
+    "VYMM": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "04",
+            "036.00°",
+            "1615 M x 46 M",
+            "22,999 Kg Bitumen",
+            "162620.11N 0973923.21E",
+            "23.8M"
+          ],
+          [
+            "22",
+            "216.00°",
+            null,
+            null,
+            "162702.82N 0973954.82E",
+            "12.9M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MAWLAMYINE APPROACH CONTROL",
+            "MAWLAMYINE APPROACH: EN",
+            "119.700 kHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "MAWLAMYINE TOWER",
+            "MAWLAMYINE TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMM_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MM",
+            "330 kHz",
+            "HO",
+            "162635.95N 0973927.82E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYMN": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "16",
+            "158.00°",
+            "1372 M x 30 M",
+            "16,735 KG Bitumen",
+            "185100.98N 0934053.90E",
+            "12.3M"
+          ],
+          [
+            "34",
+            "338.00°",
+            null,
+            null,
+            "185019.91N 0934112.15E",
+            "13.7M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MANAUNG CTR Circle: radius 5 NM, centred 3000 FT AMSL at GND 185039.61N 0934103.39E ARP E",
+            "MANAUNG TOWER",
+            "MANAUNGTOWER: EN HO",
+            "Nil",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MANAUNG TOWER",
+            "MANAUNG TOWER: EN",
+            "118.7 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYMN.pdf",
+          "page": 4
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MN",
+            "216 kHz",
+            "HO",
+            "185040.76N 0934109.36E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYMS": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2020-07-16",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "12",
+            "123°",
+            "1524 M x 30 M",
+            "20,412 KG Bitumen",
+            "203118.66N 0991508.17E",
+            "578.6M"
+          ],
+          [
+            "30",
+            "303°",
+            null,
+            null,
+            "203051.63N 0991552.22E",
+            "574.4M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MONG-HSAT ATZ Circle: radius 5 NM, centred 4000 FT AMSL at GND 203105.13N 0991530.20E ARP C",
+            "MONG-HSAT TOWER",
+            "MONG-HSAT TOWER: EN HO",
+            "11000 FT",
+            "Nil"
+          ],
+          [
+            "MONG-HSAT CTR Circle: radius 20 NM, FL 130 STD centred at GND 203105.13N 0991530.20E ARP C",
+            "MONG-HSAT APPROACH CONTROL OFFICE",
+            "MONG-HSAT APPROACH: EN HO",
+            "11000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MONG-HSAT APPROACH CONTROL OFFICE",
+            "MONG-HSAT APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "MONG-HSAT TOWER",
+            "MONG-HSAT TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYMS_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MS",
+            "312 kHz",
+            "HO",
+            "203101.37N 0991525.61E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYMW": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-01-03",
+          "file": "amdt/2024/AD-2.VYMW_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "01",
+            "008.00°",
+            "2591 M x 61 M",
+            "165,000 KG Concrete",
+            "THR: 200831.30N 0945759.88E",
+            "THR: 84.4M"
+          ],
+          [
+            "19",
+            "188.00°",
+            null,
+            null,
+            "THR: 200954.51N 0945813.93E",
+            "THR: 90.9M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMW.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MAGWAY TOWER",
+            "MAGWAY TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYMW.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MW",
+            "305 kHz",
+            "HO",
+            "200940.26N 0945829.04E",
+            "Not applicable",
+            "Coverage 100 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYMY": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYMY_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "181.00°",
+            "2591 M x 30 M",
+            "68,039 KG Asphalt Concrete",
+            "221409.86N 0950538.52E",
+            "79.4M"
+          ],
+          [
+            "36",
+            "001.00°",
+            null,
+            null,
+            "221245.68N 0950534.31E",
+            "80.3M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2018-09-13",
+          "file": "amdt/2024/AD-2.VYMY_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MONYWAR CTR Circle: radius 10 NM, 4000 FT AMSL centred at GND 221327.77N 0950536.41E ARP E",
+            "MONYWAR TOWER",
+            "MONYWAR TOWER: EN HO",
+            "7000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2018-09-13",
+          "file": "amdt/2024/AD-2.VYMY_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MONYWAR TOWER",
+            "MONYWAR TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2018-09-13",
+          "file": "amdt/2024/AD-2.VYMY_.pdf",
+          "page": 2
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "MY",
+            "570 kHz",
+            "HO",
+            "221308.83N0950540.49E",
+            "Not applicable",
+            "Coverage: 60NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYNT": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "16",
+            "158.00°",
+            "3657 M x 61 M",
+            "56/R/A/W/T Concrete",
+            "193819.63N 0961139.32E",
+            "89.7M"
+          ],
+          [
+            "34",
+            "338.00°",
+            null,
+            null,
+            "193629.96N 0961227.84E",
+            "89.9M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NAYPYITAW TMA TMA circle radius of 60 NM FL 170 STD centred on Nay Pyi Taw FL 130 STD International Airport 193724.78N0961203.60E. ARP B",
+            "NAYPYITAW APRROACH CONTROL",
+            "NAYPYITAW APPROACH: EN H24",
+            "9000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NAYPYITAW APRROACH CONTROL",
+            "NAYPYITAW APPROACH: EN",
+            "134.500 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "NAYPYITAW GROUND",
+            "NAYPYITAW GROUND: EN",
+            "121.900 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "NAYPYITAW TOWER",
+            "NAYPYITAW TOWER: EN",
+            "118.700 MHz",
+            "H24",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYNT_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "NPT",
+            "113.7 MHz CH 84X",
+            "H24",
+            "193734.59N 0961144.50E",
+            "91.96M",
+            "Coverage: 100 NM Em: A9W"
+          ],
+          [
+            "NDB",
+            "NT",
+            "390 kHz",
+            "H24",
+            "193757.20N 0961204.04E",
+            "Not applicable",
+            "Coverage: 80 NM Em: NON/A2A"
+          ],
+          [
+            "ILS/GP/DME CAT I",
+            "INPT",
+            "334.4 MHz CH 38X",
+            "H24",
+            "193807.60N 0961140.17E",
+            "91.77M",
+            "Glide slope: 3° Coverage 10 NM Em: R3E RWY 16"
+          ],
+          [
+            "ILS/LLZ CAT I",
+            "INPT",
+            "110.1 MHz",
+            "H24",
+            "193622.14N 0961231.38E",
+            "Not applicable",
+            "Coverage 12 NM Em: R3E RWY 16"
+          ]
+        ]
+      }
+    ],
+    "VYPA": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "03",
+            "032.00°",
+            "1371 M x 30 M",
+            "20,412 KG Bitumen",
+            "165318.91N 0974017.94E",
+            "12.7M"
+          ],
+          [
+            "21",
+            "212.00°",
+            null,
+            null,
+            "165357.08N 0974041.94E",
+            "12.5M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "HPA-AN CTR Circle: radius 10 NM, 1500 FT AMSL centred at GND 165338.29N 0974030.13E D",
+            "HPA-AN CONTROL TOWER",
+            "HPA-AN TWR: EN HO",
+            "9000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "HPA-AN CONTROL TOWER",
+            "HPA-AN TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2017-09-14",
+          "file": "base-section-pdf/AD-2.VYPA.pdf",
+          "page": 4
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "PA",
+            "365 kHz",
+            "HO",
+            "165331.62N0974030.48E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYPN": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "06",
+            "064°",
+            "2835 M x 61 M",
+            "165,000 KG Concrete",
+            "164823.25N 0944542.93E",
+            "4.0M"
+          ],
+          [
+            "24",
+            "244°",
+            null,
+            null,
+            "164902.58N 0944706.11E",
+            "4.0M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "PATHEIN APPROACH CONTROL",
+            "PATHEIN APP: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "PATHEIN TOWER",
+            "PATHEIN TWR: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPN_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "PTN",
+            "415 kHz",
+            "HO",
+            "164847.16N 0944646.90E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ],
+          [
+            "VOR/DME",
+            "PTN",
+            "115.6 MHz CH 103X",
+            "H24",
+            "164831.28N 0944610.38E",
+            "37 FT",
+            "Coverage: 180 NM Em:"
+          ]
+        ]
+      }
+    ],
+    "VYPT": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 1
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "35",
+            "354.00°",
+            "2591 M x 30 M",
+            "60,781 KG Bitumen",
+            "271858.88N 0972540.60E",
+            "464.7M"
+          ],
+          [
+            "17",
+            "174.00°",
+            null,
+            null,
+            "272022.47N 0972529.70E",
+            "438.5M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "PUTAO APPROACH CONTROL OFFICE",
+            "PUTAO APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "PUTAO TOWER",
+            "PUTAO TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPT_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "NDB",
+            "PT",
+            "340 kHz",
+            "HO",
+            "271933.78N 0972526.96E",
+            "Not applicable",
+            "Coverage 80 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYPU": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "18",
+            "181°",
+            "2591 M x 30 M",
+            "68,039 KG Asphalt Concrete",
+            "212501.56N 0950642.51E",
+            "106.8M"
+          ],
+          [
+            "36",
+            "001°",
+            null,
+            null,
+            "212337.39N 0950638.70E",
+            "96.3M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "PAKHOKKU CTR Circle: radius 10 NM, 2000 FT AMSL centred at GND 212419.48N 0950640.60E ARP E",
+            "AERODROME CONTROL SERVICE",
+            "PAKHOKKU TOWER: EN HO",
+            "7000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2017-09-14",
+          "file": "amdt/2024/AD-2.VYPU_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "AERODROME CONTROL SERVICE",
+            "PAKHOKKU TOWER: EN",
+            "118.100 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      }
+    ],
+    "VYSW": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2019-12-05",
+          "file": "amdt/2024/AD-2.VYSW_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "11",
+            "105.00°",
+            "2286 M x 46 M",
+            "33,112 KG Concrete and asphalt",
+            "THR: 200808.84N 0925135.65E",
+            "THR: 9.7M"
+          ],
+          [
+            "29",
+            "285.00°",
+            null,
+            null,
+            "THR: 200750.70N 0925252.35E",
+            "THR: 11.8M"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-2.VYSW.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "SITTWE APPROCH",
+            "SITTWE APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "SITTWE TOWER",
+            "SITTWE TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2019-06-20",
+          "file": "base-section-pdf/AD-2.VYSW.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "STW",
+            "CH 100X 115.3 MHz",
+            "HO",
+            "200758.48N0925243.36E",
+            "11 M",
+            "Coverage: 70 NM Em: A9WNON"
+          ]
+        ]
+      }
+    ],
+    "VYTD": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2024/AD-2.VYTD_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "02",
+            "021.00°",
+            "2439 M x 30 M",
+            "40,823 Kg Asphalt Concrete",
+            "182714.01N 0941749.55E",
+            "3.3M"
+          ],
+          [
+            "20",
+            "201.00°",
+            null,
+            null,
+            "182828.43N 0941818.31E",
+            "14.2M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYTD.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "THANDWE CTR Circle: radius 35 NM, FL 130 STD centred at GND 182738.35N 0941758.94E ARP C",
+            "THANDWE APPROACH CONTROL",
+            "THANDWE APPROACH: EN HO",
+            "6000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYTD.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "THANDWE APPROACH CONTROL",
+            "THANDWE APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "THANDWE TOWER",
+            "THANDWE TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2019-12-05",
+          "file": "base-section-pdf/AD-2.VYTD.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "TDE",
+            "113 MHz CH 77X",
+            "HO",
+            "182724.17N 0941744.75E",
+            "16 M",
+            "Coverage: 70 NM Em: A9W"
+          ]
+        ]
+      }
+    ],
+    "VYTL": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 3
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "04",
+            "038.00°",
+            "2149 M x 45 M",
+            "47790 KG Asphalt Concrete",
+            "202837.83N 0995542.84E",
+            "388.7M"
+          ],
+          [
+            "22",
+            "218.00°",
+            null,
+            null,
+            "202932.81N 0995627.76E",
+            "388.2M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "TACHILEIK CTR Circle: radius 20 NM, FL 130 STD centred at GND 202905.32N 0995605.30E ARP C",
+            "TACHILEIK APPROACH",
+            "TACHILEIK APPROACH: EN HO",
+            "9000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "TACHILEIK APPROACH",
+            "TACHILEIK APPROACH: EN",
+            "119.700 MHz",
+            "HO",
+            "Nil"
+          ],
+          [
+            "TACHILEIK TOWER",
+            "TACHILEIK TOWER: EN",
+            "118.700 MHz",
+            "HO",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2026-12-24",
+          "file": "amdt/2026/AD-2.VYTL_.pdf",
+          "page": 5
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "DVOR/DME",
+            "TCL",
+            "114.5 MHz CH 92X",
+            "HO",
+            "202901.11N 0995607.75E",
+            "426 M",
+            "Coverage: 50 NM Em: A9W"
+          ],
+          [
+            "NDB",
+            "TL",
+            "375 kHz",
+            "HO",
+            "202858.33N 0995603.98E",
+            "Not applicable",
+            "Coverage: 50 NM Em: NON/A2A"
+          ]
+        ]
+      }
+    ],
+    "VYYY": [
+      {
+        "kind": "runway",
+        "source": {
+          "date": "2024-10-03",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 4
+        },
+        "columns": [
+          "rwy designations",
+          "true &mag brg",
+          "dimensions of rwy",
+          "strength (pcn) and surface of rwy and swy",
+          "thr & rwy end coordinates thr geoid undulation",
+          "thr elevation and the highest elevation of tdz of precision app rwy"
+        ],
+        "rows": [
+          [
+            "03",
+            "034.00°",
+            "3414 M x 60 M",
+            "56/R/C/X/T Concrete and asphalt",
+            "165352.58N 0960736.80E",
+            "THR: 33.6M"
+          ],
+          [
+            "21",
+            "214.00°",
+            null,
+            null,
+            "165525.45N 0960840.04E",
+            "THR: 13.1M"
+          ]
+        ]
+      },
+      {
+        "kind": "atsAirspace",
+        "source": {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "name lateral limits vertical limits class of airspace",
+          "unit providing service",
+          "call sign languages area and conditions of use hours of service",
+          "transition altitude",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MINGALADON ATZ Circle: radius 10 NM, 1500 FT AMSL centred at GND 165426.16N 0960759.66E ARP B",
+            "MINGALADON TOWER",
+            "MINGALADON TOWER: EN H24",
+            "6000 FT",
+            "Circuit pattern:RWY21 Right-hand circuit RWY03 Left-hand circuit"
+          ],
+          [
+            "MINGALADON CTR CTR circle radius of 40 NM FL 130 STD centred on Yangon GND International Airport 165426.16N0960759.66E ARP B",
+            "MINGALADON APPROACH",
+            "MINGALADON APPROACH: EN H24",
+            "6000 FT",
+            "Nil"
+          ],
+          [
+            "MINGALADON TMA TMA circle radius of 60 NM FL 170 STD centred on Yangon FL 130 STD International Airport 165426.16N 0960759.66E. ARP B",
+            "MINGALADON APPROACH",
+            "MINGALADON APPROACH: EN H24",
+            "6000 FT",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "communication",
+        "source": {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "service designation",
+          "call sign",
+          "channel",
+          "hours of operation",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "MINGALADON APPROACH",
+            "MINGALADON APPROACH: EN",
+            "119.700 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "MINGALADON TOWER",
+            "MINGALADON TOWER: EN",
+            "118.100 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "ATIS",
+            "YANGON INTERNATIONAL AIRPORT INFORMATION: EN",
+            "128.400 MHz",
+            "H24",
+            "Nil"
+          ],
+          [
+            "MINGALADON GROUND",
+            "MINGALADON GROUND:",
+            "121.900 MHz",
+            "H24",
+            "Nil"
+          ]
+        ]
+      },
+      {
+        "kind": "navigationAid",
+        "source": {
+          "date": "2022-02-24",
+          "file": "amdt/2026/AD-2.VYYY_.pdf",
+          "page": 6
+        },
+        "columns": [
+          "type of aid cat of ils/mls (mag var)",
+          "id",
+          "frequency",
+          "hours of operation",
+          "transmitting antenna coordinates",
+          "elevation of dme transmitting antenna",
+          "remarks"
+        ],
+        "rows": [
+          [
+            "VOR/DME",
+            "BGO",
+            "CH 73X 112.6 MHz",
+            "H24",
+            "171906.58N 0963111.55E",
+            "12 M",
+            "Coverage: 180 NM Em: A9W"
+          ],
+          [
+            "VOR/DME",
+            "HGU",
+            "CH 70X 112.3 MHz",
+            "H24",
+            "170449.87N 0961502.49E",
+            "15 M",
+            "12 NM from THR RWY 21 Coverage: 130 NM Em: A9W"
+          ],
+          [
+            "NDB",
+            "MDS",
+            "397 kHz",
+            "H24",
+            "165205.78N 0960621.54E",
+            "Not applicable",
+            "1.5 NM from THR 03 Coverage: 50 NM Em: NON/A2A RWY 03"
+          ]
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "limitations": [
+    "Only detected tables from date-matched AD pages; source pages split across tables may be missing.",
+    "Cells including runway dimensions may be merged or omitted. No guessed missing values; verify with official AIP and current NOTAM."
+  ]
+}

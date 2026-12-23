@@ -1,0 +1,60 @@
+{
+  "code": "MM",
+  "effectiveDate": "2026-12-24",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "entries": [
+    {
+      "id": "01/2023",
+      "source": "sup/AIRAC-AIP-SUP-FOR-MYEIKVYME-PBN-PROCEDURE.pdf",
+      "effectiveDate": "2023-09-07",
+      "status": "superseded",
+      "evidence": "05/2023 p.2 explicitly cancels 01/2023 from 2023-11-30"
+    },
+    {
+      "id": "02/2023",
+      "source": "sup/AIRAC-AIP-SUP-FOR-MYEIKVYME-PBN-SIDs-and-STARs-PROCEDURE.pdf",
+      "effectiveDate": "2023-09-07",
+      "status": "pending-current-NOTAM-and-AIP-incorporation-check",
+      "evidence": "p.6 specifies validity until incorporated in AIP"
+    },
+    {
+      "id": "03/2023",
+      "source": "sup/AIRAC-AIP-SUP_VYME-RNP1-SID-STAR_Operating-Procedure.pdf",
+      "effectiveDate": "2023-09-07",
+      "status": "pending-current-NOTAM-and-AIP-incorporation-check",
+      "evidence": "p.6 specifies validity until incorporated in AIP"
+    },
+    {
+      "id": "04/2023",
+      "source": "sup/SUP-04-2023-ATFM_YGN.pdf",
+      "effectiveDate": "2023-11-02",
+      "status": "pending-current-NOTAM-and-AIP-incorporation-check",
+      "evidence": "p.4 specifies validity until incorporated in AIP"
+    },
+    {
+      "id": "05/2023",
+      "source": "sup/AIRAC-AIP-SUP-FOR-MYEIKVYME-PBN-PROCEDURE-NEW.pdf",
+      "effectiveDate": "2023-11-30",
+      "status": "pending-current-NOTAM-and-AIP-incorporation-check",
+      "evidence": "p.2 cancels 01/2023; remains until incorporated in AIP"
+    },
+    {
+      "id": "01/2026",
+      "source": "sup/AIRAC-AIP-SUP-FOR-ANISAKANVYASVOR-PROCEDURE.pdf",
+      "effectiveDate": "2026-05-14",
+      "status": "superseded-by-future-edition-on-2026-12-24",
+      "evidence": "AMDT 01/2026 cover p.1 states AD 2.VYAS-5 supersedes this SUP; do not apply early"
+    },
+    {
+      "id": "attachment-unresolved",
+      "source": "sup/VYME_PBN-APP-CHARTS.pdf",
+      "status": "parent-SUP-and-current-revision-unconfirmed"
+    }
+  ],
+  "officialNotamAccess": "https://ais.gov.mm/",
+  "officialSupplements": "https://ais.gov.mm/sups/",
+  "limitations": [
+    "Current NOTAM and PIB are behind official pilot portal; no account access or current export available. Future-effective amendment cannot be verified as current before effective date."
+  ]
+}
