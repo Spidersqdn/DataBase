@@ -3,7 +3,7 @@
   "releaseReady": false,
   "notForNavigation": true,
   "effectiveDate": "2026-12-24",
-  "status": "source cross-section findings only; generated geometry not yet persisted or integration-tested",
+  "status": "review geometry regenerated; no operational approval",
   "sourceHashes": {
     "ENR-5.1.pdf": "cd0305b47520f2e44446877962dc7f51200c8184157235830d7ce68fa10b5404",
     "ENR-5.2.pdf": "12a0e308f7cac55128db262a5aa2d29c221305b55aabe0c687c5962fa7a4b571"
@@ -12,11 +12,11 @@
     "enr51": 53,
     "enr52": 52,
     "union": 55,
-    "existingCandidateIdentifiers": 33,
-    "newCandidateIdentifiers": 10,
+    "covered": 43,
     "withheld": 12,
-    "existingGeometryRecords": 74,
-    "newGeometryRecordsLocalOnly": 24
+    "records": 98,
+    "new": 24,
+    "existingGeometryRecords": 74
   },
   "inventory": [
     {
@@ -28,7 +28,8 @@
         19
       ],
       "status": "withheld",
-      "reason": "ENR 5.2 clarifies NM and DELTA chart confirms rounded outline; exact joins and arc construction not specified."
+      "reason": "ENR 5.2 clarifies NM and DELTA chart confirms rounded outline; exact joins and arc construction not specified.",
+      "candidateRecords": []
     },
     {
       "id": "VYD10",
@@ -39,7 +40,8 @@
         19
       ],
       "status": "withheld",
-      "reason": "Explicit vertices conflict with ideal radial description; 1.7736 NM maximum calculated boundary residual (spherical), no silent choice."
+      "reason": "Explicit vertices conflict with ideal radial description; 1.7736 NM maximum calculated boundary residual (spherical), no silent choice.",
+      "candidateRecords": []
     },
     {
       "id": "VYD21",
@@ -49,8 +51,11 @@
       "enr52StartingPages": [
         19
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 1
+      "status": "candidate",
+      "newRecords": 1,
+      "candidateRecords": [
+        "VYD21"
+      ]
     },
     {
       "id": "VYD23A",
@@ -60,7 +65,10 @@
       "enr52StartingPages": [
         19
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYD23A"
+      ]
     },
     {
       "id": "VYD23B",
@@ -70,7 +78,10 @@
       "enr52StartingPages": [
         19
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYD23B"
+      ]
     },
     {
       "id": "VYD24",
@@ -83,7 +94,8 @@
         19
       ],
       "status": "withheld",
-      "reason": "Duplicate entries in both sections have different upper limits."
+      "reason": "Duplicate entries in both sections have different upper limits.",
+      "candidateRecords": []
     },
     {
       "id": "VYD25",
@@ -96,7 +108,8 @@
         19
       ],
       "status": "withheld",
-      "reason": "Duplicate entries in both sections have different upper limits and end bearings."
+      "reason": "Duplicate entries in both sections have different upper limits and end bearings.",
+      "candidateRecords": []
     },
     {
       "id": "VYD9",
@@ -107,7 +120,8 @@
         19
       ],
       "status": "withheld",
-      "reason": "Lateral circle explicit; heights NOTAM-defined, no static vertical limits."
+      "reason": "Lateral circle explicit; heights NOTAM-defined, no static vertical limits.",
+      "candidateRecords": []
     },
     {
       "id": "VYP31",
@@ -115,7 +129,10 @@
         1
       ],
       "enr52StartingPages": [],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYP31"
+      ]
     },
     {
       "id": "VYP33",
@@ -123,7 +140,10 @@
         1
       ],
       "enr52StartingPages": [],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYP33"
+      ]
     },
     {
       "id": "VYP5",
@@ -131,7 +151,10 @@
         2
       ],
       "enr52StartingPages": [],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYP5"
+      ]
     },
     {
       "id": "VYR11",
@@ -141,7 +164,10 @@
       "enr52StartingPages": [
         1
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR11"
+      ]
     },
     {
       "id": "VYR12",
@@ -151,7 +177,10 @@
       "enr52StartingPages": [
         1
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR12"
+      ]
     },
     {
       "id": "VYR13",
@@ -161,7 +190,17 @@
       "enr52StartingPages": [
         2
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR13-S1",
+        "VYR13-S2",
+        "VYR13-S3",
+        "VYR13-S4",
+        "VYR13-S5",
+        "VYR13-S6",
+        "VYR13-S7",
+        "VYR13-S8"
+      ]
     },
     {
       "id": "VYR14",
@@ -171,8 +210,11 @@
       "enr52StartingPages": [
         2
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 1
+      "status": "candidate",
+      "newRecords": 1,
+      "candidateRecords": [
+        "VYR14"
+      ]
     },
     {
       "id": "VYR15",
@@ -182,8 +224,15 @@
       "enr52StartingPages": [
         2
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 5
+      "status": "candidate",
+      "newRecords": 5,
+      "candidateRecords": [
+        "VYR15-S1",
+        "VYR15-S2",
+        "VYR15-S3",
+        "VYR15-S4",
+        "VYR15-S5"
+      ]
     },
     {
       "id": "VYR16",
@@ -193,7 +242,10 @@
       "enr52StartingPages": [
         3
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR16"
+      ]
     },
     {
       "id": "VYR17",
@@ -203,7 +255,16 @@
       "enr52StartingPages": [
         10
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR17-S1",
+        "VYR17-S2",
+        "VYR17-S3",
+        "VYR17-S4",
+        "VYR17-S5",
+        "VYR17-S6",
+        "VYR17-S7"
+      ]
     },
     {
       "id": "VYR18",
@@ -213,7 +274,17 @@
       "enr52StartingPages": [
         12
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR18-S1",
+        "VYR18-S2",
+        "VYR18-S3",
+        "VYR18-S4",
+        "VYR18-S5",
+        "VYR18-S6",
+        "VYR18-S7",
+        "VYR18-S8"
+      ]
     },
     {
       "id": "VYR19A",
@@ -223,7 +294,10 @@
       "enr52StartingPages": [
         12
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR19A"
+      ]
     },
     {
       "id": "VYR19B",
@@ -233,7 +307,10 @@
       "enr52StartingPages": [
         13
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR19B"
+      ]
     },
     {
       "id": "VYR19C",
@@ -243,7 +320,10 @@
       "enr52StartingPages": [
         13
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR19C"
+      ]
     },
     {
       "id": "VYR19D",
@@ -253,7 +333,10 @@
       "enr52StartingPages": [
         13
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR19D"
+      ]
     },
     {
       "id": "VYR20",
@@ -263,7 +346,17 @@
       "enr52StartingPages": [
         15
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR20-S1",
+        "VYR20-S2",
+        "VYR20-S3",
+        "VYR20-S4",
+        "VYR20-S5",
+        "VYR20-S6",
+        "VYR20-S7",
+        "VYR20-S8"
+      ]
     },
     {
       "id": "VYR26",
@@ -273,7 +366,10 @@
       "enr52StartingPages": [
         14
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR26"
+      ]
     },
     {
       "id": "VYR29",
@@ -283,8 +379,14 @@
       "enr52StartingPages": [
         16
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 4
+      "status": "candidate",
+      "newRecords": 4,
+      "candidateRecords": [
+        "VYR29-S1",
+        "VYR29-S2",
+        "VYR29-S3",
+        "VYR29-S4"
+      ]
     },
     {
       "id": "VYR30",
@@ -294,8 +396,14 @@
       "enr52StartingPages": [
         16
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 4
+      "status": "candidate",
+      "newRecords": 4,
+      "candidateRecords": [
+        "VYR30-S5",
+        "VYR30-S6",
+        "VYR30-S7",
+        "VYR30-S8"
+      ]
     },
     {
       "id": "VYR37A",
@@ -305,7 +413,10 @@
       "enr52StartingPages": [
         6
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR37A"
+      ]
     },
     {
       "id": "VYR37B",
@@ -315,7 +426,10 @@
       "enr52StartingPages": [
         6
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR37B"
+      ]
     },
     {
       "id": "VYR37C",
@@ -325,7 +439,10 @@
       "enr52StartingPages": [
         6
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR37C"
+      ]
     },
     {
       "id": "VYR37D",
@@ -335,7 +452,10 @@
       "enr52StartingPages": [
         6
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR37D"
+      ]
     },
     {
       "id": "VYR39A",
@@ -345,7 +465,10 @@
       "enr52StartingPages": [
         14
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR39A"
+      ]
     },
     {
       "id": "VYR39B",
@@ -355,8 +478,11 @@
       "enr52StartingPages": [
         14
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 1
+      "status": "candidate",
+      "newRecords": 1,
+      "candidateRecords": [
+        "VYR39B"
+      ]
     },
     {
       "id": "VYR40A",
@@ -364,8 +490,11 @@
       "enr52StartingPages": [
         19
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 1
+      "status": "candidate",
+      "newRecords": 1,
+      "candidateRecords": [
+        "VYR40A"
+      ]
     },
     {
       "id": "VYR40B",
@@ -373,8 +502,11 @@
       "enr52StartingPages": [
         19
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 1
+      "status": "candidate",
+      "newRecords": 1,
+      "candidateRecords": [
+        "VYR40B"
+      ]
     },
     {
       "id": "VYR41",
@@ -384,7 +516,10 @@
       "enr52StartingPages": [
         1
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR41"
+      ]
     },
     {
       "id": "VYR42",
@@ -394,7 +529,17 @@
       "enr52StartingPages": [
         4
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR42-S1",
+        "VYR42-S2",
+        "VYR42-S3",
+        "VYR42-S4",
+        "VYR42-S5",
+        "VYR42-S6",
+        "VYR42-S7",
+        "VYR42-S8"
+      ]
     },
     {
       "id": "VYR43",
@@ -404,7 +549,10 @@
       "enr52StartingPages": [
         4
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR43"
+      ]
     },
     {
       "id": "VYR44",
@@ -414,7 +562,10 @@
       "enr52StartingPages": [
         5
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR44"
+      ]
     },
     {
       "id": "VYR45A",
@@ -424,7 +575,10 @@
       "enr52StartingPages": [
         5
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR45A"
+      ]
     },
     {
       "id": "VYR45B",
@@ -434,7 +588,10 @@
       "enr52StartingPages": [
         5
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR45B"
+      ]
     },
     {
       "id": "VYR46A",
@@ -444,7 +601,10 @@
       "enr52StartingPages": [
         6
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR46A"
+      ]
     },
     {
       "id": "VYR46B",
@@ -454,7 +614,10 @@
       "enr52StartingPages": [
         6
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR46B"
+      ]
     },
     {
       "id": "VYR47",
@@ -464,7 +627,17 @@
       "enr52StartingPages": [
         7
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR47-S1",
+        "VYR47-S2",
+        "VYR47-S3",
+        "VYR47-S4",
+        "VYR47-S5",
+        "VYR47-S6",
+        "VYR47-S7",
+        "VYR47-S8"
+      ]
     },
     {
       "id": "VYR48",
@@ -475,7 +648,8 @@
         8
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR49",
@@ -486,7 +660,8 @@
         8
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR50A",
@@ -497,7 +672,8 @@
         9
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR50B",
@@ -507,7 +683,10 @@
       "enr52StartingPages": [
         9
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR50B"
+      ]
     },
     {
       "id": "VYR51A",
@@ -518,7 +697,8 @@
         10
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR51B",
@@ -529,7 +709,8 @@
         11
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR51C",
@@ -540,7 +721,8 @@
         11
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR51D",
@@ -551,7 +733,8 @@
         11
       ],
       "status": "withheld",
-      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering.",
+      "candidateRecords": []
     },
     {
       "id": "VYR52",
@@ -561,7 +744,10 @@
       "enr52StartingPages": [
         13
       ],
-      "status": "existing candidate"
+      "status": "candidate",
+      "candidateRecords": [
+        "VYR52"
+      ]
     },
     {
       "id": "VYR53",
@@ -571,8 +757,11 @@
       "enr52StartingPages": [
         17
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 1
+      "status": "candidate",
+      "newRecords": 1,
+      "candidateRecords": [
+        "VYR53"
+      ]
     },
     {
       "id": "VYR54",
@@ -582,8 +771,15 @@
       "enr52StartingPages": [
         18
       ],
-      "status": "new candidate pending integration",
-      "newRecords": 5
+      "status": "candidate",
+      "newRecords": 5,
+      "candidateRecords": [
+        "VYR54-S1",
+        "VYR54-S2",
+        "VYR54-S3",
+        "VYR54-S4",
+        "VYR54-S5"
+      ]
     }
   ],
   "continuations": {
@@ -615,8 +811,437 @@
     "VYR54 shared limits visually checked across all five listed sectors.",
     "Older DELTA chart confirms VYD9 heights are NOTAM-defined; no guessed altitude.",
     "ENR 2.1 pages 1–9 inventoried; ATS sector and AD 2.17 reconciliation remains pending.",
-    "Local intermediate generation produced 98 candidate geometry records for 43 identifiers, but environment disconnected during rerun of integration and archive tests. These new geometry records are not committed; counts are not current repository totals.",
     "Existing ENR archive SHA256 rechecked: ec812be2496ec3919860c155b840e030cb458719d051f760320f34a75ed25cc6. Earlier published review includes 6410 tile lookup/decode checks; latest rerun did not return a completion result.",
-    "No NOTAM ingestion in static offline scope; separate official verification before flight. No production deployment."
-  ]
+    "No NOTAM ingestion in static offline scope; separate official verification before flight. No production deployment.",
+    "Regenerated from manually reviewed source transcription; candidate geometries and Garmin records included. No production activation."
+  ],
+  "boundaryEvidence": {
+    "VYR29-S1": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.92591666666667,
+            94.89358333333334
+          ],
+          "trueBearing": 45.3389,
+          "radiusNM": 10.0164,
+          "distanceToIdealBoundaryNM": 0.0592
+        },
+        {
+          "point": [
+            17.160083333333333,
+            95.14208333333335
+          ],
+          "trueBearing": 45.3417,
+          "radiusNM": 30.0453,
+          "distanceToIdealBoundaryNM": 0.1847
+        },
+        {
+          "point": [
+            17.31063888888889,
+            94.77777777777777
+          ],
+          "trueBearing": 0.8966,
+          "radiusNM": 30.141,
+          "distanceToIdealBoundaryNM": 0.141
+        },
+        {
+          "point": [
+            17.310694444444444,
+            94.77427777777778
+          ],
+          "trueBearing": 0.5152,
+          "radiusNM": 30.1419,
+          "distanceToIdealBoundaryNM": 0.1419
+        },
+        {
+          "point": [
+            16.976027777777777,
+            94.77111111111111
+          ],
+          "trueBearing": 0.5112,
+          "radiusNM": 10.0475,
+          "distanceToIdealBoundaryNM": 0.0475
+        }
+      ],
+      "maxBoundaryResidualNM": 0.1847
+    },
+    "VYR29-S2": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.92591666666667,
+            94.89358333333334
+          ],
+          "trueBearing": 45.3389,
+          "radiusNM": 10.0164,
+          "distanceToIdealBoundaryNM": 0.0164
+        },
+        {
+          "point": [
+            17.160083333333333,
+            95.14208333333335
+          ],
+          "trueBearing": 45.3417,
+          "radiusNM": 30.0453,
+          "distanceToIdealBoundaryNM": 0.0453
+        },
+        {
+          "point": [
+            16.803555555555555,
+            95.29066666666667
+          ],
+          "trueBearing": 90.5142,
+          "radiusNM": 29.9533,
+          "distanceToIdealBoundaryNM": 0.2688
+        },
+        {
+          "point": [
+            16.807111111111112,
+            94.94327777777778
+          ],
+          "trueBearing": 90.5184,
+          "radiusNM": 9.9856,
+          "distanceToIdealBoundaryNM": 0.0916
+        }
+      ],
+      "maxBoundaryResidualNM": 0.2688
+    },
+    "VYR29-S3": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.807111111111112,
+            94.94327777777778
+          ],
+          "trueBearing": 90.5184,
+          "radiusNM": 9.9856,
+          "distanceToIdealBoundaryNM": 0.0144
+        },
+        {
+          "point": [
+            16.803555555555555,
+            95.29066666666667
+          ],
+          "trueBearing": 90.5142,
+          "radiusNM": 29.9533,
+          "distanceToIdealBoundaryNM": 0.0467
+        },
+        {
+          "point": [
+            16.450277777777778,
+            95.13411111111112
+          ],
+          "trueBearing": 135.6842,
+          "radiusNM": 30.049,
+          "distanceToIdealBoundaryNM": 0.3618
+        },
+        {
+          "point": [
+            16.68927777777778,
+            94.89122222222223
+          ],
+          "trueBearing": 135.6869,
+          "radiusNM": 10.0168,
+          "distanceToIdealBoundaryNM": 0.1201
+        },
+        {
+          "point": [
+            16.794805555555556,
+            94.94266666666667
+          ],
+          "trueBearing": 94.7636,
+          "radiusNM": 9.9852,
+          "distanceToIdealBoundaryNM": 0.0148
+        },
+        {
+          "point": [
+            16.807111111111112,
+            94.94327777777778
+          ],
+          "trueBearing": 90.5184,
+          "radiusNM": 9.9856,
+          "distanceToIdealBoundaryNM": 0.0144
+        }
+      ],
+      "maxBoundaryResidualNM": 0.3618
+    },
+    "VYR29-S4": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.68927777777778,
+            94.89122222222223
+          ],
+          "trueBearing": 135.6869,
+          "radiusNM": 10.0168,
+          "distanceToIdealBoundaryNM": 0.0168
+        },
+        {
+          "point": [
+            16.450277777777778,
+            95.13411111111112
+          ],
+          "trueBearing": 135.6842,
+          "radiusNM": 30.049,
+          "distanceToIdealBoundaryNM": 0.049
+        },
+        {
+          "point": [
+            16.306694444444446,
+            94.76311111111112
+          ],
+          "trueBearing": 180.7053,
+          "radiusNM": 30.1423,
+          "distanceToIdealBoundaryNM": 0.3966
+        },
+        {
+          "point": [
+            16.64136111111111,
+            94.768
+          ],
+          "trueBearing": 180.5085,
+          "radiusNM": 10.0468,
+          "distanceToIdealBoundaryNM": 0.0892
+        }
+      ],
+      "maxBoundaryResidualNM": 0.3966
+    },
+    "VYR30-S5": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.64136111111111,
+            94.768
+          ],
+          "trueBearing": 180.5085,
+          "radiusNM": 10.0468,
+          "distanceToIdealBoundaryNM": 0.0468
+        },
+        {
+          "point": [
+            16.30666666666667,
+            94.76497222222223
+          ],
+          "trueBearing": 180.5014,
+          "radiusNM": 30.1428,
+          "distanceToIdealBoundaryNM": 0.2638
+        },
+        {
+          "point": [
+            15.971972222222222,
+            94.762
+          ],
+          "trueBearing": 180.497,
+          "radiusNM": 50.2388,
+          "distanceToIdealBoundaryNM": 0.2388
+        },
+        {
+          "point": [
+            16.221249999999998,
+            94.15172222222223
+          ],
+          "trueBearing": 225.3262,
+          "radiusNM": 50.0879,
+          "distanceToIdealBoundaryNM": 0.2982
+        },
+        {
+          "point": [
+            16.691388888888888,
+            94.64569444444444
+          ],
+          "trueBearing": 225.3337,
+          "radiusNM": 10.0153,
+          "distanceToIdealBoundaryNM": 0.0583
+        }
+      ],
+      "maxBoundaryResidualNM": 0.2982
+    },
+    "VYR30-S6": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.691388888888888,
+            94.64569444444444
+          ],
+          "trueBearing": 225.3337,
+          "radiusNM": 10.0153,
+          "distanceToIdealBoundaryNM": 0.0153
+        },
+        {
+          "point": [
+            16.221249999999998,
+            94.15172222222223
+          ],
+          "trueBearing": 225.3262,
+          "radiusNM": 50.0879,
+          "distanceToIdealBoundaryNM": 0.0879
+        },
+        {
+          "point": [
+            16.814333333333334,
+            93.90072222222223
+          ],
+          "trueBearing": 270.5145,
+          "radiusNM": 49.9365,
+          "distanceToIdealBoundaryNM": 0.4484
+        },
+        {
+          "point": [
+            16.810111111111112,
+            94.59580555555556
+          ],
+          "trueBearing": 270.5151,
+          "radiusNM": 9.9863,
+          "distanceToIdealBoundaryNM": 0.0909
+        }
+      ],
+      "maxBoundaryResidualNM": 0.4484
+    },
+    "VYR30-S7": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.810111111111112,
+            94.59580555555556
+          ],
+          "trueBearing": 270.5151,
+          "radiusNM": 9.9863,
+          "distanceToIdealBoundaryNM": 0.0137
+        },
+        {
+          "point": [
+            16.814333333333334,
+            93.90072222222223
+          ],
+          "trueBearing": 270.5145,
+          "radiusNM": 49.9365,
+          "distanceToIdealBoundaryNM": 0.0635
+        },
+        {
+          "point": [
+            17.404833333333332,
+            94.1588888888889
+          ],
+          "trueBearing": 315.6964,
+          "radiusNM": 50.0907,
+          "distanceToIdealBoundaryNM": 0.615
+        },
+        {
+          "point": [
+            16.92802777777778,
+            94.64772222222223
+          ],
+          "trueBearing": 315.6862,
+          "radiusNM": 10.0169,
+          "distanceToIdealBoundaryNM": 0.12
+        }
+      ],
+      "maxBoundaryResidualNM": 0.615
+    },
+    "VYR30-S8": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.92802777777778,
+            94.64772222222223
+          ],
+          "trueBearing": 315.6862,
+          "radiusNM": 10.0169,
+          "distanceToIdealBoundaryNM": 0.0169
+        },
+        {
+          "point": [
+            17.404833333333332,
+            94.1588888888889
+          ],
+          "trueBearing": 315.6964,
+          "radiusNM": 50.0907,
+          "distanceToIdealBoundaryNM": 0.0907
+        },
+        {
+          "point": [
+            17.645333333333333,
+            94.77752777777778
+          ],
+          "trueBearing": 0.5206,
+          "radiusNM": 50.2347,
+          "distanceToIdealBoundaryNM": 0.5123
+        },
+        {
+          "point": [
+            17.310694444444444,
+            94.77427777777778
+          ],
+          "trueBearing": 0.5152,
+          "radiusNM": 30.1419,
+          "distanceToIdealBoundaryNM": 0.271
+        },
+        {
+          "point": [
+            16.976027777777777,
+            94.77111111111111
+          ],
+          "trueBearing": 0.5112,
+          "radiusNM": 10.0475,
+          "distanceToIdealBoundaryNM": 0.0896
+        }
+      ],
+      "maxBoundaryResidualNM": 0.5123
+    },
+    "VYD10": {
+      "publishedPoints": [
+        {
+          "point": [
+            16.572944444444445,
+            96.12777777777777
+          ],
+          "trueBearing": 180.897,
+          "radiusNM": 20.0753,
+          "distanceToIdealBoundaryNM": 0.0753
+        },
+        {
+          "point": [
+            14.901111111111112,
+            96.10227777777777
+          ],
+          "trueBearing": 180.8546,
+          "radiusNM": 120.4639,
+          "distanceToIdealBoundaryNM": 0.4639
+        },
+        {
+          "point": [
+            16.579638888888887,
+            94.0775
+          ],
+          "trueBearing": 260.8481,
+          "radiusNM": 119.8199,
+          "distanceToIdealBoundaryNM": 1.7736
+        },
+        {
+          "point": [
+            16.85413888888889,
+            95.79030555555555
+          ],
+          "trueBearing": 260.8536,
+          "radiusNM": 19.9593,
+          "distanceToIdealBoundaryNM": 0.3004
+        }
+      ],
+      "maxBoundaryResidualNM": 1.7736
+    }
+  },
+  "vyd9LateralOnly": {
+    "shape": "circle",
+    "center": [
+      17.183333333333334,
+      96.01666666666667
+    ],
+    "radiusNM": 5,
+    "verticalLimits": null,
+    "source": {
+      "file": "amdt/2025/ENR-5.1.pdf",
+      "page": 18
+    }
+  }
 }

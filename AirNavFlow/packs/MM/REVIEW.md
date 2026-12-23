@@ -6,7 +6,7 @@ Effective 24 December 2026; not active on 23 December. This PR remains draft. No
 
 - 448 of 449 captured numeric checklist rows matched by PDF label/date, OCR plus manual checks. GEN 0.6-2 printed date conflicts with its checklist; irregular rows still require review.
 - 34 aerodrome candidate locations, all with source page matches. 68 runway, 62 communications, 48 navaid and 35 ATS airspace table rows detected, not approved or independently checked.
-- 74 candidate geometry records covering 33 of 53 ENR 5.1 table identifiers. 7 explicit coordinate sequences self-intersect, so excluded without silent point reordering. Complex, duplicated and other ENR airspace remain unresolved. Multi-sector arcs are mathematical approximations and each layer is flagged.
+- Initial extraction: 74 candidate geometry records covering 33 of 53 ENR 5.1 table identifiers; superseded by the cross-section audit below. 7 explicit coordinate sequences self-intersect, so excluded without silent point reordering. Complex, duplicated and other ENR airspace remain unresolved. Multi-sector arcs are mathematical approximations and each layer is flagged.
 - 67 route index candidates; 60 ordered page-local waypoint sequences (166 waypoint rows). Seven unmatched; no validated connectivity graph.
 - 100 captured AD chart rows matched by exact label/date or manual visual verification. 100-page private review archive built and ZIP/PDF checked. This is not a full verified chart catalogue; AD charts have not been georeferenced. File index and hashes only are committed, no source PDFs.
 - Seven SUP file statuses reviewed. 01/2023 superseded by 05/2023. 01/2026 superseded only at 24 December effective time. Others pending AIP incorporation/NOTAM verification.
@@ -73,3 +73,11 @@ python tools/mm_enroute_tiles.py /path/to/ENR /path/to/review /tmp/MM-enroute-re
 ```
 
 The report contains frame ticks, model parameters, independent-of-fit checks, frame bounds, per-zoom tile counts and SHA-256s. Private tiles are not production assets.
+
+## ENR cross-section audit — retry
+
+- All 55 unique ENR 5.1/5.2 table identifiers accounted for (53 and 52 in each section, respectively). 24 additional review records recovered from the previously reviewed source transcription, giving 98 records for 43 identifiers; 12 withheld because source geometry or vertical limits remain unresolved.
+- Eight PTN sector geometries are ideal radial-model candidates, not substitutes for original printed points. Both are retained; largest boundary residual 0.615 NM. VYD10 withheld (1.774 NM); seven self-intersecting source orders recur across sections; duplicates VYD24/25 remain unresolved. No guessed VYD9 altitude or VYD1 rounded boundary construction.
+- Web and Garmin structural checks passed for all 98 records including 88 polygons in each, no duplicate IDs or invalid rings; watch polygon maximum 24 points. 34 airports unchanged. Actual app and Watch integration not tested.
+- ENR2 FIR/CTA/TMA/CTR inventory only; boundaries and AD 2.17 reconciliation remain incomplete. Existing ENR archive was hash-checked in the earlier review; latest full binary reread was interrupted. No production manifest, deployment, or live NOTAM integration.
+- Reproduce this recovery (from the original reviewed JSONs and captured manual transcription, not an independent source re-extraction): `node tools/rebuild_mm_cross_section_review.cjs AirNavFlow/packs/MM`. The script updates the review files only; rerun structural tests afterwards.

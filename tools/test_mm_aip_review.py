@@ -56,6 +56,26 @@ class ReviewTests(unittest.TestCase):
    self.assertEqual(sum(t['countsByZoom'].values()),t['tileCount'])
    self.assertTrue(t['allTileLookupsVerified'])
    self.assertEqual(len(t['sha256']),64)
+ def test_cross_section_inventory(self):
+  d=self.read('airspace-cross-section-findings.review.json')
+  db=self.read('database.review.json')
+  cov=self.read('coverage.review.json')
+  a=db['airspace']['airspace']
+  g=self.read('garmin.review.json')
+  rows=d['inventory']
+  self.assertEqual(len(rows),55)
+  self.assertEqual(len({r['id'] for r in rows}),55)
+  self.assertEqual(sum(bool(r['enr51StartingPages']) for r in rows),53)
+  self.assertEqual(sum(bool(r['enr52StartingPages']) for r in rows),52)
+  self.assertEqual(sum(r['status']=='withheld' for r in rows),12)
+  self.assertEqual(sum(r['status']=='candidate' for r in rows),43)
+  self.assertEqual(len(a),98)
+  self.assertEqual(cov['candidateGeometries'],len(a))
+  self.assertEqual({z['id'] for z in a},{r for x in rows for r in x['candidateRecords']})
+  self.assertEqual([z['id'] for z in a],[z[1] for z in g['as']])
+  self.assertTrue(all(x['reason'] and not x['candidateRecords'] for x in rows if x['status']=='withheld'))
+  self.assertIsNone(d['vyd9LateralOnly']['verticalLimits'])
+  self.assertGreater(d['boundaryEvidence']['VYD10']['maxBoundaryResidualNM'],1)
  def test_release_block(self):
   d=self.read('coverage.review.json')
   self.assertTrue(d['unresolved']);self.assertTrue(d['numericChecklist']['unmatched'])
