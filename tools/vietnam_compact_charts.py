@@ -177,7 +177,7 @@ def build(src,out,review_dir):
                     else:
                         data=retain_pages(raw,selected)
                         if data is None:
-                            p.original_refs.append(dict(asset=asset,file=name,reason="subset render comparison failed; use complete source archive; omitted from compact download"))
+                            p.add(name,raw,dict(kind="base",unfiltered=True,reason="subset render comparison failed; original retained",unresolvedRemovals=omitted))
                             # No claim of physical removal from the fallback original.
                         else:
                             p.omissions+=omitted
@@ -217,7 +217,12 @@ def build(src,out,review_dir):
                 # unrelated pages as though it were one selected chart.
                 subset=retain_pages(raw,[n-1])
                 if subset is None:
-                    p.original_refs.append(dict(rec,asset=supname,file=row["file"],reason="source-only PDF; no render-identical extraction"))
+                    if any(old[0]==sid for old in replacement):
+                        p.original_refs.append(dict(rec,asset=supname,file=row["file"],reason="original includes superseded pages; consult original archive"))
+                    else:
+                        shared=pack("SHARED")
+                        shared.add(row["file"],raw,dict(rec,sourceOnly=True,selectedPage=n))
+                        p.original_refs.append(dict(rec,compactGroup="SHARED",file=row["file"],reason="source-only PDF; retained once in shared download"))
                     continue
                 raw=subset
             p.add(f"SUP-{sid.replace('/','-')}-p{n:03d}.pdf",raw,rec)
