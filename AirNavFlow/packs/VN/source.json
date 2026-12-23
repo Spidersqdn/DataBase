@@ -75,14 +75,15 @@
     "atsReferences": "Independent rerun confirmed 22 airport matches; seven lateral comparison geometries, including display-only Dien Bien repair (63.9 m² discarded); Ho Chi Minh FIR historical independent reference missing. Seven source-defined ATS envelope/radial candidates recorded separately; unresolved TMA exclusions, ACC sector definitions, FIR closure and VVR19 remain."
   },
   "publication": {
-    "allowed": true,
+    "allowed": false,
     "scope": "static-reference-only",
     "operationalActivationAllowed": false,
     "approvedAt": "2026-12-23",
     "releaseTag": "vn-static-2026-12-24",
     "manifest": "static-release-artifacts.json",
     "notes": "STATIC-REFERENCE.md",
-    "note": "Owner approved limited static reference publication, including pre-effective-date archive access; not authorization for current operational use or app sync. Publication is conditional on artifact verification."
+    "note": "Operational publication remains disabled. Owner approved limited static reference publication, including pre-effective-date archive access; not authorization for current operational use or app sync. Static prerelease is conditional on artifact verification.",
+    "staticReferenceAllowed": true
   },
   "editionReview": {
     "historyUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
