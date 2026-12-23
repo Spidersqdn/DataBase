@@ -42,6 +42,8 @@ def main():
     ds={r['id']:r for r in read(a.dates)['records']}
     review=read(a.review)
     result=dict(code='VN',effectiveDate=review['effectiveDate'],releaseReady=False,notForNavigation=True,scope='Review only: all source-referenced supplemental pages (not all are navigation charts). Never replace base data solely from similarity scores.',groups=GROUPS,documents=[],excluded=[],comparisons=[])
+    result['supplementSupersession']=[{'id':d['id'],'replacement':c} for d in review['documents'] for c in d.get('supplementPageReplacements',[])]
+    result['partialMinimaUpdates']=[d['partialMinimaUpdate'] for d in review['documents'] if 'partialMinimaUpdate' in d]
     base={}
     for g in sorted({v['airport'] for v in GROUPS.values()}|{'VVCI','VVDH','VVVD','VVCT'}):
         directory=a.base/g
