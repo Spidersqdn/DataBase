@@ -68,11 +68,11 @@
     "ENR 6"
   ],
   "components": {
-    "database": "22 airports, 54 runway ends, 206 AD rows and 34 provinces; corrected supplement candidate passed CI; 73/74 PRD, 16 simple CTR and 1 compound CTR review geometry",
+    "database": "22 airports, 54 runway ends, 206 AD rows; SUP 27/25 Tan Son Nhat CTR polygon correction added to existing corrected candidate; source-pinned local generation succeeded; updated CI pending",
     "enroute": "SUP 46/26 and 63/26 replacement chart PMTiles passed CI run 51085087526; review-only, no operational release",
-    "chart": "23 base AIP chart groups passed technical QA; current SUP overlays and cancellations pending; not release-ready",
+    "chart": "Base AIP chart group validation passed; SUP references catalogued (103 direct, 377 rendered pages) plus explicit withdrawal bundles; 14 additional ENR 2.1/3.6/5.1 source-chart links identified; build and integration review pending",
     "garmin": "Corrected 22-airport/73-PRD candidate passed CI run 51085087526; not a complete operational airspace database",
-    "atsReferences": "ENR 2–5 (19 sections), AD 2.17/2.19/2.22 (66 sections), 151 unique ENR fixes, airport-scoped local reference registry; eight named geometry blockers and ATS enroute geometry incomplete; Phu Quoc lateral arc review validated, ground exception remains explicit"
+    "atsReferences": "Independent rerun confirmed 22 airport matches; seven lateral comparison geometries, including display-only Dien Bien repair (63.9 m² discarded); Ho Chi Minh FIR historical independent reference missing. Seven source-defined ATS envelope/radial candidates recorded separately; unresolved TMA exclusions, ACC sector definitions, FIR closure and VVR19 remain."
   },
   "publication": {
     "allowed": false,
@@ -130,7 +130,23 @@
         "publicationDate": "2026-12-19",
         "finding": "Vietnam News Agency reports ministry revised commercial-opening plan."
       }
-    ]
+    ],
+    "currentSupplementCorrections": [
+      "64/26",
+      "65/26",
+      "50/26",
+      "70/26",
+      "71/26",
+      "41/26",
+      "27/25",
+      "46/26",
+      "63/26"
+    ],
+    "chartBundleReview": {
+      "sourceCatalogue": "supplement-chart.review.json",
+      "atsChartCatalogue": "ats-chart-catalogue.review.json",
+      "status": "in-progress-review-only"
+    }
   },
   "scope": {
     "aip": true,
