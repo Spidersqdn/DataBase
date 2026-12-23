@@ -1,7 +1,7 @@
 {
   "name": "ANF-Vietnam",
   "code": "VN",
-  "status": "draft",
+  "status": "owner-approved-static-reference",
   "releaseReady": false,
   "issuer": "Vietnam Aeronautical Information Centre (VNAIC) / VATM",
   "portal": "https://english.caa.gov.vn/doc/others/aip-viet-nam.htm",
@@ -68,15 +68,21 @@
     "ENR 6"
   ],
   "components": {
-    "database": "22 airports, 54 runway ends, 206 AD rows; SUP 27/25 Tan Son Nhat CTR polygon correction added to existing corrected candidate; source-pinned local generation succeeded; updated CI pending",
+    "database": "Corrected static candidate: 22 airports, 54 runway ends, 206 AD rows; 73/74 PRD geometries; verified review head 3cd9624c.",
     "enroute": "SUP 46/26 and 63/26 replacement chart PMTiles passed CI run 51085087526; review-only, no operational release",
-    "chart": "Base AIP chart group validation passed; SUP references catalogued (103 direct, 377 rendered pages) plus explicit withdrawal bundles; 14 additional ENR 2.1/3.6/5.1 source-chart links identified; build and integration review pending",
-    "garmin": "Corrected 22-airport/73-PRD candidate passed CI run 51085087526; not a complete operational airspace database",
+    "chart": "23 successful base chart groups, 1,243 PDF references; separate SUP chart bundle; 12 current ATS graphics + 2 historical fallback source references. No consolidated current chart selection.",
+    "garmin": "22 airports and 73 PRD reference geometries; no operational sync.",
     "atsReferences": "Independent rerun confirmed 22 airport matches; seven lateral comparison geometries, including display-only Dien Bien repair (63.9 m² discarded); Ho Chi Minh FIR historical independent reference missing. Seven source-defined ATS envelope/radial candidates recorded separately; unresolved TMA exclusions, ACC sector definitions, FIR closure and VVR19 remain."
   },
   "publication": {
-    "allowed": false,
-    "note": "Owner confirms public redistribution rights. No activation before 2026-12-24 or until complete independent QA, including unresolved geometries and application integration."
+    "allowed": true,
+    "scope": "static-reference-only",
+    "operationalActivationAllowed": false,
+    "approvedAt": "2026-12-23",
+    "releaseTag": "vn-static-2026-12-24",
+    "manifest": "static-release-artifacts.json",
+    "notes": "STATIC-REFERENCE.md",
+    "note": "Owner approved limited static reference publication, including pre-effective-date archive access; not authorization for current operational use or app sync. Publication is conditional on artifact verification."
   },
   "editionReview": {
     "historyUrl": "https://aim.vatm.vn/images/stories/vnaic.vn/SanPhamDichVu/AIPVietNam/AIP/history-en-GB.html",
@@ -145,7 +151,7 @@
     "chartBundleReview": {
       "sourceCatalogue": "supplement-chart.review.json",
       "atsChartCatalogue": "ats-chart-catalogue.review.json",
-      "status": "in-progress-review-only"
+      "status": "verified-reference-archives-not-consolidated"
     }
   },
   "scope": {
@@ -153,6 +159,7 @@
     "applicableAipSup": true,
     "notam": false,
     "notForNavigation": true,
-    "thirdPartyDataRole": "independent comparison; external geographic boundary approximations isolated from active data tables"
+    "thirdPartyDataRole": "independent comparison; external geographic boundary approximations isolated from active data tables",
+    "airspaceComplete": false
   }
 }
