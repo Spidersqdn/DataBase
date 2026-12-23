@@ -1,0 +1,80 @@
+name: Vietnam compact airport charts
+on:
+  pull_request:
+    paths:
+      - 'tools/vietnam_compact_charts.py'
+      - '.github/workflows/vietnam-compact-charts.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/vietnam_compact_charts.py'
+      - '.github/workflows/vietnam-compact-charts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pymupdf==1.26.7
+      - name: Download immutable source release and build airport ZIPs
+        run: |
+          mkdir source-release
+          gh release download vn-static-2026-12-24 --pattern '*.zip' --dir source-release
+          python tools/vietnam_compact_charts.py source-release compact AirNavFlow/packs/VN
+      - name: Summarize savings and limitations
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d=json.load(open('compact/compact-manifest.json'))
+          print(f"Original chart archives: {d['originalChartArchiveBytes']:,} bytes; compact: {d['compactChartBytes']:,} bytes.")
+          print("| Group | Bytes | PDFs | Omitted | Duplicate files | Source-only |")
+          print("|---|---:|---:|---:|---:|---:|")
+          for r in d['groups']:
+              print(f"| {r['group']} | {r['bytes']} | {r['pdfs']} | {r['omitted']} | {r['duplicateFiles']} | {r['sourceOnlyReferences']} |")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VN-compact-airport-charts
+          path: compact/
+          retention-days: 14
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: VN-compact-airport-charts
+          path: compact
+      - name: Publish separate static compact prerelease
+        run: |
+          set -euo pipefail
+          tag=vn-compact-charts-2026-12-24
+          cat > /tmp/vn-release-notes <<'EOF'
+          Static reference only — not for navigation. One download per airport, plus ENR and shared material when applicable.
+          Confirmed explicit supersession and exact SHA-256 duplicates removed where safe. Ambiguous revisions and source-only references are recorded in each ZIP's index.json. Full original archive remains at https://github.com/Spidersqdn/DataBase/releases/tag/vn-static-2026-12-24.
+          This is not a consolidated operational chart library; no NOTAM integration or app/watch sync.
+          EOF
+          if gh release view "$tag" --json isDraft >/dev/null 2>&1; then
+            test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --draft --prerelease --title 'Vietnam 05/26 — Compact airport charts (static reference)' --notes-file /tmp/vn-release-notes
+          fi
+          gh release upload "$tag" compact/* --clobber
+          test "$(gh release view "$tag" --json assets --jq '.assets | length')" = "$(find compact -type f | wc -l)"
+          gh release edit "$tag" --draft=false --prerelease --latest=false
