@@ -44,9 +44,22 @@ class ReviewTests(unittest.TestCase):
   self.assertTrue(any(x[5] for x in g['ap']))
   self.assertTrue(all(x['reviewRequired'] for x in ats['entries']))
   self.assertTrue(qa['issues'])
+ def test_enroute_review(self):
+  d=self.read('enroute-georef.review.json')
+  self.assertEqual({c['label'] for c in d['charts']},{'ENR 3.1-INTL','ENR 3.1-DOM'})
+  for c in d['charts']:
+   self.assertGreaterEqual(len(c['edgeObservations']),120)
+   self.assertLess(c['edgeHoldout']['rmsNM'],.2)
+   self.assertLess(c['edgeHoldout']['maxNM'],.5)
+   self.assertLess(c['interiorValidation']['maxNM'],1.2)
+   t=c['pmtiles'];self.assertEqual((t['minZoom'],t['maxZoom']),(5,10))
+   self.assertEqual(sum(t['countsByZoom'].values()),t['tileCount'])
+   self.assertTrue(t['allTileLookupsVerified'])
+   self.assertEqual(len(t['sha256']),64)
  def test_release_block(self):
   d=self.read('coverage.review.json')
   self.assertTrue(d['unresolved']);self.assertTrue(d['numericChecklist']['unmatched'])
   self.assertTrue(d['airspaceSourceInvalidPolygons'])
 if __name__=='__main__':unittest.main()
+
 

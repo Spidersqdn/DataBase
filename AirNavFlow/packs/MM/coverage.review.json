@@ -26,7 +26,7 @@
     "GEN 0.6-2 date conflict and irregular checklist rows",
     "Official source self-intersecting polygons and remaining complex/duplicate zones; ENR2 and ENR5.2 not consolidated",
     "Current SUP and NOTAM validity; official Pilot Portal export required",
-    "Complete independent chart identity and georeferencing including enroute PMTiles",
+    "Complete independent AD chart identity/georeferencing and ENR tile visual/aeronautical review",
     "Validated province features in full aviation database, route coverage, schema/preflight and app/device testing",
     "AIRAC 01/2026 effective 24 Dec 2026; not yet current"
   ],
@@ -60,5 +60,14 @@
     "artifactId": 17364847104,
     "scope": "geographic only",
     "status": "successful existing workflow, not aviation pack"
+  },
+  "enrouteRasterReview": {
+    "charts": 2,
+    "edgeObservations": 264,
+    "interiorChecks": 14,
+    "tiles": 6410,
+    "minZoom": 5,
+    "maxZoom": 10,
+    "status": "private review; no navigation or deployment"
   }
 }

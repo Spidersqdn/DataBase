@@ -169,7 +169,7 @@
   ],
   "components": {
     "database": "Review-only: 34 aerodromes (34 source page matches), 74 candidate geometry records covering 33 ENR5.1 identifiers; 7 self-intersecting source polygons excluded. 34 AD table extracts. No activation.",
-    "enroute": "67 route candidate records, 60 page-local waypoint sequences (166 rows); no validated connectivity or georeferenced enroute PMTiles.",
+    "enroute": "67 route candidate records, 60 page-local waypoint sequences (166 rows); no validated connectivity. Two georeferenced review-only PMTiles built and checked; publisher CRS not independently certified. No operational deployment.",
     "chart": "100 captured AD chart rows matched (94 text/OCR, 6 manual). Local 100-page review ZIP extracted and checked; index and hashes committed, no PDFs or PMTiles committed. Georeferencing, full coverage and SUP/NOTAM pending.",
     "garmin": "Review-only: 34 airports, 74 airspace records. Structural QA passed; no deployed/watch tests."
   },

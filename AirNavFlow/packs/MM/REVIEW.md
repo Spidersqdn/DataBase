@@ -8,10 +8,10 @@ Effective 24 December 2026; not active on 23 December. This PR remains draft. No
 - 34 aerodrome candidate locations, all with source page matches. 68 runway, 62 communications, 48 navaid and 35 ATS airspace table rows detected, not approved or independently checked.
 - 74 candidate geometry records covering 33 of 53 ENR 5.1 table identifiers. 7 explicit coordinate sequences self-intersect, so excluded without silent point reordering. Complex, duplicated and other ENR airspace remain unresolved. Multi-sector arcs are mathematical approximations and each layer is flagged.
 - 67 route index candidates; 60 ordered page-local waypoint sequences (166 waypoint rows). Seven unmatched; no validated connectivity graph.
-- 100 captured AD chart rows matched by exact label/date or manual visual verification. 100-page private review archive built and ZIP/PDF checked. This is not a full verified chart catalogue; charts have not been georeferenced. File index and hashes only are committed, no source PDFs.
+- 100 captured AD chart rows matched by exact label/date or manual visual verification. 100-page private review archive built and ZIP/PDF checked. This is not a full verified chart catalogue; AD charts have not been georeferenced. File index and hashes only are committed, no source PDFs.
 - Seven SUP file statuses reviewed. 01/2023 superseded by 05/2023. 01/2026 superseded only at 24 December effective time. Others pending AIP incorporation/NOTAM verification.
 - Geographic-only pack already built by successful workflow [50622722654](https://github.com/Spidersqdn/DataBase/actions/runs/50622722654), artifact 17364847104. It is not a full aviation pack.
-- Five structural review tests passed locally (review flags, polygon topology including converted Garmin, airport count, chart index, release blockers). No app/watch certification.
+- Seven structural review tests passed locally (review flags, polygon topology including converted Garmin, airport count, chart index, release blockers). No app/watch certification.
 
 ## Static offline display review (23 December)
 
@@ -42,15 +42,34 @@ Requires PyMuPDF. Chart review archive is private only. Do not rename review fil
 
 - Confirm date conflict and self-intersecting source descriptions with AIS; resolve remaining airspace geometries, ENR2 and ENR5.2.
 - Obtain current SUP/NOTAM and PIB from the official Pilot Portal, reconcile with current edition when in effect.
-- Independent chart/route/airport/airspace check, validated geographic fields, chart georeferencing and ENR tiles, complete preflight and actual app and Garmin tests. Do not set releaseReady or publish until gates pass.
+- Independent chart/route/airport/airspace check, validated geographic fields, AD chart georeferencing and ENR layer review, complete preflight and actual app and Garmin tests. Do not set releaseReady or publish until gates pass.
 
 
 ## ENR PDF calibration and private static bundle
 
-Visual and pixel measurements of ENR 3.1-INTL and ENR 3.1-DOM show converging meridians. The bottom and top longitude tick spacing differs; do not stretch these charts as simple axis-aligned WGS84 rasters. The dated source pages and measurements are recorded in enroute-georef.review.json. Projection identification and independent control-point validation remain necessary.
+Visual and pixel measurements of ENR 3.1-INTL and ENR 3.1-DOM show converging meridians. The bottom and top longitude tick spacing differs; do not stretch these charts as simple axis-aligned WGS84 rasters. The dated source pages and measurements are recorded in enroute-georef.review.json. The 23 December ENR tile review below supersedes this initial calibration observation.
 
 The private bundle assembler combines reviewed JSON, all 15 original geographic boundary geometries, 100 captured AD chart pages and 2 ENR chart pages. It checks source hashes, ZIP integrity and single-page PDF readability. It deliberately creates a ZIP, not an AirNavFlow country pack; no app/Watch sync, no operational activation.
 
 ```
 python tools/assemble_mm_static_review.py /path/to/mm-source AirNavFlow/packs/MM /path/to/MM/reference.json /tmp/ANF-Myanmar-static-AIP-review.zip
 ```
+
+
+
+## ENR tile review (23 December)
+
+- The two source charts are consistent with a fitted Transverse Mercator projection near 93 E. Publisher CRS parameters are not available; WGS84 ellipsoid assumed. No axis-aligned stretching.
+- 264 actual vector frame ticks (INTL 138, DOM 126), with every fifth observation withheld from the fit. Edge coordinate holdout RMS 0.058 and 0.052 NM respectively; largest 0.104 and 0.087 NM.
+- Separate source tables (AD 2.19 and ENR 3.1 route tables) checked against 14 interior chart symbols (5 INTL, 9 DOM); largest difference 0.489 NM. These machine/visual checks are not independent human aeronautical certification.
+- Two private review PMTiles at zoom 5–10, WebP, individual source chart layers, original frames and source annotations. No binary chart or tile committed. All archived tile lookups validated locally. The main international layer is the candidate for a future single-enroute-slot pack; domestic remains separately available, not silently combined.
+- Both charts carry their source printed dates (2019 and 2020). The future-effective edition's checklist contains these chart labels; this does not independently verify current airway connectivity or applicability. Do not activate as a production pack.
+
+Reproduce from the authorized review archive (its ENR PDFs and chart index were individually hash-verified):
+
+```
+python -m pip install pymupdf numpy scipy pillow pyproj pmtiles
+python tools/mm_enroute_tiles.py /path/to/ENR /path/to/review /tmp/MM-enroute-review
+```
+
+The report contains frame ticks, model parameters, independent-of-fit checks, frame bounds, per-zoom tile counts and SHA-256s. Private tiles are not production assets.
