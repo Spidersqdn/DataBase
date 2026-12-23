@@ -32,7 +32,7 @@ jobs:
           m=json.loads(Path('AirNavFlow/packs/VN/supplement-date.review.json').read_text())
           entries={x['id']:x for x in m['records']}
           live={x['id']:x for x in listing()[0]}
-          for sid in ('41/26','46/26','50/26','63/26','64/26','65/26','70/26','71/26'):
+          for sid in ('27/25','41/26','46/26','50/26','63/26','64/26','65/26','70/26','71/26'):
               e=entries[sid]
               assert live[sid]['status']=='listed-valid' and live[sid]['url']==e['pdf']
               raw=get(e['pdf'],MAX_BYTES)
