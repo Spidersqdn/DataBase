@@ -1,0 +1,225 @@
+{
+  "code": "VN",
+  "effectiveDate": "2026-12-24",
+  "amendment": "05/26",
+  "scope": "static reference only; not for navigation",
+  "sourceHead": "3cd9624c861e69cf9eb21d9005c10a3657f08a18",
+  "artifacts": [
+    {
+      "id": 17618495061,
+      "name": "VN-charts-VVPQ",
+      "digest": "sha256:4ec2fa0e81d89466369fb1b91018967f9e87ebd19dd3de5bb7ea42e840dc30a4",
+      "bytes": 7891058,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVPQ.zip"
+    },
+    {
+      "id": 17618255252,
+      "name": "VN-charts-VVDN",
+      "digest": "sha256:e506e60cb303a1fe99e6ae515ab6fdea4daef0ff47a32cd7fbaa5b2fff26d2df",
+      "bytes": 18843727,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVDN.zip"
+    },
+    {
+      "id": 17618250020,
+      "name": "VN-charts-VVPK",
+      "digest": "sha256:c4ffe75e3271d31c7cc5510cba8bd1cf4a43c35f2b923f8efc7704ad1081c0da",
+      "bytes": 8798373,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVPK.zip"
+    },
+    {
+      "id": 17618175151,
+      "name": "VN-charts-VVCM",
+      "digest": "sha256:c80e6b61f2258fbe14373a9dcb83a419123befbfefe963fef5280eae053ed7db",
+      "bytes": 2689205,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVCM.zip"
+    },
+    {
+      "id": 17618140388,
+      "name": "VN-charts-VVCS",
+      "digest": "sha256:ab7d32bdbaab7cc2e30be9e9df6d2c4fdbff91a463e3835d49dda74c0ad64ec1",
+      "bytes": 4260241,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVCS.zip"
+    },
+    {
+      "id": 17618090070,
+      "name": "VN-charts-VVCR",
+      "digest": "sha256:aae6dbd486a342f26e40a1012d02244bfec45cd7b8decbb91977b5a263278deb",
+      "bytes": 18767114,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVCR.zip"
+    },
+    {
+      "id": 17617745763,
+      "name": "VN-charts-VVCI",
+      "digest": "sha256:0586970799fe188e0708ee93780d0fe3ea50220ec716eb36c6391e8de9a9c325",
+      "bytes": 43765377,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVCI.zip"
+    },
+    {
+      "id": 17617645625,
+      "name": "VN-charts-ENR",
+      "digest": "sha256:ddc4c72e3613091e7de9a678e4b5b26d89d82224c106362a364ddd6864336f75",
+      "bytes": 9228454,
+      "run": 51223674353,
+      "asset": "VN-base-source-ENR.zip"
+    },
+    {
+      "id": 17617637514,
+      "name": "VN-charts-VVDL",
+      "digest": "sha256:d076823893eb6b29271258525b11a73615625d07ab0da958c4d1113ec06b113e",
+      "bytes": 7983678,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVDL.zip"
+    },
+    {
+      "id": 17617611415,
+      "name": "VN-charts-VVTH",
+      "digest": "sha256:2739c5f9f0c713cf0a2ad46b2f5229f24fd3e137b55f832622634a8f31b1da00",
+      "bytes": 6130290,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVTH.zip"
+    },
+    {
+      "id": 17617461547,
+      "name": "VN-charts-VVNB",
+      "digest": "sha256:ce6c08f5b814b57a9e946e316109257ccde6cbc286714c50482de97b2b89ee9b",
+      "bytes": 29757145,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVNB.zip"
+    },
+    {
+      "id": 17617346273,
+      "name": "VN-charts-VVBM",
+      "digest": "sha256:d54dc9143a0eb4312e8d9c4e1c0023cdba8e3f5b72b0d4ae94f9bdc9d9cc15cc",
+      "bytes": 22563217,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVBM.zip"
+    },
+    {
+      "id": 17617266623,
+      "name": "VN-charts-VVCT",
+      "digest": "sha256:51e4825f229424e0db0215a5c6b49f1475de1154469169ae5d903739914e90dc",
+      "bytes": 9491553,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVCT.zip"
+    },
+    {
+      "id": 17617214120,
+      "name": "VN-charts-VVPC",
+      "digest": "sha256:b000f6abbd7fa72ffc1bd43a2ee28011f288ded663b1e35953fd0bcbd0d06fcc",
+      "bytes": 15405693,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVPC.zip"
+    },
+    {
+      "id": 17617177482,
+      "name": "VN-charts-VVDH",
+      "digest": "sha256:a07523866e00309c3e8413a0944e819e42c6518b6d699e9c8a9517b95562445c",
+      "bytes": 18200556,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVDH.zip"
+    },
+    {
+      "id": 17617164856,
+      "name": "VN-charts-VVVD",
+      "digest": "sha256:2e7dfd20558c2dd87693208a863f05f3e0d4402a4db30df2e4c90e886ec16c50",
+      "bytes": 48563400,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVVD.zip"
+    },
+    {
+      "id": 17617164180,
+      "name": "VN-charts-VVPB",
+      "digest": "sha256:41be9907c1873ec10ba51df4d3b62381f4e8ffa32f5ca7f257226bdcd765b092",
+      "bytes": 23010391,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVPB.zip"
+    },
+    {
+      "id": 17617078346,
+      "name": "VN-chart-catalogue",
+      "digest": "sha256:8a45fb9bc177e8b1a50268602ed9bcfdd6a405bfb37b6965a41f7efc073b788a",
+      "bytes": 21464,
+      "run": 51223674353,
+      "asset": "VN-chart-catalogue.zip"
+    },
+    {
+      "id": 17617027669,
+      "name": "VN-charts-VVTS",
+      "digest": "sha256:6ab20777086b5563f3bdc7665806915dcff92531bbeaa4635fe61406191987d6",
+      "bytes": 46405958,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVTS.zip"
+    },
+    {
+      "id": 17616937583,
+      "name": "VN-charts-VVTX",
+      "digest": "sha256:cfa4c02565097c3d87c31fd3b9be6d7c75540dbac3fd3ea60c7036e0d38a7999",
+      "bytes": 27822483,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVTX.zip"
+    },
+    {
+      "id": 17616802711,
+      "name": "VN-charts-VVCA",
+      "digest": "sha256:62d9db000426c265072ce127d70c457afdbd568324c7c3c08c6374affb6ad4e8",
+      "bytes": 9302437,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVCA.zip"
+    },
+    {
+      "id": 17616588522,
+      "name": "VN-charts-VVDB",
+      "digest": "sha256:15956737ae6d21257c6e09138e1f1c332191cc83e7663716422b564042af473c",
+      "bytes": 6442815,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVDB.zip"
+    },
+    {
+      "id": 17616453562,
+      "name": "VN-charts-VVVH",
+      "digest": "sha256:997a1a9cbfbbae08d6ad06bd993fc68b226ee80a1ef189b22884b24b12758107",
+      "bytes": 22554254,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVVH.zip"
+    },
+    {
+      "id": 17616153805,
+      "name": "VN-charts-VVRG",
+      "digest": "sha256:f62041ebfd8daee654af98a784ad41905b6867dd3f5c7d029fc7d99bc2e62e4d",
+      "bytes": 6038521,
+      "run": 51223674353,
+      "asset": "VN-base-source-VVRG.zip"
+    },
+    {
+      "id": 17617127518,
+      "name": "VN-supplement-corrected-candidates",
+      "digest": "sha256:dce2f9b419781cc38956e525c38d861899aaa636397f7b77722f167998abb760",
+      "bytes": 43390881,
+      "run": 51223674229,
+      "asset": "VN-supplement-corrected-candidates.zip"
+    },
+    {
+      "id": 17617955783,
+      "name": "VN-ATS-PRD-charts-review",
+      "digest": "sha256:642186cae09940e40b8837ced40870ec393862670ab413eab396ebbf6d41a630",
+      "bytes": 22889882,
+      "run": 51223674153,
+      "asset": "VN-ATS-PRD-charts-review.zip"
+    },
+    {
+      "id": 17616523434,
+      "name": "VN-SUP-chart-page-candidates",
+      "digest": "sha256:bc560214abd53a1f0da8e522ea02809e740ccc1b74da100cb608c75ee1330021",
+      "bytes": 294567417,
+      "run": 51223674106,
+      "asset": "VN-SUP-chart-page-candidates.zip"
+    }
+  ]
+}
