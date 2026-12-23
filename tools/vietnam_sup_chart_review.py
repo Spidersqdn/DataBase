@@ -7,6 +7,7 @@ import fitz
 
 AD = r'AD\s*2\s*-\s*VV[A-Z]{2}\s*-\s*\d+\s*-\s*\d+'
 REF = re.compile(r'(?i)refer to\s+(?:the\s+)?(?:viet nam aip|aip viet nam)\s*,?\s*page\s+(' + AD + r')\s*\)?\s*(?:Chi tiết xem tại trang\s+\d+\s*)?\(?\s*See page\s+(\d+)\s+for details?')
+SUP_LINK = re.compile(r'(?i)Page (?:AIRAC )?AIP SUP (\d+/\d+)-(\d+) shall be replaced by page (?:AIRAC )?AIP SUP (\d+/\d+)-(\d+)')
 SEE = re.compile(r'(?i)\bsee\s+pages?\s+(\d+(?:\s*(?:,|and|-)\s*\d+)*)\s+for details?')
 def normalized_id(s):
     return re.sub(r'\s*-\s*','-',re.sub(r'\s+',' ',s.strip())).upper()
@@ -33,7 +34,7 @@ def main():
             raise ValueError(f'{f}: page count differs')
         entry={k:r[k] for k in ('id','scope','listingStatus','coverEffectiveDate','pdf','sha256','pages')}
         entry['staticReviewEligible']=r['listingStatus']=='listed-valid' and bool(r['coverEffectiveDate']) and r['coverEffectiveDate']<=dates['targetDate']
-        exact={}; seen=defaultdict(set); mentioned=defaultdict(set)
+        exact={}; seen=defaultdict(set); mentioned=defaultdict(set); sup_replacements=[]
         # Enumerate source cross references, not inferred matches based on chart name.
         for i,page in enumerate(d,1):
             t=' '.join(page.get_text().split())
@@ -41,6 +42,10 @@ def main():
                 k=normalized_id(match[1]); n=int(match[2])
                 if 1<=n<=len(d) and n!=i:
                     exact.setdefault((k,n),set()).add(i)
+            for match in SUP_LINK.finditer(t):
+                old,oldpage,new,newpage=match.groups(); n=int(newpage)
+                if new==r['id'] and 1<=n<=len(d) and n!=i:
+                    seen[n].add(i); sup_replacements.append(dict(supersededSupplement=old,supersededPdfPage=int(oldpage),pdfPage=n,referencePdfPage=i))
             for match in SEE.finditer(t):
                 nums=[]
                 for part in re.split(r'\s*(?:,|and)\s*',match[1]):
@@ -52,6 +57,7 @@ def main():
                     if 1<=n<=len(d) and n!=i: seen[n].add(i)
             for match in re.finditer(AD,t,re.I):
                 mentioned[normalized_id(match[0])].add(i)
+        entry['supplementPageReplacements']=sup_replacements
         entry['basePageMentions']=[{'basePage':k,'referencePdfPages':sorted(v),'baseCatalogueMatches':len(base[k])} for k,v in sorted(mentioned.items())]
         entry['exactReferenceCandidates']=[]
         for (k,n),refs in sorted(exact.items()):
@@ -65,6 +71,10 @@ def main():
             entry['explicitBundle']={'airport':'VVCM','referencePdfPages':[3,4],'withdrawnBasePages':withdrawals,'newPdfPages':list(range(5,25)),'action':'withdraw-and-establish'}
         elif r['id']=='71/26':
             entry['explicitBundle']={'airport':'VVPQ','referencePdfPages':[1,2,3],'newPdfPages':list(range(4,31)),'action':'consolidated SID/STAR/IAP and minima for RWY 10L/28R; review base and SUP 70/26 together'}
+        if r['id']=='11/26':
+            entry['partialMinimaUpdate']={'supplement':'27/25','sourcePdfPage':4,'action':'amend ILS W CAT I RWY 25R minima only; not replacement of entire minima table'}
+        if r['id']=='63/26':
+            entry['supplementPageReplacements'].append(dict(supersededSupplement='26/25',supersededPdfPage=6,pdfPage=2,referencePdfPage=1))
         if 'explicitBundle' in entry:
             missing=set(entry['explicitBundle']['newPdfPages'])-set(seen)
             if missing: raise ValueError(f"{r['id']} bundle pages not referenced: {sorted(missing)}")
