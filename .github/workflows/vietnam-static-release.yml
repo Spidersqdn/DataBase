@@ -1,0 +1,101 @@
+name: Vietnam static reference release
+on:
+  pull_request:
+    paths:
+      - 'AirNavFlow/packs/VN/static-release-artifacts.json'
+      - '.github/workflows/vietnam-static-release.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'AirNavFlow/packs/VN/static-release-artifacts.json'
+      - '.github/workflows/vietnam-static-release.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify official-source candidate archive digests and static scope
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          repo=os.environ['GH_REPO']
+          source=Path('AirNavFlow/packs/VN')
+          m=json.loads((source/'static-release-artifacts.json').read_text())
+          assert m['sourceHead']=='3cd9624c861e69cf9eb21d9005c10a3657f08a18'
+          assert m['effectiveDate']=='2026-12-24' and len(m['artifacts'])==27
+          assert len({a['asset'] for a in m['artifacts']})==27
+          dest=Path('static-release');dest.mkdir()
+          def api(endpoint):
+              return json.loads(subprocess.check_output(['gh','api',endpoint]))
+          for run in {a['run'] for a in m['artifacts']}:
+              r=api(f'repos/{repo}/actions/runs/{run}')
+              assert r['conclusion']=='success' and r['head_sha']==m['sourceHead']
+          for a in m['artifacts']:
+              assert '/' not in a['asset'] and a['asset'].endswith('.zip')
+              r=api(f'repos/{repo}/actions/artifacts/{a["id"]}')
+              assert not r['expired'] and r['name']==a['name'] and r['digest']==a['digest']
+              path=dest/a['asset']
+              with path.open('wb') as f:
+                  subprocess.run(['gh','api',f'repos/{repo}/actions/artifacts/{a["id"]}/zip'],stdout=f,check=True)
+              assert path.stat().st_size==a['bytes']
+              with path.open('rb') as f:
+                  assert 'sha256:'+hashlib.file_digest(f,'sha256').hexdigest()==a['digest']
+              with zipfile.ZipFile(path) as z:
+                  assert z.testzip() is None
+                  if a['name']=='VN-supplement-corrected-candidates':
+                      def obj(name):
+                          target,=[n for n in z.namelist() if n.rsplit('/',1)[-1]==name]
+                          return json.loads(z.read(target))
+                      db=obj('database-sup.review.json')
+                      watch=obj('garmin-sup.review.json')
+                      assert len(db['airports']['airports'])==22
+                      assert len(db['airports']['rwy'].splitlines())==54
+                      assert db['notForNavigation'] and not db['releaseReady']
+                      assert len(watch['ap'])==22 and len(watch['as'])==73
+                      assert watch['notForNavigation'] and not watch['releaseReady'] and not watch['airspaceComplete']
+                      assert any(n.endswith('enroute.review.pmtiles') for n in z.namelist())
+              print('Verified',path.name,flush=True)
+          for n in ['source.json','static-release-artifacts.json','STATIC-REFERENCE.md']:
+              (dest/n).write_bytes((source/n).read_bytes())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VN-static-release-verified
+          path: static-release/
+          retention-days: 14
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: VN-static-release-verified
+          path: static-release
+      - name: Publish separate reference prerelease, never activate app sync
+        run: |
+          set -euo pipefail
+          tag=vn-static-2026-12-24
+          if gh release view "$tag" --json isDraft >/dev/null 2>&1; then
+            test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --draft --prerelease --title 'Vietnam AIRAC 05/26 — Static reference only' --notes-file static-release/STATIC-REFERENCE.md
+          fi
+          gh release upload "$tag" static-release/* --clobber
+          test "$(gh release view "$tag" --json assets --jq '.assets | length')" = 30
+          gh release edit "$tag" --draft=false --prerelease --latest=false
