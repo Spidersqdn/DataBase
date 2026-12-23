@@ -11,8 +11,8 @@
     },
     "ICAO2020": {
       "url": "https://services5.arcgis.com/62o2qANhRqripAuB/ArcGIS/rest/services/ICAO_Flight_Information_Region/FeatureServer/12/query",
-      "query": "https://services5.arcgis.com/62o2qANhRqripAuB/ArcGIS/rest/services/ICAO_Flight_Information_Region/FeatureServer/12/query?where=ICAOCODE+IN+%28%27VVHN%27%2C%27VVHM%27%2C%27VLVT%27%2C%27VDPP%27%29&outFields=ICAOCODE%2CFIRname&returnGeometry=true&outSR=4326&f=geojson",
-      "sha256": "72714daa54fff66476758d0c8617662b0b6d2e1ae5f0738c82dcdbac2aa2fe75",
+      "query": "https://services5.arcgis.com/62o2qANhRqripAuB/ArcGIS/rest/services/ICAO_Flight_Information_Region/FeatureServer/12/query?where=ICAOCODE+IN+%28%27VVHN%27%2C%27VVHM%27%2C%27VLVT%27%2C%27VDPP%27%29+OR+UPPER%28FIRname%29+LIKE+%27%25HA+NOI%25%27+OR+UPPER%28FIRname%29+LIKE+%27%25HANOI%25%27+OR+UPPER%28FIRname%29+LIKE+%27%25HO+CHI+MINH%25%27&outFields=ICAOCODE%2CFIRname&returnGeometry=true&outSR=4326&f=geojson",
+      "sha256": "cd8707cf56c5f7e504e4508a23e47cd737e0848743bf8ecea9e6e5812325b7f5",
       "edition": "2020-12-18",
       "role": "historical comparison only; not redistributed"
     },
@@ -208,13 +208,60 @@
         "iata": "VII"
       }
     ],
+    "VVHN": [
+      {
+        "published": [
+          "213200N",
+          "1080000E"
+        ],
+        "distanceFromHistoricalBoundaryM": 360.4
+      },
+      {
+        "published": [
+          "213200N",
+          "1080000E"
+        ],
+        "distanceFromHistoricalBoundaryM": 360.4
+      },
+      {
+        "published": [
+          "170000N",
+          "1062400E"
+        ],
+        "distanceFromHistoricalBoundaryM": 3833.1
+      },
+      {
+        "published": [
+          "170000N",
+          "1071800E"
+        ],
+        "distanceFromHistoricalBoundaryM": 12144.6
+      },
+      {
+        "published": [
+          "171300N",
+          "1080000E"
+        ],
+        "distanceFromHistoricalBoundaryM": 0.2
+      },
+      {
+        "published": [
+          "213200N",
+          "1075800E"
+        ],
+        "distanceFromHistoricalBoundaryM": 247.5
+      }
+    ],
     "VVDH": {
       "excludedSqKm": 615.87,
       "excludedAreaDifferenceVsHistoricalFIRSqKm": 50.61
     },
     "VVDB": {
       "p1DistanceM": 13.5,
-      "p5DistanceM": 3.8
+      "p5DistanceM": 3.8,
+      "topologyIssue": "Self-intersection[8757.33944631371 -48990.9964076022]",
+      "discardedAreaSqM": 63.9,
+      "topologyRepair": "display approximation only; original source endpoints preserved in report"
     },
     "VVPK": {
       "excludedSqKm": 1549.77,
@@ -229,6 +276,6 @@
     }
   },
   "errors": {
-    "border": "Dien Bien candidate invalid topology"
+    "VVHM": "No matching historical FIR geometry; not independently checked"
   }
 }
