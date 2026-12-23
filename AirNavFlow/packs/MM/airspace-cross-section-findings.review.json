@@ -1,0 +1,622 @@
+{
+  "code": "MM",
+  "releaseReady": false,
+  "notForNavigation": true,
+  "effectiveDate": "2026-12-24",
+  "status": "source cross-section findings only; generated geometry not yet persisted or integration-tested",
+  "sourceHashes": {
+    "ENR-5.1.pdf": "cd0305b47520f2e44446877962dc7f51200c8184157235830d7ce68fa10b5404",
+    "ENR-5.2.pdf": "12a0e308f7cac55128db262a5aa2d29c221305b55aabe0c687c5962fa7a4b571"
+  },
+  "counts": {
+    "enr51": 53,
+    "enr52": 52,
+    "union": 55,
+    "existingCandidateIdentifiers": 33,
+    "newCandidateIdentifiers": 10,
+    "withheld": 12,
+    "existingGeometryRecords": 74,
+    "newGeometryRecordsLocalOnly": 24
+  },
+  "inventory": [
+    {
+      "id": "VYD1",
+      "enr51StartingPages": [
+        18
+      ],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "withheld",
+      "reason": "ENR 5.2 clarifies NM and DELTA chart confirms rounded outline; exact joins and arc construction not specified."
+    },
+    {
+      "id": "VYD10",
+      "enr51StartingPages": [
+        18
+      ],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "withheld",
+      "reason": "Explicit vertices conflict with ideal radial description; 1.7736 NM maximum calculated boundary residual (spherical), no silent choice."
+    },
+    {
+      "id": "VYD21",
+      "enr51StartingPages": [
+        18
+      ],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 1
+    },
+    {
+      "id": "VYD23A",
+      "enr51StartingPages": [
+        18
+      ],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYD23B",
+      "enr51StartingPages": [
+        18
+      ],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYD24",
+      "enr51StartingPages": [
+        13,
+        18
+      ],
+      "enr52StartingPages": [
+        14,
+        19
+      ],
+      "status": "withheld",
+      "reason": "Duplicate entries in both sections have different upper limits."
+    },
+    {
+      "id": "VYD25",
+      "enr51StartingPages": [
+        13,
+        18
+      ],
+      "enr52StartingPages": [
+        14,
+        19
+      ],
+      "status": "withheld",
+      "reason": "Duplicate entries in both sections have different upper limits and end bearings."
+    },
+    {
+      "id": "VYD9",
+      "enr51StartingPages": [
+        18
+      ],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "withheld",
+      "reason": "Lateral circle explicit; heights NOTAM-defined, no static vertical limits."
+    },
+    {
+      "id": "VYP31",
+      "enr51StartingPages": [
+        1
+      ],
+      "enr52StartingPages": [],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYP33",
+      "enr51StartingPages": [
+        1
+      ],
+      "enr52StartingPages": [],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYP5",
+      "enr51StartingPages": [
+        2
+      ],
+      "enr52StartingPages": [],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR11",
+      "enr51StartingPages": [
+        2
+      ],
+      "enr52StartingPages": [
+        1
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR12",
+      "enr51StartingPages": [
+        2
+      ],
+      "enr52StartingPages": [
+        1
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR13",
+      "enr51StartingPages": [
+        3
+      ],
+      "enr52StartingPages": [
+        2
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR14",
+      "enr51StartingPages": [
+        3
+      ],
+      "enr52StartingPages": [
+        2
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 1
+    },
+    {
+      "id": "VYR15",
+      "enr51StartingPages": [
+        3
+      ],
+      "enr52StartingPages": [
+        2
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 5
+    },
+    {
+      "id": "VYR16",
+      "enr51StartingPages": [
+        4
+      ],
+      "enr52StartingPages": [
+        3
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR17",
+      "enr51StartingPages": [
+        10
+      ],
+      "enr52StartingPages": [
+        10
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR18",
+      "enr51StartingPages": [
+        11
+      ],
+      "enr52StartingPages": [
+        12
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR19A",
+      "enr51StartingPages": [
+        12
+      ],
+      "enr52StartingPages": [
+        12
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR19B",
+      "enr51StartingPages": [
+        12
+      ],
+      "enr52StartingPages": [
+        13
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR19C",
+      "enr51StartingPages": [
+        12
+      ],
+      "enr52StartingPages": [
+        13
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR19D",
+      "enr51StartingPages": [
+        12
+      ],
+      "enr52StartingPages": [
+        13
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR20",
+      "enr51StartingPages": [
+        14
+      ],
+      "enr52StartingPages": [
+        15
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR26",
+      "enr51StartingPages": [
+        13
+      ],
+      "enr52StartingPages": [
+        14
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR29",
+      "enr51StartingPages": [
+        15
+      ],
+      "enr52StartingPages": [
+        16
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 4
+    },
+    {
+      "id": "VYR30",
+      "enr51StartingPages": [
+        15
+      ],
+      "enr52StartingPages": [
+        16
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 4
+    },
+    {
+      "id": "VYR37A",
+      "enr51StartingPages": [
+        7
+      ],
+      "enr52StartingPages": [
+        6
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR37B",
+      "enr51StartingPages": [
+        7
+      ],
+      "enr52StartingPages": [
+        6
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR37C",
+      "enr51StartingPages": [
+        7
+      ],
+      "enr52StartingPages": [
+        6
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR37D",
+      "enr51StartingPages": [
+        7
+      ],
+      "enr52StartingPages": [
+        6
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR39A",
+      "enr51StartingPages": [
+        13
+      ],
+      "enr52StartingPages": [
+        14
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR39B",
+      "enr51StartingPages": [
+        13
+      ],
+      "enr52StartingPages": [
+        14
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 1
+    },
+    {
+      "id": "VYR40A",
+      "enr51StartingPages": [],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 1
+    },
+    {
+      "id": "VYR40B",
+      "enr51StartingPages": [],
+      "enr52StartingPages": [
+        19
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 1
+    },
+    {
+      "id": "VYR41",
+      "enr51StartingPages": [
+        2
+      ],
+      "enr52StartingPages": [
+        1
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR42",
+      "enr51StartingPages": [
+        5
+      ],
+      "enr52StartingPages": [
+        4
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR43",
+      "enr51StartingPages": [
+        5
+      ],
+      "enr52StartingPages": [
+        4
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR44",
+      "enr51StartingPages": [
+        6
+      ],
+      "enr52StartingPages": [
+        5
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR45A",
+      "enr51StartingPages": [
+        6
+      ],
+      "enr52StartingPages": [
+        5
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR45B",
+      "enr51StartingPages": [
+        6
+      ],
+      "enr52StartingPages": [
+        5
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR46A",
+      "enr51StartingPages": [
+        7
+      ],
+      "enr52StartingPages": [
+        6
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR46B",
+      "enr51StartingPages": [
+        7
+      ],
+      "enr52StartingPages": [
+        6
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR47",
+      "enr51StartingPages": [
+        8
+      ],
+      "enr52StartingPages": [
+        7
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR48",
+      "enr51StartingPages": [
+        9
+      ],
+      "enr52StartingPages": [
+        8
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR49",
+      "enr51StartingPages": [
+        9
+      ],
+      "enr52StartingPages": [
+        8
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR50A",
+      "enr51StartingPages": [
+        9
+      ],
+      "enr52StartingPages": [
+        9
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR50B",
+      "enr51StartingPages": [
+        9
+      ],
+      "enr52StartingPages": [
+        9
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR51A",
+      "enr51StartingPages": [
+        10
+      ],
+      "enr52StartingPages": [
+        10
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR51B",
+      "enr51StartingPages": [
+        10
+      ],
+      "enr52StartingPages": [
+        11
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR51C",
+      "enr51StartingPages": [
+        11
+      ],
+      "enr52StartingPages": [
+        11
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR51D",
+      "enr51StartingPages": [
+        11
+      ],
+      "enr52StartingPages": [
+        11
+      ],
+      "status": "withheld",
+      "reason": "Published coordinate order self-intersects in both ENR 5.1 and ENR 5.2; no reordering."
+    },
+    {
+      "id": "VYR52",
+      "enr51StartingPages": [
+        12
+      ],
+      "enr52StartingPages": [
+        13
+      ],
+      "status": "existing candidate"
+    },
+    {
+      "id": "VYR53",
+      "enr51StartingPages": [
+        16
+      ],
+      "enr52StartingPages": [
+        17
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 1
+    },
+    {
+      "id": "VYR54",
+      "enr51StartingPages": [
+        17
+      ],
+      "enr52StartingPages": [
+        18
+      ],
+      "status": "new candidate pending integration",
+      "newRecords": 5
+    }
+  ],
+  "continuations": {
+    "enr51": {
+      "VYR15": [
+        3,
+        4
+      ],
+      "VYR30": [
+        15,
+        16
+      ]
+    }
+  },
+  "boundaryResidualsNM": {
+    "VYR29-S1": 0.1847,
+    "VYR29-S2": 0.2688,
+    "VYR29-S3": 0.3618,
+    "VYR29-S4": 0.3966,
+    "VYR30-S5": 0.2982,
+    "VYR30-S6": 0.4484,
+    "VYR30-S7": 0.615,
+    "VYR30-S8": 0.5123,
+    "VYD10": 1.7736
+  },
+  "notes": [
+    "Eight PTN sectors require independent review of original vertices against ideal radial descriptions.",
+    "VYR40A/B occur only in ENR 5.2 tables and older ENR 5.1-TRNG chart.",
+    "VYR54 shared limits visually checked across all five listed sectors.",
+    "Older DELTA chart confirms VYD9 heights are NOTAM-defined; no guessed altitude.",
+    "ENR 2.1 pages 1–9 inventoried; ATS sector and AD 2.17 reconciliation remains pending.",
+    "Local intermediate generation produced 98 candidate geometry records for 43 identifiers, but environment disconnected during rerun of integration and archive tests. These new geometry records are not committed; counts are not current repository totals.",
+    "Existing ENR archive SHA256 rechecked: ec812be2496ec3919860c155b840e030cb458719d051f760320f34a75ed25cc6. Earlier published review includes 6410 tile lookup/decode checks; latest rerun did not return a completion result.",
+    "No NOTAM ingestion in static offline scope; separate official verification before flight. No production deployment."
+  ]
+}
