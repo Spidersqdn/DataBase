@@ -381,7 +381,8 @@
           "height": 253,
           "renderSHA256": "9cb6590873ec76f2ab5902048b4437f7ae39f402e6844c80b051e5ba2be355cc"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "70/26",
@@ -445,7 +446,8 @@
           "height": 358,
           "renderSHA256": "69ac33909f1e089095ab9d2db762ee21bfeb6f1b745bb4c0b44bdf168fc46bed"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "69/26",
@@ -459,7 +461,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "68/26",
@@ -473,7 +476,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "67/26",
@@ -501,7 +505,8 @@
           "height": 253,
           "renderSHA256": "7ea0bb3cff459c672ba920a94a548030d71cf7e26719a9c0edfb1e3e34179d7e"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "66/26",
@@ -1138,7 +1143,8 @@
           "height": 253,
           "renderSHA256": "3622915fca8ebdea8bb9123f78840693395abc92f65eda4a9ea63a975fadb9df"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "65/26",
@@ -1521,7 +1527,8 @@
           "height": 253,
           "renderSHA256": "8bf50965973b7a8c96fd7260a4e1ffded2fd8527d86564e85d491a467d4699cd"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "64/26",
@@ -1581,7 +1588,8 @@
           "height": 253,
           "renderSHA256": "ca2ee7e9f6cbedea56c8aa2a1ac3b2f46d3e04eb057010e41422daf111e57a28"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "63/26",
@@ -1608,6 +1616,14 @@
           "width": 716,
           "height": 506,
           "renderSHA256": "dbe865fcdc838f53ad185639044d5d5e738381a5ed2f2642556eddec4d170c52"
+        }
+      ],
+      "supplementPageReplacements": [
+        {
+          "supersededSupplement": "26/25",
+          "supersededPdfPage": 6,
+          "pdfPage": 2,
+          "referencePdfPage": 1
         }
       ]
     },
@@ -1669,7 +1685,8 @@
           "height": 250,
           "renderSHA256": "ed37af6fd44d40bb10de86c8c551ce4d0cf052fd5f3c6943e6ca61601af1b84b"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "57/26",
@@ -1697,7 +1714,8 @@
           "height": 253,
           "renderSHA256": "6ebd2a2f29f54d66b7a6f07163fd536364bb9bf70d732377898d116d9d98869e"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "56/26",
@@ -1711,7 +1729,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "53/26",
@@ -1739,7 +1758,8 @@
           "height": 253,
           "renderSHA256": "71f7f839af9f32988cb1da9f0e14e015cc447bbc9089bd68d90311a647abcdf2"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "52/26",
@@ -2428,7 +2448,8 @@
           "height": 253,
           "renderSHA256": "d3f61c4cf5256b21625af3e8cbb8a79a6f53893ff14c50dbbba029a26fddf6b0"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "50/26",
@@ -2480,7 +2501,8 @@
           "height": 218,
           "renderSHA256": "7c011ccf2cab94169a4f53a2b1bd9adb00bf29a742f0bc496147d55d95da2671"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "46/26",
@@ -2508,7 +2530,8 @@
           "height": 716,
           "renderSHA256": "99f13f76c68bf251f34eed4582fa921b31d5138bed2ea8216a7f61fd56fba56e"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "42/26",
@@ -2522,7 +2545,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "41/26",
@@ -3661,7 +3685,8 @@
           "height": 253,
           "renderSHA256": "4c5afe5d0cc8eeadff0502c137b2602919cae97bd5e14bfb491ee69609002a22"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "33/26",
@@ -3697,7 +3722,8 @@
       ],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "32/26",
@@ -3711,7 +3737,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "25/26",
@@ -3725,7 +3752,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "15/26",
@@ -4092,7 +4120,8 @@
           "height": 253,
           "renderSHA256": "4cf51802fa39d4f31bb214536d9d3d597e77160b29108a04575f8236b8db0acd"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "14/26",
@@ -4454,7 +4483,8 @@
           "height": 253,
           "renderSHA256": "03833ea25596b02d7c063a1b018d8f5b497fc113c0933031429a2bb14ead5fc1"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "11/26",
@@ -4473,6 +4503,66 @@
           "referencePdfPages": [
             1
           ]
+        },
+        {
+          "pdfPage": 5,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 8,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 9,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 10,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 11,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 12,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 13,
+          "referencePdfPages": [
+            2
+          ]
+        },
+        {
+          "pdfPage": 14,
+          "referencePdfPages": [
+            2
+          ]
         }
       ],
       "referencedPageRenderChecks": [
@@ -4481,8 +4571,135 @@
           "width": 179,
           "height": 253,
           "renderSHA256": "723e93d6a282d59eb25bec20c0807ac1b43eeaa82be42e38c32406c8bcdbda74"
+        },
+        {
+          "pdfPage": 5,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "f01f64a79c9ff9853848d6ee5b6fc3695ff51b42661139bdff969ba3120c9e56"
+        },
+        {
+          "pdfPage": 6,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "328e06306c8a00a43f7b77a608e3f2afefaf5cf9f37638d76ecafe783a1c24da"
+        },
+        {
+          "pdfPage": 7,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "30f8595b75b6a560873cacb2637a6ad648cd6cb66ff6fb524cbd0282c87edcba"
+        },
+        {
+          "pdfPage": 8,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b8ad4bee66cf080f3ac790a277c1f30e61ec6fec754d56e5965c96882f3f6e27"
+        },
+        {
+          "pdfPage": 9,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "b8323e0c1c6c33ddfab89ae5f0d2ba9181bac34bec7d480a1f6221b6b4f49fd3"
+        },
+        {
+          "pdfPage": 10,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "4699015fb10d1a5bfd7ded913d4aced01fafad3c47c922ba3396e8d50047faff"
+        },
+        {
+          "pdfPage": 11,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6faaf4bf76ab20ff58c3fcba51a3308985237270663a35fc57b599e3fbc9855c"
+        },
+        {
+          "pdfPage": 12,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "08f471b08f32afa56e95945b65fccf694fddc85c61d0b0babaefeda5fbe0a455"
+        },
+        {
+          "pdfPage": 13,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "6823157a578e28bac0fb1200f2938c43f69d026e1ede7407623747ab6a2c0a57"
+        },
+        {
+          "pdfPage": 14,
+          "width": 179,
+          "height": 253,
+          "renderSHA256": "ac9772dc390e3b7e40284bb7726b63369187d6020327fda9179b78663bb20cf4"
         }
-      ]
+      ],
+      "supplementPageReplacements": [
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 15,
+          "pdfPage": 5,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 16,
+          "pdfPage": 6,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 66,
+          "pdfPage": 7,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 67,
+          "pdfPage": 8,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 68,
+          "pdfPage": 9,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 69,
+          "pdfPage": 10,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 92,
+          "pdfPage": 11,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 98,
+          "pdfPage": 12,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 107,
+          "pdfPage": 13,
+          "referencePdfPage": 2
+        },
+        {
+          "supersededSupplement": "27/25",
+          "supersededPdfPage": 108,
+          "pdfPage": 14,
+          "referencePdfPage": 2
+        }
+      ],
+      "partialMinimaUpdate": {
+        "supplement": "27/25",
+        "sourcePdfPage": 4,
+        "action": "amend ILS W CAT I RWY 25R minima only; not replacement of entire minima table"
+      }
     },
     {
       "id": "01/26",
@@ -4510,7 +4727,8 @@
           "height": 253,
           "renderSHA256": "4b73bcc36714ff8db6e1c2a12d968724bd3ac334b986ba02cbf2cd4e0375ffac"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "33/25",
@@ -4524,7 +4742,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "27/25",
@@ -5899,7 +6118,8 @@
           "height": 253,
           "renderSHA256": "793256511ea9125f3d27df5b0716ed13388e8841601c76ae7f3b7e1fb9883571"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "26/25",
@@ -5951,7 +6171,8 @@
           "height": 253,
           "renderSHA256": "f6b14255339762c8937e88fd4674b6e5aa660dba60e90fec564ddda54ab3df49"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "24/25",
@@ -5965,7 +6186,8 @@
       "basePageMentions": [],
       "exactReferenceCandidates": [],
       "otherReferencedPdfPages": [],
-      "referencedPageRenderChecks": []
+      "referencedPageRenderChecks": [],
+      "supplementPageReplacements": []
     },
     {
       "id": "62/26",
@@ -6425,7 +6647,8 @@
           "height": 253,
           "renderSHA256": "e068df2923f1aa801de5005e8f92cd2262ae42b6c8661b83498639f1579cf2da"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     },
     {
       "id": "61/26",
@@ -6489,7 +6712,8 @@
           "height": 707,
           "renderSHA256": "6a6e1313ac5059fe272d4f5d5c0d35bc6f4f9b64854022ae7ed10eac14a89554"
         }
-      ]
+      ],
+      "supplementPageReplacements": []
     }
   ],
   "duplicateBasePageCandidates": []
