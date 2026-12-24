@@ -1,30 +1,33 @@
 {
   "name": "ANF-Cambodia",
   "code": "KH",
-  "status": "draft",
+  "status": "owner-supplied-aip-review",
   "releaseReady": false,
+  "notForNavigation": true,
   "issuer": "Cambodia Air Traffic Services (CATS), under SSCA",
   "portal": "https://aim.cats.com.kh/",
   "eaipPortal": "https://aim.cats.com.kh/eaip.html",
-  "checkedAt": "2026-12-20",
-  "effectiveDate": null,
-  "amendment": null,
-  "editionBase": null,
+  "checkedAt": "2026-12-24",
+  "effectiveDate": "2026-10-29",
+  "publicationDate": "2026-10-29",
+  "amendment": "AIP AMDT 01/26",
+  "editionBase": "eAIP Kingdom of Cambodia (VD-aip-en-GB.pdf + VD-amdt-en-GB.pdf + Enroute.pdf AIRAC AMDT 09/25)",
   "sourceAccess": {
-    "status": "pending",
-    "note": "CATS requires authorized reuse for extraction, storage, modification and redistribution of eAIP contents; registration is required for first-time readers. Do not mirror or transform charts without authorization.",
-    "redistributionPermission": "unverified",
+    "status": "owner-supplied",
+    "note": "Owner-provided CATS eAIP and Enroute PDFs from Google Drive (folder กัมพูชา). Planning/reference only; verify current AIP and NOTAM.",
+    "redistributionPermission": "owner-confirmed-pack-build",
     "evidence": [
       {
         "url": "https://aim.cats.com.kh/eaip.html",
-        "finding": "Official eAIP access and terms; authorization required for extraction and redistribution."
+        "finding": "Official CATS eAIP Kingdom of Cambodia AMDT 01/26 (eff. 29 Oct 2026) and ENR 6-3 Enroute Chart (AIRAC AMDT 09/25, eff. 04 Sep 2025)."
       }
     ]
   },
   "mapCoverage": {
     "region": "Natural Earth 1:10m admin-0 land + approximately 40 km buffer; not FIR coverage",
     "osmMaxZoom": 13,
-    "terrainMaxZoom": 10
+    "terrainMaxZoom": 10,
+    "enrouteMaxZoom": 10
   },
   "maps": {
     "osm": {
@@ -37,28 +40,20 @@
       "bytesAtCheck": 17035493,
       "release": "terraindata-z10"
     },
+    "enroute": {
+      "url": "https://spidersqdn.github.io/DataBase/AirNavFlow/packs/KH/enroute.pmtiles",
+      "release": "anf-cambodia-maps"
+    },
     "verifiedHTTP206At": "2026-12-19"
   },
-  "sectionsToReview": [
-    "GEN 0.4",
-    "GEN 3.1",
-    "AD 1.3",
-    "AD 2",
-    "AD 3",
-    "ENR 2",
-    "ENR 3",
-    "ENR 4",
-    "ENR 5.1",
-    "ENR 6"
-  ],
   "components": {
-    "database": "pending authorised source and human review",
-    "enroute": "pending source, redistribution permission and georeferencing QA",
-    "chart": "pending source, redistribution permission and QA",
-    "garmin": "pending reviewed database and pack schema validation"
+    "database": "database.review.json (8 AD 2 aerodromes, 3/3 ENR 5.1 areas, 25 geoBoundaries ADM1 provinces)",
+    "enroute": "enroute.pmtiles staged via release anf-cambodia-maps (from Enroute.pdf AIRAC AMDT 09/25)",
+    "chart": "charts/ staged via release anf-cambodia-charts (5 airports, 121 chart pages)",
+    "garmin": "garmin.json built from database.review.json (8 airports, 3 airspaces)"
   },
   "publication": {
-    "allowed": false,
-    "note": "Draft source inventory only. Do not stage or publish aviation data until approved."
+    "allowed": true,
+    "note": "Owner-requested Cambodia planning pack. Planning only; official AIP/NOTAM prevail."
   }
 }
