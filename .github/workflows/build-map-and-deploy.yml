@@ -307,20 +307,20 @@ jobs:
           fi
           rm -rf "$RUNNER_TEMP/charts"
 
-      - name: Reuse sharp Malaysia enroute chart tiles (750 DPI)
+      - name: Reuse sharp Malaysia enroute chart tiles (650 DPI)
         id: myenrcache
         uses: actions/cache@v4
         with:
           path: map/my-enroute.pmtiles
-          key: my-enroute-750-${{ hashFiles('tools/malaysia_enroute.py') }}
+          key: my-enroute-650-${{ hashFiles('tools/malaysia_enroute.py') }}
 
-      - name: Build sharp Malaysia enroute chart tiles (750 DPI)
+      - name: Build sharp Malaysia enroute chart tiles (650 DPI)
         if: steps.myenrcache.outputs.cache-hit != 'true'
         run: |
           pip install --quiet pymupdf numpy scipy pillow pmtiles
           mkdir -p map "$RUNNER_TEMP/my-enr"
           curl -fsSL --retry 3 --max-time 120 "https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf" -o "$RUNNER_TEMP/my-enr/288678.pdf"
-          python3 tools/malaysia_enroute.py "$RUNNER_TEMP/my-enr/288678.pdf" map/my-enroute.pmtiles --zmin 5 --zmax 11 --dpi 750
+          python3 tools/malaysia_enroute.py "$RUNNER_TEMP/my-enr/288678.pdf" map/my-enroute.pmtiles --zmin 5 --zmax 11 --dpi 650
           rm -rf "$RUNNER_TEMP/my-enr"
 
       - name: Site folder (one folder per project)

@@ -125,9 +125,10 @@ def tile_latlon(z,tx,ty):
 def tile_xy(lon,lat,z):
  n=2**z;return (lon+180)/360*n,(1-math.asinh(math.tan(math.radians(lat)))/math.pi)/2*n
 Image.MAX_IMAGE_PIXELS=None
-def render_tiles(page,coef,degree,out,report,zmin,zmax,dpi=750):
+def render_tiles(page,coef,degree,out,report,zmin,zmax,dpi=650):
+ from concurrent.futures import ThreadPoolExecutor
  x0,y0,x1,y1=FRAME
- # Render chart main frame in 2x2 clips so high DPI (750+) stays below MuPDF single-pixmap limits.
+ # Render chart main frame in 2x2 clips so high DPI stays below MuPDF single-pixmap limits.
  sc=dpi/72
  gx0,gy0=math.floor(x0*sc),math.floor(y0*sc)
  gx1,gy1=math.ceil(x1*sc),math.ceil(y1*sc)
@@ -151,18 +152,22 @@ def render_tiles(page,coef,degree,out,report,zmin,zmax,dpi=750):
   if z<zmax:
    cur=cur.resize((max(1,cur.width//2),max(1,cur.height//2)),Image.Resampling.LANCZOS)
   a=np.asarray(cur);sx=cur.width/orig_w;sy=cur.height/orig_h
-  xt0,yt1=tile_xy(w,s,z);xt1,yt0=tile_xy(e,n,z);count=0
-  for ty in range(math.floor(yt0),math.floor(yt1)+1):
-   for tx in range(math.floor(xt0),math.floor(xt1)+1):
-    lon,lat=tile_latlon(z,tx,ty);xy=forward(lon,lat,coef,degree);X,Y=xy[...,0],xy[...,1]
-    good=(X>=x0)&(X<=x1)&(Y>=y0)&(Y<=y1)&~((X>=INSET[0])&(X<=INSET[2])&(Y>=INSET[1])&(Y<=INSET[3]))
-    if not good.any():continue
-    px=(X*sc-pixorigin[0])*sx;py=(Y*sc-pixorigin[1])*sy
-    chans=[map_coordinates(a[...,c],[py,px],order=1,mode='constant',cval=255) for c in range(3)]
-    rgba=np.dstack(chans+[good.astype(np.uint8)*255]);rgba[~good,:3]=255
-    buf=io.BytesIO();Image.fromarray(rgba,'RGBA').save(buf,'WEBP',lossless=False,quality=88,method=4)
-    alltiles.append((zxy_to_tileid(z,tx,ty),buf.getvalue()));count+=1
-  print(f'z{z} {count} tiles',flush=True)
+  xt0,yt1=tile_xy(w,s,z);xt1,yt0=tile_xy(e,n,z)
+  jobs=[(tx,ty) for ty in range(math.floor(yt0),math.floor(yt1)+1) for tx in range(math.floor(xt0),math.floor(xt1)+1)]
+  def build_one(job):
+   tx,ty=job
+   lon,lat=tile_latlon(z,tx,ty);xy=forward(lon,lat,coef,degree);X,Y=xy[...,0],xy[...,1]
+   good=(X>=x0)&(X<=x1)&(Y>=y0)&(Y<=y1)&~((X>=INSET[0])&(X<=INSET[2])&(Y>=INSET[1])&(Y<=INSET[3]))
+   if not good.any():return None
+   px=(X*sc-pixorigin[0])*sx;py=(Y*sc-pixorigin[1])*sy
+   chans=[map_coordinates(a[...,c],[py,px],order=1,mode='constant',cval=255) for c in range(3)]
+   rgba=np.dstack(chans+[good.astype(np.uint8)*255]);rgba[~good,:3]=255
+   buf=io.BytesIO();Image.fromarray(rgba,'RGBA').save(buf,'WEBP',lossless=False,quality=86,method=2)
+   return (zxy_to_tileid(z,tx,ty),buf.getvalue())
+  with ThreadPoolExecutor(max_workers=4) as ex:
+   res=[r for r in ex.map(build_one,jobs) if r is not None]
+  alltiles.extend(res);del a
+  print(f'z{z} {len(res)} tiles',flush=True)
  alltiles.sort()
  tmp=out.with_suffix('.tmp')
  with tmp.open('wb') as fp:
@@ -173,7 +178,7 @@ def render_tiles(page,coef,degree,out,report,zmin,zmax,dpi=750):
  report['pmtiles']={'bytes':out.stat().st_size,'tileCount':len(alltiles),'minZoom':zmin,'maxZoom':zmax,'dpi':dpi,'sha256':hashlib.sha256(out.read_bytes()).hexdigest()}
  print(f'{out.name} {out.stat().st_size} bytes',flush=True)
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('pdf',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--zmin',type=int,default=5);ap.add_argument('--zmax',type=int,default=11);ap.add_argument('--dpi',type=int,default=750);ap.add_argument('--fit-only',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('pdf',type=Path);ap.add_argument('out',type=Path);ap.add_argument('--zmin',type=int,default=5);ap.add_argument('--zmax',type=int,default=11);ap.add_argument('--dpi',type=int,default=650);ap.add_argument('--fit-only',action='store_true');a=ap.parse_args()
  with pymupdf.open(a.pdf) as doc:
   if len(doc)!=1 or (round(doc[0].rect.width),round(doc[0].rect.height))!=(3454,1845):raise ValueError('Unexpected ENR 6-3 sheet size')
   page=doc[0];pts,types,excluded=recover(page);coef,degree,stats=validate(pts)
