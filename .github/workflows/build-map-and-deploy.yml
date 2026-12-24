@@ -326,7 +326,15 @@ jobs:
             mkdir -p site/AirNavFlow/packs/MY
             gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
           fi
-          # Build compact garmin.json for any staged country pack (MY, and future VN/MM/LA/KH)
+          # Stage ANF-Cambodia (KH) database + Release "anf-cambodia-maps" (enroute.pmtiles) when present.
+          if [ -s AirNavFlow/packs/KH/database.review.json ]; then
+            mkdir -p site/AirNavFlow/packs/KH
+            cp AirNavFlow/packs/KH/database.review.json site/AirNavFlow/packs/KH/
+            if gh release view anf-cambodia-maps -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' 2>/dev/null | grep -vq '^0$'; then
+              gh release download anf-cambodia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/KH --clobber || true
+            fi
+          fi
+          # Build compact garmin.json for any staged country pack (MY, KH, and future VN/MM/LA)
           for pdir in site/AirNavFlow/packs/*; do
             [ -d "$pdir" ] || continue
             src=""
@@ -347,6 +355,15 @@ jobs:
             rm -f "$RUNNER_TEMP/malaysia-charts.tar"
             test -s site/AirNavFlow/packs/MY/charts/index.json
             du -sh site/AirNavFlow/packs/MY/charts | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          # Stage ANF-Cambodia airport charts from Release "anf-cambodia-charts" into AirNavFlow/packs/KH/charts/ when present.
+          if gh release view anf-cambodia-charts -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx 'cambodia-charts.tar'; then
+            mkdir -p site/AirNavFlow/packs/KH/charts
+            gh release download anf-cambodia-charts -R "$GITHUB_REPOSITORY" -p cambodia-charts.tar -O "$RUNNER_TEMP/cambodia-charts.tar" --clobber
+            tar -xf "$RUNNER_TEMP/cambodia-charts.tar" -C site/AirNavFlow/packs/KH/charts
+            rm -f "$RUNNER_TEMP/cambodia-charts.tar"
+            test -s site/AirNavFlow/packs/KH/charts/index.json
+            du -sh site/AirNavFlow/packs/KH/charts | tee -a "$GITHUB_STEP_SUMMARY"
           fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
 
