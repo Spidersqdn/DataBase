@@ -307,6 +307,22 @@ jobs:
           fi
           rm -rf "$RUNNER_TEMP/charts"
 
+      - name: Reuse sharp Malaysia enroute chart tiles (750 DPI)
+        id: myenrcache
+        uses: actions/cache@v4
+        with:
+          path: map/my-enroute.pmtiles
+          key: my-enroute-750-${{ hashFiles('tools/malaysia_enroute.py') }}
+
+      - name: Build sharp Malaysia enroute chart tiles (750 DPI)
+        if: steps.myenrcache.outputs.cache-hit != 'true'
+        run: |
+          pip install --quiet pymupdf numpy scipy pillow pmtiles
+          mkdir -p map "$RUNNER_TEMP/my-enr"
+          curl -fsSL --retry 3 --max-time 120 "https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf" -o "$RUNNER_TEMP/my-enr/288678.pdf"
+          python3 tools/malaysia_enroute.py "$RUNNER_TEMP/my-enr/288678.pdf" map/my-enroute.pmtiles --zmin 5 --zmax 11 --dpi 750
+          rm -rf "$RUNNER_TEMP/my-enr"
+
       - name: Site folder (one folder per project)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -326,6 +342,10 @@ jobs:
             mkdir -p site/AirNavFlow/packs/MY
             gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
           fi
+          if [ -s map/my-enroute.pmtiles ]; then
+            mkdir -p site/AirNavFlow/packs/MY
+            cp map/my-enroute.pmtiles site/AirNavFlow/packs/MY/enroute.pmtiles
+          fi
           # Stage ANF-Cambodia (KH) database + Release "anf-cambodia-maps" (enroute.pmtiles) when present.
           if [ -s AirNavFlow/packs/KH/database.review.json ]; then
             mkdir -p site/AirNavFlow/packs/KH
@@ -334,7 +354,23 @@ jobs:
               gh release download anf-cambodia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/KH --clobber || true
             fi
           fi
-          # Build compact garmin.json for any staged country pack (MY, KH, and future VN/MM/LA)
+          # Stage ANF-Vietnam (VN) compact database + enroute.pmtiles from Release "vn-static-2026-12-24".
+          if [ -s AirNavFlow/packs/VN/database.review.json ]; then
+            mkdir -p site/AirNavFlow/packs/VN
+            cp AirNavFlow/packs/VN/database.review.json site/AirNavFlow/packs/VN/
+            if gh release view vn-static-2026-12-24 -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx 'VN-supplement-corrected-candidates.zip'; then
+              gh release download vn-static-2026-12-24 -R "$GITHUB_REPOSITORY" -p VN-supplement-corrected-candidates.zip -O "$RUNNER_TEMP/vn-cand.zip" --clobber
+              unzip -p "$RUNNER_TEMP/vn-cand.zip" vn-erc/enroute.review.pmtiles > site/AirNavFlow/packs/VN/enroute.pmtiles
+              rm -f "$RUNNER_TEMP/vn-cand.zip"
+              test -s site/AirNavFlow/packs/VN/enroute.pmtiles
+            fi
+          fi
+          # Stage ANF-Myanmar (MM) review database (provinces merged after reference build below).
+          if [ -s AirNavFlow/packs/MM/database.review.json ]; then
+            mkdir -p site/AirNavFlow/packs/MM
+            cp AirNavFlow/packs/MM/database.review.json site/AirNavFlow/packs/MM/
+          fi
+          # Build compact garmin.json for any staged country pack (MY, KH, VN, MM, and future LA)
           for pdir in site/AirNavFlow/packs/*; do
             [ -d "$pdir" ] || continue
             src=""
@@ -374,6 +410,20 @@ jobs:
           for code in MM LA; do
             python3 tools/build_mm_la_reference.py "$code" "site/AirNavFlow/packs/$code/reference.json" | tee -a "$GITHUB_STEP_SUMMARY"
           done
+          # Merge MM 15-province polygons into staged MM database.review.json for app map display
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          db_p = Path("site/AirNavFlow/packs/MM/database.review.json")
+          ref_p = Path("site/AirNavFlow/packs/MM/reference.json")
+          if db_p.is_file() and ref_p.is_file():
+              db = json.loads(db_p.read_text(encoding="utf-8"))
+              ref = json.loads(ref_p.read_text(encoding="utf-8"))
+              if ref.get("provinces", {}).get("features"):
+                  db["provinces"] = ref["provinces"]
+                  db_p.write_text(json.dumps(db, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                  print(f"Merged {len(db['provinces']['features'])} MM provinces into staged database.review.json")
+          PY
 
       - name: Add place-search index to the site (CoWork/places.json)
         run: |
