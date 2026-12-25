@@ -399,6 +399,13 @@ jobs:
             tar -xf "$RUNNER_TEMP/cambodia-charts.tar" -C site/AirNavFlow/packs/KH/charts
             rm -f "$RUNNER_TEMP/cambodia-charts.tar"
             test -s site/AirNavFlow/packs/KH/charts/index.json
+            if ! python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert sum(sum(1 for g in (c.get("geo") or []) if g) for c in d.get("charts",[])) > 0' site/AirNavFlow/packs/KH/charts/index.json 2>/dev/null; then
+              sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr > /dev/null
+              pip install --quiet pymupdf pytesseract pillow
+              python3 tools/build_cambodia_charts.py --from-dir site/AirNavFlow/packs/KH/charts site/AirNavFlow/packs/KH/charts --tar "$RUNNER_TEMP/cambodia-charts.tar"
+              gh release upload anf-cambodia-charts "$RUNNER_TEMP/cambodia-charts.tar" -R "$GITHUB_REPOSITORY" --clobber
+              rm -f "$RUNNER_TEMP/cambodia-charts.tar"
+            fi
             du -sh site/AirNavFlow/packs/KH/charts | tee -a "$GITHUB_STEP_SUMMARY"
           fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html

@@ -48,6 +48,11 @@ class CambodiaPackTests(unittest.TestCase):
         self.assertEqual(len(g["ap"]), 8)
         self.assertEqual(len(g["as"]), 3)
 
+    def test_cambodia_georef_module(self):
+        import py_compile
+        py_compile.compile(str(ROOT / "tools/cambodia_georef.py"), doraise=True)
+        py_compile.compile(str(ROOT / "tools/build_cambodia_charts.py"), doraise=True)
+
 
 if __name__ == "__main__":
     unittest.main()
