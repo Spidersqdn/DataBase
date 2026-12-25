@@ -1,0 +1,54 @@
+name: Stage KH release assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      enroute_drive_id:
+        description: 'Google Drive file ID for KH enroute.pmtiles'
+        required: true
+        type: string
+      enroute_sha256:
+        description: 'Expected SHA-256 for enroute.pmtiles'
+        required: true
+        type: string
+      charts_drive_id:
+        description: 'Google Drive file ID for cambodia-charts.tar'
+        required: true
+        type: string
+      charts_sha256:
+        description: 'Expected SHA-256 for cambodia-charts.tar'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download, verify, and upload KH release assets
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/kh"
+          dl() {
+            local id="$1" out="$2" sha="$3"
+            curl -fsSL --retry 3 --max-time 300 \
+              "https://drive.usercontent.google.com/download?id=${id}&export=download&confirm=t" \
+              -o "$out"
+            got=$(sha256sum "$out" | awk '{print $1}')
+            echo "Downloaded $(basename "$out"): $(stat -c %s "$out") bytes, sha256=$got"
+            test "$got" = "$sha"
+          }
+          dl "${{ inputs.enroute_drive_id }}" "$RUNNER_TEMP/kh/enroute.pmtiles" "${{ inputs.enroute_sha256 }}"
+          test "$(head -c 7 "$RUNNER_TEMP/kh/enroute.pmtiles")" = "PMTiles"
+          dl "${{ inputs.charts_drive_id }}" "$RUNNER_TEMP/kh/cambodia-charts.tar" "${{ inputs.charts_sha256 }}"
+          tar -tf "$RUNNER_TEMP/kh/cambodia-charts.tar" | grep -qx 'index.json'
+
+          gh release upload anf-cambodia-maps "$RUNNER_TEMP/kh/enroute.pmtiles" -R "$GITHUB_REPOSITORY" --clobber
+          gh release upload anf-cambodia-charts "$RUNNER_TEMP/kh/cambodia-charts.tar" -R "$GITHUB_REPOSITORY" --clobber
+
+          gh workflow run "Build offline map and deploy" -R "$GITHUB_REPOSITORY" --ref main
