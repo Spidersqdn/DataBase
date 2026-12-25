@@ -28,10 +28,10 @@ from pathlib import Path
 
 import numpy as np
 import pymupdf
-from PIL import Image
+from PIL import Image, ImageFilter
 from pmtiles.tile import Compression, TileType, zxy_to_tileid
 from pmtiles.writer import Writer
-from scipy.ndimage import map_coordinates
+from scipy.ndimage import map_coordinates, spline_filter
 
 Image.MAX_IMAGE_PIXELS = None
 
@@ -97,12 +97,14 @@ def linear_graticule(lon0, x0, dx, lat0, y0, dy):
 
 # Sheet definitions calibrated at 200 DPI visual page coordinates:
 #   neatline: inner map rectangle (fx0, fy0, fx1, fy1) trimmed 2 px inside black border stroke
-#   dpi: render resolution (~510 px/deg uniform across all 5 sheets)
+#   dpi: render resolution sized for crisp z11 / Retina display
+#   sharpen: mild unsharp mask for pre-rasterized sheets (vector sheets 2617/2738 render sharp natively)
 #   fn: (lon, lat) -> (x_200, y_200)
 SHEET_SPECS = {
     "2617": {
         "neatline": (622.0, 347.0, 1870.0, 1199.0),
-        "dpi": 500,
+        "dpi": 850,
+        "sharpen": False,
         "fn": fit_lcc_conformal([
             (102.7836, 16.4666, 723.46, 1085.24),   # VTUK Khon Kaen
             (102.7883, 17.3864, 724.71, 896.65),    # VTUD Udon Thani
@@ -113,7 +115,8 @@ SHEET_SPECS = {
     },
     "2738": {
         "neatline": (622.0, 344.0, 1870.0, 1196.0),
-        "dpi": 500,
+        "dpi": 850,
+        "sharpen": False,
         "fn": fit_lcc_conformal([
             (102.3200, 12.2753, 644.76, 1088.40),   # VTBO Trat
             (103.2512, 15.2268, 823.43, 482.32),    # VTUO Buri Ram
@@ -122,17 +125,20 @@ SHEET_SPECS = {
     },
     "2799": {
         "neatline": (272.0, 172.0, 2068.0, 1398.0),
-        "dpi": 360,
+        "dpi": 560,
+        "sharpen": True,
         "fn": linear_graticule(97.0, 294.30, 283.90, 12.0, 239.80, 283.65),
     },
     "2678": {
         "neatline": (272.0, 172.0, 2068.0, 1398.0),
-        "dpi": 360,
+        "dpi": 560,
+        "sharpen": True,
         "fn": linear_graticule(96.0, 294.65, 283.80, 16.0, 239.80, 283.58),
     },
     "2677": {
         "neatline": (272.0, 172.0, 2067.0, 1398.0),
-        "dpi": 360,
+        "dpi": 560,
+        "sharpen": True,
         "fn": linear_graticule(96.0, 294.65, 283.78, 20.0, 239.00, 283.68),
     },
 }
@@ -251,6 +257,10 @@ def prepare_sheets(pdf_bytes_map, dpi_scale=1.0):
         cx1, cy1 = int(round(fx1 * k)), int(round(fy1 * k))
         crop = full[cy0:cy1, cx0:cx1].copy()
         del full
+        if spec.get("sharpen") and dpi_scale >= 0.5:
+            crop = np.asarray(
+                Image.fromarray(crop).filter(ImageFilter.UnsharpMask(radius=0.9, percent=100, threshold=4))
+            )
 
         Xg, Yg = spec["fn"](lon_g, lat_g)
         inside = (Xg >= fx0) & (Xg <= fx1) & (Yg >= fy0) & (Yg <= fy1)
@@ -274,7 +284,7 @@ def prepare_sheets(pdf_bytes_map, dpi_scale=1.0):
     return prepared, bounds
 
 
-def build_wac_pmtiles(pdf_bytes_map, out_path, zmin=5, zmax=10, quality=82, dpi_scale=1.0, cycle="AIP"):
+def build_wac_pmtiles(pdf_bytes_map, out_path, zmin=5, zmax=11, quality=88, dpi_scale=1.0, cycle="AIP"):
     sheets, (W_, S_, E_, N_) = prepare_sheets(pdf_bytes_map, dpi_scale=dpi_scale)
     print(f"Mosaic bounds: W={W_:.3f} S={S_:.3f} E={E_:.3f} N={N_:.3f}", flush=True)
 
@@ -285,8 +295,10 @@ def build_wac_pmtiles(pdf_bytes_map, out_path, zmin=5, zmax=10, quality=82, dpi_
                 h, w = sh["cur"].shape[:2]
                 im = Image.fromarray(sh["cur"]).resize((max(1, w // 2), max(1, h // 2)), Image.LANCZOS)
                 sh["cur"] = np.asarray(im)
+        interp_order = 3 if z == zmax else 1
         for sh in sheets:
-            sh["chans"] = [sh["cur"][..., c].astype(np.float32) for c in range(3)]
+            chans = [sh["cur"][..., c].astype(np.float32) for c in range(3)]
+            sh["chans"] = [spline_filter(c, order=3) for c in chans] if interp_order == 3 else chans
             sh["sx"] = sh["cur"].shape[1] / sh["base_w"]
             sh["sy"] = sh["cur"].shape[0] / sh["base_h"]
 
@@ -312,7 +324,7 @@ def build_wac_pmtiles(pdf_bytes_map, out_path, zmin=5, zmax=10, quality=82, dpi_
                 u = (X200 * sh["k"] - sh["cx0"]) * sh["sx"]
                 v = (Y200 * sh["k"] - sh["cy0"]) * sh["sy"]
                 rgb = np.dstack([
-                    map_coordinates(c, [v, u], order=1, mode="nearest")
+                    map_coordinates(c, [v, u], order=interp_order, mode="nearest", prefilter=False)
                     for c in sh["chans"]
                 ])
                 if tile is None:
@@ -372,8 +384,8 @@ def main():
     ap.add_argument("out", help="Output .pmtiles path")
     ap.add_argument("--dir", help="Optional local folder with wac2617.pdf..wac2799.pdf")
     ap.add_argument("--zmin", type=int, default=5)
-    ap.add_argument("--zmax", type=int, default=10)
-    ap.add_argument("--quality", type=int, default=82)
+    ap.add_argument("--zmax", type=int, default=11)
+    ap.add_argument("--quality", type=int, default=88)
     a = ap.parse_args()
 
     repo_root = Path(__file__).resolve().parent.parent
