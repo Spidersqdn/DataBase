@@ -335,7 +335,7 @@ jobs:
         run: |
           pip install --quiet pymupdf numpy scipy pillow pmtiles
           mkdir -p map
-          python3 tools/wac_tiles.py map/wac.pmtiles --zmin 5 --zmax 10
+          python3 tools/wac_tiles.py map/wac.pmtiles --zmin 5 --zmax 11 --quality 88
 
       - name: Site folder (one folder per project)
         env:
