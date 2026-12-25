@@ -42,7 +42,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet cryptography pymupdf numpy scipy pillow pmtiles
-      - run: python3 -m unittest discover -s tools -p 'test_charts_publish.py' && python3 -m unittest discover -s tools -p 'test_wac_tiles.py'
+      - run: python3 -m unittest discover -s tools -p 'test_charts_publish.py' && python3 -m unittest discover -s tools -p 'test_wac_tiles.py' && python3 -m unittest discover -s tools -p 'test_vietnam_charts.py'
 
       - name: Verify the existing chart collection
         if: github.event.pull_request.head.repo.full_name == github.repository
@@ -424,6 +424,27 @@ jobs:
               rm -f "$RUNNER_TEMP/cambodia-charts.tar"
             fi
             du -sh site/AirNavFlow/packs/KH/charts | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          # Stage ANF-Vietnam airport charts from Release "anf-vietnam-charts" into AirNavFlow/packs/VN/charts/ (building once from vn-compact-charts-2026-12-24 if missing).
+          mkdir -p site/AirNavFlow/packs/VN/charts
+          if gh release view anf-vietnam-charts -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx 'vietnam-charts.tar'; then
+            gh release download anf-vietnam-charts -R "$GITHUB_REPOSITORY" -p vietnam-charts.tar -O "$RUNNER_TEMP/vietnam-charts.tar" --clobber
+            tar -xf "$RUNNER_TEMP/vietnam-charts.tar" -C site/AirNavFlow/packs/VN/charts
+            rm -f "$RUNNER_TEMP/vietnam-charts.tar"
+          elif gh release view vn-compact-charts-2026-12-24 -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            pip install --quiet pymupdf
+            mkdir -p "$RUNNER_TEMP/vn-zips"
+            gh release download vn-compact-charts-2026-12-24 -R "$GITHUB_REPOSITORY" -p 'VN-charts-compact-VV*.zip' -D "$RUNNER_TEMP/vn-zips" --clobber
+            python3 tools/build_vietnam_charts.py "$RUNNER_TEMP/vn-zips" site/AirNavFlow/packs/VN/charts --no-ocr --tar "$RUNNER_TEMP/vietnam-charts.tar"
+            if ! gh release view anf-vietnam-charts -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              gh release create anf-vietnam-charts -R "$GITHUB_REPOSITORY" --target main --latest=false --title "ANF-Vietnam Airport Charts" --notes "VATM eAIP Vietnam AIRAC 05/26 — 1 merged PDF per airport (22 airports, ENR excluded, graticule georeferenced)."
+            fi
+            gh release upload anf-vietnam-charts "$RUNNER_TEMP/vietnam-charts.tar" -R "$GITHUB_REPOSITORY" --clobber
+            rm -rf "$RUNNER_TEMP/vn-zips" "$RUNNER_TEMP/vietnam-charts.tar"
+          fi
+          if [ -s site/AirNavFlow/packs/VN/charts/index.json ]; then
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); cs=d.get("charts") or []; assert len(cs)>=20 and sum(sum(1 for g in (c.get("geo") or []) if g) for c in cs)>0' site/AirNavFlow/packs/VN/charts/index.json
+            du -sh site/AirNavFlow/packs/VN/charts | tee -a "$GITHUB_STEP_SUMMARY"
           fi
           echo '<!doctype html><meta charset=utf-8><title>DataBase</title><p>Data files: <a href="AirNavFlow/">AirNavFlow</a> · <a href="FalCon2CP/">FalCon2CP</a> · <a href="CoWork/">CoWork</a> · <a href="RPP1/">RPP1 (รปภ.๑ PWA)</a>' > site/index.html
 
