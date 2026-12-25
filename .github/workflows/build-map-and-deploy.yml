@@ -11,7 +11,7 @@ on:
   push:
     branches: [main]
   pull_request:
-    paths: ['tools/chart*.py', '.github/workflows/build-map-and-deploy.yml']
+    paths: ['tools/chart*.py', 'tools/*wac*.py', '.github/workflows/build-map-and-deploy.yml']
   schedule:
     - cron: "0 20 2 * *"   # 2nd of each month, 03:00 Bangkok: fresh OSM map
   workflow_dispatch:
@@ -41,8 +41,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
-      - run: pip install --quiet cryptography pymupdf
-      - run: python3 -m unittest discover -s tools -p test_charts_publish.py
+      - run: pip install --quiet cryptography pymupdf numpy scipy pillow pmtiles
+      - run: python3 -m unittest discover -s tools -p 'test_charts_publish.py' && python3 -m unittest discover -s tools -p 'test_wac_tiles.py'
 
       - name: Verify the existing chart collection
         if: github.event.pull_request.head.repo.full_name == github.repository
@@ -323,6 +323,20 @@ jobs:
           python3 tools/malaysia_enroute.py "$RUNNER_TEMP/my-enr/288678.pdf" map/my-enroute.pmtiles --zmin 5 --zmax 11 --dpi 650
           rm -rf "$RUNNER_TEMP/my-enr"
 
+      - name: Reuse stitched Thailand WAC 1:1M tiles
+        id: waccache
+        uses: actions/cache@v4
+        with:
+          path: map/wac.pmtiles
+          key: th-wac-${{ hashFiles('tools/wac_tiles.py', 'CoWork/AIP/AIRAC.txt') }}
+
+      - name: Build stitched Thailand WAC 1:1M tiles (wac.pmtiles)
+        if: steps.waccache.outputs.cache-hit != 'true'
+        run: |
+          pip install --quiet pymupdf numpy scipy pillow pmtiles
+          mkdir -p map
+          python3 tools/wac_tiles.py map/wac.pmtiles --zmin 5 --zmax 10
+
       - name: Site folder (one folder per project)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -333,6 +347,9 @@ jobs:
           rm -f site/FalCon2CP/map250k.pmtiles site/FalCon2CP/map500k.pmtiles
           mkdir -p site/AirNavFlow
           rsync -a --exclude=/charts/ --exclude=/packs/ AirNavFlow/ site/AirNavFlow/  # Pack source/review files are not public release assets
+          if [ -s map/wac.pmtiles ]; then
+            cp map/wac.pmtiles site/AirNavFlow/wac.pmtiles
+          fi
           if [ -d "$RUNNER_TEMP/site-charts" ]; then
             cp -r "$RUNNER_TEMP/site-charts" site/AirNavFlow/charts
           fi
