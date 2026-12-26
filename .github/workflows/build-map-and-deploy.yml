@@ -28,15 +28,14 @@ concurrency:
 env:
   # Thailand + border areas: min_lon,min_lat,max_lon,max_lat
   MAP_BBOX: "97.0,5.4,106.0,20.7"
-  # Highest zoom stored in the map file (higher = more detail, bigger file)
+  # Highest zoom stored in the map file (used to generate CoWork/places.json)
   MAP_MAXZOOM: "13"
-  # Elevation detail: zoom 10 = about 150 m per sample
-  ELEV_MAXZOOM: "10"
 
 jobs:
   test-charts:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: read
     steps:
@@ -61,7 +60,7 @@ jobs:
         env:
           ANF_COMPACT_CHARTS: '1'
         run: |
-          sudo apt-get install -y -qq tesseract-ocr
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
           pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
           mkdir -p "$RUNNER_TEMP/aip-test"
           echo '{"charts":[]}' > "$RUNNER_TEMP/aip-test/index.json"
@@ -70,6 +69,7 @@ jobs:
   build:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -111,93 +111,6 @@ jobs:
           echo "Source: $SRC"
           pmtiles extract "$SRC" map/thailand.pmtiles --bbox="$MAP_BBOX" --maxzoom="$MAP_MAXZOOM"
 
-      - name: Reuse elevation file built earlier
-        id: elevcache
-        uses: actions/cache@v4
-        with:
-          path: map/elevation.pmtiles
-          key: elevation-terrarium-z${{ env.ELEV_MAXZOOM }}-${{ steps.stamp.outputs.bbox }}-v1
-
-      - name: Build elevation file (AWS Terrain Tiles, Terrarium PNG)
-        if: steps.elevcache.outputs.cache-hit != 'true'
-        run: |
-          pip install --quiet pmtiles
-          mkdir -p map
-          python3 - <<'PY'
-          import math, os, time, urllib.request
-          from concurrent.futures import ThreadPoolExecutor
-          from pmtiles.writer import Writer
-          from pmtiles.tile import zxy_to_tileid, TileType, Compression
-
-          W, S, E, N = map(float, os.environ["MAP_BBOX"].split(","))
-          MAXZ = int(os.environ["ELEV_MAXZOOM"])
-
-          def tile_xy(lon, lat, z):
-              n = 2 ** z
-              x = int((lon + 180) / 360 * n)
-              r = math.radians(lat)
-              y = int((1 - math.log(math.tan(r) + 1 / math.cos(r)) / math.pi) / 2 * n)
-              return x, y
-
-          jobs = []
-          for z in range(MAXZ + 1):
-              x1, y1 = tile_xy(W, N, z)
-              x2, y2 = tile_xy(E, S, z)
-              jobs += [(z, x, y) for x in range(x1, x2 + 1) for y in range(y1, y2 + 1)]
-          print("tiles:", len(jobs))
-
-          def fetch(job):
-              z, x, y = job
-              url = f"https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
-              for attempt in range(5):
-                  try:
-                      with urllib.request.urlopen(url, timeout=60) as r:
-                          return job, r.read()
-                  except Exception as e:
-                      last = e
-                      time.sleep(2 * (attempt + 1))
-              raise last
-
-          with ThreadPoolExecutor(16) as ex:
-              tiles = list(ex.map(fetch, jobs))
-          tiles.sort(key=lambda t: zxy_to_tileid(*t[0]))
-
-          with open("map/elevation.pmtiles", "wb") as f:
-              w = Writer(f)
-              for (z, x, y), data in tiles:
-                  w.write_tile(zxy_to_tileid(z, x, y), data)
-              w.finalize(
-                  {
-                      "tile_type": TileType.PNG,
-                      "tile_compression": Compression.NONE,
-                      "min_zoom": 0,
-                      "max_zoom": MAXZ,
-                      "min_lon_e7": int(W * 1e7), "min_lat_e7": int(S * 1e7),
-                      "max_lon_e7": int(E * 1e7), "max_lat_e7": int(N * 1e7),
-                      "center_zoom": 6,
-                      "center_lon_e7": int((W + E) / 2 * 1e7),
-                      "center_lat_e7": int((S + N) / 2 * 1e7),
-                  },
-                  {"name": "Thailand elevation (Terrarium)",
-                   "attribution": "Terrain Tiles: Mapzen / AWS Open Data (SRTM, GMTED, ETOPO1)"},
-              )
-          PY
-
-      - name: Reuse enroute chart tiles (same PDF + script)
-        id: enrcache
-        uses: actions/cache@v4
-        with:
-          path: map/enroute.pmtiles
-          key: enroute-${{ hashFiles('AirNavFlow/ENROUTE.pdf', 'tools/enroute_tiles.py') }}
-
-      - name: Enroute chart PDF -> transparent georeferenced tiles (enroute.pmtiles)
-        if: steps.enrcache.outputs.cache-hit != 'true' && hashFiles('AirNavFlow/ENROUTE.pdf') != ''
-        run: |
-          sudo apt-get install -y -qq poppler-utils > /dev/null
-          pip install --quiet numpy scipy pillow pmtiles
-          mkdir -p map
-          python3 tools/enroute_tiles.py AirNavFlow/ENROUTE.pdf map/enroute.pmtiles --zmax 10
-
       - name: Reuse place-search index (same map + script)
         id: placescache
         uses: actions/cache@v4
@@ -207,7 +120,6 @@ jobs:
 
       - name: Place-search index from the map (CoWork/places.json, shared by AirNavFlow + FalCon2CP)
         if: steps.placescache.outputs.cache-hit != 'true'
-        continue-on-error: true
         run: |
           pip install --quiet pmtiles mapbox-vector-tile
           python3 tools/places_index.py map/thailand.pmtiles map/places.json | tee -a "$GITHUB_STEP_SUMMARY"
@@ -215,17 +127,17 @@ jobs:
       - name: Report file sizes
         run: |
           ls -lh map/
-          echo "### Offline map: $(du -h map/thailand.pmtiles | cut -f1) (maxzoom $MAP_MAXZOOM)" >> "$GITHUB_STEP_SUMMARY"
-          echo "### Elevation: $(du -h map/elevation.pmtiles | cut -f1) (maxzoom $ELEV_MAXZOOM)" >> "$GITHUB_STEP_SUMMARY"
+          test -s map/places.json
+          echo "### Offline map (places source): $(du -h map/thailand.pmtiles | cut -f1) (maxzoom $MAP_MAXZOOM)" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Verify FalCon2CP has completed its independent Pages cutover
         run: |
           set -euo pipefail
           base=https://spidersqdn.github.io/FalCon2CP
-          config=$(curl -fsSL --max-time 30 "$base/config.js")
+          config=$(curl -fsSL --retry 3 --retry-all-errors --max-time 30 "$base/config.js")
           for map in map250k.pmtiles map500k.pmtiles; do
             grep -Fq "$base/maps/$map" <<< "$config"
-            code=$(curl -fsSL --max-time 30 --max-filesize 127 -D "$RUNNER_TEMP/falcon-headers" -H 'Range: bytes=0-126' -o "$RUNNER_TEMP/falcon-header" -w '%{http_code}' "$base/maps/$map")
+            code=$(curl -fsSL --retry 3 --retry-all-errors --max-time 30 --max-filesize 127 -D "$RUNNER_TEMP/falcon-headers" -H 'Range: bytes=0-126' -o "$RUNNER_TEMP/falcon-header" -w '%{http_code}' "$base/maps/$map")
             test "$code" = 206
             test "$(wc -c < "$RUNNER_TEMP/falcon-header")" = 127
             test "$(head -c 7 "$RUNNER_TEMP/falcon-header")" = PMTiles
@@ -240,7 +152,7 @@ jobs:
           set -euo pipefail
           base=https://spidersqdn.github.io/AirNavFlow/map
           for map in thailand.pmtiles elevation.pmtiles enroute.pmtiles; do
-            code=$(curl -fsSL --max-time 30 --max-filesize 127 -D "$RUNNER_TEMP/anf-headers" -H 'Range: bytes=0-126' -o "$RUNNER_TEMP/anf-header" -w '%{http_code}' "$base/$map")
+            code=$(curl -fsSL --retry 3 --retry-all-errors --max-time 30 --max-filesize 127 -D "$RUNNER_TEMP/anf-headers" -H 'Range: bytes=0-126' -o "$RUNNER_TEMP/anf-header" -w '%{http_code}' "$base/$map")
             test "$code" = 206
             test "$(wc -c < "$RUNNER_TEMP/anf-header")" = 127
             test "$(head -c 7 "$RUNNER_TEMP/anf-header")" = PMTiles
@@ -297,11 +209,11 @@ jobs:
           python3 tools/charts_crypt.py unlock AirNavFlow/charts "$RUNNER_TEMP/charts"
           python3 tools/charts_index.py "$RUNNER_TEMP/charts"
           python3 tools/charts_crypt.py publish "$RUNNER_TEMP/charts" AirNavFlow/charts "$RUNNER_TEMP/site-charts"
-          if curl -sfL --max-time 20 "https://spidersqdn.github.io/AirNavFlow/charts/index.json" -o "$RUNNER_TEMP/anf-th-charts.json" \
+          if curl -sfL --retry 3 --retry-all-errors --max-time 20 "https://spidersqdn.github.io/AirNavFlow/charts/index.json" -o "$RUNNER_TEMP/anf-th-charts.json" \
              && python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert len(d.get("charts") or [])>=30' "$RUNNER_TEMP/anf-th-charts.json"; then
             echo "Thailand eAIP charts live on AirNavFlow Pages; keeping only encrypted charts on DataBase Pages." | tee -a "$GITHUB_STEP_SUMMARY"
           else
-            sudo apt-get install -y -qq tesseract-ocr
+            sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
             pip install --quiet requests beautifulsoup4 pytesseract pillow numpy
             ANF_COMPACT_CHARTS=1 python3 tools/charts_aip.py "$RUNNER_TEMP/site-charts"
           fi
@@ -319,7 +231,7 @@ jobs:
         run: |
           pip install --quiet pymupdf numpy scipy pillow pmtiles
           mkdir -p map "$RUNNER_TEMP/my-enr"
-          curl -fsSL --retry 3 --max-time 120 "https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf" -o "$RUNNER_TEMP/my-enr/288678.pdf"
+          curl -fsSL --retry 3 --retry-all-errors --max-time 120 "https://aip.caam.gov.my/aip/eAIP/2026-11-03/graphics/288678.pdf" -o "$RUNNER_TEMP/my-enr/288678.pdf"
           python3 tools/malaysia_enroute.py "$RUNNER_TEMP/my-enr/288678.pdf" map/my-enroute.pmtiles --zmin 5 --zmax 11 --dpi 650
           rm -rf "$RUNNER_TEMP/my-enr"
 
@@ -346,7 +258,7 @@ jobs:
           # Never publish old mirrored FalCon2CP or AirNavFlow Thailand map assets after verified cutovers.
           rm -f site/FalCon2CP/map250k.pmtiles site/FalCon2CP/map500k.pmtiles
           mkdir -p site/AirNavFlow
-          rsync -a --exclude=/charts/ --exclude=/packs/ AirNavFlow/ site/AirNavFlow/  # Pack source/review files are not public release assets
+          rsync -a --exclude=/charts/ --exclude=/packs/ --exclude=/ENROUTE.pdf AirNavFlow/ site/AirNavFlow/  # Pack source/review files and raw ENROUTE PDF are not public release assets
           if [ -s map/wac.pmtiles ]; then
             cp map/wac.pmtiles site/AirNavFlow/wac.pmtiles
           fi
@@ -357,7 +269,7 @@ jobs:
           # Stage ANF-Malaysia assets from Release "anf-malaysia-maps" into AirNavFlow/packs/MY/ when present.
           if gh release view anf-malaysia-maps -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' 2>/dev/null | grep -vq '^0$'; then
             mkdir -p site/AirNavFlow/packs/MY
-            gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber || true
+            gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber
           fi
           if [ -s map/my-enroute.pmtiles ]; then
             mkdir -p site/AirNavFlow/packs/MY
@@ -368,7 +280,7 @@ jobs:
             mkdir -p site/AirNavFlow/packs/KH
             cp AirNavFlow/packs/KH/database.review.json site/AirNavFlow/packs/KH/
             if gh release view anf-cambodia-maps -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' 2>/dev/null | grep -vq '^0$'; then
-              gh release download anf-cambodia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/KH --clobber || true
+              gh release download anf-cambodia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/KH --clobber
             fi
           fi
           # Stage ANF-Vietnam (VN) compact database + enroute.pmtiles from Release "vn-static-2026-12-24".
@@ -487,6 +399,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
