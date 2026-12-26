@@ -4,9 +4,11 @@ import hashlib
 import io
 import json
 import re
+import time
 import zipfile
 import unicodedata
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 
@@ -22,7 +24,7 @@ UNZIP_LIMIT = 400 * 1024 * 1024
 EXPECTED = dict(enumerate(["Cao Bằng","Điện Biên","Hà Nội","Hà Tĩnh","Lai Châu","Lạng Sơn","Nghệ An","Quảng Ninh","Sơn La","Thanh Hóa","Huế","An Giang","Bắc Ninh","Cà Mau","Cần Thơ","Đà Nẵng","Đắk Lắk","Đồng Nai","Đồng Tháp","Gia Lai","Hải Phòng","Hưng Yên","Khánh Hòa","Lâm Đồng","Lào Cai","Ninh Bình","Phú Thọ","Quảng Ngãi","Quảng Trị","Tây Ninh","Thái Nguyên","TP. Hồ Chí Minh","Tuyên Quang","Vĩnh Long"], 1))
 EXTRA = {"XPI": "Paracel Islands", "XSI": "Spratly Islands"}
 
-def fetch(url):
+def fetch(url, attempts=4):
     def check(u, redirect=False):
         p = urlparse(u)
         host = p.hostname or ""
@@ -35,12 +37,25 @@ def fetch(url):
             return super().redirect_request(req, fp, code, msg, headers, newurl)
     check(url)
     opener = build_opener(CheckedRedirect())
-    with opener.open(Request(url, headers={"User-Agent": "AirNavFlow boundary review"}), timeout=90) as res:
-        check(res.geturl(), redirect=True)
-        data = res.read(LIMIT + 1)
-        if len(data) > LIMIT:
-            raise ValueError("HDX response exceeds 100 MiB")
-        return data, {"url": urlparse(res.geturl())._replace(query="", fragment="").geturl(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+    last_err = None
+    for attempt in range(attempts):
+        try:
+            with opener.open(Request(url, headers={"User-Agent": "AirNavFlow boundary review"}), timeout=90) as res:
+                check(res.geturl(), redirect=True)
+                data = res.read(LIMIT + 1)
+                if len(data) > LIMIT:
+                    raise ValueError("HDX response exceeds 100 MiB")
+                return data, {"url": urlparse(res.geturl())._replace(query="", fragment="").geturl(), "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+        except HTTPError as err:
+            last_err = err
+            if err.code not in (429, 500, 502, 503, 504) or attempt + 1 == attempts:
+                raise
+        except (URLError, TimeoutError, OSError) as err:
+            last_err = err
+            if attempt + 1 == attempts:
+                raise
+        time.sleep(2 ** attempt)
+    raise last_err
 
 def resource_from(metadata):
     if metadata.get("id") != DATASET or metadata.get("private") is not False:

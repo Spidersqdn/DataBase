@@ -7,8 +7,10 @@ import json
 import math
 import re
 import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
@@ -18,19 +20,32 @@ GEO_API = "https://www.geoboundaries.org/api/current/gbOpen/{}/ADM1/"
 ALLOWED_HOSTS = {"davidmegginson.github.io", "www.geoboundaries.org", "geoboundaries.org",
                  "raw.githubusercontent.com", "github.com", "media.githubusercontent.com"}
 
-def fetch(url):
+def fetch(url, attempts=4):
     def check(u):
         parsed = urlparse(u)
         if parsed.scheme != "https" or parsed.hostname not in ALLOWED_HOSTS:
             raise ValueError(f"Unexpected source host: {parsed.hostname}")
     check(url)
-    with urlopen(Request(url, headers={"User-Agent": "AirNavFlow draft review"}), timeout=90) as res:
-        check(res.geturl())
-        data = res.read(40 * 1024 * 1024 + 1)
-        if len(data) > 40 * 1024 * 1024:
-            raise ValueError("Source exceeds 40 MiB")
-        return data, {"requestedUrl": url, "resolvedUrl": res.geturl(),
-                      "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
+    last_err = None
+    for attempt in range(attempts):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "AirNavFlow draft review"}), timeout=90) as res:
+                check(res.geturl())
+                data = res.read(40 * 1024 * 1024 + 1)
+                if len(data) > 40 * 1024 * 1024:
+                    raise ValueError("Source exceeds 40 MiB")
+                return data, {"requestedUrl": url, "resolvedUrl": res.geturl(),
+                              "sha256": hashlib.sha256(data).hexdigest(), "bytes": len(data)}
+        except HTTPError as err:
+            last_err = err
+            if err.code not in (429, 500, 502, 503, 504) or attempt + 1 == attempts:
+                raise
+        except (URLError, TimeoutError, OSError) as err:
+            last_err = err
+            if attempt + 1 == attempts:
+                raise
+        time.sleep(2 ** attempt)
+    raise last_err
 
 def airports(data, code):
     rows = csv.DictReader(io.StringIO(data.decode("utf-8-sig")))
