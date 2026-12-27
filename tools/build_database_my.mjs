@@ -37,7 +37,7 @@ function ringToLatLon(ring) {
   return pts;
 }
 
-export function buildDatabase({ sourceReview, provinces, airspaceInventory, airspaceCandidate }) {
+export function buildDatabase({ sourceReview, provinces, airspaceInventory, airspaceCandidate, ctrTma }) {
   if (provinces?.type !== 'FeatureCollection' || provinces.features?.length !== 16)
     throw new Error('Expected 16-feature ADM1 provinces FeatureCollection');
   const sortedAirports = (sourceReview?.airports || [])
@@ -107,6 +107,8 @@ export function buildDatabase({ sourceReview, provinces, airspaceInventory, airs
 
   const prdTotal = (airspaceInventory?.inventory || []).filter(r => ['P', 'R', 'D'].includes(r.type)).length;
   const prdCandidate = (airspaceInventory?.inventory || []).filter(r => ['P', 'R', 'D'].includes(r.type) && r.geometryStatus === 'candidate').length;
+  const airspaceObj = { airspace: zones };
+  if (Array.isArray(ctrTma) && ctrTma.length) airspaceObj.ctrTma = ctrTma;
   return {
     database: {
       code: 'MY',
@@ -115,7 +117,7 @@ export function buildDatabase({ sourceReview, provinces, airspaceInventory, airs
       releaseReady: false,
       provinces,
       airports: { airports: apRows, ad: adLines.join('\n'), rwy: rwyLines.join('\n') },
-      airspace: { airspace: zones }
+      airspace: airspaceObj
     },
     summary: {
       provinces: provinces.features.length,
@@ -124,6 +126,7 @@ export function buildDatabase({ sourceReview, provinces, airspaceInventory, airs
       adRows: adLines.length,
       rwyEnds: rwyLines.length,
       airspacePolygons: zones.length,
+      ctrTmaZones: Array.isArray(ctrTma) ? ctrTma.length : 0,
       prdCandidate,
       prdTotal,
       prdManualReview: prdTotal - prdCandidate,
@@ -139,13 +142,14 @@ async function main() {
     process.exitCode = 1;
     return;
   }
-  const [sourceReview, provinces, airspaceInventory, airspaceCandidate] = await Promise.all([
+  const [sourceReview, provinces, airspaceInventory, airspaceCandidate, ctrTma] = await Promise.all([
     readFile(resolve(srcPath), 'utf8').then(JSON.parse),
     readFile(resolve(provPath), 'utf8').then(JSON.parse),
     readFile(resolve(ROOT, 'AirNavFlow/packs/MY/review/airspace.inventory.json'), 'utf8').then(JSON.parse),
-    readFile(resolve(ROOT, 'AirNavFlow/packs/MY/review/airspace.candidate.geojson'), 'utf8').then(JSON.parse)
+    readFile(resolve(ROOT, 'AirNavFlow/packs/MY/review/airspace.candidate.geojson'), 'utf8').then(JSON.parse),
+    readFile(resolve(ROOT, 'AirNavFlow/packs/MY/ctr-tma.json'), 'utf8').then(JSON.parse).catch(() => [])
   ]);
-  const { database, summary } = buildDatabase({ sourceReview, provinces, airspaceInventory, airspaceCandidate });
+  const { database, summary } = buildDatabase({ sourceReview, provinces, airspaceInventory, airspaceCandidate, ctrTma });
   const target = resolve(outPath);
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, JSON.stringify(database) + '\n');
