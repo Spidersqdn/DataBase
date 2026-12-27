@@ -66,6 +66,28 @@ class TestBuildGarminPack(unittest.TestCase):
             dst.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
             self.assertEqual(json.loads(dst.read_text(encoding="utf-8")), {"v": "2026-12-19", "ap": [], "as": []})
 
+    def test_convert_ctr_tma(self):
+        poly_pts = [[2.0 + i * 0.01, 102.0] for i in range(15)] + [
+            [2.15, 102.0 + i * 0.01] for i in range(15)
+        ] + [[2.0, 102.15]]
+        db = {
+            "airports": {"airports": []},
+            "airspace": {
+                "airspace": [],
+                "ctrTma": [
+                    {"id": "WMKK-CTR", "kind": "CTR", "limits": "2500 FT / GND", "shape": "circle", "lat": 2.7456, "lng": 101.7099, "radiusNM": 10},
+                    {"id": "WMKK-TMA", "kind": "TMA", "limits": "FL145 / 2500 FT", "shape": "polygon", "points": poly_pts},
+                ],
+            },
+        }
+        out = bgp.convert_database(db, date_str="2026-12-27")
+        self.assertEqual(len(out["as"]), 2)
+        self.assertEqual(out["as"][0], ["C", "WMKK-CTR", "2500 FT / GND", "C", [2.7456, 101.7099, 10.0]])
+        self.assertEqual(out["as"][1][0], "T")
+        self.assertEqual(out["as"][1][1], "WMKK-TMA")
+        self.assertEqual(out["as"][1][3], "P")
+        self.assertLessEqual(len(out["as"][1][4]) // 2, 24)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -8,7 +8,7 @@ Output schema (matches AirNavFlow/data/garmin-airports.json):
     {
       "v": "YYYY-MM-DD",
       "ap": [[icao, name, lat, lon, elev_ft, [[key, val], ...]], ...],
-      "as": [[type(P/R/D), id, limits, shape(C|S|P), data], ...]
+      "as": [[type(P/R/D/C/T), id, limits, shape(C|S|P), data], ...]
     }
 """
 import argparse
@@ -155,6 +155,38 @@ def convert_airspace(zones):
     return asp
 
 
+def convert_ctr_tma(zones, max_pts=24):
+    asp = []
+    for zone in zones or []:
+        kind = (zone.get("kind") or "").upper()
+        if kind not in ("CTR", "TMA"):
+            continue
+        ztype = "C" if kind == "CTR" else "T"
+        head = [ztype, str(zone.get("id") or ""), str(zone.get("limits") or "")]
+        shape = zone.get("shape")
+        if shape == "circle":
+            asp.append(
+                head
+                + [
+                    "C",
+                    [round(float(zone["lat"]), 4), round(float(zone["lng"]), 4), round(float(zone["radiusNM"]), 2)],
+                ]
+            )
+        elif zone.get("points"):
+            pts = [[float(p[0]), float(p[1])] for p in zone["points"] if len(p) >= 2]
+            if len(pts) < 3:
+                continue
+            circ = detect_circle(pts)
+            if circ is not None:
+                asp.append(head + ["C", [circ[0], circ[1], circ[2]]])
+            else:
+                simp = simplify_ring(pts, max_pts=max_pts)
+                if len(simp) < 3:
+                    continue
+                asp.append(head + ["P", [round(v, 4) for p in simp for v in p[:2]]])
+    return asp
+
+
 def convert_database(db, date_str=None):
     ap_block = db.get("airports") or {}
     ap_rows = ap_block.get("airports") if isinstance(ap_block, dict) else ap_block
@@ -178,7 +210,8 @@ def convert_database(db, date_str=None):
 
     as_block = db.get("airspace") or {}
     zones = as_block.get("airspace") if isinstance(as_block, dict) else as_block
-    asp = convert_airspace(zones)
+    ctr_tma = as_block.get("ctrTma") if isinstance(as_block, dict) else []
+    asp = convert_airspace(zones) + convert_ctr_tma(ctr_tma)
 
     stamp = date_str or datetime.date.today().isoformat()
     return {"v": stamp, "ap": out, "as": asp}
