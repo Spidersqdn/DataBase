@@ -271,6 +271,18 @@ jobs:
             mkdir -p site/AirNavFlow/packs/MY
             gh release download anf-malaysia-maps -R "$GITHUB_REPOSITORY" -D site/AirNavFlow/packs/MY --clobber
           fi
+          if [ -s site/AirNavFlow/packs/MY/database.review.json ] && [ -s AirNavFlow/packs/MY/ctr-tma.json ]; then
+            python3 - << 'PY'
+          import json
+          from pathlib import Path
+          db_p = Path("site/AirNavFlow/packs/MY/database.review.json")
+          ct_p = Path("AirNavFlow/packs/MY/ctr-tma.json")
+          db = json.loads(db_p.read_text(encoding="utf-8"))
+          db.setdefault("airspace", {})["ctrTma"] = json.loads(ct_p.read_text(encoding="utf-8"))
+          db_p.write_text(json.dumps(db, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+          print(f"Merged {len(db['airspace']['ctrTma'])} MY ctrTma zones into staged database.review.json")
+          PY
+          fi
           if [ -s map/my-enroute.pmtiles ]; then
             mkdir -p site/AirNavFlow/packs/MY
             cp map/my-enroute.pmtiles site/AirNavFlow/packs/MY/enroute.pmtiles
