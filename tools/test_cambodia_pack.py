@@ -46,7 +46,10 @@ class CambodiaPackTests(unittest.TestCase):
         g = json.loads((KH_DIR / "garmin.json").read_text(encoding="utf-8"))
         self.assertEqual(g["v"], "2026-10-29")
         self.assertEqual(len(g["ap"]), 8)
-        self.assertEqual(len(g["as"]), 3)
+        prd = [z for z in g["as"] if z[0] in ("P", "R", "D")]
+        ct = [z for z in g["as"] if z[0] in ("C", "T")]
+        self.assertEqual(len(prd), 3)
+        self.assertEqual(len(ct), 10)
 
     def test_cambodia_georef_module(self):
         import py_compile
