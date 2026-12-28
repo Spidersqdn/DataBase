@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-ENR-3.1
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-3.1-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-ENR-3.1
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-ENR-3.1-en-GB.html
 LOWER AND UPPER ATS ROUTES
 ENR 3 ATS ROUTES
 ENR 3.1 LOWER AND UPPER ATS ROUTES
@@ -5091,7 +5091,9 @@ ft
 [Class A]
 ▲
 NARATHIWAT
-DVOR/DME (NTW)
+DVOR/DME (
+NTW
+)
 063138N
 1014442E
 Route Designator
@@ -7653,7 +7655,9 @@ Route availability:
 (1) H24
 ▲
 NARATHIWAT
-DVOR/DME (NTW)
+DVOR/DME (
+NTW
+)
 063138N
 1014442E
 219°

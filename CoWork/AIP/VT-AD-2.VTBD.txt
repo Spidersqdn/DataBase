@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTBD
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTBD-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AD-2.VTBD
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AD-2.VTBD-en-GB.html
 Aedrome/Heliport VTBD
 AD 2 AERODROMES
 VTBD
@@ -20,9 +20,9 @@ Direction and distance from (city)
 12 NM NE of Bangkok
 3
 Elevation/Reference temperature
-3 m (9 ft) / 32.6°C
+3 m (9 ft) / 33.2°C
 4 | Geoid Undulation at AD ELEV PSN
-NIL
+-31 m (-103 ft)
 5
 MAG VAR/Annual change
 0°43' W (2025) /0°2' E
@@ -35,13 +35,7 @@ Don Mueang International Airport
 Bangkok 10210
 Thailand
 Tel:
-+662 535 1515
-Tel:
-+662 535 1516
-Fax:
-+662 535 1065
-Fax:
-+662 535 1306
++662 535 1192
 Email:
 [email protected]
 URL:
@@ -470,9 +464,11 @@ Asphalt
 122 m RWY ends
 are PCR 670/R/B/W/T
 Concrete
-135349.24N
-1003545.38E
-THR 2.0 m/7.0
+135349.20N
+1003545.41E
+-31.4 m/ -103.0 ft
+THR 1.5 m/4.8
+TDZ 1.7 m/5.4 ft
 21R
 209.00°
 3700x60
@@ -482,31 +478,44 @@ Asphalt
 217 m RWY ends
 are PCR 670/R/B/W/T
 Concrete
-135534.87N
-1003644.62E
-THR 2.0 m/7.0
+135534.83N
+1003644.64E
+-31.4 m/-103.0 ft
+THR 1.3 m/4.3
+TDZ 1.8 m/5.9 ft
 03R
 028.00°
 3500x45
 PCR 1000/F/C/X/T
 Asphalt
-135358.45N
-1003605.50E
+135358.18N
+1003605.39E
+-31 m/-103 ft
 THR 1 m/5
 21L
 208.00°
 3500x45
 PCR 1000/F/C/X/T
 Asphalt
-135528.33N
-1003655.97E
-THR 1.9 m/6.3
+135528.31N
+1003655.95E
+-31.4 m/-103.0 ft
+THR 1.9 m/6.2
+TDZ 2.0 m/6.7 ft
 Slope of RWY-SWY
 SWY dimensions (m)
 CWY dimensions (m) | Strip dimensions (m) | RESA dimensions (m) | Location and description of arresting system | OFZ | Remarks
 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
--0.05% 0% -0.05%
-(350m 2 850m 500m)
++0.02
+(2 000m 1 500m)
+%
+150 m
++0.01%
+2900 m
+-0.07%
+800 m
++0.01%
+150 m
 NIL
 150x150
 3820x260
@@ -514,8 +523,14 @@ NIL
 NIL
 NIL
 NIL
-+0.056% 0% -0.05%
-(500m 2 850m 350m)
+-0.01%
+150 m
++0.07%
+800 m
+-0.01%
+2900 m
+-0.02%
+150 m
 NIL
 150x150
 3820x260
@@ -523,8 +538,13 @@ NIL
 NIL
 NIL
 NIL
-+0.03% -0.036%
-(2 000m 1 500m)
++0.03%
+2100 m
+-0.02%
+1150 m
+-0.10%
+350 m
+-
 NIL
 150x150
 3620x160
@@ -532,9 +552,14 @@ NIL
 NIL
 NIL
 NIL
-+0.036% -0.03%
++0.10%
+350 m
 (1 500m 2 000m)
-NIL
++0.02%
+1150 m
+-0.03%
+2100 m
+- | NIL
 150x150
 3620x160
 240x90
@@ -846,6 +871,11 @@ IBKK
 109.3 MHz | H24
 135340.6N
 1003540.6E
+ILS/DME RWY 21R is unavailable whenever RWY 21R is closed.
+Periods of runway
+closure are
+promulgated by
+NOTAM.
 Instrument Landing System
 - Reference Datum Height (RDH) is 16.46 m (54 ft).
 A. Localizer
@@ -859,7 +889,7 @@ GP 21R
 H24
 135523.4N
 1003642.8E
-DME | | CH 30X
+DME 21R | | CH 30X
 135523.4N
 1003642.8E
 0 m
@@ -872,6 +902,11 @@ IDMG
 H24
 135351.8N
 1003601.8E
+ILS/DME RWY 21L is unavailable whenever RWY 21L is closed.
+Periods of runway
+closure are
+promulgated by
+NOTAM.
 Instrument Landing System
 Reference Datum Height (RDH) is 53 ft.
 A. Localizer
@@ -900,6 +935,11 @@ CH34X
 H24
 135543.8N
 1003649.7E
+ILS/DME RWY 03L is unavailable whenever RWY 03L is closed.
+Periods of runway
+closure are
+promulgated by
+NOTAM.
 Instrument Landing System
 Designated operation coverage 9 DME (IBKD), ALT 6000 ft/AMSL
 Reference Datum Height (RDH) is 55 ft.
@@ -1867,7 +1907,7 @@ Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 21R - DOSBU3A GORS
 AD 2-VTBD-6-28
 Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 03L - ALBOS1B NOBER2B NUNLI1B OLVUK1B ROBKA1B SEMBO2B TARED1B UPKUP1B UGUVO1B
 AD 2-VTBD-6-29
-Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 03L -ALBOS1B NOBER2B NUNLI1B OLVUK1B ROBKA1B SEMBO2B TARED1B UPKUP1B UGUVO1B (Radio communication failure table)
+Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 03L - ALBOS1B NOBER2B NUNLI1B OLVUK1B ROBKA1B SEMBO2B TARED1B UPKUP1B UGUVO1B (Radio communication failure table)
 AD 2-VTBD-6-30
 Standard Departure Chart - Instrument (SID) - ICAO - RNAV RWY 03L - ALBOS1B NOBER2B NUNLI1B OLVUK1B ROBKA1B SEMBO2B TARED1B UPKUP1B UGUVO1B (Tabular description 1)
 AD 2-VTBD-6-31

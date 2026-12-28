@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCT
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCT-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AD-2.VTCT
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AD-2.VTCT-en-GB.html
 Aedrome/Heliport VTCT
 VTCT
 — Chiang Rai/ Mae Fah Luang-Chiang Rai International Airport
@@ -130,9 +130,7 @@ E-mail: [email protected]
 Tel: +669 5524 4914
 +669 3575 1133
 b. Chiang Mai Ground Handling Services Co.,Ltd.
-E-mail: [email protected]
-Tel: +668 3914 6495
-+668 0495 9391
+Website: www.cgsground.com E-mail: [email protected] [email protected] Tel: +668 0495 9391
 c. H.S. Aviation Co.,Ltd.
 Website: www.hsavia.aero
 E-mail: [email protected]
@@ -327,7 +325,7 @@ AD 2.12 RUNWAY PHYSICAL CHARACTERISTICS
 Designations
 RWY NR
 TRUE BRG
-Dimensions of RWY(m)
+Dimensions of RWY (m)
 Strength (PCN) and surface of RWY and SWY
 THR coordinates
 RWY end coordinates
@@ -341,8 +339,8 @@ PCR 1000/F/A/X/T
 Asphalt
 195625.74N
 0995233.61E
-390.2 m
-(1280.2 ft AMSL)
+390.2 m/
+1280.2 ft
 21
 210.00°
 3000x45
@@ -350,8 +348,8 @@ PCR 1000/F/A/X/T
 Asphalt
 195751.09N
 0995323.63E
-389 m
-(1276 ft AMSL)
+389 m/
+1275 ft
 Slope of
 RWY-SWY
 SWY dimensions (m)

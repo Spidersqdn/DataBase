@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-ENR-4.4
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-4.4-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-ENR-4.4
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-ENR-4.4-en-GB.html
 NAME-CODE DESIGNATORS FOR SIGNIFICANT POINTS
 ENR 4.4 NAME-CODE DESIGNATORS FOR SIGNIFICANT POINTS
 Name-code designator | Co-ordinates | ATS route or other route

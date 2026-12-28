@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSP
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSP-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AD-2.VTSP
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AD-2.VTSP-en-GB.html
 Aedrome/Heliport VTSP
 VTSP
 — Phuket/ Phuket International Airport
@@ -1105,7 +1105,7 @@ Runway 09 in use: aircraft shall be vacating runway via Taxiway F (or G, H) and 
 Runway 27 in use: aircraft shall be vacating runway via Taxiway K or as directed by ATC.
 3. EXEMPTION GRANTED BY THE CIVIL AVIATION AUTHORITY OF THAILAND (CAAT):
 CAAT has granted exemption vide letter dated 24.06.2024 for non-compliant of The Civil Aviation Authority of Thailand No.37 Aerodromes Standards, The details as follows:
-3.1 Article 145 and 146 Runway Strip for the period up to 24.02.2026
+3.1 Article 145 and 146 Runway Strip for the period up to 24.02.2027
 3.2 Article 165 Runway End Safety Area for the period up to 24.02.2027
 3.3 Article 195 Separation distances between parallel taxiways and runways (Southern of aerodrome site) for the period up to 24.02.2027
 VTSP

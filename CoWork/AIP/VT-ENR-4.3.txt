@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-ENR-4.3
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-4.3-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-ENR-4.3
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-ENR-4.3-en-GB.html
 GLOBAL NAVIGATION SATELLITE SYSTEM (GNSS)
 ENR 4.3 GLOBAL NAVIGATION SATELLITE SYSTEM (GNSS)
 GNSS Element | Frequency | Coverage Area | Remarks

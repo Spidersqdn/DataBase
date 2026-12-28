@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSG
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSG-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AD-2.VTSG
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AD-2.VTSG-en-GB.html
 Aedrome/Heliport VTSG
 VTSG
 — Krabi
@@ -32,8 +32,6 @@ telefax, telex, AFS
 Director of Krabi Airport
 Krabi Airport
 Nuea Khlong District
-Krabi Airport
-Amphoe Naua Khlong
 Krabi Province
 Thailand 81130
 Tel:
@@ -231,7 +229,6 @@ Painted red/white
 LGTD
 080629.4N
 0985840.3E
-0990306.0E
 AWOS 1
 ELEV 109 ft (33 m)
 Painted red/white
@@ -240,43 +237,37 @@ LGTD
 0985857.8E
 NIL
 Mountain
-ELEV 255 m
-See
+ELEV 255 m | See
 Aerodrome
 Obstacle
-Chart Type A
-AWOS 2
+Chart Type A | AWOS 2
 ELEV 112 ft (34 m)
 Painted red/white
 LGTD
 080617.7N
 0985857.9E
 Mountain
-ELEV 285 m
-AWOS 3
+ELEV 285 m | AWOS 3
 ELEV 123 ft (37 m)
 Painted red/white
 LGTD
 080519.6N
 0985945.8E
 Mountain
-ELEV 415 m
-AWOS 4
+ELEV 415 m | AWOS 4
 ELEV 119 ft (36 m)
 Painted red/white
 LGTD
 080519.5N
 0985945.9E
 Mountain
-ELEV 445 m
-GP
+ELEV 445 m | GP
 ELEV 141 ft (43 m)
 Painted red/white
 LGTD
 080518.9N
 0985946.5E
-APCH RWY 32/TKOF RWY 14
-High-voltage
+APCH RWY 32/TKOF RWY 14 | High-voltage
 transmission tower
 ELEV 186 ft (57 m)
 NIL/LGTD
@@ -489,8 +480,7 @@ NIL
 3000 m,
 60 m,
 FM 0 m - 2400 m
-White
-,
+White,
 FM 2400 m - 3000 m
 Yellow,
 5 steps, LIH
@@ -500,8 +490,7 @@ Red
 NIL
 32
 SALS
-600
-m
+600 m
 Green
 PAPI
 Left 3.2°
@@ -511,12 +500,10 @@ NIL
 3000 m,
 60 m,
 FM 0 m - 2400 m
-White
-,
+White,
 FM 2400 m - 3000 m
 Yellow,
-5 steps,
-LIH
+5 steps, LIH
 Red
 60 m
 Red
@@ -671,8 +658,7 @@ AD 2.20 LOCAL AERODROME REGULATIONS
 1. 180 Degrees turn on the runway
 For preventing runway pavement structural damage, aircraft with weight equivalent to or heavier than B737 or A319 are not allowed to make 180 degree turn on the runway. The turn shall be made on the runway turn pad located near the threshold of runway 32.
 2. The apron area between aircraft stand no. 5 - 20 including taxilane behind and taxiway A, B, C and P are blind spot area. When ATC instruction is issued, aircraft are to manoeuvre by pilot discretion.
-3.
-USE OF RUNWAYS
+3. USE OF RUNWAYS
 Runway landing restriction for aircraft requiring the use of aerodrome:
 Runway 14/32: For AOC holder, minimum RVR by MET is 750 m. or minimum visibility by MET is 1,000 m. Less are not permitted.
 4. Low Visibility Procedures (LVP)

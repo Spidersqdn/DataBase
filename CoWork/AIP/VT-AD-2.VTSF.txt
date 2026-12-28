@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTSF
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTSF-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AD-2.VTSF
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AD-2.VTSF-en-GB.html
 Aedrome/Heliport VTSF
 VTSF
 — Nakhon Si Thammarat
@@ -154,8 +154,7 @@ Yes
 Capability for removal of disabled aircraft
 For the removal of disable aircraft operated by the owner of aircraft and
 the removal equipment operated by contracted external resource,
-Please contact aerodrome
-coordinator:
+Please contact aerodrome coordinator:
 Director of Nakhon Si Thammarat Airport
 Tel: +668 1956 6103Airport Safety Group
 Tel: +668 6591 0681

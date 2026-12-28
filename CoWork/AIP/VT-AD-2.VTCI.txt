@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AD-2.VTCI
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AD-2.VTCI-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AD-2.VTCI
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AD-2.VTCI-en-GB.html
 Aedrome/Heliport VTCI
 VTCI
 — Mae Hong Son / Pai
@@ -30,8 +30,6 @@ telefax, telex, AFS
 Director of Pai Airport
 Pai Airports
 Pai district,
-Niwet Pisan Road
-Amphoe Muang
 Mae Hong Son 58130
 Thailand
 Tel:
@@ -224,15 +222,13 @@ LGTD
 192215.7N
 0982609.7E
 NIL
-APCH RWY 01/ TKOF RWY19
-Telecommunication mast
+APCH RWY 01/ TKOF RWY19 | Telecommunication mast
 ELEV 1955 ft
 NIL/LGTD
 192111.6N
 0982551.9E
 Tree
-ELEV
-1762 ft
+ELEV 1762 ft
 NIL/NIL
 192212.5N
 0982610.5E
@@ -248,8 +244,7 @@ NIL/NIL
 0982518.0E
 Apron flood light
 pole 1
-ELEV
-1704 ft
+ELEV 1704 ft
 Painted red/white
 LGTD
 192214.3N

@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-ENR-4.1
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-4.1-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-ENR-4.1
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-ENR-4.1-en-GB.html
 RADIO NAVIGATION AIDS - EN-ROUTE
 ENR 4 RADIO NAVIGATION AIDS/SYSTEMS
 ENR 4.1 RADIO NAVIGATION AIDS - EN-ROUTE
@@ -43,7 +43,6 @@ BRM
 117.2 MHz
 (CH 119X)
 H24
-151422N
 1031532E
 180 m
 (600 ft)
@@ -196,8 +195,6 @@ KKN
 114.9 MHz
 (CH 96X)
 H24
-162815N
-1024717E
 210 m
 (700 ft)
 DVOR/DME restriction due to terrain surround DVOR/DME station, coverage check does not provide adequate signal 40 NM at required altitude in various areas as follows:

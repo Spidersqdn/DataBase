@@ -1,5 +1,5 @@
-# AIP Thailand AIRAC 2026-12-24 VT-ENR-3.6
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-ENR-3.6-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-ENR-3.6
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-ENR-3.6-en-GB.html
 EN-ROUTE HOLDING
 ENR 3.6 EN-ROUTE HOLDING
 NIL (not applicable).

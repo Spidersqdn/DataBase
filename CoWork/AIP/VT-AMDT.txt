@@ -1,15 +1,13 @@
-# AIP Thailand AIRAC 2026-12-24 VT-AMDT
-# https://aip.caat.or.th/2026-12-24-AIRAC/html/eAIP/VT-AMDT-en-GB.html
+# AIP Thailand AIRAC 2027-01-21 VT-AMDT
+# https://aip.caat.or.th/2027-01-21-AIRAC/html/eAIP/VT-AMDT-en-GB.html
 List of Changes - Thailand
 AIPAMDTSUPsAICs
-Effective 24 DEC 2026
+Effective 21 JAN 2027
 An eAIP in HTML format has no "amendment pages", as opposed to a paper AIP. Instead, the list provided below points to all changes that occurred in this Amendment.
 - Miscellaneous
-+GEN 1 NATIONAL REGULATIONS AND REQUIREMENTS
++GEN 2 TABLES AND CODES
 +GEN 3 SERVICES
-+GEN 4 CHARGES FOR AERODROMES/HELIPORTS AND AIR NAVIGATION SERVICES
++ENR 1 GENERAL RULES AND PROCEDURES
 +ENR 2 AIR TRAFFIC SERVICES AIRSPACE
-+ENR 3 ATS ROUTES
 +ENR 4 RADIO NAVIGATION AIDS/SYSTEMS
-ENR 6 EN-ROUTE CHARTS►
 +AD 2 AERODROMES
